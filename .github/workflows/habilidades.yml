@@ -1,0 +1,23 @@
+name: habilidades
+# Lista oficial das habilidades de cada classe (nomes PT e ícones) para o Editor de Build do site (rodar à mão).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: habilidades
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar
+        run: python3 estigmas/habilidades.py
+      - name: Guardar
+        run: |
+          git config user.name "robo-aion2brasil"
+          git config user.email "robo-aion2brasil@users.noreply.github.com"
+          git add site/habilidades.json
+          git commit -m "Habilidades de cada classe: $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
