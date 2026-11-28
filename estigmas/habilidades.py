@@ -19,8 +19,8 @@ for f in glob.glob("estado/*.json.gz"):
             cand[p["c"]].append((p["cp"], S["id"], cid))
 
 
-def ficha(sv, cid):
-    q = urllib.parse.urlencode({"lang": "pt-BR", "region": "la", "serverId": sv, "characterId": cid})
+def ficha(sv, cid, lang="pt-BR"):
+    q = urllib.parse.urlencode({"lang": lang, "region": "la", "serverId": sv, "characterId": cid})
     for t in range(3):
         try:
             r = urllib.request.urlopen(urllib.request.Request(SITE + q, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30)
@@ -39,12 +39,19 @@ for c, nome in CLASSE.items():
         sk = ((d or {}).get("skill") or {}).get("skillList") or []
         if len(sk) >= 30:
             lista = sk
+            en = {}
+            for lang in ("en-US", "en"):
+                d2 = ficha(sv, cid, lang)
+                time.sleep(1)
+                en = {k["id"]: k["name"] for k in (((d2 or {}).get("skill") or {}).get("skillList") or [])}
+                if en and any(en[i] != k["name"] for k in sk for i in [k["id"]] if i in en):
+                    break
             break
     if not lista:
         print(nome, "sem ficha", flush=True)
         continue
     hs = [{"id": k["id"], "n": k["name"], "c": CAT.get(k.get("category"), "?"), "nv": k.get("needLevel", 1),
-           "i": k.get("icon", "").rsplit("/", 1)[-1]} for k in lista]
+           "i": k.get("icon", "").rsplit("/", 1)[-1], "en": en.get(k["id"], "")} for k in lista]
     out["classes"][str(c)] = {"nome": nome, "habilidades": hs}
     print(nome, collections.Counter(h["c"] for h in hs), flush=True)
 
