@@ -1,0 +1,27 @@
+name: equipamentos
+# Lista de equipamentos (nível de item, atributos, de onde sai) para o Editor de Build do site (rodar à mão).
+on:
+  workflow_dispatch:
+    inputs:
+      por_grupo:
+        description: "Personagens por classe e facção"
+        default: "25"
+permissions:
+  contents: write
+concurrency: equipamentos
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar
+        run: python3 estigmas/equipamentos.py "${{ github.event.inputs.por_grupo }}"
+      - name: Guardar
+        run: |
+          git config user.name "robo-aion2brasil"
+          git config user.email "robo-aion2brasil@users.noreply.github.com"
+          git add site/equipamentos.json
+          git commit -m "Equipamentos: $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push

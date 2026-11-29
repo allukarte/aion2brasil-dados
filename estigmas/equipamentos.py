@@ -1,0 +1,89 @@
+"""Lista de equipamentos para o Editor de Build do site (nome, ícone, nível de item, atributos e de onde sai).
+
+Lê a lista de personagens do robô (estado/*.json.gz) e, para cada classe e facção, escolhe personagens
+nível 45 espalhados por todo o nível de item (do mais fraco ao mais forte), para pegar as peças que o
+pessoal realmente usa em cada fase. Abre a ficha pública oficial (a mesma da Busca de Personagem) e o
+detalhe de cada peça nova. Não guarda nada do personagem (sem nome, id, níveis): só os itens e quantas
+vezes cada um apareceu por classe.
+
+Uso: python3 estigmas/equipamentos.py [POR_GRUPO]   (padrão: 25 personagens por classe e facção)
+Saída: site/equipamentos.json
+"""
+import collections, datetime, glob, gzip, json, sys, time, urllib.parse, urllib.request
+
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 25
+SITE = "https://aion2.plaync.com/api/character/"
+UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
+CLASSE = {2: "Gladiador", 3: "Templário", 4: "Arqueiro", 5: "Assassino", 6: "Espiritualista", 7: "Feiticeiro", 8: "Clérigo", 9: "Encantador"}
+PAUSA = 0.8
+
+
+def pega(rota, **q):
+    q.update(lang="pt-BR", region="la")
+    url = SITE + rota + "?" + urllib.parse.urlencode(q)
+    for t in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30)
+            return json.load(r)
+        except Exception:
+            time.sleep(5 * (t + 1))
+    return None
+
+
+grupos = collections.defaultdict(list)
+for f in glob.glob("estado/*.json.gz"):
+    S = json.load(gzip.open(f))
+    for cid, p in S["p"].items():
+        if p.get("l", 0) >= 45 and p.get("i") and p.get("c") in CLASSE and p.get("r") in (1, 2):
+            grupos[(p["c"], p["r"])].append((p["i"], S["id"], cid))
+
+itens, dono, uso = {}, {}, collections.defaultdict(collections.Counter)
+lidos = 0
+for (c, r), L in sorted(grupos.items()):
+    L.sort()
+    esc = [L[int(k * (len(L) - 1) / max(1, N - 1))] for k in range(min(N, len(L)))]
+    for il, sv, cid in esc:
+        d = pega("equipment", serverId=sv, characterId=cid)
+        time.sleep(PAUSA)
+        lst = (((d or {}).get("equipment") or {}).get("equipmentList")) or []
+        if not lst:
+            continue
+        lidos += 1
+        for e in lst:
+            i = e["id"]
+            uso[c][i] += 1
+            if i not in itens:
+                itens[i] = {"n": e["name"], "g": e["grade"], "i": e.get("icon", "").rsplit("/", 1)[-1], "s": e["slotPosName"]}
+                dono[i] = (sv, cid, e["slotPos"])
+    print(CLASSE[c], "Elyos" if r == 1 else "Asmodiano", len(esc), "personagens; itens até agora:", len(itens), flush=True)
+
+
+def stats(ms):
+    return [[s.get("name"), s.get("value"), s.get("extra", "0")] for s in (ms or [])]
+
+
+for n, (i, (sv, cid, sp)) in enumerate(sorted(dono.items())):
+    d0 = pega("equipment/item", serverId=sv, characterId=cid, id=i, enchantLevel=0, slotPos=sp)
+    time.sleep(PAUSA)
+    if not d0 or "level" not in d0:
+        continue
+    it = itens[i]
+    it.update({"lv": d0.get("level"), "cat": d0.get("categoryName"), "cls": d0.get("classNames") or [], "raca": d0.get("raceName"),
+               "nv": d0.get("equipLevel"), "mE": d0.get("maxEnchantLevel") or 0, "mX": d0.get("maxExceedEnchantLevel") or 0,
+               "b": stats(d0.get("mainStats")), "o": d0.get("sources") or []})
+    if (d0.get("set") or {}).get("name"):
+        it["set"] = d0["set"]["name"]
+    if it["mE"]:
+        dm = pega("equipment/item", serverId=sv, characterId=cid, id=i, enchantLevel=it["mE"], slotPos=sp)
+        time.sleep(PAUSA)
+        if dm and dm.get("mainStats"):
+            it["m"] = stats(dm["mainStats"])
+    if n % 100 == 0:
+        print("detalhes", n, "de", len(dono), flush=True)
+
+out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial (aion2.plaync.com)", "personagens": lidos,
+       "icone": "https://assets.playnccdn.com/static-aion2-gamedata/resources/",
+       "itens": {str(i): v for i, v in sorted(itens.items()) if "lv" in v},
+       "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()}}
+json.dump(out, open("site/equipamentos.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+print("itens", len(out["itens"]), "personagens", lidos)
