@@ -1,0 +1,768 @@
+{
+ "data": "2026-11-29",
+ "top": 100,
+ "classes": {
+  "Gladiador": {
+   "lidos": 100,
+   "cp_min": 233087,
+   "quantas_equipadas": {
+    "0": 2,
+    "3": 1,
+    "4": 6,
+    "5": 89,
+    "6": 2
+   },
+   "uso": [
+    [
+     "Postura de Assalto",
+     97
+    ],
+    [
+     "Explosão de Ira",
+     95
+    ],
+    [
+     "Bênção de Zikel",
+     94
+    ],
+    [
+     "Armadura da Onda",
+     77
+    ],
+    [
+     "Espada Vampírica",
+     49
+    ],
+    [
+     "Bloqueio Concentrado",
+     45
+    ],
+    [
+     "Perseverança",
+     10
+    ],
+    [
+     "Arremesso de Lâmina",
+     9
+    ],
+    [
+     "Golpe do Ataque Súbito",
+     2
+    ],
+    [
+     "Onda da Fúria",
+     2
+    ],
+    [
+     "Armadura do Equilíbrio",
+     2
+    ],
+    [
+     "Investida Fraturante",
+     1
+    ],
+    [
+     "Aprisionamento Forçado",
+     1
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Armadura da Onda + Bênção de Zikel + Espada Vampírica + Explosão de Ira + Postura de Assalto",
+     38
+    ],
+    [
+     "Armadura da Onda + Bloqueio Concentrado + Bênção de Zikel + Explosão de Ira + Postura de Assalto",
+     27
+    ],
+    [
+     "Bloqueio Concentrado + Bênção de Zikel + Espada Vampírica + Explosão de Ira + Postura de Assalto",
+     9
+    ],
+    [
+     "Arremesso de Lâmina + Bênção de Zikel + Explosão de Ira + Perseverança + Postura de Assalto",
+     4
+    ],
+    [
+     "Bloqueio Concentrado + Bênção de Zikel + Explosão de Ira + Postura de Assalto",
+     3
+    ],
+    [
+     "Armadura da Onda + Bênção de Zikel + Explosão de Ira + Golpe do Ataque Súbito + Postura de Assalto",
+     2
+    ],
+    [
+     "",
+     2
+    ],
+    [
+     "Armadura da Onda + Arremesso de Lâmina + Bênção de Zikel + Explosão de Ira + Postura de Assalto",
+     2
+    ]
+   ]
+  },
+  "Templário": {
+   "lidos": 100,
+   "cp_min": 229222,
+   "quantas_equipadas": {
+    "4": 9,
+    "5": 91
+   },
+   "uso": [
+    [
+     "Armadura Nobre",
+     85
+    ],
+    [
+     "Bandeira do Campo de Batalha",
+     80
+    ],
+    [
+     "Provocação",
+     70
+    ],
+    [
+     "Escudo da Perdição",
+     69
+    ],
+    [
+     "Escudo da Proteção",
+     60
+    ],
+    [
+     "Punição do Senhor Empíreo",
+     36
+    ],
+    [
+     "Escudo de Nezekan",
+     36
+    ],
+    [
+     "Armadura Dupla",
+     17
+    ],
+    [
+     "Apreensão",
+     15
+    ],
+    [
+     "Espada da Execução",
+     14
+    ],
+    [
+     "Armadura do Equilíbrio",
+     4
+    ],
+    [
+     "Proteção do Aliado",
+     4
+    ],
+    [
+     "Investida Feroz do Ataque Súbito",
+     1
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Perdição + Escudo da Proteção + Provocação",
+     17
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Perdição + Provocação + Punição do Senhor Empíreo",
+     14
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Proteção + Escudo de Nezekan + Provocação",
+     10
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Proteção + Provocação + Punição do Senhor Empíreo",
+     7
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Perdição + Provocação",
+     3
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Perdição + Escudo de Nezekan + Provocação",
+     3
+    ],
+    [
+     "Apreensão + Armadura Dupla + Armadura Nobre + Escudo da Proteção + Escudo de Nezekan",
+     3
+    ],
+    [
+     "Armadura Nobre + Bandeira do Campo de Batalha + Escudo da Perdição + Espada da Execução + Provocação",
+     3
+    ]
+   ]
+  },
+  "Arqueiro": {
+   "lidos": 100,
+   "cp_min": 235910,
+   "quantas_equipadas": {
+    "4": 10,
+    "5": 88,
+    "6": 2
+   },
+   "uso": [
+    [
+     "Soberania de Vaizel",
+     100
+    ],
+    [
+     "Arco da Bênção",
+     98
+    ],
+    [
+     "Flecha de Grifo",
+     95
+    ],
+    [
+     "Fogo de Supressão",
+     95
+    ],
+    [
+     "Flecha Explosiva",
+     84
+    ],
+    [
+     "Sopro da Mãe Natureza",
+     5
+    ],
+    [
+     "Chute Surpresa",
+     5
+    ],
+    [
+     "Furtividade",
+     5
+    ],
+    [
+     "Tempestade de Flechas",
+     2
+    ],
+    [
+     "Flecha de Selagem",
+     2
+    ],
+    [
+     "Flecha Ilusória",
+     1
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Arco da Bênção + Flecha Explosiva + Flecha de Grifo + Fogo de Supressão + Soberania de Vaizel",
+     80
+    ],
+    [
+     "Arco da Bênção + Flecha de Grifo + Fogo de Supressão + Soberania de Vaizel",
+     6
+    ],
+    [
+     "Arco da Bênção + Chute Surpresa + Flecha de Selagem + Furtividade + Soberania de Vaizel",
+     2
+    ],
+    [
+     "Arco da Bênção + Flecha Explosiva + Flecha de Grifo + Fogo de Supressão + Soberania de Vaizel + Sopro da Mãe Natureza",
+     2
+    ],
+    [
+     "Arco da Bênção + Fogo de Supressão + Soberania de Vaizel + Sopro da Mãe Natureza",
+     1
+    ],
+    [
+     "Arco da Bênção + Flecha Explosiva + Flecha de Grifo + Soberania de Vaizel",
+     1
+    ],
+    [
+     "Arco da Bênção + Chute Surpresa + Furtividade + Soberania de Vaizel + Sopro da Mãe Natureza",
+     1
+    ],
+    [
+     "Flecha de Grifo + Fogo de Supressão + Soberania de Vaizel + Tempestade de Flechas",
+     1
+    ]
+   ]
+  },
+  "Assassino": {
+   "lidos": 100,
+   "cp_min": 229927,
+   "quantas_equipadas": {
+    "4": 2,
+    "5": 97,
+    "6": 1
+   },
+   "uso": [
+    [
+     "Clone Ilusório",
+     100
+    ],
+    [
+     "Pacto da Celeridade",
+     95
+    ],
+    [
+     "Punhal de Triniel",
+     87
+    ],
+    [
+     "Presa da Besta",
+     79
+    ],
+    [
+     "Postura de Evasão",
+     74
+    ],
+    [
+     "Caminhada nas Sombras",
+     18
+    ],
+    [
+     "Lançamento de Espada Sombria",
+     18
+    ],
+    [
+     "Corte Espiral",
+     8
+    ],
+    [
+     "Granada de Fumaça",
+     7
+    ],
+    [
+     "Investida Súbita",
+     7
+    ],
+    [
+     "Passo Sombrio",
+     3
+    ],
+    [
+     "Pacto da Evasão",
+     2
+    ],
+    [
+     "Atadura Aérea",
+     1
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Clone Ilusório + Pacto da Celeridade + Postura de Evasão + Presa da Besta + Punhal de Triniel",
+     62
+    ],
+    [
+     "Clone Ilusório + Investida Súbita + Pacto da Celeridade + Presa da Besta + Punhal de Triniel",
+     7
+    ],
+    [
+     "Caminhada nas Sombras + Clone Ilusório + Lançamento de Espada Sombria + Pacto da Celeridade + Postura de Evasão",
+     4
+    ],
+    [
+     "Clone Ilusório + Lançamento de Espada Sombria + Pacto da Celeridade + Presa da Besta + Punhal de Triniel",
+     4
+    ],
+    [
+     "Clone Ilusório + Granada de Fumaça + Pacto da Celeridade + Presa da Besta + Punhal de Triniel",
+     3
+    ],
+    [
+     "Caminhada nas Sombras + Clone Ilusório + Lançamento de Espada Sombria + Pacto da Celeridade + Punhal de Triniel",
+     3
+    ],
+    [
+     "Clone Ilusório + Lançamento de Espada Sombria + Pacto da Celeridade + Postura de Evasão + Punhal de Triniel",
+     2
+    ],
+    [
+     "Clone Ilusório + Corte Espiral + Passo Sombrio + Postura de Evasão + Punhal de Triniel",
+     1
+    ]
+   ]
+  },
+  "Espiritualista": {
+   "lidos": 100,
+   "cp_min": 223460,
+   "quantas_equipadas": {
+    "1": 1,
+    "4": 14,
+    "5": 84,
+    "7": 1
+   },
+   "uso": [
+    [
+     "Invocação: Espírito Ancestral",
+     99
+    ],
+    [
+     "Ataque Conjunto: Corrosão",
+     98
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito",
+     97
+    ],
+    [
+     "Bênção do Fogo Ardente",
+     94
+    ],
+    [
+     "Ataque Conjunto: Ofensiva da Perdição",
+     46
+    ],
+    [
+     "Sucção",
+     37
+    ],
+    [
+     "Comando: Substituto",
+     6
+    ],
+    [
+     "Assalto Mágico",
+     4
+    ],
+    [
+     "Terror do Ataque Súbito",
+     2
+    ],
+    [
+     "Soberania de Kaisinel",
+     1
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Aprimoramento: Bendição do Espírito + Ataque Conjunto: Corrosão + Ataque Conjunto: Ofensiva da Perdição + Bênção do Fogo Ardente + Invocação: Espírito Ancestral",
+     44
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Ataque Conjunto: Corrosão + Bênção do Fogo Ardente + Invocação: Espírito Ancestral + Sucção",
+     32
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Ataque Conjunto: Corrosão + Bênção do Fogo Ardente + Invocação: Espírito Ancestral",
+     12
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Ataque Conjunto: Corrosão + Bênção do Fogo Ardente + Invocação: Espírito Ancestral + Terror do Ataque Súbito",
+     2
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Ataque Conjunto: Corrosão + Comando: Substituto + Invocação: Espírito Ancestral + Sucção",
+     1
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Assalto Mágico + Ataque Conjunto: Corrosão + Bênção do Fogo Ardente + Comando: Substituto + Invocação: Espírito Ancestral + Sucção",
+     1
+    ],
+    [
+     "Aprimoramento: Bendição do Espírito + Assalto Mágico + Ataque Conjunto: Corrosão + Comando: Substituto + Invocação: Espírito Ancestral",
+     1
+    ],
+    [
+     "Ataque Conjunto: Corrosão + Bênção do Fogo Ardente + Invocação: Espírito Ancestral + Sucção",
+     1
+    ]
+   ]
+  },
+  "Feiticeiro": {
+   "lidos": 100,
+   "cp_min": 230222,
+   "quantas_equipadas": {
+    "4": 12,
+    "5": 87,
+    "6": 1
+   },
+   "uso": [
+    [
+     "Aprimoramento Elemental",
+     98
+    ],
+    [
+     "Explosão Tardia",
+     86
+    ],
+    [
+     "Barreira de Fogo",
+     80
+    ],
+    [
+     "Tempestade Gélida",
+     79
+    ],
+    [
+     "Escudo Protetivo de Aço",
+     62
+    ],
+    [
+     "Golpe Potente Glacial",
+     22
+    ],
+    [
+     "Armadura Ártica",
+     17
+    ],
+    [
+     "Hibernação",
+     17
+    ],
+    [
+     "Glaciação da Alma",
+     11
+    ],
+    [
+     "Explosão Divina",
+     8
+    ],
+    [
+     "Espaço de Lumiel",
+     4
+    ],
+    [
+     "Bombardeio Súbito",
+     3
+    ],
+    [
+     "Maldição: Árvore",
+     2
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Aprimoramento Elemental + Barreira de Fogo + Escudo Protetivo de Aço + Explosão Tardia + Tempestade Gélida",
+     41
+    ],
+    [
+     "Aprimoramento Elemental + Barreira de Fogo + Explosão Tardia + Golpe Potente Glacial + Tempestade Gélida",
+     16
+    ],
+    [
+     "Aprimoramento Elemental + Barreira de Fogo + Explosão Tardia + Tempestade Gélida",
+     9
+    ],
+    [
+     "Aprimoramento Elemental + Armadura Ártica + Escudo Protetivo de Aço + Glaciação da Alma + Hibernação",
+     5
+    ],
+    [
+     "Aprimoramento Elemental + Barreira de Fogo + Explosão Divina + Explosão Tardia + Tempestade Gélida",
+     5
+    ],
+    [
+     "Aprimoramento Elemental + Armadura Ártica + Escudo Protetivo de Aço + Golpe Potente Glacial + Hibernação",
+     3
+    ],
+    [
+     "Aprimoramento Elemental + Barreira de Fogo + Bombardeio Súbito + Explosão Tardia + Tempestade Gélida",
+     3
+    ],
+    [
+     "Aprimoramento Elemental + Armadura Ártica + Escudo Protetivo de Aço + Explosão Tardia + Hibernação",
+     3
+    ]
+   ]
+  },
+  "Clérigo": {
+   "lidos": 100,
+   "cp_min": 230379,
+   "quantas_equipadas": {
+    "2": 1,
+    "3": 1,
+    "4": 12,
+    "5": 84,
+    "6": 1,
+    "8": 1
+   },
+   "uso": [
+    [
+     "Punição da Terra",
+     94
+    ],
+    [
+     "Oração da Amplificação",
+     89
+    ],
+    [
+     "Aura Nobre",
+     75
+    ],
+    [
+     "Luz da Proteção",
+     71
+    ],
+    [
+     "Salvação",
+     33
+    ],
+    [
+     "Soberania de Yustiel",
+     29
+    ],
+    [
+     "Voz da Perdição",
+     23
+    ],
+    [
+     "Ressurreição por Invocação",
+     22
+    ],
+    [
+     "Soberania da Vida",
+     17
+    ],
+    [
+     "Explosão da Soberania",
+     12
+    ],
+    [
+     "Absolvição",
+     11
+    ],
+    [
+     "Marca do Ataque Súbito",
+     9
+    ],
+    [
+     "Contenção",
+     2
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Aura Nobre + Luz da Proteção + Oração da Amplificação + Punição da Terra + Voz da Perdição",
+     12
+    ],
+    [
+     "Aura Nobre + Luz da Proteção + Oração da Amplificação + Punição da Terra + Salvação",
+     11
+    ],
+    [
+     "Aura Nobre + Luz da Proteção + Oração da Amplificação + Punição da Terra + Soberania de Yustiel",
+     8
+    ],
+    [
+     "Aura Nobre + Explosão da Soberania + Luz da Proteção + Oração da Amplificação + Punição da Terra",
+     6
+    ],
+    [
+     "Aura Nobre + Luz da Proteção + Marca do Ataque Súbito + Oração da Amplificação + Punição da Terra",
+     5
+    ],
+    [
+     "Luz da Proteção + Oração da Amplificação + Punição da Terra + Salvação + Soberania de Yustiel",
+     3
+    ],
+    [
+     "Aura Nobre + Luz da Proteção + Oração da Amplificação + Punição da Terra + Ressurreição por Invocação",
+     2
+    ],
+    [
+     "Luz da Proteção + Oração da Amplificação + Punição da Terra + Salvação + Voz da Perdição",
+     2
+    ]
+   ]
+  },
+  "Encantador": {
+   "lidos": 100,
+   "cp_min": 233994,
+   "quantas_equipadas": {
+    "3": 1,
+    "4": 8,
+    "5": 89,
+    "6": 2
+   },
+   "uso": [
+    [
+     "Mantra do Imbatível",
+     99
+    ],
+    [
+     "Soberania do Vendaval",
+     95
+    ],
+    [
+     "Bênção da Guarda",
+     89
+    ],
+    [
+     "Fúria de Marchutan",
+     71
+    ],
+    [
+     "Mantra da Disparada",
+     70
+    ],
+    [
+     "Defesa Concentrada",
+     29
+    ],
+    [
+     "Golpe Fraturante",
+     15
+    ],
+    [
+     "Impacto do Ataque Súbito",
+     8
+    ],
+    [
+     "Soberania do Bloqueio",
+     6
+    ],
+    [
+     "Marca de Aprisionamento",
+     4
+    ],
+    [
+     "Feitiço da Barreira",
+     2
+    ],
+    [
+     "Toque da Convalescença",
+     2
+    ],
+    [
+     "Extinção Ígnea",
+     2
+    ]
+   ],
+   "combinacoes": [
+    [
+     "Bênção da Guarda + Fúria de Marchutan + Mantra da Disparada + Mantra do Imbatível + Soberania do Vendaval",
+     37
+    ],
+    [
+     "Bênção da Guarda + Defesa Concentrada + Mantra da Disparada + Mantra do Imbatível + Soberania do Vendaval",
+     14
+    ],
+    [
+     "Bênção da Guarda + Fúria de Marchutan + Golpe Fraturante + Mantra do Imbatível + Soberania do Vendaval",
+     6
+    ],
+    [
+     "Bênção da Guarda + Fúria de Marchutan + Impacto do Ataque Súbito + Mantra do Imbatível + Soberania do Vendaval",
+     6
+    ],
+    [
+     "Bênção da Guarda + Defesa Concentrada + Fúria de Marchutan + Mantra do Imbatível + Soberania do Vendaval",
+     5
+    ],
+    [
+     "Bênção da Guarda + Golpe Fraturante + Mantra da Disparada + Mantra do Imbatível + Soberania do Vendaval",
+     4
+    ],
+    [
+     "Bênção da Guarda + Fúria de Marchutan + Mantra do Imbatível + Marca de Aprisionamento + Soberania do Vendaval",
+     3
+    ],
+    [
+     "Defesa Concentrada + Fúria de Marchutan + Mantra da Disparada + Mantra do Imbatível + Soberania do Vendaval",
+     3
+    ]
+   ]
+  }
+ }
+}
