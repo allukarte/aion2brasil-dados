@@ -53,7 +53,8 @@ for (c, r), L in sorted(grupos.items()):
         time.sleep(PAUSA)
         il = next((x.get("value") for x in (((inf or {}).get("stat") or {}).get("statList") or []) if x.get("type") == "ItemLevel"), 0)
         if il:
-            pares.append([c, il, [[e["id"], e.get("enchantLevel", 0), e.get("exceedLevel", 0) or 0] for e in lst]])
+            est = sum(k.get("skillLevel", 0) for k in (((d or {}).get("skill") or {}).get("skillList") or []) if k.get("category") == "Dp" and k.get("equip"))
+            pares.append([c, il, [[e["id"], e.get("enchantLevel", 0), e.get("exceedLevel", 0) or 0] for e in lst], est])
             # para descobrir quanto o nível das skills e o Daevanion pesam no GS e no CP (sem nome nem id)
             pf = (inf or {}).get("profile") or {}
             sk = [[k.get("id"), k.get("category"), k.get("skillLevel", 0), k.get("equip", 0)] for k in (((d or {}).get("skill") or {}).get("skillList") or [])]
@@ -93,9 +94,9 @@ for n, (i, (sv, cid, sp)) in enumerate(sorted(dono.items())):
 
 # GS do jogo x GS só das peças (nível de item + aprimoramento + superação): o resto vem de Daevanion, pedras etc.
 gx = []
-for c, il, L in pares:
+for c, il, L, est in pares:  # [classe, GS do jogo, GS das peças, níveis das Estigmas equipadas]
     if all("lv" in itens.get(i, {}) for i, a, x in L):
-        gx.append([c, il, sum(itens[i]["lv"] + a + x for i, a, x in L)])
+        gx.append([c, il, sum(itens[i]["lv"] + a + x for i, a, x in L), est])
 out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial (aion2.plaync.com)", "personagens": lidos,
        "icone": "https://assets.playnccdn.com/static-aion2-gamedata/resources/",
        "itens": {str(i): v for i, v in sorted(itens.items()) if "lv" in v},
