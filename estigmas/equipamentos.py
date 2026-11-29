@@ -37,7 +37,7 @@ for f in glob.glob("estado/*.json.gz"):
         if p.get("l", 0) >= 45 and p.get("i") and p.get("c") in CLASSE and p.get("r") in (1, 2):
             grupos[(p["c"], p["r"])].append((p["i"], S["id"], cid))
 
-itens, dono, uso, pares = {}, {}, collections.defaultdict(collections.Counter), []
+itens, dono, uso, pares, amostra = {}, {}, collections.defaultdict(collections.Counter), [], []
 lidos = 0
 for (c, r), L in sorted(grupos.items()):
     L.sort()
@@ -54,6 +54,11 @@ for (c, r), L in sorted(grupos.items()):
         il = next((x.get("value") for x in (((inf or {}).get("stat") or {}).get("statList") or []) if x.get("type") == "ItemLevel"), 0)
         if il:
             pares.append([c, il, [[e["id"], e.get("enchantLevel", 0), e.get("exceedLevel", 0) or 0] for e in lst]])
+            # para descobrir quanto o nível das skills e o Daevanion pesam no GS e no CP (sem nome nem id)
+            pf = (inf or {}).get("profile") or {}
+            sk = [[k.get("id"), k.get("category"), k.get("skillLevel", 0), k.get("equip", 0)] for k in (((d or {}).get("skill") or {}).get("skillList") or [])]
+            dv = [[b.get("id"), b.get("openNodeCount", 0)] for b in ((((inf or {}).get("daevanion") or {}).get("boardList")) or [])]
+            amostra.append({"c": c, "il": il, "cp": pf.get("combatPower", 0), "eq": pares[-1][2], "sk": sk, "dv": dv})
         for e in lst:
             i = e["id"]
             uso[c][i] += 1
@@ -97,4 +102,7 @@ out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial 
        "gs": sorted(gx, key=lambda r: r[2]),
        "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()}}
 json.dump(out, open("site/equipamentos.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+for a in amostra:
+    a["pc"] = sum(itens[i]["lv"] + e + x for i, e, x in a["eq"]) if all("lv" in itens.get(i, {}) for i, e, x in a["eq"]) else None
+json.dump({"atualizado": out["atualizado"], "amostra": amostra}, open("analise/gs-skills.json", "w", encoding="utf-8"), separators=(",", ":"))
 print("itens", len(out["itens"]), "personagens", lidos)
