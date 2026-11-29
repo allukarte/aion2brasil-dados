@@ -3,8 +3,8 @@
 Lê a lista de personagens do robô (estado/*.json.gz) e, para cada classe e facção, escolhe personagens
 nível 45 espalhados por todo o nível de item (do mais fraco ao mais forte), para pegar as peças que o
 pessoal realmente usa em cada fase. Abre a ficha pública oficial (a mesma da Busca de Personagem) e o
-detalhe de cada peça nova. Não guarda nada do personagem (sem nome, id, níveis): só os itens e quantas
-vezes cada um apareceu por classe.
+detalhe de cada peça nova. Não guarda nada que identifique o personagem (sem nome nem id): só os itens, quantas vezes cada um
+apareceu por classe e, de cada ficha lida, a classe, o GS do jogo e o GS só das peças.
 
 Uso: python3 estigmas/equipamentos.py [POR_GRUPO]   (padrão: 25 personagens por classe e facção)
 Saída: site/equipamentos.json
@@ -37,7 +37,7 @@ for f in glob.glob("estado/*.json.gz"):
         if p.get("l", 0) >= 45 and p.get("i") and p.get("c") in CLASSE and p.get("r") in (1, 2):
             grupos[(p["c"], p["r"])].append((p["i"], S["id"], cid))
 
-itens, dono, uso = {}, {}, collections.defaultdict(collections.Counter)
+itens, dono, uso, pares = {}, {}, collections.defaultdict(collections.Counter), []
 lidos = 0
 for (c, r), L in sorted(grupos.items()):
     L.sort()
@@ -49,6 +49,11 @@ for (c, r), L in sorted(grupos.items()):
         if not lst:
             continue
         lidos += 1
+        inf = pega("info", serverId=sv, characterId=cid)
+        time.sleep(PAUSA)
+        il = next((x.get("value") for x in (((inf or {}).get("stat") or {}).get("statList") or []) if x.get("type") == "ItemLevel"), 0)
+        if il:
+            pares.append([c, il, [[e["id"], e.get("enchantLevel", 0), e.get("exceedLevel", 0) or 0] for e in lst]])
         for e in lst:
             i = e["id"]
             uso[c][i] += 1
@@ -81,9 +86,15 @@ for n, (i, (sv, cid, sp)) in enumerate(sorted(dono.items())):
     if n % 100 == 0:
         print("detalhes", n, "de", len(dono), flush=True)
 
+# GS do jogo x GS só das peças (nível de item + aprimoramento + superação): o resto vem de Daevanion, pedras etc.
+gx = []
+for c, il, L in pares:
+    if all("lv" in itens.get(i, {}) for i, a, x in L):
+        gx.append([c, il, sum(itens[i]["lv"] + a + x for i, a, x in L)])
 out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial (aion2.plaync.com)", "personagens": lidos,
        "icone": "https://assets.playnccdn.com/static-aion2-gamedata/resources/",
        "itens": {str(i): v for i, v in sorted(itens.items()) if "lv" in v},
+       "gs": sorted(gx, key=lambda r: r[2]),
        "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()}}
 json.dump(out, open("site/equipamentos.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("itens", len(out["itens"]), "personagens", lidos)
