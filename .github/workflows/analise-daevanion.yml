@@ -1,0 +1,27 @@
+name: analise-daevanion
+# Mede quanto cada nó de Daevanion soma no GS (análise para o Editor de Build; rodar à mão).
+on:
+  workflow_dispatch:
+    inputs:
+      por_classe:
+        description: "Personagens por classe"
+        default: "20"
+permissions:
+  contents: write
+concurrency: analise-daevanion
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Medir
+        run: python3 analise/daevanion_gs.py "${{ github.event.inputs.por_classe }}"
+      - name: Guardar
+        run: |
+          git config user.name "robo-aion2brasil"
+          git config user.email "robo-aion2brasil@users.noreply.github.com"
+          git add analise/daevanion-gs.json
+          git commit -m "Análise Daevanion x GS: $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
