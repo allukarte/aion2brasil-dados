@@ -1,5 +1,5 @@
 {
-"data": "2026-11-23",
+"data": "2026-12-01",
 "paginas": [
 "https://www.aion2brasil.com.br/2025/12/a-historia.html",
 "https://www.aion2brasil.com.br/2025/12/arqueiro-pve-pvp-mista.html",
@@ -88,6 +88,7 @@
 "https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html",
 "https://www.aion2brasil.com.br/2026/11/campanhas-em-capitulos.html",
 "https://www.aion2brasil.com.br/2026/11/daevanion-marchuthan.html",
+"https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html",
 "https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html",
 "https://www.aion2brasil.com.br/2026/11/o-que-vem-por-ai-no-aion-2-previsoes.html",
 "https://www.aion2brasil.com.br/2026/11/os-lords-empireos.html",
@@ -95,6 +96,7 @@
 "https://www.aion2brasil.com.br/2026/11/personagens-e-viloes.html",
 "https://www.aion2brasil.com.br/2026/11/planejador-yustiel.html",
 "https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html",
+"https://www.aion2brasil.com.br/2026/11/sobre.html",
 "https://www.aion2brasil.com.br/p/notas-de-atualizacoes-aion-2-tw.html"
 ],
 "termos": {
@@ -126,7 +128,6 @@
 "termo velho de atributo": 20
 },
 "https://www.aion2brasil.com.br/2025/12/guia-completo-arqueiro.html": {
-"Chanter/Cantor (usar Encantador)": 3,
 "Sorcerer (usar Feiticeiro)": 1,
 "dado da Coreia/Taiwan": 2
 },
@@ -145,9 +146,7 @@
 "https://www.aion2brasil.com.br/2026/01/chanter-pve-pvp-mista.html": {
 "Chanter/Cantor (usar Encantador)": 1
 },
-"https://www.aion2brasil.com.br/2026/01/clerigo-pve-pvp-mista.html": {
-"Chanter/Cantor (usar Encantador)": 2
-},
+"https://www.aion2brasil.com.br/2026/01/clerigo-pve-pvp-mista.html": {},
 "https://www.aion2brasil.com.br/2026/01/daevanion-arqueiro-nezekan-zikel-vaizel.html": {},
 "https://www.aion2brasil.com.br/2026/01/daevanion-assassino-nezekan-zikel.html": {},
 "https://www.aion2brasil.com.br/2026/01/daevanion-chanter-nezekan-zikel-vaizel.html": {
@@ -328,7 +327,11 @@
 "https://www.aion2brasil.com.br/2026/11/daevanion-marchuthan.html": {
 "dado da Coreia/Taiwan": 5
 },
+"https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html": {
+"Mago (usar Feiticeiro)": 1
+},
 "https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html": {
+"Mago (usar Feiticeiro)": 1,
 "Odyle (usar Od)": 2
 },
 "https://www.aion2brasil.com.br/2026/11/o-que-vem-por-ai-no-aion-2-previsoes.html": {
@@ -343,6 +346,9 @@
 "dado da Coreia/Taiwan": 5
 },
 "https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html": {},
+"https://www.aion2brasil.com.br/2026/11/sobre.html": {
+"dado da Coreia/Taiwan": 2
+},
 "https://www.aion2brasil.com.br/p/notas-de-atualizacoes-aion-2-tw.html": {
 "dado da Coreia/Taiwan": 6
 }
