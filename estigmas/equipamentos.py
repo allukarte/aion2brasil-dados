@@ -39,6 +39,7 @@ for f in glob.glob("estado/*.json.gz"):
 
 itens, dono, uso, pares, amostra = {}, {}, collections.defaultdict(collections.Counter), [], []
 lidos = 0
+novos = []  # quantas peças novas cada ficha trouxe (para saber quando parar de ampliar)
 for (c, r), L in sorted(grupos.items()):
     L.sort()
     esc = [L[int(k * (len(L) - 1) / max(1, N - 1))] for k in range(min(N, len(L)))]
@@ -60,19 +61,23 @@ for (c, r), L in sorted(grupos.items()):
             sk = [[k.get("id"), k.get("category"), k.get("skillLevel", 0), k.get("equip", 0)] for k in (((d or {}).get("skill") or {}).get("skillList") or [])]
             dv = [[b.get("id"), b.get("openNodeCount", 0)] for b in ((((inf or {}).get("daevanion") or {}).get("boardList")) or [])]
             amostra.append({"c": c, "il": il, "cp": pf.get("combatPower", 0), "eq": pares[-1][2], "sk": sk, "dv": dv})
+        antes = len(itens)
         for e in lst:
             i = e["id"]
             uso[c][i] += 1
             if i not in itens:
                 itens[i] = {"n": e["name"], "g": e["grade"], "i": e.get("icon", "").rsplit("/", 1)[-1], "s": e["slotPosName"]}
                 dono[i] = (sv, cid, e["slotPos"])
-    print(CLASSE[c], "Elyos" if r == 1 else "Asmodiano", len(esc), "personagens; itens até agora:", len(itens), flush=True)
+        novos.append(len(itens) - antes)
+    print(CLASSE[c], "Elyos" if r == 1 else "Asmodiano", len(esc), "personagens; itens até agora:", len(itens),
+          "| novos nas últimas 100 fichas:", sum(novos[-100:]), flush=True)
 
 
 def stats(ms):
     return [[s.get("name"), s.get("value"), s.get("extra", "0")] for s in (ms or [])]
 
 
+conj, exemplo = {}, None
 for n, (i, (sv, cid, sp)) in enumerate(sorted(dono.items())):
     d0 = pega("equipment/item", serverId=sv, characterId=cid, id=i, enchantLevel=0, slotPos=sp)
     time.sleep(PAUSA)
@@ -84,6 +89,12 @@ for n, (i, (sv, cid, sp)) in enumerate(sorted(dono.items())):
                "b": stats(d0.get("mainStats")), "o": d0.get("sources") or []})
     if (d0.get("set") or {}).get("name"):
         it["set"] = d0["set"]["name"]
+        conj.setdefault(d0["set"]["name"], d0["set"])  # efeitos do conjunto, como vêm da ficha
+        if exemplo is None:
+            exemplo = d0
+    for k in ("subStats", "randomStats", "optionStats", "magicStoneStatList", "godStoneStatList"):
+        if d0.get(k):
+            it.setdefault("x", {})[k] = d0[k]  # campos extras que a página pode mostrar depois
     if it["mE"]:
         dm = pega("equipment/item", serverId=sv, characterId=cid, id=i, enchantLevel=it["mE"], slotPos=sp)
         time.sleep(PAUSA)
@@ -101,9 +112,12 @@ out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial 
        "icone": "https://assets.playnccdn.com/static-aion2-gamedata/resources/",
        "itens": {str(i): v for i, v in sorted(itens.items()) if "lv" in v},
        "gs": sorted(gx, key=lambda r: r[2]),
-       "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()}}
+       "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()},
+       "conjuntos": conj}
 json.dump(out, open("site/equipamentos.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 for a in amostra:
     a["pc"] = sum(itens[i]["lv"] + e + x for i, e, x in a["eq"]) if all("lv" in itens.get(i, {}) for i, e, x in a["eq"]) else None
 json.dump({"atualizado": out["atualizado"], "amostra": amostra}, open("analise/gs-skills.json", "w", encoding="utf-8"), separators=(",", ":"))
-print("itens", len(out["itens"]), "personagens", lidos)
+json.dump({"chaves": sorted((exemplo or {}).keys()), "exemplo": exemplo}, open("analise/item-exemplo.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("itens", len(out["itens"]), "personagens", lidos, "conjuntos", len(conj), "| peças novas por 100 fichas, do início ao fim:",
+      [sum(novos[k:k + 100]) for k in range(0, len(novos), 100)])
