@@ -1,0 +1,230 @@
+{
+ "chaves": [
+  "categoryName",
+  "decomposable",
+  "enchantLevel",
+  "enchantable",
+  "equipLevel",
+  "favorite",
+  "grade",
+  "gradeName",
+  "icon",
+  "id",
+  "level",
+  "levelValue",
+  "mainStats",
+  "maxEnchantLevel",
+  "name",
+  "raceName",
+  "set",
+  "soulBindRate",
+  "storable",
+  "subSkillCountMax",
+  "subSkills",
+  "subStatCount",
+  "subStatRandom",
+  "surpassable",
+  "tradable",
+  "tradablePersonal",
+  "type"
+ ],
+ "exemplo": {
+  "id": 810130001,
+  "name": "Cálice do Vigor",
+  "grade": "Unique",
+  "gradeName": "Único",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
+  "level": 80,
+  "levelValue": 0,
+  "enchantLevel": 0,
+  "storable": false,
+  "tradable": false,
+  "tradablePersonal": false,
+  "enchantable": true,
+  "surpassable": false,
+  "decomposable": true,
+  "maxEnchantLevel": 5,
+  "raceName": "Todos",
+  "categoryName": "Cálice",
+  "type": "Equip",
+  "equipLevel": 45,
+  "subStatCount": 0,
+  "subSkillCountMax": 4,
+  "subStatRandom": true,
+  "mainStats": [
+   {
+    "id": "Time",
+    "name": "Tempo [Siel]",
+    "value": "20",
+    "extra": "0",
+    "exceed": false
+   }
+  ],
+  "soulBindRate": "100",
+  "subSkills": [
+   {
+    "id": 11170000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+    "name": "Esmagada Descendente",
+    "added": false
+   },
+   {
+    "id": 11750000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+    "name": "Preparar Ataque",
+    "added": false
+   },
+   {
+    "id": 11780000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+    "name": "Contra-ataque Hábil",
+    "added": false
+   },
+   {
+    "id": 11710000,
+    "level": 2,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
+   }
+  ],
+  "set": {
+   "id": "Arcana_A_set_001",
+   "name": "Vigor Primordial",
+   "equippedCount": 3,
+   "items": [
+    {
+     "id": 810130001,
+     "name": "Cálice do Vigor",
+     "grade": "Unique",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810140001,
+       "name": "Cálice do Vigor",
+       "grade": "Legend"
+      },
+      {
+       "id": 810150001,
+       "name": "Cálice do Vigor",
+       "grade": "Rare"
+      },
+      {
+       "id": 810160001,
+       "name": "Cálice do Vigor",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810250001,
+     "name": "Manuscrito do Vigor",
+     "grade": "Rare",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810230001,
+       "name": "Manuscrito do Vigor",
+       "grade": "Unique"
+      },
+      {
+       "id": 810240001,
+       "name": "Manuscrito do Vigor",
+       "grade": "Legend"
+      },
+      {
+       "id": 810260001,
+       "name": "Manuscrito do Vigor",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810330001,
+     "name": "Bússola do Vigor",
+     "grade": "Unique",
+     "children": [
+      {
+       "id": 810340001,
+       "name": "Bússola do Vigor",
+       "grade": "Legend"
+      },
+      {
+       "id": 810350001,
+       "name": "Bússola do Vigor",
+       "grade": "Rare"
+      },
+      {
+       "id": 810360001,
+       "name": "Bússola do Vigor",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810430001,
+     "name": "Sino do Vigor",
+     "grade": "Unique",
+     "children": [
+      {
+       "id": 810440001,
+       "name": "Sino do Vigor",
+       "grade": "Legend"
+      },
+      {
+       "id": 810450001,
+       "name": "Sino do Vigor",
+       "grade": "Rare"
+      },
+      {
+       "id": 810460001,
+       "name": "Sino do Vigor",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810560001,
+     "name": "Espelho do Vigor",
+     "grade": "Common",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810530001,
+       "name": "Espelho do Vigor",
+       "grade": "Unique"
+      },
+      {
+       "id": 810540001,
+       "name": "Espelho do Vigor",
+       "grade": "Legend"
+      },
+      {
+       "id": 810550001,
+       "name": "Espelho do Vigor",
+       "grade": "Rare"
+      }
+     ]
+    }
+   ],
+   "bonuses": [
+    {
+     "degree": 2,
+     "descriptions": [
+      "+60 de Ataque em JvA quando PV estiver em 70% ou mais"
+     ]
+    },
+    {
+     "degree": 4,
+     "descriptions": [
+      "+150 de Ataque em JvA quando PV estiver em 70% ou mais"
+     ]
+    }
+   ]
+  },
+  "favorite": false
+ }
+}
