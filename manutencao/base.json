@@ -1,5 +1,5 @@
 {
-"data": "2026-12-01",
+"data": "2026-12-08",
 "paginas": [
 "https://www.aion2brasil.com.br/2025/12/a-historia.html",
 "https://www.aion2brasil.com.br/2025/12/arqueiro-pve-pvp-mista.html",
@@ -97,11 +97,14 @@
 "https://www.aion2brasil.com.br/2026/11/planejador-yustiel.html",
 "https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html",
 "https://www.aion2brasil.com.br/2026/11/sobre.html",
+"https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html",
+"https://www.aion2brasil.com.br/2026/12/aion-2-como-ganhar-ataque-e-defesa.html",
 "https://www.aion2brasil.com.br/p/notas-de-atualizacoes-aion-2-tw.html"
 ],
 "termos": {
 "https://www.aion2brasil.com.br/2025/12/a-historia.html": {},
 "https://www.aion2brasil.com.br/2025/12/arqueiro-pve-pvp-mista.html": {
+"Stigma (usar Estigma)": 7,
 "termo velho de atributo": 1
 },
 "https://www.aion2brasil.com.br/2025/12/asmodians.html": {},
@@ -123,9 +126,7 @@
 "https://www.aion2brasil.com.br/2025/12/elyos.html": {},
 "https://www.aion2brasil.com.br/2025/12/gladiador-pve.html": {
 "Chanter/Cantor (usar Encantador)": 1,
-"HP/MP (usar PV/PM)": 35,
-"Stigma (usar Estigma)": 4,
-"termo velho de atributo": 20
+"Stigma (usar Estigma)": 4
 },
 "https://www.aion2brasil.com.br/2025/12/guia-completo-arqueiro.html": {
 "Sorcerer (usar Feiticeiro)": 1,
@@ -170,10 +171,9 @@
 "Stigma (usar Estigma)": 1
 },
 "https://www.aion2brasil.com.br/2026/01/sorcerer-feiticeiro-pve-pvp-hibrida.html": {
-"HP/MP (usar PV/PM)": 52,
 "Sorcerer (usar Feiticeiro)": 1,
 "Stigma (usar Estigma)": 4,
-"termo velho de atributo": 15
+"termo velho de atributo": 1
 },
 "https://www.aion2brasil.com.br/2026/01/status-habilidade-dicionario.html": {},
 "https://www.aion2brasil.com.br/2026/02/body-background-color-05070a-font.html": {},
@@ -289,8 +289,7 @@
 "Mago (usar Feiticeiro)": 1
 },
 "https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html": {
-"Elementalista (usar Espiritualista)": 1,
-"termo velho de atributo": 1
+"Elementalista (usar Espiritualista)": 1
 },
 "https://www.aion2brasil.com.br/2026/10/rotinas-diarias-e-semanais.html": {},
 "https://www.aion2brasil.com.br/2026/10/simulador-de-encantamento.html": {},
@@ -299,16 +298,15 @@
 "dado da Coreia/Taiwan": 8
 },
 "https://www.aion2brasil.com.br/2026/10/templario-builds-skills.html": {
-"HP/MP (usar PV/PM)": 44,
 "Stigma (usar Estigma)": 7,
-"termo velho de atributo": 15
+"termo velho de atributo": 1
 },
 "https://www.aion2brasil.com.br/2026/10/temporada-1.html": {
 "Odyle (usar Od)": 1
 },
 "https://www.aion2brasil.com.br/2026/10/titulos.html": {},
 "https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html": {
-"Chanter/Cantor (usar Encantador)": 13,
+"Chanter/Cantor (usar Encantador)": 14,
 "Sorcerer (usar Feiticeiro)": 2
 },
 "https://www.aion2brasil.com.br/2026/11/aion2-montarias-onde-farmar-cada-uma-e.html": {
@@ -349,6 +347,11 @@
 "https://www.aion2brasil.com.br/2026/11/sobre.html": {
 "dado da Coreia/Taiwan": 2
 },
+"https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html": {
+"HP/MP (usar PV/PM)": 1,
+"Mago (usar Feiticeiro)": 2
+},
+"https://www.aion2brasil.com.br/2026/12/aion-2-como-ganhar-ataque-e-defesa.html": {},
 "https://www.aion2brasil.com.br/p/notas-de-atualizacoes-aion-2-tw.html": {
 "dado da Coreia/Taiwan": 6
 }
