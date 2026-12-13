@@ -1,0 +1,218 @@
+{
+ "atualizado": "2026-12-13",
+ "obs": "Horários em UTC (Brasília = UTC-3). aprox=true: abre junto com a manutenção desse dia, horário exato a confirmar. Fontes: avisos oficiais da NC (Season 2 Preview de 11/12/2026 e notas de patch).",
+ "ev": [
+  {
+   "id": "t1",
+   "cat": "temporada",
+   "t": "Temporada 1",
+   "ini": "2026-09-30T00:00:00Z",
+   "fim": "2026-12-16T07:00:00Z",
+   "d": "Acaba na manutenção de 16/12. Moedas do Juramento e da loja do Passe zeram.",
+   "l": "2026/10/temporada-1.html"
+  },
+  {
+   "id": "t2",
+   "cat": "temporada",
+   "t": "Temporada 2",
+   "ini": "2026-12-16T07:00:00Z",
+   "fim": "2027-03-10T06:30:00Z",
+   "d": "Começa na manutenção de 16/12, às 04:00. Dungeons passam a pedir Poder de Combate.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "lutador",
+   "cat": "sistema",
+   "t": "Classe nova: Lutador",
+   "ini": "2026-12-16T07:00:00Z",
+   "d": "Chega com a Temporada 2. Todas as contas ganham um 5º espaço de personagem.",
+   "l": "2026/12/aion-2-guia-de-lutador-tank-skills-e.html"
+  },
+  {
+   "id": "sistemas-t2",
+   "cat": "sistema",
+   "t": "6º espaço de Arcana, Marchutan e Suporte de Crescimento",
+   "ini": "2026-12-16T07:00:00Z",
+   "d": "Espaço da Balança nas Arcanas, tabuleiro de Daevanion de Marchutan e o Suporte de Crescimento para personagens novos.",
+   "l": "2026/10/arcanas-guia-completo.html"
+  },
+  {
+   "id": "berco",
+   "cat": "dungeon",
+   "t": "Berço do Vazio",
+   "ini": "2026-12-16T07:00:00Z",
+   "d": "Expedição, Normal e Difícil. Entrada: 180 mil de Poder de Combate (Difícil: 220 mil).",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "templo",
+   "cat": "dungeon",
+   "t": "Templo Divino da Vida Submerso",
+   "ini": "2026-12-16T07:00:00Z",
+   "d": "Transcendência, fases 1 e 2 (a 3 vem depois). Entrada: 180 mil (fase 2: 210 mil).",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "ninho",
+   "cat": "dungeon",
+   "t": "Ninho de Dramata Morto",
+   "ini": "2026-12-23T06:30:00Z",
+   "aprox": true,
+   "d": "Expedição. Entrada: 180 mil (Difícil: 220 mil).",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "outland",
+   "cat": "dungeon",
+   "t": "Abismo Exterior (Outland)",
+   "ini": "2026-12-30T06:30:00Z",
+   "aprox": true,
+   "d": "Battle royale PvP de 100 jogadores, nível 45+. Todos nivelados.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "camada",
+   "cat": "dungeon",
+   "t": "Camada Intermediária do Abismo",
+   "ini": "2026-12-30T06:30:00Z",
+   "aprox": true,
+   "d": "Luta no chão, sem voo. Entrada planejada: cerca de 200 mil.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "corredor",
+   "cat": "dungeon",
+   "t": "Corredor das Ilusões",
+   "ini": "2027-01-13T06:30:00Z",
+   "aprox": true,
+   "d": "Expedição. Entrada planejada: 200 mil (Difícil: 220 mil).",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "broche-casa",
+   "cat": "sistema",
+   "t": "Broche e Casa própria",
+   "ini": "2027-01-13T06:30:00Z",
+   "aprox": true,
+   "d": "Espaço novo de equipamento (Broche) e a casa própria, por 1 milhão de Kinah vinculado.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "ilha",
+   "cat": "dungeon",
+   "t": "Ilha do Sopro Azul",
+   "ini": "2027-01-20T06:30:00Z",
+   "aprox": true,
+   "d": "Expedição. Entrada planejada: 200 mil (Difícil: 220 mil).",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "muspel",
+   "cat": "dungeon",
+   "t": "Cálice de Muspel",
+   "ini": "2027-01-27T06:30:00Z",
+   "aprox": true,
+   "d": "Santuário, raide para 10 jogadores. Fácil, Normal e Difícil. Entrada planejada: 280 mil.",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "espelho",
+   "cat": "dungeon",
+   "t": "Espelho do Afeto Escarlate",
+   "ini": "2027-02-03T06:30:00Z",
+   "aprox": true,
+   "d": "Transcendência, fases 1 e 2. Entrada planejada: 240 mil.",
+   "l": "2025/12/dungeons-expedicao-e-conquista.html"
+  },
+  {
+   "id": "cupom",
+   "cat": "evento",
+   "t": "Cupom SEASON2CELEBRATION",
+   "ini": "2026-12-11T12:00:00Z",
+   "fim": "2027-03-10T06:30:00Z",
+   "d": "Use dentro do jogo. Voucher da Forja Abissal, 25 Pedras Espirituais da Ressurreição, 5 Pedras de Sintonização Únicas e mais.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "od-kinah",
+   "cat": "evento",
+   "t": "Energia de Od vira Kinah",
+   "ini": "2026-12-09T08:30:00Z",
+   "fim": "2026-12-16T07:00:00Z",
+   "d": "Transmutação: Energia de Od (Vinculada) por 100.000 de Kinah (Vinculado). Troque antes de 16/12.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "neve",
+   "cat": "evento",
+   "t": "Loja do Boneco de Neve",
+   "ini": "2026-12-02T09:00:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "8 itens por 1.216 de Kinah cada, estoque novo toda quarta. Nível 45+.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "dawn-pass",
+   "cat": "evento",
+   "t": "Passe Pledge of Dawn",
+   "ini": "2026-12-02T09:00:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "Passe de Daeva do evento de inverno.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "posto",
+   "cat": "evento",
+   "t": "Posto de Purificação da Erosão",
+   "ini": "2026-11-25T11:30:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "Evento de campo.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "aurora",
+   "cat": "evento",
+   "t": "Aurora da Abundância",
+   "ini": "2026-11-25T11:30:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "Presença de 14 dias.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "colheita",
+   "cat": "evento",
+   "t": "Passe do Festival da Colheita",
+   "ini": "2026-11-25T11:30:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "Passe do evento.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "desafio",
+   "cat": "evento",
+   "t": "Encare o Desafio",
+   "ini": "2026-10-21T12:00:00Z",
+   "fim": "2026-12-16T07:00:00Z",
+   "d": "Pedras de Ressurreição por Kinah.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "abismo3x",
+   "cat": "evento",
+   "t": "Pontos do Abismo em triplo",
+   "ini": "2026-11-18T09:30:00Z",
+   "fim": "2026-12-17T06:30:00Z",
+   "d": "Pontos do Abismo em triplo até 17/12.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "pijama",
+   "cat": "loja",
+   "t": "Loja: pijamas e ursinho",
+   "ini": "2026-12-02T09:00:00Z",
+   "fim": "2026-12-16T06:30:00Z",
+   "d": "Lazy Day Pajamas, pet ursinho e asas de nuvem.",
+   "l": "2026/10/noticias-e-mais.html"
+  }
+ ]
+}
