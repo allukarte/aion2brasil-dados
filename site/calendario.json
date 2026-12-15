@@ -15,9 +15,9 @@
    "id": "t2",
    "cat": "temporada",
    "t": "Temporada 2",
-   "ini": "2026-12-16T07:00:00Z",
+   "ini": "2026-12-16T10:00:00Z",
    "fim": "2027-03-10T06:30:00Z",
-   "d": "Começa na manutenção de 16/12, às 04:00. Dungeons passam a pedir Poder de Combate.",
+   "d": "Começa na manutenção de 16/12 (servidores fora das 03:30 às ~07:00, previsão da NC). Dungeons passam a pedir Poder de Combate.",
    "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
   },
   {
@@ -139,7 +139,7 @@
    "t": "Energia de Od vira Kinah",
    "ini": "2026-12-09T08:30:00Z",
    "fim": "2026-12-16T07:00:00Z",
-   "d": "Transmutação: Energia de Od (Vinculada) por 100.000 de Kinah (Vinculado). Troque antes de 16/12.",
+   "d": "Transmutação: Energia de Od (Vinculada) por 100.000 de Kinah (Vinculado). Some às 04:00 de 16/12: troque antes das 03:30, quando os servidores saem.",
    "l": "2026/10/noticias-e-mais.html"
   },
   {
@@ -212,6 +212,23 @@
    "ini": "2026-12-02T09:00:00Z",
    "fim": "2026-12-16T06:30:00Z",
    "d": "Lazy Day Pajamas, pet ursinho e asas de nuvem.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "manut-t2",
+   "cat": "sistema",
+   "t": "Manutenção da Temporada 2",
+   "ini": "2026-12-16T06:30:00Z",
+   "fim": "2026-12-16T10:00:00Z",
+   "d": "Servidores fora das 03:30 às ~07:00 de Brasília (previsão da NC, pode atrasar). Antes: troque a Energia de Od, use os itens de evento e gaste as moedas.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "titulo-transc",
+   "cat": "evento",
+   "t": "Título de 1º lugar da Transcendência para todos",
+   "ini": "2026-12-16T10:00:00Z",
+   "d": "Aviso de 15/12: todos ganham o título e o visual de 1º lugar da Transcendência da Temporada 1, qualquer que tenha sido a posição.",
    "l": "2026/10/noticias-e-mais.html"
   }
  ]
