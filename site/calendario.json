@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-16",
  "obs": "Horários em UTC (Brasília = UTC-3). aprox=true: abre junto com a manutenção desse dia, horário exato a confirmar. Fontes: avisos oficiais da NC (Season 2 Preview de 11/12/2026 e notas de patch).",
  "ev": [
   {
@@ -33,7 +33,7 @@
    "cat": "sistema",
    "t": "6º espaço de Arcana, Marchutan e Suporte de Crescimento",
    "ini": "2026-12-16T07:00:00Z",
-   "d": "Espaço da Balança nas Arcanas, tabuleiro de Daevanion de Marchutan e o Suporte de Crescimento para personagens novos.",
+   "d": "Espaço da Balança nas Arcanas (3 sets novos: Prelúdio da Punição, Alma Protegida e Dedicação Indomável), tabuleiro de Daevanion de Marchutan e o Suporte ao Crescimento.",
    "l": "2026/10/arcanas-guia-completo.html"
   },
   {
@@ -41,7 +41,7 @@
    "cat": "dungeon",
    "t": "Berço do Vazio",
    "ini": "2026-12-16T07:00:00Z",
-   "d": "Expedição, Normal e Difícil. Entrada: 180 mil de Poder de Combate (Difícil: 220 mil).",
+   "d": "Expedição, Normal e Difícil. Entrada: 180 mil (Difícil: 220 mil). Dá peças Heroicas do Espírito Ancestral.",
    "l": "2025/12/dungeons-expedicao-e-conquista.html"
   },
   {
@@ -49,7 +49,7 @@
    "cat": "dungeon",
    "t": "Templo Divino da Vida Submerso",
    "ini": "2026-12-16T07:00:00Z",
-   "d": "Transcendência, fases 1 e 2 (a 3 vem depois). Entrada: 180 mil (fase 2: 210 mil).",
+   "d": "Transcendência com 3 fases. Entrada: 180, 210 e 240 mil de Poder de Combate. Dá as Arcanas novas.",
    "l": "2025/12/dungeons-expedicao-e-conquista.html"
   },
   {
@@ -230,6 +230,87 @@
    "ini": "2026-12-16T10:00:00Z",
    "d": "Aviso de 15/12: todos ganham o título e o visual de 1º lugar da Transcendência da Temporada 1, qualquer que tenha sido a posição.",
    "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "bencaos-atreia",
+   "cat": "evento",
+   "t": "Bênçãos sobre Atreia",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2026-12-30T06:30:00Z",
+   "d": "Buff de fim de ano com o NPC do evento nas cidades (Verteron e Altgard).",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "noero",
+   "cat": "evento",
+   "t": "Noéro por um Dia",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2026-12-30T06:30:00Z",
+   "d": "Missões que dão a roupa de Noel, um emote e um título. Nível 10+.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "bencao-inverno",
+   "cat": "evento",
+   "t": "Bênção de Inverno",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2026-12-30T06:30:00Z",
+   "d": "Presença diária e missões do Grande Festival de Inverno (moeda: Sinos Festivos).",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "inverno-feliz",
+   "cat": "evento",
+   "t": "Início do Inverno Feliz",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-06T06:30:00Z",
+   "d": "Presença diária com Chave do Cubo Oculto e visuais de inverno.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "festival-inverno",
+   "cat": "evento",
+   "t": "Festival de Inverno em Atreia",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-06T06:30:00Z",
+   "d": "Evento de inverno da Temporada 2.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "segunda-jornada",
+   "cat": "evento",
+   "t": "Registros da Segunda Jornada",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-20T06:30:00Z",
+   "d": "Presença diária com Pedra Espiritual da Ressurreição, Cristal de Vida e mais.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "presenca-t2",
+   "cat": "evento",
+   "t": "Presença da Temporada 2",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-03-10T06:30:00Z",
+   "d": "Presença de comemoração: Kinah, Cristal da Alma, Pontos do Abismo e mais.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "abismo-1a",
+   "cat": "sistema",
+   "t": "Ranking do Abismo: 1ª metade",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-27T06:30:00Z",
+   "d": "O ranking do Abismo da Temporada 2 é dividido em duas metades de 6 semanas.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "abismo-2a",
+   "cat": "sistema",
+   "t": "Ranking do Abismo: 2ª metade",
+   "ini": "2027-01-27T06:30:00Z",
+   "fim": "2027-03-10T06:30:00Z",
+   "d": "Segunda metade do ranking do Abismo da Temporada 2.",
+   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
   }
  ]
 }
