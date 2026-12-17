@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-12-17",
  "fonte": "ficha oficial (aion2.plaync.com)",
  "classes": {
   "2": {
@@ -33,7 +33,7 @@
      "id": 11290000,
      "n": "Espada do Massacre",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_GL_SKILL_028.png",
      "en": "Mocking Blade"
     },
@@ -41,7 +41,7 @@
      "id": 11170000,
      "n": "Esmagada Descendente",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_GL_SKILL_017.png",
      "en": "Overhead Slam"
     },
@@ -49,7 +49,7 @@
      "id": 11280000,
      "n": "Desenfreio da Aura da Espada",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_TE_SKILL_034.png",
      "en": "Sword Aura Rampage"
     },
@@ -57,7 +57,7 @@
      "id": 11200000,
      "n": "Corte no Tornozelo",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_GL_SKILL_020.png",
      "en": "Ankle Slice"
     },
@@ -65,7 +65,7 @@
      "id": 11050000,
      "n": "Onda Esmagadora",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_GL_SKILL_005.png",
      "en": "Crushing Wave"
     },
@@ -73,7 +73,7 @@
      "id": 11360000,
      "n": "Golpe de Investida",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_GL_SKILL_036.png",
      "en": "Rush Strike"
     },
@@ -81,7 +81,7 @@
      "id": 11300000,
      "n": "Aprisionamento Aéreo",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_GL_SKILL_015.png",
      "en": "Aerial Snare"
     },
@@ -89,7 +89,7 @@
      "id": 11100000,
      "n": "Golpe Feroz da Perdição",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_GL_SKILL_010.png",
      "en": "Ruinous Blow"
     },
@@ -97,7 +97,7 @@
      "id": 11260000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -113,7 +113,7 @@
      "id": 11720000,
      "n": "Armadura da Proteção",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_002.png",
      "en": "Protection Armor"
     },
@@ -121,7 +121,7 @@
      "id": 11730000,
      "n": "Absorção de Sangue",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_003.png",
      "en": "Blood Absorption"
     },
@@ -129,7 +129,7 @@
      "id": 11740000,
      "n": "Detecção de Fraqueza",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_004.png",
      "en": "Identify Weakness"
     },
@@ -137,7 +137,7 @@
      "id": 11750000,
      "n": "Preparar Ataque",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_005.png",
      "en": "Attack Preparation"
     },
@@ -145,7 +145,7 @@
      "id": 11760000,
      "n": "Acerto de Impacto",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_006.png",
      "en": "Impact Hit"
     },
@@ -153,7 +153,7 @@
      "id": 11770000,
      "n": "Ímpeto Destrutivo",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_007.png",
      "en": "Destructive Impulse"
     },
@@ -161,7 +161,7 @@
      "id": 11780000,
      "n": "Contra-ataque Hábil",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_008.png",
      "en": "Experienced Counterstrike"
     },
@@ -169,7 +169,7 @@
      "id": 11790000,
      "n": "Vontade de Sobreviver",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_009.png",
      "en": "Survival Willpower"
     },
@@ -177,7 +177,7 @@
      "id": 11800000,
      "n": "Ruptura da Intenção Assassina",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_010.png",
      "en": "Murderous Burst"
     },
@@ -185,7 +185,7 @@
      "id": 11240000,
      "n": "Onda da Fúria",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_007.png",
      "en": "Wrath Wave"
     },
@@ -193,7 +193,7 @@
      "id": 11400000,
      "n": "Postura de Assalto",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_024.png",
      "en": "Lunge Stance"
     },
@@ -201,7 +201,7 @@
      "id": 11250000,
      "n": "Bênção de Zikel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_040.png",
      "en": "Zikel's Blessing"
     },
@@ -209,7 +209,7 @@
      "id": 11110000,
      "n": "Bloqueio Concentrado",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_011.png",
      "en": "Focused Block"
     },
@@ -217,7 +217,7 @@
      "id": 11130000,
      "n": "Armadura do Equilíbrio",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_013.png",
      "en": "Armor of Balance"
     },
@@ -225,7 +225,7 @@
      "id": 11080000,
      "n": "Arremesso de Lâmina",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_008.png",
      "en": "Blade Toss"
     },
@@ -233,7 +233,7 @@
      "id": 11380000,
      "n": "Perseverança",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_038.png",
      "en": "Tenaciousness"
     },
@@ -241,7 +241,7 @@
      "id": 11340000,
      "n": "Espada Vampírica",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_034.png",
      "en": "Lifestealing Blade"
     },
@@ -249,7 +249,7 @@
      "id": 11390000,
      "n": "Explosão de Ira",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_039.png",
      "en": "Rage Burst"
     },
@@ -257,7 +257,7 @@
      "id": 11410000,
      "n": "Armadura da Onda",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_041.png",
      "en": "Wave Armor"
     },
@@ -265,7 +265,7 @@
      "id": 11430000,
      "n": "Aprisionamento Forçado",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_043.png",
      "en": "Forced Restraint"
     },
@@ -273,7 +273,7 @@
      "id": 11700000,
      "n": "Golpe do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Strike"
     },
@@ -281,7 +281,7 @@
      "id": 11450000,
      "n": "Investida Fraturante",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_045.png",
      "en": "Fracturing Rush"
     }
@@ -318,7 +318,7 @@
      "id": 12100000,
      "n": "Golpe Potente de Escudo",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_TE_SKILL_010.png",
      "en": "Shield Smite"
     },
@@ -326,7 +326,7 @@
      "id": 12240000,
      "n": "Julgamento",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_TE_SKILL_004.png",
      "en": "Judgment"
     },
@@ -334,7 +334,7 @@
      "id": 12340000,
      "n": "Desenfreio do Clarão",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_GL_SKILL_027.png",
      "en": "Flash Rampage"
     },
@@ -342,7 +342,7 @@
      "id": 12270000,
      "n": "Golpe Feroz do Enfraquecimento",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_TE_SKILL_025.png",
      "en": "Debilitating Smash"
     },
@@ -350,7 +350,7 @@
      "id": 12350000,
      "n": "Golpe do Amparo",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_TE_SKILL_035.png",
      "en": "Warding Strike"
     },
@@ -358,7 +358,7 @@
      "id": 12430000,
      "n": "Assalto de Escudo",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_TE_SKILL_015.png",
      "en": "Shield Rush"
     },
@@ -366,7 +366,7 @@
      "id": 12300000,
      "n": "Erradicação",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_TE_SKILL_028.png",
      "en": "Annihilate"
     },
@@ -374,7 +374,7 @@
      "id": 12090000,
      "n": "Punição",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_TE_SKILL_009.png",
      "en": "Punishment"
     },
@@ -382,7 +382,7 @@
      "id": 12260000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -398,7 +398,7 @@
      "id": 12720000,
      "n": "Escudo do Amparo",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_002.png",
      "en": "Warding Shield"
     },
@@ -406,7 +406,7 @@
      "id": 12730000,
      "n": "Bendição da Condenação",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_003.png",
      "en": "Punishing Benediction"
     },
@@ -414,7 +414,7 @@
      "id": 12740000,
      "n": "Defesa Sólida",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_004.png",
      "en": "Ironclad Defense"
     },
@@ -422,7 +422,7 @@
      "id": 12750000,
      "n": "Selo da Guarda",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_005.png",
      "en": "Guarding Seal"
     },
@@ -430,7 +430,7 @@
      "id": 12760000,
      "n": "Acerto de Impacto",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_006.png",
      "en": "Impact Hit"
     },
@@ -438,7 +438,7 @@
      "id": 12770000,
      "n": "Rugido do Insulto",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_007.png",
      "en": "Insulting Roar"
     },
@@ -446,7 +446,7 @@
      "id": 12780000,
      "n": "Exaltação",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_008.png",
      "en": "Fury"
     },
@@ -454,7 +454,7 @@
      "id": 12790000,
      "n": "Vontade de Sobreviver",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_009.png",
      "en": "Survival Willpower"
     },
@@ -462,7 +462,7 @@
      "id": 12800000,
      "n": "Bloqueio de Dor",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_TE_SKILL_Passive_010.png",
      "en": "Block Pain"
     },
@@ -470,7 +470,7 @@
      "id": 12310000,
      "n": "Punição do Senhor Empíreo",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_029.png",
      "en": "Empyrean Lord's Punishment"
     },
@@ -478,7 +478,7 @@
      "id": 12320000,
      "n": "Escudo de Nezekan",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_030.png",
      "en": "Nezekan's Shield"
     },
@@ -486,7 +486,7 @@
      "id": 12110000,
      "n": "Escudo da Proteção",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_011.png",
      "en": "Shield of Protection"
     },
@@ -494,7 +494,7 @@
      "id": 12120000,
      "n": "Provocação",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_012.png",
      "en": "Taunt"
     },
@@ -502,7 +502,7 @@
      "id": 12200000,
      "n": "Armadura do Equilíbrio",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_GL_SKILL_013.png",
      "en": "Armor of Balance"
     },
@@ -510,7 +510,7 @@
      "id": 12190000,
      "n": "Armadura Dupla",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_018.png",
      "en": "Second Skin"
     },
@@ -518,7 +518,7 @@
      "id": 12070000,
      "n": "Escudo da Perdição",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_007.png",
      "en": "Doom Shield"
     },
@@ -526,7 +526,7 @@
      "id": 12230000,
      "n": "Armadura Nobre",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_022.png",
      "en": "Noble Armor"
     },
@@ -534,7 +534,7 @@
      "id": 12410000,
      "n": "Espada da Execução",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_041.png",
      "en": "Executing Blade"
     },
@@ -542,7 +542,7 @@
      "id": 12250000,
      "n": "Proteção do Aliado",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_024.png",
      "en": "Comrade in Arms"
     },
@@ -550,7 +550,7 @@
      "id": 12220000,
      "n": "Apreensão",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_021.png",
      "en": "Grapple"
     },
@@ -558,7 +558,7 @@
      "id": 12700000,
      "n": "Investida Feroz do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Fury"
     },
@@ -566,7 +566,7 @@
      "id": 12450000,
      "n": "Bandeira do Campo de Batalha",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_TE_SKILL_045.png",
      "en": "Battlefield Banner"
     }
@@ -603,7 +603,7 @@
      "id": 14090000,
      "n": "Flecha de Marcação",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_RA_SKILL_031.png",
      "en": "Marking Shot"
     },
@@ -611,7 +611,7 @@
      "id": 14050000,
      "n": "Flecha Pontiaguda",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_RA_SKILL_005.png",
      "en": "Drill Dart"
     },
@@ -619,7 +619,7 @@
      "id": 14330000,
      "n": "Rajada de Flechas",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_RA_SKILL_033.png",
      "en": "Arrow Scattershot"
     },
@@ -627,7 +627,7 @@
      "id": 14110000,
      "n": "Flecha de Vento Tempestuoso",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_RA_SKILL_011.png",
      "en": "Gale Arrow"
     },
@@ -635,7 +635,7 @@
      "id": 14170000,
      "n": "Armadilha de Explosão",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_RA_SKILL_017.png",
      "en": "Explosion Trap"
     },
@@ -643,7 +643,7 @@
      "id": 14080000,
      "n": "Flecha de Ruptura",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_RA_SKILL_008.png",
      "en": "Burst Arrow"
     },
@@ -651,7 +651,7 @@
      "id": 14070000,
      "n": "Flecha de Supressão",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_RA_SKILL_007.png",
      "en": "Suppressing Arrow"
     },
@@ -659,7 +659,7 @@
      "id": 14010000,
      "n": "Flecha Certeira",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_RA_SKILL_002.png",
      "en": "Deadshot"
     },
@@ -667,7 +667,7 @@
      "id": 14260000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -683,7 +683,7 @@
      "id": 14720000,
      "n": "Tiro Concentrado",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_003.png",
      "en": "Concentrated Fire"
     },
@@ -691,7 +691,7 @@
      "id": 14730000,
      "n": "Vigor do Vento",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_006.png",
      "en": "Wind Vigor"
     },
@@ -699,7 +699,7 @@
      "id": 14740000,
      "n": "Olho da Concentração",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_001.png",
      "en": "Focused Eye"
     },
@@ -707,7 +707,7 @@
      "id": 14750000,
      "n": "Determinação do Caçador",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_011.png",
      "en": "Hunter's Resolve"
     },
@@ -715,7 +715,7 @@
      "id": 14760000,
      "n": "Determinação de Resistência",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_012.png",
      "en": "Unyielding Resolve"
     },
@@ -723,7 +723,7 @@
      "id": 14770000,
      "n": "Olho da Contenção",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_008.png",
      "en": "Rooting Eye"
     },
@@ -731,7 +731,7 @@
      "id": 14780000,
      "n": "Tiro à Queima-roupa",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_013.png",
      "en": "Melee Fire"
     },
@@ -739,7 +739,7 @@
      "id": 14790000,
      "n": "Pacto de Revitalização",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_009.png",
      "en": "Revitalization Contract"
     },
@@ -747,7 +747,7 @@
      "id": 14800000,
      "n": "Alma do Caçador",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_RA_SKILL_Passive_007.png",
      "en": "Hunter's Soul"
     },
@@ -755,7 +755,7 @@
      "id": 14270000,
      "n": "Tempestade de Flechas",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_026.png",
      "en": "Arrow Storm"
     },
@@ -763,7 +763,7 @@
      "id": 14310000,
      "n": "Soberania de Vaizel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_022.png",
      "en": "Vaizel's Authority"
     },
@@ -771,7 +771,7 @@
      "id": 14220000,
      "n": "Arco da Bênção",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_030.png",
      "en": "Bow of Blessing"
     },
@@ -779,7 +779,7 @@
      "id": 14120000,
      "n": "Chute Surpresa",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_012.png",
      "en": "Ambush Kick"
     },
@@ -787,7 +787,7 @@
      "id": 14180000,
      "n": "Armadilha de Aprisionamento",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_018.png",
      "en": "Ensnaring Trap"
     },
@@ -795,7 +795,7 @@
      "id": 14150000,
      "n": "Flecha Ilusória",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_015.png",
      "en": "Illusory Arrow"
     },
@@ -803,7 +803,7 @@
      "id": 14190000,
      "n": "Furtividade",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_019.png",
      "en": "Stealth"
     },
@@ -811,7 +811,7 @@
      "id": 14160000,
      "n": "Flecha de Selagem",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_016.png",
      "en": "Sealing Arrow"
     },
@@ -819,7 +819,7 @@
      "id": 14350000,
      "n": "Sopro da Mãe Natureza",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_035.png",
      "en": "Mother Nature's Breath"
     },
@@ -827,7 +827,7 @@
      "id": 14060000,
      "n": "Flecha de Grifo",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_006.png",
      "en": "Griffon Arrow"
     },
@@ -835,7 +835,7 @@
      "id": 14360000,
      "n": "Flecha Explosiva",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_023.png",
      "en": "Explosive Arrow"
     },
@@ -843,7 +843,7 @@
      "id": 14700000,
      "n": "Golpe Potente do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Smite"
     },
@@ -851,7 +851,7 @@
      "id": 14380000,
      "n": "Fogo de Supressão",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_RA_SKILL_038.png",
      "en": "Supporting Fire"
     }
@@ -888,7 +888,7 @@
      "id": 13060000,
      "n": "Emboscada",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_AS_SKILL_006.png",
      "en": "Ambush"
     },
@@ -896,7 +896,7 @@
      "id": 13350000,
      "n": "Estocada no Coração",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_AS_SKILL_035.png",
      "en": "Heart Gore"
     },
@@ -904,7 +904,7 @@
      "id": 13340000,
      "n": "Desenfreio da Tempestade",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_AS_SKILL_034.png",
      "en": "Storm Rampage"
     },
@@ -912,7 +912,7 @@
      "id": 13210000,
      "n": "Corte do Tornado",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_AS_SKILL_019.png",
      "en": "Whirlwind Slice"
     },
@@ -920,7 +920,7 @@
      "id": 13050000,
      "n": "Corte do Clarão",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_AS_SKILL_005.png",
      "en": "Flash Slice"
     },
@@ -928,7 +928,7 @@
      "id": 13360000,
      "n": "Infiltração",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_AS_SKILL_036.png",
      "en": "Infiltrate"
     },
@@ -936,7 +936,7 @@
      "id": 13220000,
      "n": "Queda da Sombra",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_AS_SKILL_020.png",
      "en": "Shadow Fall"
     },
@@ -944,7 +944,7 @@
      "id": 13130000,
      "n": "Explosão de Insígnia",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_AS_SKILL_013.png",
      "en": "Insignia Explosion"
     },
@@ -952,7 +952,7 @@
      "id": 13260000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -968,7 +968,7 @@
      "id": 13720000,
      "n": "Exploração de Fraqueza",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_002.png",
      "en": "Exploit Weakness"
     },
@@ -976,7 +976,7 @@
      "id": 13730000,
      "n": "Aplicação de Veneno",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_003.png",
      "en": "Apply Poison"
     },
@@ -984,7 +984,7 @@
      "id": 13740000,
      "n": "Golpe Potente pela Retaguarda",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_004.png",
      "en": "Rear Smite"
     },
@@ -992,7 +992,7 @@
      "id": 13750000,
      "n": "Postura de Ataque Súbito",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_006.png",
      "en": "Assault Stance"
     },
@@ -1000,7 +1000,7 @@
      "id": 13760000,
      "n": "Acerto de Impacto",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_011.png",
      "en": "Impact Hit"
     },
@@ -1008,7 +1008,7 @@
      "id": 13770000,
      "n": "Postura de Emboscada",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_007.png",
      "en": "Ambush Stance"
     },
@@ -1016,7 +1016,7 @@
      "id": 13780000,
      "n": "Fenda da Defesa",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_008.png",
      "en": "Defense Break"
     },
@@ -1024,7 +1024,7 @@
      "id": 13790000,
      "n": "Pacto de Revitalização",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_009.png",
      "en": "Revitalization Contract"
     },
@@ -1032,7 +1032,7 @@
      "id": 13800000,
      "n": "Prontidão",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_010.png",
      "en": "Determination"
     },
@@ -1040,7 +1040,7 @@
      "id": 13270000,
      "n": "Presa da Besta",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_025.png",
      "en": "Savage Fang"
     },
@@ -1048,7 +1048,7 @@
      "id": 13390000,
      "n": "Pacto da Celeridade",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_037.png",
      "en": "Swift Contract"
     },
@@ -1056,7 +1056,7 @@
      "id": 13250000,
      "n": "Granada de Fumaça",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_023.png",
      "en": "Smoke Bomb"
     },
@@ -1064,7 +1064,7 @@
      "id": 13080000,
      "n": "Postura de Evasão",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_024.png",
      "en": "Evasion Stance"
     },
@@ -1072,7 +1072,7 @@
      "id": 13280000,
      "n": "Corte Espiral",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_022.png",
      "en": "Spiral Slice"
     },
@@ -1080,7 +1080,7 @@
      "id": 13180000,
      "n": "Caminhada nas Sombras",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_016.png",
      "en": "Shadow Walk"
     },
@@ -1088,7 +1088,7 @@
      "id": 13020000,
      "n": "Lançamento de Espada Sombria",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_031.png",
      "en": "Throw Shadowblade"
     },
@@ -1096,7 +1096,7 @@
      "id": 13300000,
      "n": "Punhal de Triniel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_028.png",
      "en": "Triniel's Dagger"
     },
@@ -1104,7 +1104,7 @@
      "id": 13230000,
      "n": "Atadura Aérea",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_026.png",
      "en": "Aerial Bind"
     },
@@ -1112,7 +1112,7 @@
      "id": 13310000,
      "n": "Clone Ilusório",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_029.png",
      "en": "Illusive Clone"
     },
@@ -1120,7 +1120,7 @@
      "id": 13370000,
      "n": "Pacto da Evasão",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_039.png",
      "en": "Evasion Contract"
     },
@@ -1128,7 +1128,7 @@
      "id": 13700000,
      "n": "Investida Súbita",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Ambush"
     },
@@ -1136,7 +1136,7 @@
      "id": 13140000,
      "n": "Passo Sombrio",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_AS_SKILL_014.png",
      "en": "Shadowstep"
     }
@@ -1173,7 +1173,7 @@
      "id": 16110000,
      "n": "Invocação: Espírito da Água",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_EL_SKILL_011.png",
      "en": "Summon: Water Spirit"
     },
@@ -1181,7 +1181,7 @@
      "id": 16140000,
      "n": "Ataque Conjunto: Maldição",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_EL_SKILL_014.png",
      "en": "Jointstrike: Curse"
     },
@@ -1189,7 +1189,7 @@
      "id": 16340000,
      "n": "Rajada Contínua",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_EL_SKILL_034.png",
      "en": "Rapid Scattershot"
     },
@@ -1197,7 +1197,7 @@
      "id": 16130000,
      "n": "Invocação: Espírito da Terra",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_EL_SKILL_013.png",
      "en": "Summon: Earth Spirit"
     },
@@ -1205,7 +1205,7 @@
      "id": 16330000,
      "n": "Domínio do Espaço",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_EL_SKILL_033.png",
      "en": "Dimensional Control"
     },
@@ -1213,7 +1213,7 @@
      "id": 16120000,
      "n": "Invocação: Espírito do Vento",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_EL_SKILL_012.png",
      "en": "Summon: Wind Spirit"
     },
@@ -1221,7 +1221,7 @@
      "id": 16070000,
      "n": "Clamor da Alma",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_EL_SKILL_007.png",
      "en": "Soul's Cry"
     },
@@ -1229,7 +1229,7 @@
      "id": 16300000,
      "n": "Fusão Elemental",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_EL_SKILL_030.png",
      "en": "Elemental Fusion"
     },
@@ -1237,7 +1237,7 @@
      "id": 16200000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -1253,7 +1253,7 @@
      "id": 16720000,
      "n": "Proteção do Espírito",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_002.png",
      "en": "Spirit Protection"
     },
@@ -1261,7 +1261,7 @@
      "id": 16730000,
      "n": "Advento do Espírito",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_003.png",
      "en": "Spirit's Descent"
     },
@@ -1269,7 +1269,7 @@
      "id": 16740000,
      "n": "Erosão",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_012.png",
      "en": "Corrode"
     },
@@ -1277,7 +1277,7 @@
      "id": 16750000,
      "n": "Revitalização Espiritual",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_011.png",
      "en": "Spirit Revitalization"
     },
@@ -1285,7 +1285,7 @@
      "id": 16760000,
      "n": "Concentração Mental",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_006.png",
      "en": "Mental Focus"
     },
@@ -1293,7 +1293,7 @@
      "id": 16800000,
      "n": "Refluxo Contínuo",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_013.png",
      "en": "Consecutive Countercurrent"
     },
@@ -1301,7 +1301,7 @@
      "id": 16770000,
      "n": "Sinergia Espiritual",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_007.png",
      "en": "Spirit Communion"
     },
@@ -1309,7 +1309,7 @@
      "id": 16790000,
      "n": "Pacto de Revitalização",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_009.png",
      "en": "Revitalization Contract"
     },
@@ -1317,7 +1317,7 @@
      "id": 16780000,
      "n": "Unificação Elemental",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_EL_SKILL_Passive_008.png",
      "en": "Element Unification"
     },
@@ -1325,7 +1325,7 @@
      "id": 16240000,
      "n": "Ataque Conjunto: Ofensiva da Perdição",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_024.png",
      "en": "Jointstrike: Destructive Attack"
     },
@@ -1333,7 +1333,7 @@
      "id": 16190000,
      "n": "Aprimoramento: Bendição do Espírito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_019.png",
      "en": "Enhance: Spirit's Benediction"
     },
@@ -1341,7 +1341,7 @@
      "id": 16370000,
      "n": "Bênção do Fogo Ardente",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_037.png",
      "en": "Flame Blessing"
     },
@@ -1349,7 +1349,7 @@
      "id": 16250000,
      "n": "Invocação: Espírito Ancestral",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_025.png",
      "en": "Summon: Ancient Spirit"
     },
@@ -1357,7 +1357,7 @@
      "id": 16150000,
      "n": "Ataque Conjunto: Corrosão",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_015.png",
      "en": "Jointstrike: Corrode"
     },
@@ -1365,7 +1365,7 @@
      "id": 16360000,
      "n": "Soberania de Kaisinel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_036.png",
      "en": "Kaisinel's Power"
     },
@@ -1373,7 +1373,7 @@
      "id": 16060000,
      "n": "Sucção",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_006.png",
      "en": "Siphon"
     },
@@ -1381,7 +1381,7 @@
      "id": 16080000,
      "n": "Clamor do Terror",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_008.png",
      "en": "Cry of Terror"
     },
@@ -1389,7 +1389,7 @@
      "id": 16220000,
      "n": "Nuvem da Maldição",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_022.png",
      "en": "Cursed Cloud"
     },
@@ -1397,7 +1397,7 @@
      "id": 16230000,
      "n": "Assalto Mágico",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_023.png",
      "en": "Seize Magic"
     },
@@ -1405,7 +1405,7 @@
      "id": 16260000,
      "n": "Bloqueio Mágico",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_026.png",
      "en": "Magic Block"
     },
@@ -1413,7 +1413,7 @@
      "id": 16700000,
      "n": "Terror do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Terror"
     },
@@ -1421,7 +1421,7 @@
      "id": 16170000,
      "n": "Comando: Substituto",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_EL_SKILL_017.png",
      "en": "Command: Proxy"
     }
@@ -1458,7 +1458,7 @@
      "id": 15280000,
      "n": "Vento do Frio Intenso",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_SO_SKILL_025.png",
      "en": "Bittercold Wind"
     },
@@ -1466,7 +1466,7 @@
      "id": 15050000,
      "n": "Explosão de Chamas",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_SO_SKILL_005.png",
      "en": "Blaze"
     },
@@ -1474,7 +1474,7 @@
      "id": 15010000,
      "n": "Rajada de Chamas",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_SO_SKILL_001.png",
      "en": "Flame Scattershot"
     },
@@ -1482,7 +1482,7 @@
      "id": 15150000,
      "n": "Congelamento",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_SO_SKILL_015.png",
      "en": "Frost"
     },
@@ -1490,7 +1490,7 @@
      "id": 15110000,
      "n": "Contenção do Inverno",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_SO_SKILL_011.png",
      "en": "Winter's Shackles"
     },
@@ -1498,7 +1498,7 @@
      "id": 15220000,
      "n": "Explosão Congelante",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_SO_SKILL_022.png",
      "en": "Frost Burst"
     },
@@ -1506,7 +1506,7 @@
      "id": 15310000,
      "n": "Súplica de Concentração",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_SO_SKILL_028.png",
      "en": "Wish of Concentration"
     },
@@ -1514,7 +1514,7 @@
      "id": 15060000,
      "n": "Chamas Infernais",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_SO_SKILL_006.png",
      "en": "Hellfire"
     },
@@ -1522,7 +1522,7 @@
      "id": 15240000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -1538,7 +1538,7 @@
      "id": 15720000,
      "n": "Manto da Terra",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_006.png",
      "en": "Robe of Earth"
     },
@@ -1546,7 +1546,7 @@
      "id": 15730000,
      "n": "Invocação Gélida",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_003.png",
      "en": "Cold Snap"
     },
@@ -1554,7 +1554,7 @@
      "id": 15740000,
      "n": "Manto de Chamas",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_004.png",
      "en": "Robe of Flame"
     },
@@ -1562,7 +1562,7 @@
      "id": 15760000,
      "n": "Absorção de Essência",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_001.png",
      "en": "Absorb Essence"
     },
@@ -1570,7 +1570,7 @@
      "id": 15770000,
      "n": "Graça da Resistência",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_SO_SKILL_038.png",
      "en": "Grace of Resistance"
     },
@@ -1578,7 +1578,7 @@
      "id": 15750000,
      "n": "Manto Gélido",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_005.png",
      "en": "Robe of Cold"
     },
@@ -1586,7 +1586,7 @@
      "id": 15780000,
      "n": "Graça do Aprimoramento",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_007.png",
      "en": "Grace of Enhancement"
     },
@@ -1594,7 +1594,7 @@
      "id": 15790000,
      "n": "Pacto de Revitalização",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_AS_SKILL_Passive_009.png",
      "en": "Revitalization Contract"
     },
@@ -1602,7 +1602,7 @@
      "id": 15800000,
      "n": "Evaporação da Força Vital",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_SO_SKILL_Passive_008.png",
      "en": "Vitality Evaporation"
     },
@@ -1610,7 +1610,7 @@
      "id": 15360000,
      "n": "Explosão Divina",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_036.png",
      "en": "Divine Burst"
     },
@@ -1618,7 +1618,7 @@
      "id": 15160000,
      "n": "Escudo Protetivo de Aço",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_016.png",
      "en": "Steel Barrier"
     },
@@ -1626,7 +1626,7 @@
      "id": 15400000,
      "n": "Aprimoramento Elemental",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_040.png",
      "en": "Element Enhancement"
     },
@@ -1634,7 +1634,7 @@
      "id": 15140000,
      "n": "Maldição: Árvore",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_014.png",
      "en": "Curse: Tree"
     },
@@ -1642,7 +1642,7 @@
      "id": 15230000,
      "n": "Armadura Ártica",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_021.png",
      "en": "Arctic Armor"
     },
@@ -1650,7 +1650,7 @@
      "id": 15130000,
      "n": "Glaciação da Alma",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_013.png",
      "en": "Soul Freeze"
     },
@@ -1658,7 +1658,7 @@
      "id": 15200000,
      "n": "Tempestade Gélida",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_019.png",
      "en": "Cold Storm"
     },
@@ -1666,7 +1666,7 @@
      "id": 15390000,
      "n": "Barreira de Fogo",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_039.png",
      "en": "Fire Wall"
     },
@@ -1674,7 +1674,7 @@
      "id": 15300000,
      "n": "Espaço de Lumiel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_027.png",
      "en": "Lumiel's Space"
     },
@@ -1682,7 +1682,7 @@
      "id": 15320000,
      "n": "Explosão Tardia",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_032.png",
      "en": "Delayed Explosion"
     },
@@ -1690,7 +1690,7 @@
      "id": 15120000,
      "n": "Golpe Potente Glacial",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_012.png",
      "en": "Glacial Smite"
     },
@@ -1698,7 +1698,7 @@
      "id": 15700000,
      "n": "Bombardeio Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Bombardment"
     },
@@ -1706,7 +1706,7 @@
      "id": 15410000,
      "n": "Hibernação",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_SO_SKILL_041.png",
      "en": "Hibernation"
     }
@@ -1743,7 +1743,7 @@
      "id": 17150000,
      "n": "Aura Divina",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_CL_SKILL_015.png",
      "en": "Divine Aura"
     },
@@ -1751,7 +1751,7 @@
      "id": 17070000,
      "n": "Corrente de Tormento",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_CL_SKILL_007.png",
      "en": "Chain of Torment"
     },
@@ -1759,7 +1759,7 @@
      "id": 17370000,
      "n": "Rajada de Raios",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_CL_SKILL_037.png",
      "en": "Lightning Strike Scattershot"
     },
@@ -1767,7 +1767,7 @@
      "id": 17090000,
      "n": "Luz da Regeneração",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_CL_SKILL_009.png",
      "en": "Light of Regeneration"
     },
@@ -1775,7 +1775,7 @@
      "id": 17350000,
      "n": "Condenação",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_CL_SKILL_035.png",
      "en": "Condemnation"
     },
@@ -1783,7 +1783,7 @@
      "id": 17100000,
      "n": "Luz da Cura",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_CL_SKILL_010.png",
      "en": "Healing Light"
     },
@@ -1791,7 +1791,7 @@
      "id": 17120000,
      "n": "Fulgor Restaurador",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_CL_SKILL_012.png",
      "en": "Radiant Recovery"
     },
@@ -1799,7 +1799,7 @@
      "id": 17060000,
      "n": "Trovão",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_CL_SKILL_006.png",
      "en": "Bolt"
     },
@@ -1807,7 +1807,7 @@
      "id": 17240000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -1823,7 +1823,7 @@
      "id": 17720000,
      "n": "Bendição Empírea",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_002.png",
      "en": "Empyrean Lords' Benediction"
     },
@@ -1831,7 +1831,7 @@
      "id": 17730000,
      "n": "Mercê do Empíreo",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_012.png",
      "en": "Empyrean Lord's Grace"
     },
@@ -1839,7 +1839,7 @@
      "id": 17740000,
      "n": "Aprimoramento da Cura",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_003.png",
      "en": "Healing Enhancement"
     },
@@ -1847,7 +1847,7 @@
      "id": 17750000,
      "n": "Véu da Imortalidade",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_011.png",
      "en": "Immortal Veil"
     },
@@ -1855,7 +1855,7 @@
      "id": 17760000,
      "n": "Bloqueio de Recuperação",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_005.png",
      "en": "Heal Block"
     },
@@ -1863,7 +1863,7 @@
      "id": 17770000,
      "n": "Oração de Concentração",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_006.png",
      "en": "Prayer of Concentration"
     },
@@ -1871,7 +1871,7 @@
      "id": 17780000,
      "n": "Mercê da Terra",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_008.png",
      "en": "Earth's Grace"
     },
@@ -1879,7 +1879,7 @@
      "id": 17790000,
      "n": "Vontade de Sobreviver",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_009.png",
      "en": "Survival Willpower"
     },
@@ -1887,7 +1887,7 @@
      "id": 17800000,
      "n": "Bendição Radiante",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_CL_SKILL_Passive_007.png",
      "en": "Radiant Benediction"
     },
@@ -1895,7 +1895,7 @@
      "id": 17280000,
      "n": "Explosão da Soberania",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_027.png",
      "en": "Power Burst"
     },
@@ -1903,7 +1903,7 @@
      "id": 17290000,
      "n": "Absolvição",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_028.png",
      "en": "Absolution"
     },
@@ -1911,7 +1911,7 @@
      "id": 17160000,
      "n": "Soberania da Vida",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_047.png",
      "en": "Benevolence"
     },
@@ -1919,7 +1919,7 @@
      "id": 17430000,
      "n": "Oração da Amplificação",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_044.png",
      "en": "Prayer of Amplification"
     },
@@ -1927,7 +1927,7 @@
      "id": 17390000,
      "n": "Ressurreição por Invocação",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_039.png",
      "en": "Summon Resurrection"
     },
@@ -1935,7 +1935,7 @@
      "id": 17400000,
      "n": "Punição da Terra",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_040.png",
      "en": "Earth Punishment"
     },
@@ -1943,7 +1943,7 @@
      "id": 17270000,
      "n": "Salvação",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_026.png",
      "en": "Salvation"
     },
@@ -1951,7 +1951,7 @@
      "id": 17190000,
      "n": "Contenção",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_019.png",
      "en": "Root"
     },
@@ -1959,7 +1959,7 @@
      "id": 17410000,
      "n": "Luz da Proteção",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_041.png",
      "en": "Light of Protection"
     },
@@ -1967,7 +1967,7 @@
      "id": 17420000,
      "n": "Soberania de Yustiel",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_042.png",
      "en": "Yustiel's Power"
     },
@@ -1975,7 +1975,7 @@
      "id": 17300000,
      "n": "Voz da Perdição",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_029.png",
      "en": "Voice of Doom"
     },
@@ -1983,7 +1983,7 @@
      "id": 17700000,
      "n": "Marca do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Mark"
     },
@@ -1991,7 +1991,7 @@
      "id": 17440000,
      "n": "Aura Nobre",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CL_SKILL_046.png",
      "en": "Noble Aura"
     }
@@ -2028,7 +2028,7 @@
      "id": 18060000,
      "n": "Golpe Destruidor",
      "c": "a",
-     "nv": 3,
+     "nv": 1,
      "i": "ICON_CH_SKILL_006.png",
      "en": "Impactful Crush"
     },
@@ -2036,7 +2036,7 @@
      "id": 18100000,
      "n": "Esmagamento Sombrio",
      "c": "a",
-     "nv": 4,
+     "nv": 1,
      "i": "ICON_CH_SKILL_010.png",
      "en": "Dark Crush"
     },
@@ -2044,7 +2044,7 @@
      "id": 18300000,
      "n": "Vendaval Desenfreado",
      "c": "a",
-     "nv": 5,
+     "nv": 1,
      "i": "ICON_CH_SKILL_030.png",
      "en": "Gust Rampage"
     },
@@ -2052,7 +2052,7 @@
      "id": 18150000,
      "n": "Golpe da Onda Abrasadora",
      "c": "a",
-     "nv": 7,
+     "nv": 1,
      "i": "ICON_CH_SKILL_015.png",
      "en": "Heat Wave Blow"
     },
@@ -2060,7 +2060,7 @@
      "id": 18120000,
      "n": "Feitiço da Convalescença",
      "c": "a",
-     "nv": 8,
+     "nv": 1,
      "i": "ICON_CH_SKILL_013.png",
      "en": "Recuperation"
     },
@@ -2068,7 +2068,7 @@
      "id": 18210000,
      "n": "Esmagamento Vibrante",
      "c": "a",
-     "nv": 10,
+     "nv": 1,
      "i": "ICON_CH_SKILL_021.png",
      "en": "Tremor Crush"
     },
@@ -2076,7 +2076,7 @@
      "id": 18080000,
      "n": "Golpe Ondulante",
      "c": "a",
-     "nv": 12,
+     "nv": 1,
      "i": "ICON_CH_SKILL_008.png",
      "en": "Wave Blow"
     },
@@ -2084,7 +2084,7 @@
      "id": 18290000,
      "n": "Golpe Giratório",
      "c": "a",
-     "nv": 14,
+     "nv": 1,
      "i": "ICON_CH_SKILL_029.png",
      "en": "Spinning Strike"
     },
@@ -2092,7 +2092,7 @@
      "id": 18200000,
      "n": "Remoção de Impacto",
      "c": "a",
-     "nv": 16,
+     "nv": 1,
      "i": "ICON_CO_SKILL_002.png",
      "en": "Defiance"
     },
@@ -2108,7 +2108,7 @@
      "id": 18720000,
      "n": "Defesa Cruzada",
      "c": "p",
-     "nv": 6,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_002.png",
      "en": "Crossguard"
     },
@@ -2116,7 +2116,7 @@
      "id": 18730000,
      "n": "Círculo de Proteção",
      "c": "p",
-     "nv": 9,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_001.png",
      "en": "Protection Circle"
     },
@@ -2124,7 +2124,7 @@
      "id": 18740000,
      "n": "Feitiço da Inspiração",
      "c": "p",
-     "nv": 11,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_011.png",
      "en": "Inspiring Spell"
     },
@@ -2132,7 +2132,7 @@
      "id": 18750000,
      "n": "Preparar Ataque",
      "c": "p",
-     "nv": 13,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_005.png",
      "en": "Attack Preparation"
     },
@@ -2140,7 +2140,7 @@
      "id": 18760000,
      "n": "Acerto de Impacto",
      "c": "p",
-     "nv": 15,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_006.png",
      "en": "Impact Hit"
     },
@@ -2148,7 +2148,7 @@
      "id": 18770000,
      "n": "Feitiço da Ira",
      "c": "p",
-     "nv": 17,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_007.png",
      "en": "Raging Spell"
     },
@@ -2156,7 +2156,7 @@
      "id": 18780000,
      "n": "Promessa da Terra",
      "c": "p",
-     "nv": 21,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_010.png",
      "en": "Earth's Promise"
     },
@@ -2164,7 +2164,7 @@
      "id": 18790000,
      "n": "Vontade de Sobreviver",
      "c": "p",
-     "nv": 23,
+     "nv": 1,
      "i": "ICON_GL_SKILL_Passive_009.png",
      "en": "Survival Willpower"
     },
@@ -2172,7 +2172,7 @@
      "id": 18800000,
      "n": "Promessa do Vento",
      "c": "p",
-     "nv": 25,
+     "nv": 1,
      "i": "ICON_CH_SKILL_Passive_008.png",
      "en": "Wind's Promise"
     },
@@ -2180,7 +2180,7 @@
      "id": 18220000,
      "n": "Extinção Ígnea",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_022.png",
      "en": "Obliterate"
     },
@@ -2188,7 +2188,7 @@
      "id": 18190000,
      "n": "Mantra do Imbatível",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_019.png",
      "en": "Undefeated Mantra"
     },
@@ -2196,23 +2196,23 @@
      "id": 18140000,
      "n": "Defesa Concentrada",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_014.png",
      "en": "Focused Defense"
     },
     {
      "id": 18160000,
-     "n": "Mantra da Disparada",
+     "n": "Feitiço da Tempestade",
      "c": "e",
-     "nv": 22,
-     "i": "ICON_CH_SKILL_016.png",
-     "en": "Sprint Mantra"
+     "nv": 1,
+     "i": "ICON_CH_SKILL_026.png",
+     "en": "Tempest's Call"
     },
     {
      "id": 18130000,
      "n": "Golpe Fraturante",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_043.png",
      "en": "Fracturing Blow"
     },
@@ -2220,7 +2220,7 @@
      "id": 18330000,
      "n": "Fúria de Marchutan",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_033.png",
      "en": "Marchutan's Wrath"
     },
@@ -2228,7 +2228,7 @@
      "id": 18240000,
      "n": "Soberania do Bloqueio",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_024.png",
      "en": "Impeding Authority"
     },
@@ -2236,7 +2236,7 @@
      "id": 18230000,
      "n": "Marca de Aprisionamento",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_023.png",
      "en": "Ensnaring Mark"
     },
@@ -2244,7 +2244,7 @@
      "id": 18170000,
      "n": "Toque da Convalescença",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_017.png",
      "en": "Healing Touch"
     },
@@ -2252,7 +2252,7 @@
      "id": 18250000,
      "n": "Soberania do Vendaval",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_025.png",
      "en": "Power of the Storm"
     },
@@ -2260,7 +2260,7 @@
      "id": 18420000,
      "n": "Bênção da Guarda",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_042.png",
      "en": "Guardian Blessing"
     },
@@ -2268,7 +2268,7 @@
      "id": 18700000,
      "n": "Impacto do Ataque Súbito",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CO_SKILL_003.png",
      "en": "Assault Shock"
     },
@@ -2276,9 +2276,294 @@
      "id": 18440000,
      "n": "Feitiço da Barreira",
      "c": "e",
-     "nv": 22,
+     "nv": 1,
      "i": "ICON_CH_SKILL_044.png",
      "en": "Barrier Spell"
+    }
+   ]
+  },
+  "12": {
+   "nome": "Lutador",
+   "habilidades": [
+    {
+     "id": 19010000,
+     "n": "Golpes Encadeados",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_001.png",
+     "en": "Flurry"
+    },
+    {
+     "id": 19040000,
+     "n": "Chute Aéreo",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_004.png",
+     "en": "Roundhouse"
+    },
+    {
+     "id": 19130000,
+     "n": "Descontrole",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_013.png",
+     "en": "Rampage"
+    },
+    {
+     "id": 19070000,
+     "n": "Golpe Vendaval",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_007.png",
+     "en": "Whirlwind"
+    },
+    {
+     "id": 19420000,
+     "n": "Sequência de Socos",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_042.png",
+     "en": "Chain Fist"
+    },
+    {
+     "id": 19250000,
+     "n": "Golpes Consecutivos do Tufão",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_025.png",
+     "en": "Typhoon Flurry"
+    },
+    {
+     "id": 19170000,
+     "n": "Chute Giratório",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_017.png",
+     "en": "Sweeping Kick"
+    },
+    {
+     "id": 19090000,
+     "n": "Golpe Potente Terrestre",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_009.png",
+     "en": "Ground Smash"
+    },
+    {
+     "id": 19230000,
+     "n": "Ombrada de Ferro",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_023.png",
+     "en": "Shoulder Tackle"
+    },
+    {
+     "id": 19200000,
+     "n": "Soco Explosivo",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_020.png",
+     "en": "Exploding Fist"
+    },
+    {
+     "id": 19160000,
+     "n": "Golpe Ascendente",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_016.png",
+     "en": "Ascending Blow"
+    },
+    {
+     "id": 19450000,
+     "n": "Remoção de Impacto",
+     "c": "a",
+     "nv": 1,
+     "i": "ICON_CO_SKILL_002.png",
+     "en": "Defiance"
+    },
+    {
+     "id": 19730000,
+     "n": "Conversão Mental",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_003.png",
+     "en": "Mental Conversion"
+    },
+    {
+     "id": 19710000,
+     "n": "Mantendo a Linha de Combate",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_001.png",
+     "en": "Hold the Line"
+    },
+    {
+     "id": 19720000,
+     "n": "Rompimento Frontal",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_002.png",
+     "en": "Shatter Frontline"
+    },
+    {
+     "id": 19740000,
+     "n": "Imponência",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_004.png",
+     "en": "Dominance"
+    },
+    {
+     "id": 19750000,
+     "n": "Amplificação de Descontrole",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_005.png",
+     "en": "Rampage Boost"
+    },
+    {
+     "id": 19760000,
+     "n": "Acerto de Impacto",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_006.png",
+     "en": "Impact Hit"
+    },
+    {
+     "id": 19780000,
+     "n": "Golpe de Impacto",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_008.png",
+     "en": "Impact Blow"
+    },
+    {
+     "id": 19770000,
+     "n": "Fúria Massiva",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_007.png",
+     "en": "Massive Rage"
+    },
+    {
+     "id": 19790000,
+     "n": "Pacto de Revitalização",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_009.png",
+     "en": "Revitalization Contract"
+    },
+    {
+     "id": 19800000,
+     "n": "Peso Leve",
+     "c": "p",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_Passive_010.png",
+     "en": "Lightweight"
+    },
+    {
+     "id": 19290000,
+     "n": "Corte Rompe-Ar",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_029.png",
+     "en": "Surging Cleave"
+    },
+    {
+     "id": 19350000,
+     "n": "Bloqueio Concentrado",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_035.png",
+     "en": "Focused Block"
+    },
+    {
+     "id": 19460000,
+     "n": "Passo Veloz",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_046.png",
+     "en": "Flash Step"
+    },
+    {
+     "id": 19300000,
+     "n": "Pisão Sísmico",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_030.png",
+     "en": "Quake"
+    },
+    {
+     "id": 19310000,
+     "n": "Estilhaço",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_031.png",
+     "en": "Pulverize"
+    },
+    {
+     "id": 19280000,
+     "n": "Ira",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_028.png",
+     "en": "Ferocity"
+    },
+    {
+     "id": 19330000,
+     "n": "Clone",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_033.png",
+     "en": "Phantom"
+    },
+    {
+     "id": 19370000,
+     "n": "Poder Total",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_037.png",
+     "en": "Full Force"
+    },
+    {
+     "id": 19320000,
+     "n": "Bloqueio de Fluxo Sanguíneo",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_032.png",
+     "en": "Sever Bloodstream"
+    },
+    {
+     "id": 19360000,
+     "n": "Implacável",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_036.png",
+     "en": "Unstoppable"
+    },
+    {
+     "id": 19390000,
+     "n": "Liberação de Energia do Punho",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_039.png",
+     "en": "Discharge Energy"
+    },
+    {
+     "id": 19380000,
+     "n": "Acerto do Ataque Súbito",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_CO_SKILL_003.png",
+     "en": "Assault Blow"
+    },
+    {
+     "id": 19400000,
+     "n": "Invocação de Zona",
+     "c": "e",
+     "nv": 1,
+     "i": "ICON_GT_SKILL_040.png",
+     "en": "Time Bomb"
     }
    ]
   }
