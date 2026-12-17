@@ -729,7 +729,40 @@ func daevanion() {
 		Nos   []no   `json:"nos"`
 	}
 	os.MkdirAll("site/daevanion", 0755)
-	for c := 2; c <= 9; c++ {
+	// classe nova (ex.: 12 = Lutador) que ainda não está na lista do servidor: busca direto pelo nome,
+	// fica com o personagem de nível mais alto e guarda a referência para o estigmas/habilidades.py.
+	extra := map[string][]any{}
+	for _, c := range []int{12} {
+		if _, ok := melhor[c]; ok {
+			continue
+		}
+		nv := 0
+		for _, k := range []string{"a", "e", "o", "i", "r"} {
+			for pg := 1; pg <= 3; pg++ {
+				r, err := cli.SearchCharacters(ctx, aion2.CharacterSearch{Keyword: k, RaceID: S.Raca, ServerID: 1401, ClassIDs: []int{c}, Size: 200, Page: pg})
+				if err != nil {
+					fmt.Println("erro busca", c, k, err)
+					break
+				}
+				for _, it := range r.Items {
+					if it.ClassID == c && it.Level > nv {
+						melhor[c], nv = it.Ref.CharacterID, it.Level
+					}
+				}
+				if pg >= r.Page.LastPage || len(r.Items) == 0 {
+					break
+				}
+			}
+		}
+		if nv > 0 {
+			fmt.Println("classe", c, "achada pela busca, nível", nv)
+			extra[fmt.Sprint(c)] = []any{nv, 1401, melhor[c]}
+		}
+	}
+	if len(extra) > 0 {
+		gravar("estado/classes-novas.json", extra, false)
+	}
+	for _, c := range []int{2, 3, 4, 5, 6, 7, 8, 9, 12} {
 		id, ok := melhor[c]
 		if !ok {
 			fmt.Println("sem personagem da classe", c)
