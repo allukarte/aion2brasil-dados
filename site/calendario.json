@@ -49,7 +49,7 @@
    "cat": "dungeon",
    "t": "Templo Divino da Vida Submerso",
    "ini": "2026-12-16T07:00:00Z",
-   "d": "Transcendência com 3 fases. Entrada: 180, 210 e 240 mil de Poder de Combate. Dá as Arcanas novas.",
+   "d": "Transcendência com 3 etapas. Entrada: 180, 210 e 240 mil de Poder de Combate. Dá as Arcanas novas.",
    "l": "2025/12/dungeons-expedicao-e-conquista.html"
   },
   {
@@ -121,7 +121,7 @@
    "t": "Espelho do Afeto Escarlate",
    "ini": "2027-02-03T06:30:00Z",
    "aprox": true,
-   "d": "Transcendência, fases 1 e 2. Entrada planejada: 240 mil.",
+   "d": "Transcendência, etapas 1 e 2. Entrada planejada: 240 mil.",
    "l": "2025/12/dungeons-expedicao-e-conquista.html"
   },
   {
@@ -311,6 +311,51 @@
    "fim": "2027-03-10T06:30:00Z",
    "d": "Segunda metade do ranking do Abismo da Temporada 2.",
    "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+  },
+  {
+   "id": "natal",
+   "cat": "evento",
+   "t": "Calendário de Natal",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-01T07:59:00Z",
+   "d": "Entre no jogo uma vez por dia e receba um presente pelo correio, um por conta. O correio vence em 7 dias.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "foto-amigos",
+   "cat": "evento",
+   "t": "Concurso: festas com amigos",
+   "ini": "2026-12-16T14:00:00Z",
+   "fim": "2027-01-01T07:59:00Z",
+   "d": "Captura com 2 a 4 jogadores no X ou no Instagram com #AION2WITHFRIENDS #AION2.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "foto-lutador",
+   "cat": "evento",
+   "t": "Concurso: foto do Lutador",
+   "ini": "2026-12-16T14:00:00Z",
+   "fim": "2027-01-06T07:59:00Z",
+   "d": "Captura do seu Lutador no Discord oficial. Quem participa ganha 3 Bilhetes de Personalização.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "chamado-aion",
+   "cat": "evento",
+   "t": "Passe Chamado de AION",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-01-13T06:30:00Z",
+   "d": "50 níveis, trilha grátis e Premium de 1.000 Quna. Limite de 15.000 de EXP por semana.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "nova-onda",
+   "cat": "evento",
+   "t": "Passe Nova Onda",
+   "ini": "2026-12-16T10:00:00Z",
+   "fim": "2027-03-10T06:30:00Z",
+   "d": "O passe da Temporada 2: 100 níveis, trilha grátis e Premium de 1.500 Quna. Limite de 50.000 de EXP por semana.",
+   "l": "2026/10/noticias-e-mais.html"
   }
  ]
 }
