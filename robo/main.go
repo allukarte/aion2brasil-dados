@@ -732,6 +732,20 @@ func daevanion() {
 	// classe nova (ex.: 12 = Lutador) que ainda não está na lista do servidor: busca direto pelo nome,
 	// fica com o personagem de nível mais alto e guarda a referência para o estigmas/habilidades.py.
 	extra := map[string][]any{}
+	serv := map[int]int{}
+	// referência guardada à mão ou por uma rodada anterior: {"12": [nível, servidor, id]}
+	var guard map[string][]any
+	if b, err := os.ReadFile("estado/classes-novas.json"); err == nil && json.Unmarshal(b, &guard) == nil {
+		for k, v := range guard {
+			var c int
+			fmt.Sscan(k, &c)
+			if _, ok := melhor[c]; !ok && len(v) == 3 {
+				melhor[c] = fmt.Sprint(v[2])
+				serv[c] = int(v[1].(float64))
+				extra[k] = v
+			}
+		}
+	}
 	for _, c := range []int{12} {
 		if _, ok := melhor[c]; ok {
 			continue
@@ -769,7 +783,11 @@ func daevanion() {
 			fmt.Println("sem personagem da classe", c)
 			continue
 		}
-		ref := aion2.CharacterRef{ServerID: 1401, CharacterID: id}
+		sid := 1401
+		if v, ok := serv[c]; ok {
+			sid = v
+		}
+		ref := aion2.CharacterRef{ServerID: sid, CharacterID: id}
 		ch, err := cli.Character(ctx, ref)
 		if err != nil {
 			fmt.Println("erro ficha", c, err)
