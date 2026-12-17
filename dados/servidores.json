@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "classes": [
   {
    "id": 2,
@@ -40,6 +40,11 @@
    "id": 9,
    "name": "Chanter",
    "text": "Encantador"
+  },
+  {
+   "id": 12,
+   "name": "Fighter",
+   "text": "Lutador"
   }
  ],
  "servidores": [
