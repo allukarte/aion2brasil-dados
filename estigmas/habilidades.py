@@ -17,6 +17,13 @@ for f in glob.glob("estado/*.json.gz"):
     for cid, p in S["p"].items():
         if p.get("l", 0) >= 45 and p.get("cp") and p.get("c") in CLASSE and p.get("k"):
             cand[p["c"]].append((p["cp"], S["id"], cid))
+# classes novas que ainda não estão nas listas dos servidores (o robô acha pela busca no modo daevanion)
+try:
+    for c, (nv, sv, cid) in json.load(open("estado/classes-novas.json")).items():
+        if int(c) in CLASSE and not cand[int(c)]:
+            cand[int(c)].append((nv, sv, cid))
+except (OSError, ValueError):
+    pass
 
 
 def ficha(sv, cid, lang="pt-BR"):
