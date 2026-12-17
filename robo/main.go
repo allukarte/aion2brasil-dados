@@ -737,9 +737,10 @@ func daevanion() {
 			continue
 		}
 		nv := 0
-		for _, k := range []string{"a", "e", "o", "i", "r"} {
-			for pg := 1; pg <= 3; pg++ {
-				r, err := cli.SearchCharacters(ctx, aion2.CharacterSearch{Keyword: k, RaceID: S.Raca, ServerID: 1401, ClassIDs: []int{c}, Size: 200, Page: pg})
+		for _, k := range []string{"a", "e", "o", "i", "r", "n", "s", "l"} {
+			for pg := 1; pg <= 10; pg++ {
+				// a busca oficial ainda recusa o filtro da classe 12: busca sem filtro e separa pela classe
+				r, err := cli.SearchCharacters(ctx, aion2.CharacterSearch{Keyword: k, RaceID: S.Raca, ServerID: 1401, Size: 200, Page: pg})
 				if err != nil {
 					fmt.Println("erro busca", c, k, err)
 					break
