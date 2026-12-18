@@ -125,6 +125,14 @@
    "l": "2025/12/dungeons-expedicao-e-conquista.html"
   },
   {
+   "id": "cupom2",
+   "cat": "evento",
+   "t": "Cupom AION2WITHYOU",
+   "ini": "2026-12-16T10:00:00Z",
+   "d": "Presente de fim de ano, 1 vez por conta: 5 Pedras Espirituais da Ressurreição, 5 Energias de Od, 25 Pergaminhos de Aprimoramento de Combate e mais. O aviso não diz até quando vale.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
    "id": "cupom",
    "cat": "evento",
    "t": "Cupom SEASON2CELEBRATION",
