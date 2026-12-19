@@ -10,7 +10,7 @@ import numpy as np
 G = {'None': 0, 'Common': 1, 'Rare': 2, 'Legend': 3, 'Unique': 4}
 T = {'Start': 0, 'Stat': 1, 'SkillLevel': 2}
 cl = {}
-for c in range(2, 10):
+for c in list(range(2, 10)) + [12]:
     d = json.load(open('site/daevanion/%d.json' % c, encoding='utf-8'))
     K, E, B = [], [], []
     for t in d['tabuleiros']:
