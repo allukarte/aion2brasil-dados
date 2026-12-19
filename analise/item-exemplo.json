@@ -64,37 +64,37 @@
   "subSkills": [
    {
     "id": 11170000,
-    "level": 1,
+    "level": 2,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
     "name": "Esmagada Descendente",
     "added": false
    },
    {
-    "id": 11750000,
+    "id": 11710000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
-    "name": "Preparar Ataque",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
     "added": false
    },
    {
     "id": 11780000,
-    "level": 1,
+    "level": 2,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
     "name": "Contra-ataque Hábil",
     "added": false
    },
    {
-    "id": 11710000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
+    "id": 11770000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+    "name": "Ímpeto Destrutivo",
     "added": false
    }
   ],
   "set": {
    "id": "Arcana_A_set_001",
    "name": "Vigor Primordial",
-   "equippedCount": 3,
+   "equippedCount": 2,
    "items": [
     {
      "id": 810130001,
@@ -120,20 +120,19 @@
      ]
     },
     {
-     "id": 810250001,
+     "id": 810230001,
      "name": "Manuscrito do Vigor",
-     "grade": "Rare",
-     "equipped": true,
+     "grade": "Unique",
      "children": [
-      {
-       "id": 810230001,
-       "name": "Manuscrito do Vigor",
-       "grade": "Unique"
-      },
       {
        "id": 810240001,
        "name": "Manuscrito do Vigor",
        "grade": "Legend"
+      },
+      {
+       "id": 810250001,
+       "name": "Manuscrito do Vigor",
+       "grade": "Rare"
       },
       {
        "id": 810260001,
@@ -187,16 +186,11 @@
      ]
     },
     {
-     "id": 810560001,
+     "id": 810530001,
      "name": "Espelho do Vigor",
-     "grade": "Common",
+     "grade": "Unique",
      "equipped": true,
      "children": [
-      {
-       "id": 810530001,
-       "name": "Espelho do Vigor",
-       "grade": "Unique"
-      },
       {
        "id": 810540001,
        "name": "Espelho do Vigor",
@@ -206,6 +200,11 @@
        "id": 810550001,
        "name": "Espelho do Vigor",
        "grade": "Rare"
+      },
+      {
+       "id": 810560001,
+       "name": "Espelho do Vigor",
+       "grade": "Common"
       }
      ]
     }
