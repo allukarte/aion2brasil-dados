@@ -14,7 +14,7 @@ import collections, datetime, glob, gzip, json, sys, time, urllib.parse, urllib.
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 25
 SITE = "https://aion2.plaync.com/api/character/"
 UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
-CLASSE = {2: "Gladiador", 3: "Templário", 4: "Arqueiro", 5: "Assassino", 6: "Espiritualista", 7: "Feiticeiro", 8: "Clérigo", 9: "Encantador"}
+CLASSE = {2: "Gladiador", 3: "Templário", 4: "Arqueiro", 5: "Assassino", 6: "Espiritualista", 7: "Mago", 8: "Clérigo", 9: "Encantador", 12: "Lutador"}
 PAUSA = 0.8
 
 
