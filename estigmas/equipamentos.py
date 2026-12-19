@@ -36,6 +36,13 @@ for f in glob.glob("estado/*.json.gz"):
     for cid, p in S["p"].items():
         if p.get("l", 0) >= 45 and p.get("i") and p.get("c") in CLASSE and p.get("r") in (1, 2):
             grupos[(p["c"], p["r"])].append((p["i"], S["id"], cid))
+# classes novas que ainda não estão nas listas dos servidores: usa o personagem de referência guardado pelo robô
+try:
+    for c, (nv, sv, cid) in json.load(open("estado/classes-novas.json")).items():
+        if int(c) in CLASSE and not any(k[0] == int(c) for k in grupos):
+            grupos[(int(c), 0)].append((0, sv, cid))
+except (OSError, ValueError):
+    pass
 
 itens, dono, uso, pares, amostra = {}, {}, collections.defaultdict(collections.Counter), [], []
 lidos = 0
@@ -69,7 +76,7 @@ for (c, r), L in sorted(grupos.items()):
                 itens[i] = {"n": e["name"], "g": e["grade"], "i": e.get("icon", "").rsplit("/", 1)[-1], "s": e["slotPosName"]}
                 dono[i] = (sv, cid, e["slotPos"])
         novos.append(len(itens) - antes)
-    print(CLASSE[c], "Elyos" if r == 1 else "Asmodiano", len(esc), "personagens; itens até agora:", len(itens),
+    print(CLASSE[c], {1: "Elyos", 2: "Asmodiano"}.get(r, "referência"), len(esc), "personagens; itens até agora:", len(itens),
           "| novos nas últimas 100 fichas:", sum(novos[-100:]), flush=True)
 
 
