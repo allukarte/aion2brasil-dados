@@ -63,38 +63,38 @@
   "soulBindRate": "100",
   "subSkills": [
    {
-    "id": 11170000,
+    "id": 11260000,
     "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
-    "name": "Esmagada Descendente",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+    "name": "Remoção de Impacto",
     "added": false
    },
    {
-    "id": 11710000,
+    "id": 11790000,
+    "level": 2,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+    "name": "Vontade de Sobreviver",
+    "added": false
+   },
+   {
+    "id": 11730000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
+    "name": "Absorção de Sangue",
     "added": false
    },
    {
-    "id": 11780000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
-    "name": "Contra-ataque Hábil",
-    "added": false
-   },
-   {
-    "id": 11770000,
-    "level": 3,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
-    "name": "Ímpeto Destrutivo",
+    "id": 11020000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
+    "name": "Golpe Afiado",
     "added": false
    }
   ],
   "set": {
    "id": "Arcana_A_set_001",
    "name": "Vigor Primordial",
-   "equippedCount": 2,
+   "equippedCount": 5,
    "items": [
     {
      "id": 810130001,
@@ -123,6 +123,7 @@
      "id": 810230001,
      "name": "Manuscrito do Vigor",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810240001,
@@ -145,6 +146,7 @@
      "id": 810330001,
      "name": "Bússola do Vigor",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810340001,
@@ -167,6 +169,7 @@
      "id": 810430001,
      "name": "Sino do Vigor",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810440001,
