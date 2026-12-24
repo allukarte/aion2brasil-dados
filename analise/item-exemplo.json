@@ -63,31 +63,31 @@
   "soulBindRate": "100",
   "subSkills": [
    {
-    "id": 11260000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
-    "name": "Remoção de Impacto",
-    "added": false
-   },
-   {
-    "id": 11790000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
-    "name": "Vontade de Sobreviver",
-    "added": false
-   },
-   {
-    "id": 11730000,
+    "id": 11360000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
-    "name": "Absorção de Sangue",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+    "name": "Golpe de Investida",
     "added": false
    },
    {
-    "id": 11020000,
+    "id": 11100000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
-    "name": "Golpe Afiado",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+    "name": "Golpe Feroz da Perdição",
+    "added": false
+   },
+   {
+    "id": 11170000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+    "name": "Esmagada Descendente",
+    "added": false
+   },
+   {
+    "id": 11010000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+    "name": "Golpe Feroz Dilacerante",
     "added": false
    }
   ],
