@@ -1,0 +1,122 @@
+{
+ "atualizado": "2026-12-27",
+ "classes": [
+  {
+   "id": 2,
+   "name": "Gladiator",
+   "text": "Gladiador"
+  },
+  {
+   "id": 3,
+   "name": "Templar",
+   "text": "Templário"
+  },
+  {
+   "id": 5,
+   "name": "Assassin",
+   "text": "Assassino"
+  },
+  {
+   "id": 4,
+   "name": "Ranger",
+   "text": "Arqueiro"
+  },
+  {
+   "id": 7,
+   "name": "Sorcerer",
+   "text": "Mago"
+  },
+  {
+   "id": 6,
+   "name": "Elementalist",
+   "text": "Espiritualista"
+  },
+  {
+   "id": 8,
+   "name": "Cleric",
+   "text": "Clérigo"
+  },
+  {
+   "id": 9,
+   "name": "Chanter",
+   "text": "Encantador"
+  },
+  {
+   "id": 12,
+   "name": "Fighter",
+   "text": "Lutador"
+  }
+ ],
+ "servidores": [
+  {
+   "region": "naw",
+   "serverId": 1201,
+   "raceId": 1,
+   "serverName": "Siel",
+   "serverShortName": "Sie"
+  },
+  {
+   "region": "naw",
+   "serverId": 1202,
+   "raceId": 1,
+   "serverName": "Nezekan",
+   "serverShortName": "Nez"
+  },
+  {
+   "region": "naw",
+   "serverId": 1203,
+   "raceId": 1,
+   "serverName": "Vaizel",
+   "serverShortName": "Vai"
+  },
+  {
+   "region": "naw",
+   "serverId": 1204,
+   "raceId": 1,
+   "serverName": "Kaisinel",
+   "serverShortName": "Kai"
+  },
+  {
+   "region": "naw",
+   "serverId": 1205,
+   "raceId": 1,
+   "serverName": "Yustiel",
+   "serverShortName": "Yus"
+  },
+  {
+   "region": "naw",
+   "serverId": 2201,
+   "raceId": 2,
+   "serverName": "Israphel",
+   "serverShortName": "Isr"
+  },
+  {
+   "region": "naw",
+   "serverId": 2202,
+   "raceId": 2,
+   "serverName": "Zikel",
+   "serverShortName": "Zik"
+  },
+  {
+   "region": "naw",
+   "serverId": 2203,
+   "raceId": 2,
+   "serverName": "Triniel",
+   "serverShortName": "Tri"
+  },
+  {
+   "region": "naw",
+   "serverId": 2204,
+   "raceId": 2,
+   "serverName": "Lumiel",
+   "serverShortName": "Lum"
+  },
+  {
+   "region": "naw",
+   "serverId": 2205,
+   "raceId": 2,
+   "serverName": "Marchutan",
+   "serverShortName": "Mar"
+  }
+ ]
+}
