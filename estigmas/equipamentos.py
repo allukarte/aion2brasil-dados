@@ -121,6 +121,18 @@ out = {"atualizado": datetime.date.today().isoformat(), "fonte": "ficha oficial 
        "gs": sorted(gx, key=lambda r: r[2]),
        "uso": {str(c): {str(i): k for i, k in u.most_common()} for c, u in uso.items()},
        "conjuntos": conj}
+# mantém as peças que só apareceram no NA (catalogo_na.py): o LatAm tem prioridade, o NA só completa
+try:
+    velho = json.load(open("site/equipamentos.json", encoding="utf-8"))
+    for i, v in (velho.get("itens") or {}).items():
+        if v.get("na") and i not in out["itens"]:
+            out["itens"][i] = v
+    for k, v in (velho.get("conjuntos") or {}).items():
+        out["conjuntos"].setdefault(k, v)
+    if velho.get("na"):
+        out["na"] = velho["na"]
+except (OSError, ValueError):
+    pass
 json.dump(out, open("site/equipamentos.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 for a in amostra:
     a["pc"] = sum(itens[i]["lv"] + e + x for i, e, x in a["eq"]) if all("lv" in itens.get(i, {}) for i, e, x in a["eq"]) else None
