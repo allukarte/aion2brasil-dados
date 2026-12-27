@@ -135,7 +135,18 @@ func main() {
 	ctx, cancel = context.WithTimeout(context.Background(), time.Duration(min+20)*time.Minute)
 	defer cancel()
 	var err error
-	c, err = aion2.New(aion2.ConfigOpts{Region: aion2.RegionSA, Locale: aion2.LocalePTBR, RateLimit: 2.5})
+	regiao := os.Getenv("REGIAO") // la (padrão), nae, naw, eu, as
+	if regiao == "" {
+		regiao = "la"
+	}
+	reg := map[string]aion2.Region{"la": aion2.RegionSA, "nae": aion2.RegionNAE, "naw": aion2.RegionNAW, "eu": aion2.RegionEU, "as": aion2.RegionAsia}[regiao]
+	if reg == "" {
+		panic("REGIAO desconhecida: " + regiao)
+	}
+	if regiao != "la" && modo != "medir" {
+		panic("por enquanto, outras regiões só no modo medir")
+	}
+	c, err = aion2.New(aion2.ConfigOpts{Region: reg, Locale: aion2.LocalePTBR, RateLimit: 2.5})
 	if err != nil {
 		panic(err)
 	}
@@ -152,11 +163,12 @@ func main() {
 		panic(err)
 	}
 	cl, _ := c.Classes(ctx)
-	gravar("dados/servidores.json", map[string]any{"servidores": sv, "classes": cl, "atualizado": hoje}, true)
 	if modo == "medir" {
-		medir(sv)
+		gravar("dados/regioes/"+regiao+"/servidores.json", map[string]any{"servidores": sv, "classes": cl, "atualizado": hoje}, true)
+		medir(sv, cl, regiao)
 		return
 	}
+	gravar("dados/servidores.json", map[string]any{"servidores": sv, "classes": cl, "atualizado": hoje}, true)
 	fim := limite
 	limite = time.Now().Add(time.Duration(vm) * time.Minute)
 	if limite.After(fim) {
@@ -176,23 +188,35 @@ func main() {
 	saida(sv)
 }
 
-func medir(sv []aion2.Server) {
-	out := map[string]any{}
+// medir: tamanho de cada servidor (só conta, não guarda nomes). Para cada servidor e classe, quantos personagens
+// a busca devolve com as letras "a" e "e" (uma amostra que dá para comparar entre regiões) e o tempo por pedido.
+func medir(sv []aion2.Server, cl []aion2.Class, regiao string) {
+	out := map[string]any{"regiao": regiao, "data": hoje, "servidores": len(sv)}
+	por := map[string]any{}
 	t0 := time.Now()
-	n := 0
+	n, soma := 0, 0
 	for _, s := range sv {
-		r, err := c.SearchCharacters(ctx, aion2.CharacterSearch{Keyword: "a", RaceID: s.RaceID, ServerID: s.ServerID, ClassIDs: []int{5}, Size: 200})
-		n++
-		time.Sleep(pausa)
-		if err != nil {
-			out[s.Name] = err.Error()
-			continue
+		m := map[string]int{}
+		for _, k := range cl {
+			for _, letra := range []string{"a", "e"} {
+				r, err := c.SearchCharacters(ctx, aion2.CharacterSearch{Keyword: letra, RaceID: s.RaceID, ServerID: s.ServerID, ClassIDs: []int{k.ID}, Size: 1})
+				n++
+				if err != nil {
+					m[k.Name+" "+letra+" ERRO"] = -1
+					continue
+				}
+				m[k.Name+" "+letra] = r.Page.Total
+				soma += r.Page.Total
+			}
 		}
-		out[s.Name] = r.Page.Total
+		por[fmt.Sprintf("%d %s (raça %d)", s.ServerID, s.Name, s.RaceID)] = m
 	}
+	out["por_servidor"] = por
+	out["soma_amostra"] = soma
+	out["pedidos"] = n
 	out["segundos_por_pedido"] = time.Since(t0).Seconds() / float64(n)
-	gravar("dados/medir.json", out, true)
-	fmt.Println(out)
+	gravar("dados/regioes/"+regiao+"/medir.json", out, true)
+	fmt.Println(regiao, "servidores", len(sv), "amostra", soma, "pedidos", n)
 }
 
 func arq(s aion2.Server) string { return fmt.Sprintf("estado/%d.json.gz", s.ServerID) }
