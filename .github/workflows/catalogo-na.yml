@@ -1,0 +1,34 @@
+name: catalogo-na
+# Completa o catálogo (Banco de Dados e Editor) com peças vistas no NA. O LatAm tem prioridade; esta rotina é leve.
+on:
+  schedule:
+    - cron: '37 5 * * *'   # 02:37 em Brasília, longe do robô do LatAm
+  workflow_dispatch:
+    inputs:
+      teto:
+        description: 'teto de pedidos ao site da NC'
+        default: '1200'
+      teste:
+        description: '1 = rodada mínima, sem gravar o catálogo'
+        default: '0'
+permissions:
+  contents: write
+concurrency: catalogo-na
+jobs:
+  na:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Catálogo do NA
+        env:
+          TESTE: ${{ github.event.inputs.teste || '0' }}
+        run: python3 estigmas/catalogo_na.py ${{ github.event.inputs.teto || '1200' }}
+      - name: Guardar
+        run: |
+          git config user.name "robo-aion2brasil"
+          git config user.email "robo-aion2brasil@users.noreply.github.com"
+          git add site/equipamentos.json dados/regioes/na-catalogo.json
+          git commit -m "Catálogo do NA: $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
