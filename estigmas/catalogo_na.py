@@ -88,14 +88,15 @@ for reg in ("nae", "naw"):
                 if i not in itens and i not in novos:
                     novos[i] = (reg, s["serverId"], cid, x["slotPos"],
                                 {"n": x["name"], "g": x["grade"], "i": x.get("icon", "").rsplit("/", 1)[-1], "s": x["slotPosName"]})
-            w = e.get("wing") or eq.get("wing")
+            pw = e.get("petwing") or {}
+            w = pw.get("wing") or e.get("wing")
             if isinstance(w, dict) and w.get("name"):
                 resumo["asas"][w["name"]] = resumo["asas"].get(w["name"], 0) + 1
-            p = e.get("pet") or eq.get("pet")
+            p = pw.get("pet") or e.get("pet")
             if isinstance(p, dict) and p.get("name"):
                 resumo["pets"][p["name"]] = resumo["pets"].get(p["name"], 0) + 1
             if TESTE:
-                print("chaves da ficha:", sorted(e.keys()), "| equipment:", sorted(eq.keys()))
+                print("petwing:", json.dumps(pw, ensure_ascii=False)[:300])
 
 
 def stats(ms):
