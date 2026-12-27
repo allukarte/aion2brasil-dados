@@ -1,0 +1,29 @@
+{
+ "rodadas": [
+  {
+   "data": "2026-12-27",
+   "servidores": [
+    [
+     "nae",
+     2107,
+     "Ereshkigal",
+     200,
+     64
+    ],
+    [
+     "naw",
+     2203,
+     "Triniel",
+     200,
+     58
+    ]
+   ],
+   "fichas": 6,
+   "itens_novos": 4,
+   "asas": {},
+   "pets": {},
+   "pecas_vistas": 135,
+   "pedidos": 16
+  }
+ ]
+}
