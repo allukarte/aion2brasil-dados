@@ -2,7 +2,7 @@ name: catalogo-na
 # Completa o catálogo (Banco de Dados e Editor) com peças vistas no NA. O LatAm tem prioridade; esta rotina é leve.
 on:
   schedule:
-    - cron: '37 5 * * *'   # 02:37 em Brasília, longe do robô do LatAm
+    - cron: '37 5 * * *'   # 02:37 em Brasília, antes da rotina 2 do NA e longe do robô do LatAm
   workflow_dispatch:
     inputs:
       teto:

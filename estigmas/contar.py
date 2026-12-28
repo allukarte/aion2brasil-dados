@@ -11,6 +11,9 @@ Saída: dados/estigmas-AAAA-MM-DD.json e estigmas-resumo.md
 import collections, datetime, glob, gzip, json, sys, time, urllib.parse, urllib.request
 
 TOP = int(sys.argv[1]) if len(sys.argv) > 1 else 100
+import os
+NA = os.environ.get("REGIAO") == "na"  # REGIAO=na: usa a lista do NA (estado-na/, rotina na_cp.py)
+REG = {}
 SITE = "https://aion2.plaync.com/api/character/equipment?"
 UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
 CLASSE = {2: "Gladiador", 3: "Templário", 4: "Arqueiro", 5: "Assassino", 6: "Espiritualista", 7: "Mago", 8: "Clérigo", 9: "Encantador", 12: "Lutador"}
@@ -23,8 +26,9 @@ def suspeito(p, rep):
 
 
 cand = collections.defaultdict(list)
-for f in glob.glob("estado/*.json.gz"):
+for f in glob.glob("estado-na/*.json.gz" if NA else "estado/*.json.gz"):
     S = json.load(gzip.open(f))
+    REG[S["id"]] = S.get("regiao", "la")
     rep = collections.Counter(p.get("cp", 0) for p in S["p"].values() if p.get("cp"))
     for cid, p in S["p"].items():
         if p.get("l", 0) >= 45 and p.get("cp") and p.get("c") in CLASSE and not suspeito(p, rep):
@@ -32,7 +36,7 @@ for f in glob.glob("estado/*.json.gz"):
 
 
 def ficha(sv, cid):
-    q = urllib.parse.urlencode({"lang": "pt-BR", "region": "la", "serverId": sv, "characterId": cid})
+    q = urllib.parse.urlencode({"lang": "pt-BR", "region": REG.get(sv, "la"), "serverId": sv, "characterId": cid})
     for t in range(3):
         try:
             r = urllib.request.urlopen(urllib.request.Request(SITE + q, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30)
@@ -43,7 +47,10 @@ def ficha(sv, cid):
 
 
 saida = {"data": datetime.date.today().isoformat(), "top": TOP, "classes": {}}
-md = ["# Estigmas dos %d personagens com mais CP de cada classe (LatAm, %s)" % (TOP, saida["data"]), ""]
+md = ["# Estigmas dos %d personagens com mais CP de cada classe (%s, %s)" % (TOP, "NA" if NA else "LatAm", saida["data"]), ""]
+if NA:
+    saida["regiao"] = "NA"
+    saida["amostra"] = sum(len(v) for v in cand.values())
 for c, nome in CLASSE.items():
     L = sorted(cand[c], reverse=True)[:TOP]
     uso, qtd, combos, lidos = collections.Counter(), collections.Counter(), collections.Counter(), 0
@@ -66,5 +73,6 @@ for c, nome in CLASSE.items():
     md += ["", "Combinações mais comuns:"] + ["- %d× %s" % (v, k) for k, v in combos.most_common(5)] + [""]
     print(nome, lidos, dict(qtd), flush=True)
 
-json.dump(saida, open("dados/estigmas-%s.json" % saida["data"], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+os.makedirs("dados/na", exist_ok=True)
+json.dump(saida, open(("dados/na/estigmas-%s.json" if NA else "dados/estigmas-%s.json") % saida["data"], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 open("estigmas-resumo.md", "w", encoding="utf-8").write("\n".join(md))
