@@ -1,0 +1,14 @@
+{
+ "rodadas": [
+  {
+   "data": "2026-12-28",
+   "novos": 4952,
+   "cp_lidos": 127,
+   "pedidos": 199,
+   "minutos": 6.0,
+   "personagens_45": 4952,
+   "com_cp": 126,
+   "fila_restante": 4825
+  }
+ ]
+}
