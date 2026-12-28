@@ -92,9 +92,11 @@ for reg in ("nae", "naw"):
             w = pw.get("wing") or e.get("wing")
             if isinstance(w, dict) and w.get("name"):
                 resumo["asas"][w["name"]] = resumo["asas"].get(w["name"], 0) + 1
+                resumo.setdefault("asas_info", {})[w["name"]] = {"id": w.get("id"), "g": w.get("grade"), "i": (w.get("icon") or "").rsplit("/", 1)[-1]}
             p = pw.get("pet") or e.get("pet")
             if isinstance(p, dict) and p.get("name"):
                 resumo["pets"][p["name"]] = resumo["pets"].get(p["name"], 0) + 1
+                resumo.setdefault("pets_info", {})[p["name"]] = {"id": p.get("id"), "i": (p.get("icon") or "").rsplit("/", 1)[-1]}
             if TESTE:
                 print("petwing:", json.dumps(pw, ensure_ascii=False)[:300])
 
