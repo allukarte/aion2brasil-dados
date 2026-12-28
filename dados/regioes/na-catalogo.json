@@ -223,6 +223,528 @@
    },
    "pecas_vistas": 123,
    "pedidos": 12
+  },
+  {
+   "data": "2026-12-28",
+   "servidores": [
+    [
+     "nae",
+     2102,
+     "Zikel",
+     200,
+     121
+    ],
+    [
+     "nae",
+     2103,
+     "Triniel",
+     200,
+     84
+    ],
+    [
+     "nae",
+     2104,
+     "Lumiel",
+     200,
+     76
+    ],
+    [
+     "nae",
+     2105,
+     "Marchutan",
+     200,
+     47
+    ],
+    [
+     "naw",
+     1203,
+     "Vaizel",
+     200,
+     64
+    ],
+    [
+     "naw",
+     1204,
+     "Kaisinel",
+     200,
+     59
+    ],
+    [
+     "naw",
+     1205,
+     "Yustiel",
+     200,
+     61
+    ],
+    [
+     "naw",
+     2201,
+     "Israphel",
+     200,
+     123
+    ]
+   ],
+   "fichas": 200,
+   "itens_novos": 47,
+   "asas": {
+    "Asas de Daeva Supremas": 112,
+    "Asas de Daeva Superiores": 27,
+    "Asas do Ninho de Dramata": 2,
+    "Asas de Talisra do Vazio": 7,
+    "Asas de Daeva Inferiores": 24,
+    "Asas de Aullaeu Ancestral": 2,
+    "Asas da Onda Abissal": 4,
+    "Asas do Amor Radiante": 2,
+    "Asas do Espírito da Floresta": 7,
+    "Asas de Véu da Escuridão": 5,
+    "Asas de Fragmento Negro": 4,
+    "Asas de Aullaeu": 2,
+    "Asas de Borboleta Florida da Primavera": 1,
+    "Asas da Kromede": 1
+   },
+   "pets": {
+    "Pagati": 38,
+    "Fuça": 15,
+    "Dispositivo Explorador dos Drakan": 2,
+    "Insetoide Cadavérico": 1,
+    "Urso de Boa Noite": 6,
+    "Fundeiro Manduri": 2,
+    "Aranha Instável": 2,
+    "Skyray": 4,
+    "Hamster Fofucho": 5,
+    "Mudthorn": 1,
+    "Tog": 4,
+    "Espírito do Vento Inferior": 1,
+    "Gatinho Elegante": 1,
+    "2": 4,
+    "Coelho Branco": 5,
+    "Dratona": 7,
+    "Lakshmi Onírica": 1,
+    "Unicórnio da Sombra Abissal": 3,
+    "Espírito da Água Intermediário": 1,
+    "Papis": 2,
+    "Raposa de Nove Caudas da Chama Azul": 2,
+    "Ignus da Chama Vermelha": 2,
+    "Herbalista Birota": 1,
+    "Tayga": 6,
+    "Trabalhador Mumu": 2,
+    "Espírito do Fogo Superior": 1,
+    "Enxame": 2,
+    "Espírito da Água Superior": 1,
+    "Trabalhador Kuru": 2,
+    "Kerubiel": 1,
+    "Murute da Fumaça Negra": 2,
+    "Lugi Ligeiro": 7,
+    "Rotan da Lâmina Prateada": 4,
+    "Slink Jovem": 1,
+    "Corpo Flutuante Desbotado": 1,
+    "Kernon": 1,
+    "Armadon": 10,
+    "Fungen de Esporos Venenosos de Elite": 1,
+    "Aberração Desbotada": 1,
+    "Predador Desbotado": 1,
+    "Fantasminha": 3,
+    "Slime": 3,
+    "Trabalhador Duduka": 1,
+    "Estátua Guardiã da Pedra das Chamas": 1,
+    "Abelha-rei": 1,
+    "Escorpião": 3,
+    "Cão de Guarda dos Drakan": 2,
+    "Guardite de Vigilância": 3,
+    "Feruk em Frenesi": 1,
+    "Kensirid Mutante": 1,
+    "Kensirid": 1,
+    "Espírito da Água Inferior": 2,
+    "Ursus": 1,
+    "Karnif": 1,
+    "Karnif Modificado": 1,
+    "Lupyllini": 1,
+    "Trabalhador Konutin": 1,
+    "Espírito Ancestral": 1,
+    "Guardite de Elite": 1,
+    "Espírito das Trevas": 1,
+    "Crestlich": 1,
+    "Fungie": 3,
+    "Oculazen": 1,
+    "Airon": 1,
+    "Espírito da Escuridão": 2,
+    "Dragão Negro": 1,
+    "Espírito do Vento Superior": 1,
+    "Lupyllini Cinzento": 1,
+    "Espírito do Fogo Inferior": 1,
+    "Kailin Jovem": 1,
+    "Guerreiro de Escolta do Rei dos Espíritos": 1,
+    "Gatinho Filhote": 1,
+    "Guerreiro Guardião Nagarante": 1
+   },
+   "pecas_vistas": 4322,
+   "asas_info": {
+    "Asas de Daeva Supremas": {
+     "id": 40200100,
+     "g": "Unique",
+     "i": "Icon_WingB_001.png"
+    },
+    "Asas de Daeva Superiores": {
+     "id": 40200700,
+     "g": "Legend",
+     "i": "Icon_WingB_007.png"
+    },
+    "Asas do Ninho de Dramata": {
+     "id": 30200701,
+     "g": "Unique",
+     "i": "Icon_WingB_007A.png"
+    },
+    "Asas de Talisra do Vazio": {
+     "id": 40101100,
+     "g": "Unique",
+     "i": "Icon_WingA_011.png"
+    },
+    "Asas de Daeva Inferiores": {
+     "id": 30200600,
+     "g": "Common",
+     "i": "Icon_WingB_006.png"
+    },
+    "Asas de Aullaeu Ancestral": {
+     "id": 30500200,
+     "g": "Unique",
+     "i": "Icon_WingE_002.png"
+    },
+    "Asas da Onda Abissal": {
+     "id": 40202100,
+     "g": "Unique",
+     "i": "Icon_WingB_021.png"
+    },
+    "Asas do Amor Radiante": {
+     "id": 30400300,
+     "g": "Unique",
+     "i": "Icon_WingD_003.png"
+    },
+    "Asas do Espírito da Floresta": {
+     "id": 30101000,
+     "g": "Unique",
+     "i": "Icon_WingA_010.png"
+    },
+    "Asas de Véu da Escuridão": {
+     "id": 40201900,
+     "g": "Unique",
+     "i": "Icon_WingB_019.png"
+    },
+    "Asas de Fragmento Negro": {
+     "id": 30101200,
+     "g": "Unique",
+     "i": "Icon_WingA_012.png"
+    },
+    "Asas de Aullaeu": {
+     "id": 30200400,
+     "g": "Rare",
+     "i": "Icon_WingB_004.png"
+    },
+    "Asas de Borboleta Florida da Primavera": {
+     "id": 30400500,
+     "g": "Unique",
+     "i": "Icon_WingD_005.png"
+    },
+    "Asas da Kromede": {
+     "id": 30201400,
+     "g": "Unique",
+     "i": "Icon_WingB_014.png"
+    }
+   },
+   "pets_info": {
+    "Pagati": {
+     "id": 1204,
+     "i": "UT_Vehicle_Portrait_Pagati_01.png"
+    },
+    "Fuça": {
+     "id": 1004,
+     "i": "UT_Vehicle_Portrait_Fossa_01.png"
+    },
+    "Dispositivo Explorador dos Drakan": {
+     "id": 1056,
+     "i": "UT_Vehicle_Portrait_BeritraC_06.png"
+    },
+    "Insetoide Cadavérico": {
+     "id": 1071,
+     "i": "UT_Vehicle_Portrait_AltBug_01.png"
+    },
+    "Urso de Boa Noite": {
+     "id": 1325,
+     "i": "UT_Vehicle_Portrait_BabyBear_01.png"
+    },
+    "Fundeiro Manduri": {
+     "id": 1104,
+     "i": "UT_Vehicle_Portrait_ManduriRng_01.png"
+    },
+    "Aranha Instável": {
+     "id": 1117,
+     "i": "UT_Vehicle_Portrait_Spider_01_V01.png"
+    },
+    "Skyray": {
+     "id": 1011,
+     "i": "UT_Vehicle_Portrait_Skyray_01.png"
+    },
+    "Hamster Fofucho": {
+     "id": 1278,
+     "i": "UT_Vehicle_Portrait_Hamster_01.png"
+    },
+    "Mudthorn": {
+     "id": 1176,
+     "i": "UT_Vehicle_Portrait_FafBlood_02_CV01.png"
+    },
+    "Tog": {
+     "id": 1072,
+     "i": "UT_Vehicle_Portrait_Tog_01.png"
+    },
+    "Espírito do Vento Inferior": {
+     "id": 1092,
+     "i": "UT_Vehicle_Portrait_WindEle_01.png"
+    },
+    "Gatinho Elegante": {
+     "id": 1244,
+     "i": "UT_Vehicle_Portrait_Cat_02.png"
+    },
+    "2": {
+     "id": 1299,
+     "i": "UT_Vehicle_Portrait_Showcase_01.png"
+    },
+    "Coelho Branco": {
+     "id": 1240,
+     "i": "UT_Vehicle_Portrait_Rabbit_01.png"
+    },
+    "Dratona": {
+     "id": 1147,
+     "i": "UT_Vehicle_Portrait_Dratona_01.png"
+    },
+    "Lakshmi Onírica": {
+     "id": 1093,
+     "i": "UT_Vehicle_Portrait_NagaElite_01.png"
+    },
+    "Unicórnio da Sombra Abissal": {
+     "id": 1253,
+     "i": "UT_Vehicle_Portrait_Horse_01_CV01.png"
+    },
+    "Espírito da Água Intermediário": {
+     "id": 1169,
+     "i": "UT_Vehicle_Portrait_WaterEle_02.png"
+    },
+    "Papis": {
+     "id": 1066,
+     "i": "UT_Vehicle_Portrait_Papis_01.png"
+    },
+    "Raposa de Nove Caudas da Chama Azul": {
+     "id": 1245,
+     "i": "UT_Vehicle_Portrait_Gumiho_01.png"
+    },
+    "Ignus da Chama Vermelha": {
+     "id": 1091,
+     "i": "UT_Vehicle_Portrait_FireGuard_01.png"
+    },
+    "Herbalista Birota": {
+     "id": 1105,
+     "i": "UT_Vehicle_Portrait_VirotaRag_01.png"
+    },
+    "Tayga": {
+     "id": 1106,
+     "i": "UT_Vehicle_Portrait_Tayga_01.png"
+    },
+    "Trabalhador Mumu": {
+     "id": 1137,
+     "i": "UT_Vehicle_Portrait_SkurvWar_02.png"
+    },
+    "Espírito do Fogo Superior": {
+     "id": 1096,
+     "i": "UT_Vehicle_Portrait_FireEle_03.png"
+    },
+    "Enxame": {
+     "id": 1013,
+     "i": "UT_Vehicle_Portrait_AbyssSwarm_01.png"
+    },
+    "Espírito da Água Superior": {
+     "id": 1155,
+     "i": "UT_Vehicle_Portrait_WaterEle_03.png"
+    },
+    "Trabalhador Kuru": {
+     "id": 1074,
+     "i": "UT_Vehicle_Portrait_Kuru_01.png"
+    },
+    "Kerubiel": {
+     "id": 1171,
+     "i": "UT_Vehicle_Portrait_Cherubim_03.png"
+    },
+    "Murute da Fumaça Negra": {
+     "id": 1058,
+     "i": "UT_Vehicle_Portrait_AshGuard_01.png"
+    },
+    "Lugi Ligeiro": {
+     "id": 1111,
+     "i": "UT_Vehicle_Portrait_ShugoBeast_01.png"
+    },
+    "Rotan da Lâmina Prateada": {
+     "id": 1192,
+     "i": "UT_Vehicle_Portrait_Rotan_01.png"
+    },
+    "Slink Jovem": {
+     "id": 1121,
+     "i": "UT_Vehicle_Portrait_Lepisma_01_V01.png"
+    },
+    "Corpo Flutuante Desbotado": {
+     "id": 1161,
+     "i": "UT_Vehicle_Portrait_DranaVar_04_CV01.png"
+    },
+    "Kernon": {
+     "id": 1009,
+     "i": "UT_Vehicle_Portrait_Keneir_01.png"
+    },
+    "Armadon": {
+     "id": 1046,
+     "i": "UT_Vehicle_Portrait_Mole_01.png"
+    },
+    "Fungen de Esporos Venenosos de Elite": {
+     "id": 1190,
+     "i": "UT_Vehicle_Portrait_ToxFungus_01.png"
+    },
+    "Aberração Desbotada": {
+     "id": 1180,
+     "i": "UT_Vehicle_Portrait_DranaVar_01_CV01.png"
+    },
+    "Predador Desbotado": {
+     "id": 1175,
+     "i": "UT_Vehicle_Portrait_DranaVar_03_CV01.png"
+    },
+    "Fantasminha": {
+     "id": 1343,
+     "i": "UT_Vehicle_Portrait_Ghost_01.png"
+    },
+    "Slime": {
+     "id": 1061,
+     "i": "UT_Vehicle_Portrait_Slime_01.png"
+    },
+    "Trabalhador Duduka": {
+     "id": 1172,
+     "i": "UT_Vehicle_Portrait_Duduka_01.png"
+    },
+    "Estátua Guardiã da Pedra das Chamas": {
+     "id": 1167,
+     "i": "UT_Vehicle_Portrait_Gargoyle_01.png"
+    },
+    "Abelha-rei": {
+     "id": 1059,
+     "i": "UT_Vehicle_Portrait_Bee_01.png"
+    },
+    "Escorpião": {
+     "id": 1067,
+     "i": "UT_Vehicle_Portrait_Scorpion_01.png"
+    },
+    "Cão de Guarda dos Drakan": {
+     "id": 1014,
+     "i": "UT_Vehicle_Portrait_BeritraC_03.png"
+    },
+    "Guardite de Vigilância": {
+     "id": 1197,
+     "i": "UT_Vehicle_Portrait_Guardit_02.png"
+    },
+    "Feruk em Frenesi": {
+     "id": 1191,
+     "i": "UT_Vehicle_Portrait_Ferk_01.png"
+    },
+    "Kensirid Mutante": {
+     "id": 1053,
+     "i": "UT_Vehicle_Portrait_Crab_01_V01.png"
+    },
+    "Kensirid": {
+     "id": 1007,
+     "i": "UT_Vehicle_Portrait_Crab_01.png"
+    },
+    "Espírito da Água Inferior": {
+     "id": 1168,
+     "i": "UT_Vehicle_Portrait_WaterEle_01.png"
+    },
+    "Ursus": {
+     "id": 1042,
+     "i": "UT_Vehicle_Portrait_Ursuss_01.png"
+    },
+    "Karnif": {
+     "id": 1097,
+     "i": "UT_Vehicle_Portrait_Kalnif_01.png"
+    },
+    "Karnif Modificado": {
+     "id": 1098,
+     "i": "UT_Vehicle_Portrait_Kalnif_02.png"
+    },
+    "Lupyllini": {
+     "id": 1036,
+     "i": "UT_Vehicle_Portrait_Lufilini_02.png"
+    },
+    "Trabalhador Konutin": {
+     "id": 1031,
+     "i": "UT_Vehicle_Portrait_Conuti_02.png"
+    },
+    "Espírito Ancestral": {
+     "id": 1177,
+     "i": "UT_Vehicle_Portrait_Gartua_01_V01.png"
+    },
+    "Guardite de Elite": {
+     "id": 1206,
+     "i": "UT_Vehicle_Portrait_Guardit_03.png"
+    },
+    "Espírito das Trevas": {
+     "id": 1214,
+     "i": "UT_Vehicle_Portrait_DarkEle_01.png"
+    },
+    "Crestlich": {
+     "id": 1039,
+     "i": "UT_Vehicle_Portrait_Crestlich_01.png"
+    },
+    "Fungie": {
+     "id": 1012,
+     "i": "UT_Vehicle_Portrait_Fungy_01.png"
+    },
+    "Oculazen": {
+     "id": 1064,
+     "i": "UT_Vehicle_Portrait_Oculazen_02.png"
+    },
+    "Airon": {
+     "id": 1038,
+     "i": "UT_Vehicle_Portrait_Airon_01.png"
+    },
+    "Espírito da Escuridão": {
+     "id": 1216,
+     "i": "UT_Vehicle_Portrait_Specter_01.png"
+    },
+    "Dragão Negro": {
+     "id": 1001,
+     "i": "UT_Vehicle_Portrait_BlackDragon_01.png"
+    },
+    "Espírito do Vento Superior": {
+     "id": 1095,
+     "i": "UT_Vehicle_Portrait_WindEle_03.png"
+    },
+    "Lupyllini Cinzento": {
+     "id": 1132,
+     "i": "UT_Vehicle_Portrait_Lufilini_02_CV01.png"
+    },
+    "Espírito do Fogo Inferior": {
+     "id": 1213,
+     "i": "UT_Vehicle_Portrait_FireEle_01.png"
+    },
+    "Kailin Jovem": {
+     "id": 1120,
+     "i": "UT_Vehicle_Portrait_Kailin_01_V01.png"
+    },
+    "Guerreiro de Escolta do Rei dos Espíritos": {
+     "id": 1178,
+     "i": "UT_Vehicle_Portrait_EleGuard_01.png"
+    },
+    "Gatinho Filhote": {
+     "id": 1243,
+     "i": "UT_Vehicle_Portrait_Cat_01.png"
+    },
+    "Guerreiro Guardião Nagarante": {
+     "id": 1030,
+     "i": "UT_Vehicle_Portrait_NagaElite_04.png"
+    }
+   },
+   "pedidos": 302
   }
  ]
 }
