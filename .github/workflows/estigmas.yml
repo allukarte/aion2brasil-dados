@@ -6,6 +6,9 @@ on:
       top:
         description: 'personagens por classe'
         default: '100'
+      regiao:
+        description: 'la (padrão) ou na'
+        default: 'la'
 permissions:
   contents: write
 concurrency: estigmas
@@ -17,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Contar
         run: |
-          python3 estigmas/contar.py ${{ github.event.inputs.top || '100' }}
+          REGIAO=${{ github.event.inputs.regiao || 'la' }} python3 estigmas/contar.py ${{ github.event.inputs.top || '100' }}
           cat estigmas-resumo.md >> "$GITHUB_STEP_SUMMARY"
           rm estigmas-resumo.md
       - name: Guardar
