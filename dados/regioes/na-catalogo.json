@@ -188,6 +188,41 @@
    },
    "pecas_vistas": 4234,
    "pedidos": 276
+  },
+  {
+   "data": "2026-12-28",
+   "servidores": [
+    [
+     "nae",
+     2108,
+     "Beritra",
+     200,
+     77
+    ],
+    [
+     "naw",
+     2204,
+     "Lumiel",
+     200,
+     61
+    ]
+   ],
+   "fichas": 6,
+   "itens_novos": 2,
+   "asas": {
+    "Asas de Daeva Supremas": 4,
+    "Asas de Daeva Superiores": 1,
+    "Asas de Daeva Intermediárias": 1
+   },
+   "pets": {
+    "Dratona": 2,
+    "Gatinho Elegante": 1,
+    "Tog": 1,
+    "Raposa de Nove Caudas da Chama Azul": 1,
+    "Carroceiro Shulack Envenenado": 1
+   },
+   "pecas_vistas": 123,
+   "pedidos": 12
   }
  ]
 }
