@@ -14,7 +14,7 @@
     },
     {
      "enchantLevel": 20,
-     "exceedLevel": 4,
+     "exceedLevel": 5,
      "grade": "Epic",
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_011.png",
      "id": 115020024,
@@ -24,7 +24,7 @@
     },
     {
      "enchantLevel": 20,
-     "exceedLevel": 5,
+     "exceedLevel": 3,
      "grade": "Epic",
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0071_T06_Torso.png",
      "id": 210120024,
@@ -54,7 +54,7 @@
     },
     {
      "enchantLevel": 20,
-     "exceedLevel": 5,
+     "exceedLevel": 3,
      "grade": "Epic",
      "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0071_T06_Shoulder.png",
      "id": 210420024,
@@ -64,6 +64,36 @@
     }
    ],
    "skinList": [
+    {
+     "enchantLevel": 0,
+     "exceedLevel": 0,
+     "grade": "Unique",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0026.png",
+     "id": 50026103,
+     "name": "Colar do Decurião (Colar)",
+     "slotPos": 22,
+     "slotPosName": "Necklace"
+    },
+    {
+     "enchantLevel": 0,
+     "exceedLevel": 0,
+     "grade": "Special",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GF_Idol_01_Pants.png",
+     "id": 40046102,
+     "name": "Estilo Urbano Despojado (Grevas)",
+     "slotPos": 4,
+     "slotPosName": "Pants"
+    },
+    {
+     "enchantLevel": 0,
+     "exceedLevel": 0,
+     "grade": "Special",
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GF_Idol_01_Torso.png",
+     "id": 40046101,
+     "name": "Estilo Urbano Despojado (Peitoral)",
+     "slotPos": 3,
+     "slotPosName": "Torso"
+    },
     {
      "enchantLevel": 0,
      "exceedLevel": 0,
@@ -78,40 +108,30 @@
      "enchantLevel": 0,
      "exceedLevel": 0,
      "grade": "Special",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_DECO_EW_0032.png",
-     "id": 70032101,
-     "name": "Óculos de Sol Escuros do Agente (Olhos)",
-     "slotPos": 23,
-     "slotPosName": "EyeWear"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GF_Idol_01_Gloves.png",
+     "id": 40046105,
+     "name": "Estilo Urbano Despojado (Luvas)",
+     "slotPos": 5,
+     "slotPosName": "Gloves"
     },
     {
      "enchantLevel": 0,
      "exceedLevel": 0,
      "grade": "Special",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GF_Apron_02_Helmet.png",
-     "id": 40095203,
-     "name": "Assassino da Noite (Elmo)",
-     "slotPos": 1,
-     "slotPosName": "Helmet"
-    },
-    {
-     "enchantLevel": 0,
-     "exceedLevel": 0,
-     "grade": "Special",
-     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GF_Penguin_01_Torso.png",
-     "id": 40086101,
-     "name": "Pinguim Bolinha (Peitoral)",
-     "slotPos": 3,
-     "slotPosName": "Torso"
+     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_BattlePass_ACC_ER_Shugo_03.png",
+     "id": 60012101,
+     "name": "Shugo do Sol Cálido (Brinco)",
+     "slotPos": 21,
+     "slotPosName": "EarringR"
     }
    ]
   },
   "petwing": {
    "pet": {
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Conuti_02.png",
-    "id": 1031,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Gumiho_01.png",
+    "id": 1245,
     "level": 3,
-    "name": "Trabalhador Konutin"
+    "name": "Raposa de Nove Caudas da Chama Azul"
    },
    "wing": {
     "enchantLevel": 0,
@@ -123,9 +143,9 @@
    "wingSkin": {
     "enchantLevel": 0,
     "grade": "Special",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingZ_010.png",
-    "id": 40701000,
-    "name": "Asas de Aranha"
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_011.png",
+    "id": 40401100,
+    "name": "Asas de Laço de Diarista"
    }
   },
   "skill": {
@@ -138,7 +158,7 @@
      "id": 11020000,
      "name": "Golpe Afiado",
      "needLevel": 1,
-     "skillLevel": 9
+     "skillLevel": 12
     },
     {
      "acquired": 1,
@@ -148,7 +168,7 @@
      "id": 11010000,
      "name": "Golpe Feroz Dilacerante",
      "needLevel": 1,
-     "skillLevel": 20
+     "skillLevel": 21
     },
     {
      "acquired": 1,
@@ -158,7 +178,7 @@
      "id": 11190000,
      "name": "Salto Esmagador",
      "needLevel": 1,
-     "skillLevel": 14
+     "skillLevel": 13
     },
     {
      "acquired": 1,
@@ -168,7 +188,7 @@
      "id": 11290000,
      "name": "Espada do Massacre",
      "needLevel": 1,
-     "skillLevel": 6
+     "skillLevel": 16
     },
     {
      "acquired": 1,
@@ -178,7 +198,7 @@
      "id": 11170000,
      "name": "Esmagada Descendente",
      "needLevel": 1,
-     "skillLevel": 22
+     "skillLevel": 21
     },
     {
      "acquired": 1,
@@ -188,7 +208,7 @@
      "id": 11280000,
      "name": "Desenfreio da Aura da Espada",
      "needLevel": 1,
-     "skillLevel": 20
+     "skillLevel": 16
     }
    ]
   }
@@ -218,20 +238,20 @@
     {
      "name": "Poder",
      "statSecondList": [
-      "Aumento de Ataque +19.6%"
+      "Aumento de Ataque +19.5%"
      ],
      "type": "STR",
-     "value": 196
+     "value": 195
     },
     {
      "name": "Agilidade",
      "statSecondList": [
-      "Aumento de Evasão +6.5%",
-      "Aumento de Bloqueio +6.5%",
-      "Aumento de Resistência a Acerto Crítico +6.5%"
+      "Aumento de Evasão +9.3%",
+      "Aumento de Bloqueio +9.3%",
+      "Aumento de Resistência a Acerto Crítico +9.3%"
      ],
      "type": "DEX",
-     "value": 65
+     "value": 93
     },
     {
      "name": "Inteligência",
@@ -242,19 +262,19 @@
     {
      "name": "Vitalidade",
      "statSecondList": [
-      "Aumento de PV +6.8%"
+      "Aumento de PV +4.4%"
      ],
      "type": "CON",
-     "value": 68
+     "value": 44
     },
     {
      "name": "Exatidão",
      "statSecondList": [
-      "Aumento de Precisão +9%",
-      "Aumento de Acerto Crítico +9%"
+      "Aumento de Precisão +4.7%",
+      "Aumento de Acerto Crítico +4.7%"
      ],
      "type": "AGI",
-     "value": 90
+     "value": 47
     },
     {
      "name": "Determinação",
@@ -265,7 +285,7 @@
    ]
   },
   "title": {
-   "ownedCount": 303,
+   "ownedCount": 300,
    "titleList": [
     {
      "equipCategory": "Attack",
@@ -283,8 +303,8 @@
      "grade": "Unique",
      "id": 23010021,
      "name": "Livre das Amarras da Raça",
-     "ownedCount": 106,
-     "ownedPercent": 98,
+     "ownedCount": 102,
+     "ownedPercent": 94,
      "statList": [
       {
        "desc": "Amplificação de Dano em JvA +1%"
@@ -333,8 +353,8 @@
      "grade": "Unique",
      "id": 23050011,
      "name": "Dominação do Espaço",
-     "ownedCount": 98,
-     "ownedPercent": 97,
+     "ownedCount": 99,
+     "ownedPercent": 98,
      "statList": [
       {
        "desc": "Tolerância a Dano em JvA +1%"
@@ -355,8 +375,8 @@
      "id": 11,
      "name": "Nezekan",
      "open": 1,
-     "openNodeCount": 65,
-     "openPercent": 74,
+     "openNodeCount": 62,
+     "openPercent": 70,
      "totalNodeCount": 88
     },
     {
@@ -364,8 +384,8 @@
      "id": 12,
      "name": "Zikel",
      "open": 1,
-     "openNodeCount": 68,
-     "openPercent": 77,
+     "openNodeCount": 57,
+     "openPercent": 65,
      "totalNodeCount": 88
     },
     {
@@ -373,8 +393,8 @@
      "id": 13,
      "name": "Vaizel",
      "open": 1,
-     "openNodeCount": 68,
-     "openPercent": 77,
+     "openNodeCount": 60,
+     "openPercent": 68,
      "totalNodeCount": 88
     },
     {
@@ -382,8 +402,8 @@
      "id": 14,
      "name": "Triniel",
      "open": 1,
-     "openNodeCount": 89,
-     "openPercent": 77,
+     "openNodeCount": 71,
+     "openPercent": 61,
      "totalNodeCount": 116
     },
     {
@@ -391,8 +411,8 @@
      "id": 15,
      "name": "Ariel",
      "open": 1,
-     "openNodeCount": 115,
-     "openPercent": 76,
+     "openNodeCount": 110,
+     "openPercent": 72,
      "totalNodeCount": 152
     },
     {
@@ -400,8 +420,8 @@
      "id": 16,
      "name": "Azphel",
      "open": 1,
-     "openNodeCount": 71,
-     "openPercent": 47,
+     "openNodeCount": 74,
+     "openPercent": 49,
      "totalNodeCount": 152
     }
    ]
@@ -414,7 +434,7 @@
   "gradeName": "Heroico",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_0110_T05.png",
   "level": 126,
-  "levelValue": 35,
+  "levelValue": 36,
   "enchantLevel": 20,
   "storable": true,
   "tradable": false,
@@ -470,8 +490,21 @@
     "exceed": false
    }
   ],
+  "surpassStats": [
+   {
+    "id": "PvPAmplifyDamage",
+    "name": "Amplificação de Dano em JvJ",
+    "value": "0.5%"
+   }
+  ],
   "soulBindRate": "100",
   "subStats": [
+   {
+    "id": "AdditionalHitRate",
+    "name": "Acerto de Golpes Múltiplos",
+    "value": "11.6%",
+    "added": false
+   },
    {
     "id": "STR",
     "name": "Poder",
@@ -485,77 +518,71 @@
     "added": false
    },
    {
-    "id": "AmplifyWeaponDamage",
-    "name": "Amplificação de Dano de Arma",
-    "value": "11.6%",
-    "added": false
-   },
-   {
-    "id": "WeaponFixingDamage",
-    "name": "Ataque",
-    "value": "61",
-    "added": false
-   },
-   {
     "id": "AmplifyAllDamage",
     "name": "Amplificação de Dano",
     "value": "8.7%",
     "added": false
    },
    {
-    "id": "AGI",
-    "name": "Exatidão",
-    "value": "42",
+    "id": "AbnormalAccuracy",
+    "name": "Acerto de Alteração de Estado",
+    "value": "27%",
+    "added": false
+   },
+   {
+    "id": "AmplifyWeaponDamage",
+    "name": "Amplificação de Dano de Arma",
+    "value": "11.6%",
     "added": true
    }
   ],
   "magicStoneStat": [
+   {
+    "id": "Accuracy",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+10",
+    "name": "Precisão Adicional",
+    "grade": "Legend",
+    "slotPos": 0
+   },
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
     "name": "Ataque",
     "grade": "Unique",
-    "slotPos": 0
-   },
-   {
-    "id": "MPMax",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+80",
-    "name": "PM",
-    "grade": "Unique",
     "slotPos": 1
    },
    {
-    "id": "HPMax",
+    "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+100",
-    "name": "PV",
-    "grade": "Legend",
+    "value": "+10",
+    "name": "Bloqueio",
+    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "Evasion",
+    "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Evasão Adicional",
-    "grade": "Rare",
+    "value": "+15",
+    "name": "Bloqueio",
+    "grade": "Legend",
     "slotPos": 3
    },
    {
-    "id": "Evasion",
+    "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Evasão Adicional",
-    "grade": "Rare",
+    "value": "+15",
+    "name": "Precisão Adicional",
+    "grade": "Unique",
     "slotPos": 4
    }
   ],
   "godStoneStat": [
    {
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_011.png",
-    "name": "Pedra Divina: Coragem de Traufnir",
-    "desc": "Ao atacar, tem 1% de chance de causar 10000 de Dano de Fogo em alvo único.\nTempo de Recarga do efeito: 1s\nApenas um efeito é aplicado mesmo que várias Pedras Divinas idênticas sejam equipadas.",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_006.png",
+    "name": "Pedra Divina: Dignidade de Vidar",
+    "desc": "Ao atacar, tem 2% de chance de causar Paralisia durante 3s.\nTempo de Recarga do efeito: 5s\nApenas um efeito é aplicado mesmo que várias Pedras Divinas idênticas sejam equipadas.",
     "grade": "Legend",
     "slotPos": 0
    }
@@ -572,7 +599,7 @@
   "gradeName": "Heroico",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_011.png",
   "level": 126,
-  "levelValue": 33,
+  "levelValue": 35,
   "enchantLevel": 20,
   "storable": true,
   "tradable": false,
@@ -614,12 +641,12 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "100",
+  "soulBindRate": "85.8",
   "subStats": [
    {
-    "id": "STR",
-    "name": "Poder",
-    "value": "35",
+    "id": "WeaponFixingDamage",
+    "name": "Ataque",
+    "value": "50",
     "added": false
    },
    {
@@ -629,9 +656,9 @@
     "added": false
    },
    {
-    "id": "AmplifyAllDamage",
-    "name": "Amplificação de Dano",
-    "value": "7%",
+    "id": "STR",
+    "name": "Poder",
+    "value": "35",
     "added": false
    },
    {
@@ -641,65 +668,65 @@
     "added": false
    },
    {
-    "id": "AdditionalHitRate",
-    "name": "Acerto de Golpes Múltiplos",
-    "value": "9.3%",
+    "id": "AbnormalAccuracy",
+    "name": "Acerto de Alteração de Estado",
+    "value": "21%",
     "added": false
    },
    {
-    "id": "WeaponFixingDamage",
-    "name": "Ataque",
-    "value": "50",
+    "id": "AdditionalHitRate",
+    "name": "Acerto de Golpes Múltiplos",
+    "value": "9.3%",
     "added": false
    }
   ],
   "magicStoneStat": [
    {
-    "id": "HPMax",
+    "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
-    "name": "PV",
-    "grade": "Rare",
+    "value": "+10",
+    "name": "Ataque",
+    "grade": "Unique",
     "slotPos": 0
    },
    {
-    "id": "AmplifyWeaponDamage",
+    "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+100",
-    "name": "Amplificação de Dano de Arma",
-    "grade": "Unique",
+    "value": "+3",
+    "name": "Ataque",
+    "grade": "Rare",
     "slotPos": 1
    },
    {
-    "id": "ArmorDefense",
+    "id": "AmplifyBackAttack",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+30",
-    "name": "Defesa",
-    "grade": "Rare",
+    "name": "Amplificação de Dano da Retaguarda",
+    "grade": "Legend",
     "slotPos": 2
    },
    {
-    "id": "Critical",
+    "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Acerto Crítico",
-    "grade": "Legend",
+    "value": "+15",
+    "name": "Precisão Adicional",
+    "grade": "Unique",
     "slotPos": 3
    },
    {
-    "id": "Block",
+    "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
+    "value": "+3",
+    "name": "Ataque",
     "grade": "Rare",
     "slotPos": 4
    }
   ],
   "godStoneStat": [
    {
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_012.png",
-    "name": "Pedra Divina: Conhecimento de Sif",
-    "desc": "Ao atacar, tem 2% de chance de causar 5000 de Dano de Água em alvo único.\nTempo de Recarga do efeito: 1s\nApenas um efeito é aplicado mesmo que várias Pedras Divinas idênticas sejam equipadas.",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_003.png",
+    "name": "Pedra Divina: Silêncio de Srudgelmir",
+    "desc": "Ao atacar, tem 3% de chance de causar Selagem durante 4s.\nTempo de Recarga do efeito: 5s\nApenas um efeito é aplicado mesmo que várias Pedras Divinas idênticas sejam equipadas.",
     "grade": "Legend",
     "slotPos": 0
    }
@@ -753,12 +780,24 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "100",
+  "soulBindRate": "88.7",
   "subStats": [
+   {
+    "id": "Perfect",
+    "name": "Acerto Perfeito",
+    "value": "7.5%",
+    "added": false
+   },
    {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
     "value": "39",
+    "added": false
+   },
+   {
+    "id": "HardHitResist",
+    "name": "Resistência a Golpe Potente",
+    "value": "5%",
     "added": false
    },
    {
@@ -768,71 +807,58 @@
     "added": false
    },
    {
-    "id": "Perfect",
-    "name": "Acerto Perfeito",
-    "value": "7.5%",
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "9%",
     "added": false
    },
    {
-    "id": "Critical",
-    "name": "Acerto Crítico",
-    "value": "56",
-    "added": false
-   },
-   {
-    "id": "Block",
-    "name": "Bloqueio",
-    "value": "46",
+    "id": "DecreaseWeaponDamage",
+    "name": "Tolerância a Dano de Arma",
+    "value": "11.1%",
     "added": true
    }
   ],
   "subSkills": [
    {
-    "id": 11750000,
+    "id": 11710000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
-    "name": "Preparar Ataque",
-    "added": false
-   },
-   {
-    "id": 11800000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
-    "name": "Ruptura da Intenção Assassina",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
     "added": false
    }
   ],
   "magicStoneStat": [
-   {
-    "id": "Accuracy",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Precisão Adicional",
-    "grade": "Legend",
-    "slotPos": 0
-   },
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
     "name": "Ataque",
     "grade": "Unique",
+    "slotPos": 0
+   },
+   {
+    "id": "HPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+100",
+    "name": "PV",
+    "grade": "Legend",
     "slotPos": 1
    },
    {
-    "id": "Critical",
+    "id": "MPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Acerto Crítico",
-    "grade": "Legend",
+    "value": "+30",
+    "name": "PM",
+    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "CriticalResist",
+    "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Resistência a Acerto Crítico",
-    "grade": "Rare",
+    "value": "+10",
+    "name": "Precisão Adicional",
+    "grade": "Legend",
     "slotPos": 3
    },
    {
@@ -856,7 +882,7 @@
   "gradeName": "Heroico",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0071_T06_Pants.png",
   "level": 126,
-  "levelValue": 33,
+  "levelValue": 32,
   "enchantLevel": 20,
   "storable": true,
   "tradable": false,
@@ -893,14 +919,8 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "88.3",
+  "soulBindRate": "100",
   "subStats": [
-   {
-    "id": "DecreaseDamage",
-    "name": "Tolerância a Dano",
-    "value": "13.9%",
-    "added": false
-   },
    {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
@@ -908,21 +928,15 @@
     "added": false
    },
    {
-    "id": "DamageRatio",
-    "name": "Aumento de Ataque",
-    "value": "3.1%",
+    "id": "DecreaseDamage",
+    "name": "Tolerância a Dano",
+    "value": "13.9%",
     "added": false
    },
    {
-    "id": "WeaponAccuracy",
-    "name": "Precisão",
-    "value": "66",
-    "added": false
-   },
-   {
-    "id": "Critical",
-    "name": "Acerto Crítico",
-    "value": "52",
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "8%",
     "added": false
    },
    {
@@ -930,16 +944,62 @@
     "name": "Acerto Perfeito",
     "value": "6.9%",
     "added": false
+   },
+   {
+    "id": "DamageRatio",
+    "name": "Aumento de Ataque",
+    "value": "3.1%",
+    "added": false
+   }
+  ],
+  "subSkills": [
+   {
+    "id": 11710000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
+   },
+   {
+    "id": 11750000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+    "name": "Preparar Ataque",
+    "added": true
    }
   ],
   "magicStoneStat": [
    {
     "id": "ArmorDefense",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
+    "value": "+30",
     "name": "Defesa",
-    "grade": "Legend",
+    "grade": "Rare",
     "slotPos": 0
+   },
+   {
+    "id": "MPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+30",
+    "name": "PM",
+    "grade": "Rare",
+    "slotPos": 1
+   },
+   {
+    "id": "Evasion",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+7",
+    "name": "Evasão Adicional",
+    "grade": "Rare",
+    "slotPos": 2
+   },
+   {
+    "id": "Block",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+10",
+    "name": "Bloqueio",
+    "grade": "Rare",
+    "slotPos": 3
    },
    {
     "id": "WeaponFixingDamage",
@@ -947,30 +1007,6 @@
     "value": "+10",
     "name": "Ataque",
     "grade": "Unique",
-    "slotPos": 1
-   },
-   {
-    "id": "Critical",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Acerto Crítico",
-    "grade": "Rare",
-    "slotPos": 2
-   },
-   {
-    "id": "Accuracy",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Precisão Adicional",
-    "grade": "Rare",
-    "slotPos": 3
-   },
-   {
-    "id": "HPMax",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
-    "name": "PV",
-    "grade": "Rare",
     "slotPos": 4
    }
   ],
@@ -986,7 +1022,7 @@
   "gradeName": "Heroico",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0071_T06_Helmet.png",
   "level": 126,
-  "levelValue": 34,
+  "levelValue": 36,
   "enchantLevel": 20,
   "storable": true,
   "tradable": false,
@@ -1023,7 +1059,7 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "74.4",
+  "soulBindRate": "100",
   "subStats": [
    {
     "id": "HardHit",
@@ -1032,83 +1068,83 @@
     "added": false
    },
    {
-    "id": "DamageRatio",
-    "name": "Aumento de Ataque",
-    "value": "2.8%",
-    "added": false
-   },
-   {
-    "id": "Critical",
-    "name": "Acerto Crítico",
-    "value": "47",
-    "added": false
-   },
-   {
-    "id": "WeaponAccuracy",
-    "name": "Precisão",
-    "value": "61",
-    "added": false
-   },
-   {
-    "id": "FrontAttackDefense",
-    "name": "Defesa Frontal",
-    "value": "290",
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "7.5%",
     "added": false
    },
    {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
-    "value": "23",
-    "added": true
+    "value": "33",
+    "added": false
+   },
+   {
+    "id": "DecreaseWeaponDamage",
+    "name": "Tolerância a Dano de Arma",
+    "value": "10%",
+    "added": false
+   },
+   {
+    "id": "AmplifyHpHealGet",
+    "name": "Cura Recebida",
+    "value": "23.1%",
+    "added": false
+   },
+   {
+    "id": "DamageRatio",
+    "name": "Aumento de Ataque",
+    "value": "2.8%",
+    "added": false
    }
   ],
   "subSkills": [
    {
-    "id": 11800000,
+    "id": 11780000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
-    "name": "Ruptura da Intenção Assassina",
-    "added": false
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+    "name": "Contra-ataque Hábil",
+    "added": true
    }
   ],
   "magicStoneStat": [
-   {
-    "id": "MPMax",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+30",
-    "name": "PM",
-    "grade": "Rare",
-    "slotPos": 0
-   },
    {
     "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
     "name": "Bloqueio",
     "grade": "Rare",
+    "slotPos": 0
+   },
+   {
+    "id": "HPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+160",
+    "name": "PV",
+    "grade": "Unique",
     "slotPos": 1
    },
    {
-    "id": "AmplifyFrontAttack",
+    "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+100",
-    "name": "Amplificação de Dano de Ataque Frontal",
+    "value": "+10",
+    "name": "Ataque",
     "grade": "Unique",
     "slotPos": 2
    },
    {
-    "id": "Block",
+    "id": "MPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+15",
-    "name": "Bloqueio",
+    "value": "+50",
+    "name": "PM",
     "grade": "Legend",
     "slotPos": 3
    },
    {
-    "id": "ArmorDefense",
+    "id": "CriticalResist",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
-    "name": "Defesa",
+    "value": "+10",
+    "name": "Resistência a Acerto Crítico",
     "grade": "Legend",
     "slotPos": 4
    }
@@ -1125,7 +1161,7 @@
   "gradeName": "Heroico",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0071_T06_Shoulder.png",
   "level": 126,
-  "levelValue": 33,
+  "levelValue": 38,
   "enchantLevel": 20,
   "storable": true,
   "tradable": false,
@@ -1162,7 +1198,7 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "86.9",
+  "soulBindRate": "90.3",
   "subStats": [
    {
     "id": "AmplifyCriticalDamage",
@@ -1171,9 +1207,21 @@
     "added": false
    },
    {
-    "id": "HardHit",
-    "name": "Golpe Potente",
-    "value": "2.3%",
+    "id": "DefenseRatio",
+    "name": "Aumento de Defesa",
+    "value": "3.4%",
+    "added": false
+   },
+   {
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "6%",
+    "added": false
+   },
+   {
+    "id": "DEX",
+    "name": "Agilidade",
+    "value": "31",
     "added": false
    },
    {
@@ -1183,10 +1231,10 @@
     "added": false
    },
    {
-    "id": "Critical",
-    "name": "Acerto Crítico",
-    "value": "28",
-    "added": false
+    "id": "HardHit",
+    "name": "Golpe Potente",
+    "value": "2%",
+    "added": true
    }
   ],
   "subSkills": [
@@ -1196,61 +1244,47 @@
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
     "name": "Preparar Ataque",
     "added": false
-   },
-   {
-    "id": 11710000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
-    "added": false
-   },
-   {
-    "id": 11780000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
-    "name": "Contra-ataque Hábil",
-    "added": true
    }
   ],
   "magicStoneStat": [
    {
     "id": "Critical",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
+    "value": "+15",
     "name": "Acerto Crítico",
-    "grade": "Rare",
+    "grade": "Unique",
     "slotPos": 0
    },
    {
-    "id": "MPMax",
+    "id": "Evasion",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
-    "name": "PM",
-    "grade": "Legend",
+    "value": "+7",
+    "name": "Evasão Adicional",
+    "grade": "Rare",
     "slotPos": 1
    },
    {
-    "id": "MPMax",
+    "id": "HPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+30",
-    "name": "PM",
-    "grade": "Rare",
+    "value": "+160",
+    "name": "PV",
+    "grade": "Unique",
     "slotPos": 2
    },
    {
-    "id": "WeaponFixingDamage",
+    "id": "ArmorDefense",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Ataque",
+    "value": "+100",
+    "name": "Defesa",
     "grade": "Unique",
     "slotPos": 3
    },
    {
-    "id": "Block",
+    "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
+    "value": "+15",
+    "name": "Precisão Adicional",
+    "grade": "Unique",
     "slotPos": 4
    }
   ],
@@ -1266,7 +1300,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0005_T05_Gloves.png",
   "level": 102,
-  "levelValue": 28,
+  "levelValue": 26,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -1303,7 +1337,7 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "86.1",
+  "soulBindRate": "79.5",
   "subStats": [
    {
     "id": "CombatSpeed",
@@ -1312,71 +1346,72 @@
     "added": false
    },
    {
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "4.6%",
+    "added": false
+   },
+   {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
-    "value": "22",
+    "value": "14",
     "added": false
-   },
-   {
-    "id": "ArmorDefense",
-    "name": "Defesa",
-    "value": "182",
-    "added": false
-   },
-   {
-    "id": "Perfect",
-    "name": "Acerto Perfeito",
-    "value": "3.2%",
-    "added": true
    }
   ],
   "subSkills": [
+   {
+    "id": 11710000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
+   },
+   {
+    "id": 11780000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+    "name": "Contra-ataque Hábil",
+    "added": false
+   },
    {
     "id": 11750000,
     "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
     "name": "Preparar Ataque",
-    "added": false
-   },
-   {
-    "id": 11800000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
-    "name": "Ruptura da Intenção Assassina",
-    "added": false
+    "added": true
    }
   ],
   "magicStoneStat": [
-   {
-    "id": "Evasion",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+7",
-    "name": "Evasão Adicional",
-    "grade": "Rare",
-    "slotPos": 0
-   },
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
     "name": "Ataque",
     "grade": "Unique",
+    "slotPos": 0
+   },
+   {
+    "id": "HPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+100",
+    "name": "PV",
+    "grade": "Legend",
     "slotPos": 1
    },
    {
     "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
+    "value": "+7",
     "name": "Precisão Adicional",
-    "grade": "Legend",
+    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "CriticalResist",
+    "id": "MPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+15",
-    "name": "Resistência a Acerto Crítico",
-    "grade": "Unique",
+    "value": "+30",
+    "name": "PM",
+    "grade": "Rare",
     "slotPos": 3
    }
   ],
@@ -1392,7 +1427,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0005_T05_Boots.png",
   "level": 102,
-  "levelValue": 28,
+  "levelValue": 27,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -1429,12 +1464,18 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "88.6",
+  "soulBindRate": "100",
   "subStats": [
    {
-    "id": "WeaponAccuracy",
-    "name": "Precisão",
-    "value": "41",
+    "id": "Perfect",
+    "name": "Acerto Perfeito",
+    "value": "4.4%",
+    "added": false
+   },
+   {
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "6.2%",
     "added": false
    },
    {
@@ -1442,66 +1483,54 @@
     "name": "Velocidade de Movimento",
     "value": "10.3%",
     "added": false
-   },
-   {
-    "id": "WeaponFixingDamage",
-    "name": "Ataque",
-    "value": "27",
-    "added": false
-   },
-   {
-    "id": "Perfect",
-    "name": "Acerto Perfeito",
-    "value": "4.2%",
-    "added": true
    }
   ],
   "subSkills": [
+   {
+    "id": 11710000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
+   },
    {
     "id": 11750000,
     "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
     "name": "Preparar Ataque",
     "added": false
-   },
-   {
-    "id": 11790000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
-    "name": "Vontade de Sobreviver",
-    "added": false
    }
   ],
   "magicStoneStat": [
-   {
-    "id": "Block",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
-    "slotPos": 0
-   },
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
     "name": "Ataque",
     "grade": "Unique",
+    "slotPos": 0
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+5",
+    "name": "Ataque",
+    "grade": "Legend",
     "slotPos": 1
    },
    {
-    "id": "Accuracy",
+    "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+15",
-    "name": "Precisão Adicional",
-    "grade": "Unique",
+    "value": "+10",
+    "name": "Bloqueio",
+    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "Critical",
+    "id": "CriticalResist",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
     "value": "+10",
-    "name": "Acerto Crítico",
+    "name": "Resistência a Acerto Crítico",
     "grade": "Legend",
     "slotPos": 3
    }
@@ -1518,7 +1547,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0005_T05_Cape.png",
   "level": 102,
-  "levelValue": 28,
+  "levelValue": 25,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -1558,55 +1587,61 @@
   "soulBindRate": "100",
   "subStats": [
    {
-    "id": "HardHit",
-    "name": "Golpe Potente",
-    "value": "1.8%",
-    "added": false
-   },
-   {
     "id": "DamageRatio",
     "name": "Aumento de Ataque",
     "value": "1.8%",
     "added": false
    },
    {
+    "id": "IronWall",
+    "name": "Solidez",
+    "value": "2.6%",
+    "added": false
+   },
+   {
+    "id": "HardHit",
+    "name": "Golpe Potente",
+    "value": "1.8%",
+    "added": false
+   },
+   {
+    "id": "AbnormalResistance",
+    "name": "Resistência a Alteração de Estado",
+    "value": "5.5%",
+    "added": false
+   },
+   {
     "id": "DecreaseCriticalDamage",
     "name": "Tolerância a Dano Crítico",
     "value": "12.8%",
-    "added": true
+    "added": false
    }
   ],
   "subSkills": [
    {
-    "id": 11750000,
+    "id": 11780000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
-    "name": "Preparar Ataque",
-    "added": false
-   },
-   {
-    "id": 11710000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
-    "added": false
-   },
-   {
-    "id": 11760000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
-    "name": "Acerto de Impacto",
-    "added": false
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+    "name": "Contra-ataque Hábil",
+    "added": true
    }
   ],
   "magicStoneStat": [
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+10",
+    "value": "+5",
     "name": "Ataque",
-    "grade": "Unique",
+    "grade": "Legend",
     "slotPos": 0
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+    "value": "+5",
+    "name": "Ataque",
+    "grade": "Legend",
+    "slotPos": 1
    },
    {
     "id": "WeaponFixingDamage",
@@ -1614,22 +1649,14 @@
     "value": "+3",
     "name": "Ataque",
     "grade": "Rare",
-    "slotPos": 1
-   },
-   {
-    "id": "MPMax",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+50",
-    "name": "PM",
-    "grade": "Legend",
     "slotPos": 2
    },
    {
     "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-    "value": "+20",
+    "value": "+10",
     "name": "Bloqueio",
-    "grade": "Unique",
+    "grade": "Rare",
     "slotPos": 3
    }
   ],
@@ -1705,7 +1732,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0047.png",
   "level": 102,
-  "levelValue": 27,
+  "levelValue": 26,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -1742,18 +1769,12 @@
     "exceed": false
    }
   ],
-  "soulBindRate": "85.7",
+  "soulBindRate": "100",
   "subStats": [
    {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
     "value": "38",
-    "added": false
-   },
-   {
-    "id": "STR",
-    "name": "Poder",
-    "value": "20",
     "added": false
    },
    {
@@ -1763,35 +1784,35 @@
     "added": false
    },
    {
-    "id": "Critical",
-    "name": "Acerto Crítico",
-    "value": "42",
-    "added": true
+    "id": "STR",
+    "name": "Poder",
+    "value": "20",
+    "added": false
    }
   ],
   "subSkills": [
-   {
-    "id": 11710000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
-    "added": false
-   },
    {
     "id": 11750000,
     "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
     "name": "Preparar Ataque",
     "added": false
+   },
+   {
+    "id": 11710000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
    }
   ],
   "magicStoneStat": [
    {
-    "id": "MPMax",
+    "id": "ArmorDefense",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+80",
-    "name": "PM",
-    "grade": "Unique",
+    "value": "+50",
+    "name": "Defesa",
+    "grade": "Legend",
     "slotPos": 0
    },
    {
@@ -1803,19 +1824,19 @@
     "slotPos": 1
    },
    {
-    "id": "WeaponFixingDamage",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Ataque",
-    "grade": "Unique",
-    "slotPos": 2
-   },
-   {
     "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
     "value": "+10",
     "name": "Bloqueio",
     "grade": "Rare",
+    "slotPos": 2
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+10",
+    "name": "Ataque",
+    "grade": "Unique",
     "slotPos": 3
    }
   ],
@@ -1831,7 +1852,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0047.png",
   "level": 102,
-  "levelValue": 25,
+  "levelValue": 30,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -1871,15 +1892,15 @@
   "soulBindRate": "100",
   "subStats": [
    {
-    "id": "STR",
-    "name": "Poder",
-    "value": "16",
-    "added": false
-   },
-   {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
     "value": "33",
+    "added": false
+   },
+   {
+    "id": "STR",
+    "name": "Poder",
+    "value": "16",
     "added": false
    },
    {
@@ -1891,13 +1912,6 @@
   ],
   "subSkills": [
    {
-    "id": 11710000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
-    "name": "Postura de Sobrevivência",
-    "added": false
-   },
-   {
     "id": 11750000,
     "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
@@ -1905,44 +1919,44 @@
     "added": false
    },
    {
-    "id": 11760000,
+    "id": 11710000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
-    "name": "Acerto de Impacto",
-    "added": true
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+    "name": "Postura de Sobrevivência",
+    "added": false
    }
   ],
   "magicStoneStat": [
    {
-    "id": "Evasion",
+    "id": "Accuracy",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+7",
-    "name": "Evasão Adicional",
-    "grade": "Rare",
+    "value": "+15",
+    "name": "Precisão Adicional",
+    "grade": "Unique",
     "slotPos": 0
    },
    {
-    "id": "AmplifyFrontAttack",
+    "id": "AmplifyCriticalDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
     "value": "+100",
-    "name": "Amplificação de Dano de Ataque Frontal",
+    "name": "Amplificação de Dano Crítico",
     "grade": "Unique",
     "slotPos": 1
    },
    {
-    "id": "HPMax",
+    "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+50",
-    "name": "PV",
-    "grade": "Rare",
+    "value": "+15",
+    "name": "Bloqueio",
+    "grade": "Legend",
     "slotPos": 2
    },
    {
-    "id": "ArmorDefense",
+    "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+30",
-    "name": "Defesa",
-    "grade": "Rare",
+    "value": "+10",
+    "name": "Ataque",
+    "grade": "Unique",
     "slotPos": 3
    }
   ],
@@ -1958,7 +1972,7 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0047.png",
   "level": 102,
-  "levelValue": 28,
+  "levelValue": 29,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -2018,10 +2032,10 @@
   ],
   "subSkills": [
    {
-    "id": 11760000,
+    "id": 11750000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
-    "name": "Acerto de Impacto",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+    "name": "Preparar Ataque",
     "added": false
    },
    {
@@ -2030,23 +2044,24 @@
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
     "name": "Postura de Sobrevivência",
     "added": false
-   },
-   {
-    "id": 11750000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
-    "name": "Preparar Ataque",
-    "added": true
    }
   ],
   "magicStoneStat": [
    {
-    "id": "HPMax",
+    "id": "Evasion",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+100",
-    "name": "PV",
+    "value": "+10",
+    "name": "Evasão Adicional",
     "grade": "Legend",
     "slotPos": 0
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+10",
+    "name": "Ataque",
+    "grade": "Unique",
+    "slotPos": 1
    },
    {
     "id": "AmplifyCriticalDamage",
@@ -2054,22 +2069,14 @@
     "value": "+100",
     "name": "Amplificação de Dano Crítico",
     "grade": "Unique",
-    "slotPos": 1
-   },
-   {
-    "id": "Block",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "Critical",
+    "id": "CriticalResist",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+15",
-    "name": "Acerto Crítico",
-    "grade": "Unique",
+    "value": "+10",
+    "name": "Resistência a Acerto Crítico",
+    "grade": "Legend",
     "slotPos": 3
    }
   ],
@@ -2085,7 +2092,139 @@
   "gradeName": "Único",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
   "level": 102,
-  "levelValue": 27,
+  "levelValue": 28,
+  "enchantLevel": 15,
+  "storable": true,
+  "tradable": false,
+  "tradablePersonal": false,
+  "enchantable": true,
+  "surpassable": true,
+  "decomposable": true,
+  "maxEnchantLevel": 15,
+  "maxExceedEnchantLevel": 5,
+  "raceName": "Asmodiano",
+  "categoryName": "Anel",
+  "type": "Accessory",
+  "equipLevel": 45,
+  "magicStoneSlotCount": 4,
+  "subStatCount": 5,
+  "subSkillCountMax": 5,
+  "subStatRandom": true,
+  "mainStats": [
+   {
+    "id": "WeaponFixingDamage",
+    "name": "Ataque",
+    "value": "105",
+    "extra": "86",
+    "exceed": false
+   },
+   {
+    "id": "ArmorDefense",
+    "name": "Defesa",
+    "value": "252",
+    "extra": "218",
+    "exceed": false
+   }
+  ],
+  "surpassStats": [
+   {
+    "id": "PvPAmplifyDamage",
+    "name": "Amplificação de Dano em JvJ",
+    "value": "0.5%"
+   }
+  ],
+  "soulBindRate": "100",
+  "subStats": [
+   {
+    "id": "STR",
+    "name": "Poder",
+    "value": "14",
+    "added": false
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "name": "Ataque",
+    "value": "29",
+    "added": false
+   }
+  ],
+  "subSkills": [
+   {
+    "id": 11100000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+    "name": "Golpe Feroz da Perdição",
+    "added": false
+   },
+   {
+    "id": 11170000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+    "name": "Esmagada Descendente",
+    "added": false
+   },
+   {
+    "id": 11290000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
+    "name": "Espada do Massacre",
+    "added": false
+   },
+   {
+    "id": 11260000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+    "name": "Remoção de Impacto",
+    "added": true
+   }
+  ],
+  "magicStoneStat": [
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+3",
+    "name": "Ataque",
+    "grade": "Rare",
+    "slotPos": 0
+   },
+   {
+    "id": "WeaponFixingDamage",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+10",
+    "name": "Ataque",
+    "grade": "Unique",
+    "slotPos": 1
+   },
+   {
+    "id": "MPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+50",
+    "name": "PM",
+    "grade": "Legend",
+    "slotPos": 2
+   },
+   {
+    "id": "HPMax",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
+    "value": "+160",
+    "name": "PV",
+    "grade": "Unique",
+    "slotPos": 3
+   }
+  ],
+  "sources": [
+   "Criação"
+  ],
+  "favorite": false
+ },
+ "item_Ring2": {
+  "id": 310330122,
+  "name": "Anel do Lorde Dragão Sombrio Brilhante",
+  "grade": "Unique",
+  "gradeName": "Único",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
+  "level": 102,
+  "levelValue": 30,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -2143,24 +2282,24 @@
     "added": false
    },
    {
-    "id": 11360000,
+    "id": 11010000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
-    "name": "Golpe de Investida",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+    "name": "Golpe Feroz Dilacerante",
     "added": false
    },
    {
-    "id": 11100000,
+    "id": 11200000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
-    "name": "Golpe Feroz da Perdição",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
+    "name": "Corte no Tornozelo",
     "added": false
    },
    {
-    "id": 11280000,
+    "id": 11260000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
-    "name": "Desenfreio da Aura da Espada",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+    "name": "Remoção de Impacto",
     "added": true
    }
   ],
@@ -2174,26 +2313,26 @@
     "slotPos": 0
    },
    {
-    "id": "Block",
+    "id": "HPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
+    "value": "+100",
+    "name": "PV",
+    "grade": "Legend",
     "slotPos": 1
    },
    {
-    "id": "Block",
+    "id": "HPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
+    "value": "+160",
+    "name": "PV",
+    "grade": "Unique",
     "slotPos": 2
    },
    {
-    "id": "MPMax",
+    "id": "Block",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+80",
-    "name": "PM",
+    "value": "+20",
+    "name": "Bloqueio",
     "grade": "Unique",
     "slotPos": 3
    }
@@ -2203,14 +2342,14 @@
   ],
   "favorite": false
  },
- "item_Ring2": {
-  "id": 310330122,
-  "name": "Anel do Lorde Dragão Sombrio Brilhante",
+ "item_Bracelet1": {
+  "id": 310420003,
+  "name": "Bracelete de Ludra",
   "grade": "Unique",
   "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
-  "level": 102,
-  "levelValue": 27,
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
+  "level": 86,
+  "levelValue": 29,
   "enchantLevel": 15,
   "storable": true,
   "tradable": false,
@@ -2220,104 +2359,108 @@
   "decomposable": true,
   "maxEnchantLevel": 15,
   "maxExceedEnchantLevel": 5,
-  "raceName": "Asmodiano",
-  "categoryName": "Anel",
+  "raceName": "Todos",
+  "categoryName": "Bracelete",
   "type": "Accessory",
   "equipLevel": 45,
   "magicStoneSlotCount": 4,
-  "subStatCount": 5,
-  "subSkillCountMax": 5,
+  "subStatCount": 4,
+  "subSkillCountMax": 4,
   "subStatRandom": true,
   "mainStats": [
    {
     "id": "WeaponFixingDamage",
     "name": "Ataque",
-    "value": "105",
-    "extra": "86",
+    "value": "111",
+    "extra": "72",
     "exceed": false
    },
    {
     "id": "ArmorDefense",
     "name": "Defesa",
-    "value": "252",
-    "extra": "218",
+    "value": "265",
+    "extra": "184",
     "exceed": false
    }
   ],
-  "soulBindRate": "95.5",
-  "subStats": [
+  "surpassStats": [
    {
-    "id": "WeaponFixingDamage",
-    "name": "Ataque",
-    "value": "29",
-    "added": false
-   },
-   {
-    "id": "STR",
-    "name": "Poder",
-    "value": "12",
-    "added": false
+    "id": "PvPDecreaseDamage",
+    "name": "Tolerância a Dano em JvJ",
+    "value": "0.5%"
    }
   ],
-  "subSkills": [
+  "soulBindRate": "100",
+  "subStats": [
    {
-    "id": 11010000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
-    "name": "Golpe Feroz Dilacerante",
+    "id": "Wisdom",
+    "name": "Sabedoria [Lumiel]",
+    "value": "15",
     "added": false
    },
    {
-    "id": 11360000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
-    "name": "Golpe de Investida",
+    "id": "Destruction",
+    "name": "Destruição [Zikel]",
+    "value": "15",
     "added": false
    },
    {
-    "id": 11280000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
-    "name": "Desenfreio da Aura da Espada",
+    "id": "Justice",
+    "name": "Justiça [Nezekan]",
+    "value": "15",
     "added": false
+   },
+   {
+    "id": "Illusion",
+    "name": "Ilusão [Kaisinel]",
+    "value": "15",
+    "added": false
+   },
+   {
+    "id": "Death",
+    "name": "Morte [Triniel]",
+    "value": "15",
+    "added": true
    }
   ],
   "magicStoneStat": [
    {
-    "id": "HPMax",
+    "id": "Critical",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+50",
-    "name": "PV",
-    "grade": "Rare",
+    "value": "+10",
+    "name": "Acerto Crítico",
+    "grade": "Legend",
     "slotPos": 0
    },
    {
-    "id": "ArmorDefense",
+    "id": "HPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+30",
-    "name": "Defesa",
-    "grade": "Rare",
+    "value": "+160",
+    "name": "PV",
+    "grade": "Unique",
     "slotPos": 1
    },
    {
-    "id": "MPMax",
+    "id": "AmplifyCriticalDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+80",
-    "name": "PM",
+    "value": "+100",
+    "name": "Amplificação de Dano Crítico",
     "grade": "Unique",
     "slotPos": 2
    },
    {
     "id": "WeaponFixingDamage",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
+    "value": "+5",
     "name": "Ataque",
-    "grade": "Unique",
+    "grade": "Legend",
     "slotPos": 3
    }
   ],
   "sources": [
-   "Criação"
+   "Baú de Recompensa",
+   "Santuário",
+   "Transmutação"
   ],
   "favorite": false
  },
@@ -2362,11 +2505,18 @@
     "exceed": false
    }
   ],
+  "surpassStats": [
+   {
+    "id": "PvPDecreaseDamage",
+    "name": "Tolerância a Dano em JvJ",
+    "value": "0.5%"
+   }
+  ],
   "soulBindRate": "100",
   "subStats": [
    {
-    "id": "Wisdom",
-    "name": "Sabedoria [Lumiel]",
+    "id": "Destruction",
+    "name": "Destruição [Zikel]",
     "value": "15",
     "added": false
    },
@@ -2377,14 +2527,8 @@
     "added": false
    },
    {
-    "id": "Death",
-    "name": "Morte [Triniel]",
-    "value": "15",
-    "added": false
-   },
-   {
-    "id": "Destruction",
-    "name": "Destruição [Zikel]",
+    "id": "Wisdom",
+    "name": "Sabedoria [Lumiel]",
     "value": "15",
     "added": false
    },
@@ -2392,15 +2536,21 @@
     "id": "Justice",
     "name": "Justiça [Nezekan]",
     "value": "15",
+    "added": false
+   },
+   {
+    "id": "Freedom",
+    "name": "Liberdade [Vaizel]",
+    "value": "15",
     "added": true
    }
   ],
   "magicStoneStat": [
    {
-    "id": "Block",
+    "id": "ArmorDefense",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
+    "value": "+30",
+    "name": "Defesa",
     "grade": "Rare",
     "slotPos": 0
    },
@@ -2411,113 +2561,6 @@
     "name": "Ataque",
     "grade": "Unique",
     "slotPos": 1
-   },
-   {
-    "id": "ArmorDefense",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+30",
-    "name": "Defesa",
-    "grade": "Rare",
-    "slotPos": 2
-   },
-   {
-    "id": "Evasion",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+7",
-    "name": "Evasão Adicional",
-    "grade": "Rare",
-    "slotPos": 3
-   }
-  ],
-  "sources": [
-   "Baú de Recompensa",
-   "Santuário",
-   "Transmutação"
-  ],
-  "favorite": false
- },
- "item_Bracelet1": {
-  "id": 310420003,
-  "name": "Bracelete de Ludra",
-  "grade": "Unique",
-  "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
-  "level": 86,
-  "levelValue": 25,
-  "enchantLevel": 15,
-  "storable": true,
-  "tradable": false,
-  "tradablePersonal": false,
-  "enchantable": true,
-  "surpassable": true,
-  "decomposable": true,
-  "maxEnchantLevel": 15,
-  "maxExceedEnchantLevel": 5,
-  "raceName": "Todos",
-  "categoryName": "Bracelete",
-  "type": "Accessory",
-  "equipLevel": 45,
-  "magicStoneSlotCount": 4,
-  "subStatCount": 4,
-  "subSkillCountMax": 4,
-  "subStatRandom": true,
-  "mainStats": [
-   {
-    "id": "WeaponFixingDamage",
-    "name": "Ataque",
-    "value": "111",
-    "extra": "72",
-    "exceed": false
-   },
-   {
-    "id": "ArmorDefense",
-    "name": "Defesa",
-    "value": "265",
-    "extra": "184",
-    "exceed": false
-   }
-  ],
-  "soulBindRate": "68.8",
-  "subStats": [
-   {
-    "id": "Illusion",
-    "name": "Ilusão [Kaisinel]",
-    "value": "15",
-    "added": false
-   },
-   {
-    "id": "Wisdom",
-    "name": "Sabedoria [Lumiel]",
-    "value": "15",
-    "added": false
-   },
-   {
-    "id": "Destruction",
-    "name": "Destruição [Zikel]",
-    "value": "15",
-    "added": false
-   },
-   {
-    "id": "Justice",
-    "name": "Justiça [Nezekan]",
-    "value": "9",
-    "added": false
-   },
-   {
-    "id": "Death",
-    "name": "Morte [Triniel]",
-    "value": "7",
-    "added": true
-   }
-  ],
-  "magicStoneStat": [
-   {
-    "id": "Block",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+10",
-    "name": "Bloqueio",
-    "grade": "Rare",
-    "slotPos": 0
    },
    {
     "id": "Critical",
@@ -2525,22 +2568,14 @@
     "value": "+7",
     "name": "Acerto Crítico",
     "grade": "Rare",
-    "slotPos": 1
-   },
-   {
-    "id": "CriticalResist",
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+7",
-    "name": "Resistência a Acerto Crítico",
-    "grade": "Rare",
     "slotPos": 2
    },
    {
-    "id": "AmplifyAllDamage",
+    "id": "HPMax",
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png",
-    "value": "+100",
-    "name": "Amplificação de Dano",
-    "grade": "Unique",
+    "value": "+50",
+    "name": "PV",
+    "grade": "Rare",
     "slotPos": 3
    }
   ],
@@ -2558,8 +2593,8 @@
   "gradeName": "Especial",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
   "level": 40,
-  "levelValue": 5,
-  "enchantLevel": 5,
+  "levelValue": 6,
+  "enchantLevel": 6,
   "storable": false,
   "tradable": false,
   "tradablePersonal": false,
@@ -2586,7 +2621,7 @@
     "id": "DefensePierce",
     "name": "Penetração",
     "value": "100",
-    "extra": "50",
+    "extra": "100",
     "exceed": false
    },
    {
@@ -2600,14 +2635,14 @@
     "id": "PvEAmplifyDamage",
     "name": "Amplificação de Dano em JvA",
     "value": "0.5%",
-    "extra": "1.5%",
+    "extra": "2%",
     "exceed": false
    },
    {
     "id": "PvEDecreaseDamage",
     "name": "Tolerância a Dano em JvA",
     "value": "0.5%",
-    "extra": "2.5%",
+    "extra": "3%",
     "exceed": false
    }
   ],
@@ -2625,8 +2660,8 @@
   "gradeName": "Especial",
   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
   "level": 40,
-  "levelValue": 5,
-  "enchantLevel": 5,
+  "levelValue": 6,
+  "enchantLevel": 6,
   "storable": false,
   "tradable": false,
   "tradablePersonal": false,
@@ -2653,7 +2688,7 @@
     "id": "DefensePierce",
     "name": "Penetração",
     "value": "100",
-    "extra": "50",
+    "extra": "100",
     "exceed": false
    },
    {
@@ -2667,14 +2702,14 @@
     "id": "PvEAmplifyDamage",
     "name": "Amplificação de Dano em JvA",
     "value": "0.5%",
-    "extra": "1.5%",
+    "extra": "2%",
     "exceed": false
    },
    {
     "id": "PvEDecreaseDamage",
     "name": "Tolerância a Dano em JvA",
     "value": "0.5%",
-    "extra": "2.5%",
+    "extra": "3%",
     "exceed": false
    }
   ],
@@ -2746,11 +2781,11 @@
   "favorite": false
  },
  "item_Arcana1": {
-  "id": 810130005,
-  "name": "Cálice da Punição",
+  "id": 810130006,
+  "name": "Cálice da Proteção",
   "grade": "Unique",
   "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet1.png",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
   "level": 90,
   "levelValue": 5,
   "enchantLevel": 5,
@@ -2770,231 +2805,8 @@
   "subStatRandom": true,
   "mainStats": [
    {
-    "id": "Space",
-    "name": "Espaço [Israphel]",
-    "value": "20",
-    "extra": "10",
-    "exceed": false
-   }
-  ],
-  "soulBindRate": "100",
-  "subSkills": [
-   {
-    "id": 11010000,
-    "level": 3,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
-    "name": "Golpe Feroz Dilacerante",
-    "added": false
-   },
-   {
-    "id": 11170000,
-    "level": 3,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
-    "name": "Esmagada Descendente",
-    "added": false
-   },
-   {
-    "id": 11770000,
-    "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
-    "name": "Ímpeto Destrutivo",
-    "added": false
-   },
-   {
-    "id": 11290000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
-    "name": "Espada do Massacre",
-    "added": false
-   }
-  ],
-  "set": {
-   "id": "Arcana_A_set_005",
-   "name": "Prelúdio da Punição",
-   "equippedCount": 5,
-   "items": [
-    {
-     "id": 810130005,
-     "name": "Cálice da Punição",
-     "grade": "Unique",
-     "equipped": true,
-     "children": [
-      {
-       "id": 810140005,
-       "name": "Cálice da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810150005,
-       "name": "Cálice da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810160005,
-       "name": "Cálice da Punição",
-       "grade": "Common"
-      }
-     ]
-    },
-    {
-     "id": 810230005,
-     "name": "Manuscrito da Punição",
-     "grade": "Unique",
-     "children": [
-      {
-       "id": 810240005,
-       "name": "Manuscrito da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810250005,
-       "name": "Manuscrito da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810260005,
-       "name": "Manuscrito da Punição",
-       "grade": "Common"
-      }
-     ]
-    },
-    {
-     "id": 810330005,
-     "name": "Bússola da Punição",
-     "grade": "Unique",
-     "equipped": true,
-     "children": [
-      {
-       "id": 810340005,
-       "name": "Bússola da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810350005,
-       "name": "Bússola da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810360005,
-       "name": "Bússola da Punição",
-       "grade": "Common"
-      }
-     ]
-    },
-    {
-     "id": 810430005,
-     "name": "Sino da Punição",
-     "grade": "Unique",
-     "equipped": true,
-     "children": [
-      {
-       "id": 810440005,
-       "name": "Sino da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810450005,
-       "name": "Sino da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810460005,
-       "name": "Sino da Punição",
-       "grade": "Common"
-      }
-     ]
-    },
-    {
-     "id": 810530005,
-     "name": "Espelho da Punição",
-     "grade": "Unique",
-     "equipped": true,
-     "children": [
-      {
-       "id": 810540005,
-       "name": "Espelho da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810550005,
-       "name": "Espelho da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810560005,
-       "name": "Espelho da Punição",
-       "grade": "Common"
-      }
-     ]
-    },
-    {
-     "id": 810630005,
-     "name": "Balança da Punição",
-     "grade": "Unique",
-     "equipped": true,
-     "children": [
-      {
-       "id": 810640005,
-       "name": "Balança da Punição",
-       "grade": "Legend"
-      },
-      {
-       "id": 810650005,
-       "name": "Balança da Punição",
-       "grade": "Rare"
-      },
-      {
-       "id": 810660005,
-       "name": "Balança da Punição",
-       "grade": "Common"
-      }
-     ]
-    }
-   ],
-   "bonuses": [
-    {
-     "degree": 2,
-     "descriptions": [
-      "+5% de Tolerância a Dano em JvA"
-     ]
-    },
-    {
-     "degree": 4,
-     "descriptions": [
-      "+100 de Ataque em JvA, +5% de Amplificação de Dano de Chefe quando o PV estiver em 70% ou mais"
-     ]
-    }
-   ]
-  },
-  "favorite": false
- },
- "item_Arcana2": {
-  "id": 810230006,
-  "name": "Manuscrito da Proteção",
-  "grade": "Unique",
-  "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
-  "level": 90,
-  "levelValue": 5,
-  "enchantLevel": 5,
-  "storable": false,
-  "tradable": false,
-  "tradablePersonal": false,
-  "enchantable": true,
-  "surpassable": false,
-  "decomposable": true,
-  "maxEnchantLevel": 5,
-  "raceName": "Todos",
-  "categoryName": "Manuscrito",
-  "type": "Equip",
-  "equipLevel": 45,
-  "subStatCount": 0,
-  "subSkillCountMax": 4,
-  "subStatRandom": true,
-  "mainStats": [
-   {
-    "id": "Life",
-    "name": "Vida [Yustiel]",
+    "id": "Time",
+    "name": "Tempo [Siel]",
     "value": "20",
     "extra": "10",
     "exceed": false
@@ -3010,13 +2822,6 @@
     "added": false
    },
    {
-    "id": 11300000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
-    "name": "Aprisionamento Aéreo",
-    "added": false
-   },
-   {
     "id": 11170000,
     "level": 2,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
@@ -3024,22 +2829,30 @@
     "added": false
    },
    {
-    "id": 11190000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
-    "name": "Salto Esmagador",
+    "id": 11200000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
+    "name": "Corte no Tornozelo",
+    "added": false
+   },
+   {
+    "id": 11010000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+    "name": "Golpe Feroz Dilacerante",
     "added": false
    }
   ],
   "set": {
    "id": "Arcana_A_set_006",
    "name": "Alma Protegida",
-   "equippedCount": 1,
+   "equippedCount": 2,
    "items": [
     {
      "id": 810130006,
      "name": "Cálice da Proteção",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810140006,
@@ -3062,7 +2875,6 @@
      "id": 810230006,
      "name": "Manuscrito da Proteção",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810240006,
@@ -3151,6 +2963,7 @@
      "id": 810630006,
      "name": "Balança da Proteção",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810640006,
@@ -3187,12 +3000,12 @@
   },
   "favorite": false
  },
- "item_Arcana3": {
-  "id": 810330005,
-  "name": "Bússola da Punição",
+ "item_Arcana2": {
+  "id": 810230005,
+  "name": "Manuscrito da Punição",
   "grade": "Unique",
   "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet1.png",
   "level": 90,
   "levelValue": 5,
   "enchantLevel": 5,
@@ -3204,7 +3017,7 @@
   "decomposable": true,
   "maxEnchantLevel": 5,
   "raceName": "Todos",
-  "categoryName": "Bússola",
+  "categoryName": "Manuscrito",
   "type": "Equip",
   "equipLevel": 45,
   "subStatCount": 0,
@@ -3212,8 +3025,8 @@
   "subStatRandom": true,
   "mainStats": [
    {
-    "id": "Death",
-    "name": "Morte [Triniel]",
+    "id": "Destiny",
+    "name": "Destino [Marchutan]",
     "value": "20",
     "extra": "10",
     "exceed": false
@@ -3222,44 +3035,43 @@
   "soulBindRate": "100",
   "subSkills": [
    {
-    "id": 11050000,
+    "id": 11190000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
+    "name": "Salto Esmagador",
+    "added": false
+   },
+   {
+    "id": 11170000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+    "name": "Esmagada Descendente",
+    "added": false
+   },
+   {
+    "id": 11300000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
-    "name": "Onda Esmagadora",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+    "name": "Aprisionamento Aéreo",
     "added": false
    },
    {
-    "id": 11290000,
+    "id": 11100000,
     "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
-    "name": "Espada do Massacre",
-    "added": false
-   },
-   {
-    "id": 11360000,
-    "level": 4,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
-    "name": "Golpe de Investida",
-    "added": false
-   },
-   {
-    "id": 11010000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
-    "name": "Golpe Feroz Dilacerante",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+    "name": "Golpe Feroz da Perdição",
     "added": false
    }
   ],
   "set": {
    "id": "Arcana_A_set_005",
    "name": "Prelúdio da Punição",
-   "equippedCount": 5,
+   "equippedCount": 4,
    "items": [
     {
      "id": 810130005,
      "name": "Cálice da Punição",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810140005,
@@ -3282,6 +3094,7 @@
      "id": 810230005,
      "name": "Manuscrito da Punição",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810240005,
@@ -3373,7 +3186,228 @@
      "id": 810630005,
      "name": "Balança da Punição",
      "grade": "Unique",
+     "children": [
+      {
+       "id": 810640005,
+       "name": "Balança da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810650005,
+       "name": "Balança da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810660005,
+       "name": "Balança da Punição",
+       "grade": "Common"
+      }
+     ]
+    }
+   ],
+   "bonuses": [
+    {
+     "degree": 2,
+     "descriptions": [
+      "+5% de Tolerância a Dano em JvA"
+     ]
+    },
+    {
+     "degree": 4,
+     "descriptions": [
+      "+100 de Ataque em JvA, +5% de Amplificação de Dano de Chefe quando o PV estiver em 70% ou mais"
+     ]
+    }
+   ]
+  },
+  "favorite": false
+ },
+ "item_Arcana3": {
+  "id": 810330005,
+  "name": "Bússola da Punição",
+  "grade": "Unique",
+  "gradeName": "Único",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png",
+  "level": 90,
+  "levelValue": 5,
+  "enchantLevel": 5,
+  "storable": false,
+  "tradable": false,
+  "tradablePersonal": false,
+  "enchantable": true,
+  "surpassable": false,
+  "decomposable": true,
+  "maxEnchantLevel": 5,
+  "raceName": "Todos",
+  "categoryName": "Bússola",
+  "type": "Equip",
+  "equipLevel": 45,
+  "subStatCount": 0,
+  "subSkillCountMax": 4,
+  "subStatRandom": true,
+  "mainStats": [
+   {
+    "id": "Death",
+    "name": "Morte [Triniel]",
+    "value": "20",
+    "extra": "10",
+    "exceed": false
+   }
+  ],
+  "soulBindRate": "100",
+  "subSkills": [
+   {
+    "id": 11010000,
+    "level": 4,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+    "name": "Golpe Feroz Dilacerante",
+    "added": false
+   },
+   {
+    "id": 11280000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+    "name": "Desenfreio da Aura da Espada",
+    "added": false
+   },
+   {
+    "id": 11360000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+    "name": "Golpe de Investida",
+    "added": false
+   },
+   {
+    "id": 11290000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
+    "name": "Espada do Massacre",
+    "added": false
+   }
+  ],
+  "set": {
+   "id": "Arcana_A_set_005",
+   "name": "Prelúdio da Punição",
+   "equippedCount": 4,
+   "items": [
+    {
+     "id": 810130005,
+     "name": "Cálice da Punição",
+     "grade": "Unique",
+     "children": [
+      {
+       "id": 810140005,
+       "name": "Cálice da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810150005,
+       "name": "Cálice da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810160005,
+       "name": "Cálice da Punição",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810230005,
+     "name": "Manuscrito da Punição",
+     "grade": "Unique",
      "equipped": true,
+     "children": [
+      {
+       "id": 810240005,
+       "name": "Manuscrito da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810250005,
+       "name": "Manuscrito da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810260005,
+       "name": "Manuscrito da Punição",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810330005,
+     "name": "Bússola da Punição",
+     "grade": "Unique",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810340005,
+       "name": "Bússola da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810350005,
+       "name": "Bússola da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810360005,
+       "name": "Bússola da Punição",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810430005,
+     "name": "Sino da Punição",
+     "grade": "Unique",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810440005,
+       "name": "Sino da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810450005,
+       "name": "Sino da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810460005,
+       "name": "Sino da Punição",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810530005,
+     "name": "Espelho da Punição",
+     "grade": "Unique",
+     "equipped": true,
+     "children": [
+      {
+       "id": 810540005,
+       "name": "Espelho da Punição",
+       "grade": "Legend"
+      },
+      {
+       "id": 810550005,
+       "name": "Espelho da Punição",
+       "grade": "Rare"
+      },
+      {
+       "id": 810560005,
+       "name": "Espelho da Punição",
+       "grade": "Common"
+      }
+     ]
+    },
+    {
+     "id": 810630005,
+     "name": "Balança da Punição",
+     "grade": "Unique",
      "children": [
       {
        "id": 810640005,
@@ -3445,29 +3479,29 @@
   "soulBindRate": "100",
   "subSkills": [
    {
+    "id": 11750000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+    "name": "Preparar Ataque",
+    "added": false
+   },
+   {
     "id": 11730000,
-    "level": 2,
+    "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
     "name": "Absorção de Sangue",
     "added": false
    },
    {
     "id": 11710000,
-    "level": 2,
+    "level": 4,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
     "name": "Postura de Sobrevivência",
     "added": false
    },
    {
-    "id": 11750000,
-    "level": 4,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
-    "name": "Preparar Ataque",
-    "added": false
-   },
-   {
     "id": 11770000,
-    "level": 1,
+    "level": 3,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
     "name": "Ímpeto Destrutivo",
     "added": false
@@ -3476,13 +3510,12 @@
   "set": {
    "id": "Arcana_A_set_005",
    "name": "Prelúdio da Punição",
-   "equippedCount": 5,
+   "equippedCount": 4,
    "items": [
     {
      "id": 810130005,
      "name": "Cálice da Punição",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810140005,
@@ -3505,6 +3538,7 @@
      "id": 810230005,
      "name": "Manuscrito da Punição",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810240005,
@@ -3596,7 +3630,6 @@
      "id": 810630005,
      "name": "Balança da Punição",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810640005,
@@ -3668,44 +3701,43 @@
   "soulBindRate": "100",
   "subSkills": [
    {
-    "id": 11740000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_004.png",
-    "name": "Detecção de Fraqueza",
-    "added": false
-   },
-   {
     "id": 11780000,
-    "level": 4,
+    "level": 3,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
     "name": "Contra-ataque Hábil",
     "added": false
    },
    {
-    "id": 11800000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
-    "name": "Ruptura da Intenção Assassina",
+    "id": 11740000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_004.png",
+    "name": "Detecção de Fraqueza",
     "added": false
    },
    {
     "id": 11760000,
-    "level": 1,
+    "level": 2,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
     "name": "Acerto de Impacto",
+    "added": false
+   },
+   {
+    "id": 11720000,
+    "level": 1,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+    "name": "Armadura da Proteção",
     "added": false
    }
   ],
   "set": {
    "id": "Arcana_A_set_005",
    "name": "Prelúdio da Punição",
-   "equippedCount": 5,
+   "equippedCount": 4,
    "items": [
     {
      "id": 810130005,
      "name": "Cálice da Punição",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810140005,
@@ -3728,6 +3760,7 @@
      "id": 810230005,
      "name": "Manuscrito da Punição",
      "grade": "Unique",
+     "equipped": true,
      "children": [
       {
        "id": 810240005,
@@ -3819,7 +3852,6 @@
      "id": 810630005,
      "name": "Balança da Punição",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
        "id": 810640005,
@@ -3857,11 +3889,11 @@
   "favorite": false
  },
  "item_Arcana6": {
-  "id": 810630005,
-  "name": "Balança da Punição",
+  "id": 810630006,
+  "name": "Balança da Proteção",
   "grade": "Unique",
   "gradeName": "Único",
-  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
+  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_CureSet1.png",
   "level": 90,
   "levelValue": 5,
   "enchantLevel": 5,
@@ -3881,15 +3913,15 @@
   "subStatRandom": true,
   "mainStats": [
    {
-    "id": "Destruction",
-    "name": "Destruição [Zikel]",
+    "id": "Justice",
+    "name": "Justiça [Nezekan]",
     "value": "10",
     "extra": "5",
     "exceed": false
    },
    {
-    "id": "Destiny",
-    "name": "Destino [Marchutan]",
+    "id": "Life",
+    "name": "Vida [Yustiel]",
     "value": "10",
     "extra": "5",
     "exceed": false
@@ -3898,172 +3930,169 @@
   "soulBindRate": "100",
   "subSkills": [
    {
-    "id": 11100000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
-    "name": "Golpe Feroz da Perdição",
+    "id": 11750000,
+    "level": 3,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+    "name": "Preparar Ataque",
     "added": false
    },
    {
     "id": 11280000,
-    "level": 4,
+    "level": 1,
     "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
     "name": "Desenfreio da Aura da Espada",
     "added": false
    },
    {
-    "id": 11300000,
+    "id": 11010000,
     "level": 1,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
-    "name": "Aprisionamento Aéreo",
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+    "name": "Golpe Feroz Dilacerante",
     "added": false
    },
    {
-    "id": 11170000,
-    "level": 2,
-    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
-    "name": "Esmagada Descendente",
+    "id": 11260000,
+    "level": 4,
+    "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+    "name": "Remoção de Impacto",
     "added": false
    }
   ],
   "set": {
-   "id": "Arcana_A_set_005",
-   "name": "Prelúdio da Punição",
-   "equippedCount": 5,
+   "id": "Arcana_A_set_006",
+   "name": "Alma Protegida",
+   "equippedCount": 2,
    "items": [
     {
-     "id": 810130005,
-     "name": "Cálice da Punição",
+     "id": 810130006,
+     "name": "Cálice da Proteção",
      "grade": "Unique",
      "equipped": true,
      "children": [
       {
-       "id": 810140005,
-       "name": "Cálice da Punição",
+       "id": 810140006,
+       "name": "Cálice da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810150005,
-       "name": "Cálice da Punição",
+       "id": 810150006,
+       "name": "Cálice da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810160005,
-       "name": "Cálice da Punição",
+       "id": 810160006,
+       "name": "Cálice da Proteção",
        "grade": "Common"
       }
      ]
     },
     {
-     "id": 810230005,
-     "name": "Manuscrito da Punição",
+     "id": 810230006,
+     "name": "Manuscrito da Proteção",
      "grade": "Unique",
      "children": [
       {
-       "id": 810240005,
-       "name": "Manuscrito da Punição",
+       "id": 810240006,
+       "name": "Manuscrito da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810250005,
-       "name": "Manuscrito da Punição",
+       "id": 810250006,
+       "name": "Manuscrito da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810260005,
-       "name": "Manuscrito da Punição",
+       "id": 810260006,
+       "name": "Manuscrito da Proteção",
        "grade": "Common"
       }
      ]
     },
     {
-     "id": 810330005,
-     "name": "Bússola da Punição",
+     "id": 810330006,
+     "name": "Bússola da Proteção",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
-       "id": 810340005,
-       "name": "Bússola da Punição",
+       "id": 810340006,
+       "name": "Bússola da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810350005,
-       "name": "Bússola da Punição",
+       "id": 810350006,
+       "name": "Bússola da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810360005,
-       "name": "Bússola da Punição",
+       "id": 810360006,
+       "name": "Bússola da Proteção",
        "grade": "Common"
       }
      ]
     },
     {
-     "id": 810430005,
-     "name": "Sino da Punição",
+     "id": 810430006,
+     "name": "Sino da Proteção",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
-       "id": 810440005,
-       "name": "Sino da Punição",
+       "id": 810440006,
+       "name": "Sino da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810450005,
-       "name": "Sino da Punição",
+       "id": 810450006,
+       "name": "Sino da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810460005,
-       "name": "Sino da Punição",
+       "id": 810460006,
+       "name": "Sino da Proteção",
        "grade": "Common"
       }
      ]
     },
     {
-     "id": 810530005,
-     "name": "Espelho da Punição",
+     "id": 810530006,
+     "name": "Espelho da Proteção",
      "grade": "Unique",
-     "equipped": true,
      "children": [
       {
-       "id": 810540005,
-       "name": "Espelho da Punição",
+       "id": 810540006,
+       "name": "Espelho da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810550005,
-       "name": "Espelho da Punição",
+       "id": 810550006,
+       "name": "Espelho da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810560005,
-       "name": "Espelho da Punição",
+       "id": 810560006,
+       "name": "Espelho da Proteção",
        "grade": "Common"
       }
      ]
     },
     {
-     "id": 810630005,
-     "name": "Balança da Punição",
+     "id": 810630006,
+     "name": "Balança da Proteção",
      "grade": "Unique",
      "equipped": true,
      "children": [
       {
-       "id": 810640005,
-       "name": "Balança da Punição",
+       "id": 810640006,
+       "name": "Balança da Proteção",
        "grade": "Legend"
       },
       {
-       "id": 810650005,
-       "name": "Balança da Punição",
+       "id": 810650006,
+       "name": "Balança da Proteção",
        "grade": "Rare"
       },
       {
-       "id": 810660005,
-       "name": "Balança da Punição",
+       "id": 810660006,
+       "name": "Balança da Proteção",
        "grade": "Common"
       }
      ]
@@ -4073,13 +4102,13 @@
     {
      "degree": 2,
      "descriptions": [
-      "+5% de Tolerância a Dano em JvA"
+      "+5% de Regeneração"
      ]
     },
     {
      "degree": 4,
      "descriptions": [
-      "+100 de Ataque em JvA, +5% de Amplificação de Dano de Chefe quando o PV estiver em 70% ou mais"
+      "+10% de Resistência a Alteração de Estado. Quando o PV estiver em 30% ou menos, cria um Escudo Protetivo que bloqueia 10.000 de dano durante 5s [Tempo de Recarga: 2min]"
      ]
     }
    ]
