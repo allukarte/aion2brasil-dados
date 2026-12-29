@@ -1,6 +1,5 @@
 import json, urllib.request, urllib.parse, collections, time
 BUSCA = "https://api-search.plaync.com/aion2global/search/v2/character"
-SITE = "https://aion2.plaync.com/api/character/"
 UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
 def get(url):
     try:
@@ -9,26 +8,17 @@ def get(url):
         return {"erro": str(e)[:200]}
     time.sleep(0.7)
     return d
-def busca(q): return get(BUSCA + "?" + urllib.parse.urlencode(q))
-def conta(l): return collections.Counter(r.get("pcId") for r in l).most_common(20)
-for reg in ("la", "sa", "LA"):
-    q = {"keyword": "a", "page": 1, "size": 200, "race": 1, "serverId": 1401, "region": reg, "localeInfo": "pt-BR"}
-    d = busca(q); l = d.get("list") or []
-    print("LatAm region", reg, "->", len(l), d.get("pagination", d.get("erro")), conta(l))
-# mapa pcId -> classe pelo perfil
-mapa = {}
-for reg, sv, race in (("la", 1401, 1), ("la", 1402, 1), ("la", 2401, 2), ("nae", 1101, 1)):
-    for kw in "aeo":
-        l = busca({"keyword": kw, "page": 1, "size": 200, "race": race, "serverId": sv, "region": reg, "localeInfo": "pt-BR"}).get("list") or []
-        for r in l:
-            p = r.get("pcId")
-            if p in mapa or not r.get("characterId"): continue
-            inf = get(SITE + "info?" + urllib.parse.urlencode({"lang": "pt-BR", "region": reg, "serverId": sv, "characterId": urllib.parse.unquote(r["characterId"])}))
-            pf = (inf or {}).get("profile") or {}
-            mapa[p] = (pf.get("className"), pf.get("pcId"), pf.get("gender") or pf.get("genderName"))
-print("pcId -> classe:", json.dumps({str(k): v for k, v in sorted(mapa.items(), key=lambda x: (x[0] or 0))}, ensure_ascii=False))
-# filtros de classe na busca (nae)
-for extra in ({"classId": 12}, {"pcId": 12}, {"classIds": "12"}, {"class": "Fighter"}, {"classId": 2}):
-    q = {"keyword": "a", "page": 1, "size": 200, "race": 1, "serverId": 1101, "region": "nae", "localeInfo": "pt-BR"}; q.update(extra)
-    d = busca(q); l = d.get("list") or []
-    print("filtro", extra, "->", len(l), d.get("pagination", d.get("erro")), conta(l)[:8])
+def busca(q): return get(BUSCA + "?" + urllib.parse.urlencode(q, doseq=True))
+def conta(l): return collections.Counter(r.get("pcId") for r in l).most_common(10)
+B = {"keyword": "a", "page": 1, "size": 200, "race": 1, "serverId": 1401, "region": "la", "localeInfo": "pt-BR"}
+for extra in ({"pcId": 34}, {"pcId": 45}, {"pcId": [45, 46, 47, 48]}, {"pcIds": "45,46,47,48"}, {"pcId": "45,46,47,48"},
+              {"classId": 12}, {"classId": 9}, {"class": 12}, {"classType": 12}, {"pcClass": 12}, {"job": 12}):
+    q = dict(B); q.update(extra); d = busca(q); l = d.get("list") or []
+    print(extra, "->", len(l), (d.get("pagination") or {}).get("total"), d.get("erro", ""), conta(l))
+c = collections.Counter(); tot = 0
+for sv, race in ((1401, 1), (1402, 1), (2401, 2), (2402, 2)):
+    for kw in "aeionr":
+        l = busca(dict(B, serverId=sv, race=race, keyword=kw)).get("list") or []
+        tot += len(l)
+        for r in l: c[r.get("pcId")] += 1
+print("amostra sem filtro", tot, "lutadores (45-48):", sum(c[x] for x in (45, 46, 47, 48)), c.most_common())
