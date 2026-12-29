@@ -33,6 +33,11 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat estado/ultimo-diario.txt 2>/dev/null)" = "$(date -u +%F)" ]; then
             echo "pular=1" >> "$GITHUB_OUTPUT"; echo "já rodou hoje"
           fi
+      - name: Lutadores do LatAm (a busca por classe do robô Go não acha o Lutador)
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 estigmas/lutadores_latam.py 15
       - uses: actions/setup-go@v5
         if: steps.hoje.outputs.pular != '1'
         with:
