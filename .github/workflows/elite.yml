@@ -6,16 +6,21 @@ on:
       top:
         description: 'personagens por classe'
         default: '30'
+      classes:
+        description: 'só estas classes (ex.: Lutador); vazio = todas'
+        default: ''
 permissions:
   contents: write
 concurrency: elite
 jobs:
   contar:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - name: Contar
+        env:
+          SO_CLASSES: ${{ github.event.inputs.classes }}
         run: python3 estigmas/elite.py ${{ github.event.inputs.top || '30' }}
       - name: Guardar
         run: |

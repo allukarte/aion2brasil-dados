@@ -8,7 +8,7 @@ Não guarda nome nem id de ninguém: só contagens por classe.
 Uso: python3 estigmas/elite.py [TOP]   (padrão: 30 por classe)
 Saída: dados/elite-AAAA-MM-DD.json (contagens) e analise/ficha-exemplo.json (formato da ficha, sem nome nem id)
 """
-import collections, datetime, glob, gzip, json, sys, time, urllib.parse, urllib.request
+import collections, datetime, glob, gzip, json, os, sys, time, urllib.parse, urllib.request
 
 TOP = int(sys.argv[1]) if len(sys.argv) > 1 else 30
 SITE = "https://aion2.plaync.com/api/character/"
@@ -53,8 +53,17 @@ for f in glob.glob("estado/*.json.gz"):
 
 C = lambda: collections.Counter()
 saida = {"data": datetime.date.today().isoformat(), "top": TOP, "fonte": "ficha oficial (aion2.plaync.com), LatAm", "classes": {}}
+SO = [x.strip() for x in os.environ.get("SO_CLASSES", "").split(",") if x.strip()]  # ex.: SO_CLASSES=Lutador lê só essa classe
+if SO:  # parte da última leitura e troca só as classes pedidas
+    ant = sorted(glob.glob("dados/elite-*.json"))
+    if ant:
+        velho = json.load(open(ant[-1], encoding="utf-8"))
+        saida["classes"] = velho.get("classes", {})
+        saida["parcial"] = {"base": os.path.basename(ant[-1]), "relidas": SO}
 exemplo = {}
 for c, nome in CLASSE.items():
+    if SO and nome not in SO:
+        continue
     L = sorted(cand[c], reverse=True)[:TOP]
     lidos = 0
     skills = collections.defaultdict(C)        # nome da skill -> {nível: quantos}
