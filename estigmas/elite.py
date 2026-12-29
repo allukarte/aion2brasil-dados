@@ -66,6 +66,12 @@ for c, nome in CLASSE.items():
     slot_n = C()
     conj = C()
     dv = collections.defaultdict(list)         # tabuleiro -> nós abertos de cada ficha
+    slot_enc = collections.defaultdict(C)      # slot -> nível de encantamento (+N)
+    slot_exc = collections.defaultdict(C)      # slot -> nível de superação (exceed)
+    slot_grau = collections.defaultdict(C)     # slot -> grau da peça
+    pets, pet_nv, asas, asa_enc, titulos = C(), C(), C(), C(), C()
+    icone = {}                                 # nome -> ícone oficial (peças, pets, asas)
+    cps = []
     for cp, sv, cid in L:
         d = pega("equipment", serverId=sv, characterId=cid); time.sleep(PAUSA)
         lst = (((d or {}).get("equipment") or {}).get("equipmentList")) or []
@@ -73,6 +79,15 @@ for c, nome in CLASSE.items():
             continue
         inf = pega("info", serverId=sv, characterId=cid); time.sleep(PAUSA)
         lidos += 1
+        cps.append(cp)
+        pw = (d or {}).get("petwing") or {}
+        if (pw.get("pet") or {}).get("name"):
+            pets[pw["pet"]["name"]] += 1; pet_nv[pw["pet"].get("level", 0)] += 1; icone[pw["pet"]["name"]] = pw["pet"].get("icon")
+        if (pw.get("wing") or {}).get("name"):
+            asas[pw["wing"]["name"]] += 1; asa_enc[pw["wing"].get("enchantLevel", 0)] += 1; icone[pw["wing"]["name"]] = pw["wing"].get("icon")
+        for t in (((inf or {}).get("title") or {}).get("titleList") or []):
+            if t.get("name"):
+                titulos[(t.get("equipCategory") or "Etc", t["name"], t.get("grade") or "", " / ".join(x.get("desc", "") for x in t.get("equipStatList") or []))] += 1
         if not exemplo:
             exemplo = {"equipment": limpa(d), "info": limpa(inf)}
         for k in (((d or {}).get("skill") or {}).get("skillList") or []):
@@ -86,6 +101,10 @@ for c, nome in CLASSE.items():
             sp = e.get("slotPosName") or str(e.get("slotPos"))
             slot_n[sp] += 1
             slot_item[sp][e.get("name")] += 1
+            slot_enc[sp][e.get("enchantLevel", 0)] += 1
+            slot_exc[sp][e.get("exceedLevel", 0)] += 1
+            slot_grau[sp][e.get("grade") or ""] += 1
+            icone.setdefault(e.get("name"), e.get("icon"))
             it = pega("equipment/item", serverId=sv, characterId=cid, id=e["id"], enchantLevel=e.get("enchantLevel", 0), slotPos=e.get("slotPos")); time.sleep(PAUSA)
             if not it:
                 continue
@@ -103,7 +122,15 @@ for c, nome in CLASSE.items():
         "lidos": lidos, "cp_min": L[-1][0] if L else 0,
         "skills": {k: {"cat": sk_cat[k], "niveis": {str(n): q for n, q in sorted(v.items())}} for k, v in skills.items()},
         "slots": {sp: {"n": slot_n[sp], "pecas": slot_item[sp].most_common(6), "atributos": slot_stat[sp].most_common(12),
-                       "gravadas": slot_gravada[sp].most_common(15)} for sp in slot_n},
+                       "gravadas": slot_gravada[sp].most_common(15),
+                       "encant": {str(k): v for k, v in sorted(slot_enc[sp].items())},
+                       "superacao": {str(k): v for k, v in sorted(slot_exc[sp].items())},
+                       "graus": dict(slot_grau[sp])} for sp in slot_n},
+        "cp": sorted(cps),
+        "pets": pets.most_common(10), "pet_nivel": {str(k): v for k, v in sorted(pet_nv.items())},
+        "asas": asas.most_common(10), "asa_encant": {str(k): v for k, v in sorted(asa_enc.items())},
+        "titulos": [[k[0], k[1], k[2], k[3], v] for k, v in titulos.most_common(30)],
+        "icones": {k: v for k, v in icone.items() if k and v},
         "gravadas_nivel": {k: {str(n): q for n, q in sorted(v.items())} for k, v in gravada_nv.items()},
         "conjuntos": conj.most_common(10),
         "daevanion": {b: sorted(v) for b, v in sorted(dv.items())}}
