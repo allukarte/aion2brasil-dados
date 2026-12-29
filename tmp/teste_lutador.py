@@ -1,36 +1,34 @@
 import json, urllib.request, urllib.parse, collections, time
 BUSCA = "https://api-search.plaync.com/aion2global/search/v2/character"
-UA = "Mozilla/5.0 (aion2brasil robo)"
-def get(q):
-    url = BUSCA + "?" + urllib.parse.urlencode(q, doseq=True)
+SITE = "https://aion2.plaync.com/api/character/"
+UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
+def get(url):
     try:
         d = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30))
     except Exception as e:
         return {"erro": str(e)[:200]}
     time.sleep(0.7)
     return d
-def conta(l): return collections.Counter(str(r.get("classId", r.get("pcId"))) for r in l).most_common(12)
-bases = {
- "sem region": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401},
- "region la": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401, "region": "la"},
- "region sa": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401, "region": "sa"},
- "raceId sa": {"keyword": "a", "size": 200, "page": 1, "raceId": 1, "serverId": 1401, "region": "sa"},
- "so keyword": {"keyword": "a", "size": 50, "page": 1},
- "nae (controle)": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1101, "region": "nae", "localeInfo": "pt-BR"},
-}
-boa = None
-for n, q in bases.items():
-    d = get(q); l = d.get("list") or []
-    print(n, "->", len(l), (sorted(l[0].keys()) if l else d.get("pagination", d)), conta(l))
-    if l and not boa and "nae" not in n: boa = q
-if boa:
-    print("usando", boa)
-    for extra in ({"classId": 12}, {"classIds": 12}, {"pcId": 12}, {"classId": 2}, {"class": 12}):
-        q = dict(boa); q.update(extra); l = get(q).get("list") or []
-        print(extra, "->", len(l), conta(l))
-    c = collections.Counter()
-    for kw in "aeiou":
-        for pg in range(1, 4):
-            q = dict(boa); q["page"] = pg; q["keyword"] = kw
-            for r in get(q).get("list") or []: c[str(r.get("classId", r.get("pcId")))] += 1
-    print("varias buscas sem filtro:", c.most_common())
+def busca(q): return get(BUSCA + "?" + urllib.parse.urlencode(q))
+def conta(l): return collections.Counter(r.get("pcId") for r in l).most_common(20)
+for reg in ("la", "sa", "LA"):
+    q = {"keyword": "a", "page": 1, "size": 200, "race": 1, "serverId": 1401, "region": reg, "localeInfo": "pt-BR"}
+    d = busca(q); l = d.get("list") or []
+    print("LatAm region", reg, "->", len(l), d.get("pagination", d.get("erro")), conta(l))
+# mapa pcId -> classe pelo perfil
+mapa = {}
+for reg, sv, race in (("la", 1401, 1), ("la", 1402, 1), ("la", 2401, 2), ("nae", 1101, 1)):
+    for kw in "aeo":
+        l = busca({"keyword": kw, "page": 1, "size": 200, "race": race, "serverId": sv, "region": reg, "localeInfo": "pt-BR"}).get("list") or []
+        for r in l:
+            p = r.get("pcId")
+            if p in mapa or not r.get("characterId"): continue
+            inf = get(SITE + "info?" + urllib.parse.urlencode({"lang": "pt-BR", "region": reg, "serverId": sv, "characterId": urllib.parse.unquote(r["characterId"])}))
+            pf = (inf or {}).get("profile") or {}
+            mapa[p] = (pf.get("className"), pf.get("pcId"), pf.get("gender") or pf.get("genderName"))
+print("pcId -> classe:", json.dumps({str(k): v for k, v in sorted(mapa.items(), key=lambda x: (x[0] or 0))}, ensure_ascii=False))
+# filtros de classe na busca (nae)
+for extra in ({"classId": 12}, {"pcId": 12}, {"classIds": "12"}, {"class": "Fighter"}, {"classId": 2}):
+    q = {"keyword": "a", "page": 1, "size": 200, "race": 1, "serverId": 1101, "region": "nae", "localeInfo": "pt-BR"}; q.update(extra)
+    d = busca(q); l = d.get("list") or []
+    print("filtro", extra, "->", len(l), d.get("pagination", d.get("erro")), conta(l)[:8])
