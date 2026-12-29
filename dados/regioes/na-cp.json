@@ -9,6 +9,16 @@
    "personagens_45": 4952,
    "com_cp": 126,
    "fila_restante": 4825
+  },
+  {
+   "data": "2026-12-29",
+   "novos": 4386,
+   "cp_lidos": 4968,
+   "pedidos": 5040,
+   "minutos": 160.0,
+   "personagens_45": 9338,
+   "com_cp": 5088,
+   "fila_restante": 4244
   }
  ]
 }
