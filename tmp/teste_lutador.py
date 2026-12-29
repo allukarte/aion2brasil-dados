@@ -9,22 +9,28 @@ def get(q):
         return {"erro": str(e)[:200]}
     time.sleep(0.7)
     return d
-base = {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401, "region": "sa", "localeInfo": "pt-BR"}
-d = get(base)
-lst = d.get("list") or []
-print("sem filtro:", len(lst), "chaves:", sorted(lst[0].keys()) if lst else d)
-for k in ("classId", "pcId", "className", "classText"):
-    print(" ", k, collections.Counter(str(r.get(k)) for r in lst).most_common(12))
-print("pagina:", {k: v for k, v in d.items() if k != "list"})
-for nome, extra in [("classId=12", {"classId": 12}), ("classIds=12", {"classIds": 12}), ("pcId=12", {"pcId": 12}),
-                    ("classId=2", {"classId": 2}), ("classId=12 keyword e", {"classId": 12, "keyword": "e"})]:
-    q = dict(base); q.update(extra)
+def conta(l): return collections.Counter(str(r.get("classId", r.get("pcId"))) for r in l).most_common(12)
+bases = {
+ "sem region": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401},
+ "region la": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401, "region": "la"},
+ "region sa": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1401, "region": "sa"},
+ "raceId sa": {"keyword": "a", "size": 200, "page": 1, "raceId": 1, "serverId": 1401, "region": "sa"},
+ "so keyword": {"keyword": "a", "size": 50, "page": 1},
+ "nae (controle)": {"keyword": "a", "size": 200, "page": 1, "race": 1, "serverId": 1101, "region": "nae", "localeInfo": "pt-BR"},
+}
+boa = None
+for n, q in bases.items():
     d = get(q); l = d.get("list") or []
-    print(nome, "->", len(l), collections.Counter(str(r.get("classId", r.get("pcId"))) for r in l).most_common(5), {k: v for k, v in d.items() if k != "list"} if not l else "")
-# pagina 2..5 sem filtro: procurar qualquer 12
-c = collections.Counter()
-for pg in range(1, 8):
-    q = dict(base); q["page"] = pg; q["keyword"] = "o"
-    l = get(q).get("list") or []
-    for r in l: c[str(r.get("classId", r.get("pcId")))] += 1
-print("varias paginas keyword o:", c.most_common())
+    print(n, "->", len(l), (sorted(l[0].keys()) if l else d.get("pagination", d)), conta(l))
+    if l and not boa and "nae" not in n: boa = q
+if boa:
+    print("usando", boa)
+    for extra in ({"classId": 12}, {"classIds": 12}, {"pcId": 12}, {"classId": 2}, {"class": 12}):
+        q = dict(boa); q.update(extra); l = get(q).get("list") or []
+        print(extra, "->", len(l), conta(l))
+    c = collections.Counter()
+    for kw in "aeiou":
+        for pg in range(1, 4):
+            q = dict(boa); q["page"] = pg; q["keyword"] = kw
+            for r in get(q).get("list") or []: c[str(r.get("classId", r.get("pcId")))] += 1
+    print("varias buscas sem filtro:", c.most_common())
