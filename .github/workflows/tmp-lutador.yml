@@ -1,0 +1,10 @@
+name: tmp-lutador
+on:
+  push:
+    branches: [tmp-lutador-2912]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tmp/teste_lutador.py
