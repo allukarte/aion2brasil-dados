@@ -9,7 +9,7 @@ Este script roda antes do robô Go: para cada servidor do LatAm (uma vez por sem
 os Lutadores e põe na lista com c=12. O robô Go depois consulta o CP deles (fila começa pelos sem consulta).
 Uso: python3 estigmas/lutadores_latam.py [MINUTOS]   (padrão 15)
 """
-import datetime, gzip, json, os, sys, time, urllib.parse, urllib.request
+import datetime, gzip, json, os, re, sys, time, urllib.parse, urllib.request
 
 BUSCA = "https://api-search.plaync.com/aion2global/search/v2/character"
 UA = "robo-aion2brasil (+https://www.aion2brasil.com.br)"
@@ -20,6 +20,7 @@ MAX = float(sys.argv[1]) if len(sys.argv) > 1 else 15
 INI = time.time()
 HOJE = datetime.date.today().isoformat()
 CONTROLE = "estado/lutadores-latam.json"
+TAG = re.compile(r"<[^>]+>")  # a busca devolve o nome com <strong> em volta da letra buscada
 
 
 def tempo():
@@ -73,12 +74,13 @@ for s in sorted(sv, key=lambda x: ctl.get(str(x["serverId"]), {}).get("dia", "")
                 if r.get("pcId") not in PCID or not r.get("characterId"):
                     continue
                 cid = urllib.parse.unquote(r["characterId"])
+                nome = TAG.sub("", r.get("name") or "")
                 p = P.get(cid)
                 if p is None:
-                    P[cid] = {"n": r.get("name", ""), "c": 12, "l": r.get("level") or 0, "r": s["raceId"], "v": HOJE}
+                    P[cid] = {"n": nome, "c": 12, "l": r.get("level") or 0, "r": s["raceId"], "v": HOJE}
                     novos += 1
                 else:
-                    p["c"] = 12; p["l"] = r.get("level") or p.get("l", 0); p["n"] = r.get("name") or p.get("n", "")
+                    p["c"] = 12; p["l"] = r.get("level") or p.get("l", 0); p["n"] = nome or p.get("n", "")
                 achados += 1
             pag = (d or {}).get("pagination") or {}
             if not lst or pg >= (pag.get("endPage") or 1):
