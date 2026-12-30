@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-30",
  "obs": "Horários em UTC (Brasília = UTC-3). aprox=true: abre junto com a manutenção desse dia, horário exato a confirmar. Fontes: avisos oficiais da NC (Season 2 Preview de 11/12/2026 e notas de patch).",
  "ev": [
   {
@@ -64,20 +64,18 @@
   {
    "id": "outland",
    "cat": "dungeon",
-   "t": "Abismo Exterior (Outland)",
-   "ini": "2026-12-30T06:30:00Z",
-   "aprox": true,
-   "d": "Battle royale PvP de 100 jogadores, nível 45+. Todos nivelados.",
-   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+   "t": "Vastidão do Abismo",
+   "ini": "2026-12-30T10:00:00Z",
+   "d": "Battle royale JvJ solo de cerca de 100 jogadores. Nível 45 e item 1.000. Partidas a cada 30 minutos em dois horários do dia; dá Moedas do Andarilho (Estilhaços de Estigma) e um título.",
+   "l": "2026/10/noticias-e-mais.html"
   },
   {
    "id": "camada",
    "cat": "dungeon",
-   "t": "Camada Intermediária do Abismo",
-   "ini": "2026-12-30T06:30:00Z",
-   "aprox": true,
-   "d": "Luta no chão, sem voo. Entrada planejada: cerca de 200 mil.",
-   "l": "2026/12/aion-2-temporada-2-guia-completo-de.html"
+   "t": "Piso Intermediário do Abismo de Reshanta",
+   "ini": "2026-12-30T10:00:00Z",
+   "d": "Luta no chão, sem voo. 1 hora por semana (mais com as Pedras da Fenda), Cerco de Artefatos na quinta e no sábado e 4 chefes novos.",
+   "l": "2026/10/noticias-e-mais.html"
   },
   {
    "id": "corredor",
@@ -363,6 +361,42 @@
    "ini": "2026-12-16T10:00:00Z",
    "fim": "2027-03-10T06:30:00Z",
    "d": "O passe da Temporada 2: 100 níveis, trilha grátis e Premium de 1.500 Quna. Limite de 50.000 de EXP por semana.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "manut-3012",
+   "cat": "sistema",
+   "t": "Manutenção de 30/12",
+   "ini": "2026-12-30T06:30:00Z",
+   "fim": "2026-12-30T10:00:00Z",
+   "d": "Servidores fora das 03:30 às 07:00 de Brasília.",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "presenca-2027",
+   "cat": "evento",
+   "t": "Presença 2027: Uma Nova Jornada de Luz",
+   "ini": "2026-12-30T10:00:00Z",
+   "fim": "2027-02-03T06:30:00Z",
+   "d": "28 dias de presença: Energia de Od, Pedras de Ressurreição, Cristais da Alma, Óculos de Festa de 2027 (dia 7), Chaves de Cubo Oculto (dia 14) e Pedras de Sintonização (dia 28).",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "baus-2027",
+   "cat": "loja",
+   "t": "Baús de Ano Novo por 2.027 Kinah",
+   "ini": "2026-12-30T10:00:00Z",
+   "fim": "2027-01-20T06:30:00Z",
+   "d": "Loja › Evento: Baú de Suporte de Combate e Baú de Suporte ao Crescimento, 2.027 Kinah cada, um por servidor (nível 10+).",
+   "l": "2026/10/noticias-e-mais.html"
+  },
+  {
+   "id": "impulso-abismo",
+   "cat": "evento",
+   "t": "Impulso do Abismo",
+   "ini": "2026-12-30T10:00:00Z",
+   "fim": "2027-01-20T06:30:00Z",
+   "d": "Mais Kinah (vinculado) e Pontos do Abismo no Abismo Inferior e no Piso Intermediário.",
    "l": "2026/10/noticias-e-mais.html"
   }
  ]
