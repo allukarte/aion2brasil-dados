@@ -1,0 +1,28 @@
+name: lutadores-cp
+# Lê o CP dos Lutadores do LatAm que estão sem CP (o robô Go não consegue para a maioria).
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: 'tempo máximo'
+        default: '25'
+permissions:
+  contents: write
+concurrency: robo
+jobs:
+  cp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler CP
+        run: python3 estigmas/lutadores_cp.py ${{ github.event.inputs.minutos || '25' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "robo-aion2brasil"
+          git config user.email "robo-aion2brasil@users.noreply.github.com"
+          git add -A estado
+          git commit -m "Robô: CP dos Lutadores $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
