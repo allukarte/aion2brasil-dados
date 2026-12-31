@@ -38,6 +38,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python3 estigmas/lutadores_latam.py 15
+      - name: CP dos Lutadores (o robô Go falha na maioria)
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python3 estigmas/lutadores_cp.py 20
       - uses: actions/setup-go@v5
         if: steps.hoje.outputs.pular != '1'
         with:
