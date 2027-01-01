@@ -1,0 +1,170 @@
+<style>
+/* CONFIGURAÇÃO GERAL */
+.post-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', sans-serif;
+    color: #c9d1d9;
+}
+
+/* FAIXA (BANNER) */
+.banner-slot {
+    width: 100%;
+    margin-bottom: 30px;
+    /* COR ALTERADA PARA VERDE */
+    border-bottom: 2px solid #00f2ff;
+    display: block;
+}
+.banner-slot img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* MINIATURAS (THUMBNAILS) */
+.image-wrapper {
+    margin-bottom: 40px;
+    text-align: center;
+}
+.image-wrapper h3 {
+    /* Cor verde já existente */
+    color: #00f2ff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold;
+}
+.thumbnail {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: transform 0.2s, border-color 0.2s;
+    display: block;
+}
+.thumbnail:hover {
+    /* COR ALTERADA PARA VERDE */
+    border-color: #00f2ff;
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+/* LIGHTBOX (ZOOM) - CORRIGIDO E FORÇADO */
+.lightbox-target {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.95);
+    width: 100%;
+    height: 100%;
+    visibility: hidden; 
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 9999999 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* QUANDO CLICADO (ATIVO) */
+.lightbox-target:target {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.lightbox-target img {
+    max-height: 90vh;
+    max-width: 95vw;
+    /* CORES ALTERADAS PARA VERDE (Glow e Borda) */
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.3);
+    border: 2px solid #00f2ff;
+    border-radius: 4px;
+    object-fit: contain;
+}
+
+/* BOTÃO FECHAR */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #fff;
+    font-size: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    z-index: 10000000;
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+}
+.close-btn:hover {
+    /* COR ALTERADA PARA VERDE */
+    color: #00f2ff;
+    background: rgba(255,255,255,0.1);
+}
+
+/* FUNDO CLICÁVEL PARA FECHAR */
+.close-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: default;
+    z-index: -1;
+}
+</style>
+
+<div class="post-container">
+
+    <div class="banner-slot">
+        <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/faixa-extracao.webp" alt="Título do Post">
+    </div>
+
+    <div class="image-wrapper">
+        <h3>Pontos e Opções de UP (Clique para ampliar)</h3>
+        <a href="#img1">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/1-hPWq1xKM.webp" class="thumbnail" alt="Extração">
+        </a>
+        <div class="lightbox-target" id="img1">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/1-hPWq1xKM.webp" alt="Zoom 1">
+            <a class="close-btn" href="#_">&times;</a>
+            <a href="#_" class="close-bg"></a>
+        </div>
+    </div>
+
+    <div class="image-wrapper">
+        <h3>Informações sobre atributos (Clique para ampliar)</h3>
+        <a href="#img2">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/2-xTDS3H95.webp" class="thumbnail" alt="Atributos">
+        </a>
+        <div class="lightbox-target" id="img2">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/2-xTDS3H95.webp" alt="Zoom 2">
+            <a class="close-btn" href="#_">&times;</a>
+            <a href="#_" class="close-bg"></a>
+        </div>
+    </div>
+
+    <div class="image-wrapper">
+        <h3>Tela do Jogo - Momento da Extração</h3>
+        <a href="#img3">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/3.webp" class="thumbnail" alt="Explicação Extra">
+        </a>
+        <div class="lightbox-target" id="img3">
+            <img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/3.webp" alt="Zoom 3">
+            <a class="close-btn" href="#_">&times;</a>
+            <a href="#_" class="close-bg"></a>
+        </div>
+    </div>
+
+</div>

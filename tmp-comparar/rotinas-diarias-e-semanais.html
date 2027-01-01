@@ -1,0 +1,385 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== ROTINA DIÁRIA E SEMANAL - AION 2 BRASIL ===== */
+.a2r {
+  --bg: #05070b; --panel: #0d1117; --line: #222b38;
+  --cyan: #00f2ff; --purple: #bd00ff; --gold: #ffc23d; --red: #ff4d6d; --green: #39e58c; --blue: #4d9bff; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2;
+  background: var(--bg);
+  background-image: linear-gradient(rgba(0,242,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(0,242,255,.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.6;
+  border-radius: 14px; padding: 28px 18px 36px; box-sizing: border-box; overflow: hidden;
+}
+.a2r *, .a2r *::before, .a2r *::after { box-sizing: border-box; }
+.a2r .wrap { max-width: 980px; margin: 0 auto; }
+.a2r h2, .a2r h3, .a2r .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2r p { margin: 0 0 10px; }
+.a2r a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+.a2r b { color: #fff; }
+.a2r .muted { color: var(--dim); font-size: 13px; }
+
+.a2r .hero { text-align: center; padding: 20px 10px 16px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.a2r .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--cyan); border: 1px solid rgba(0,242,255,.5); border-radius: 999px; padding: 4px 12px; margin-bottom: 12px; }
+.a2r .hero h2 { font-size: 2.3rem; line-height: 1.1; text-transform: uppercase; color: #fff; text-shadow: 0 0 22px rgba(0,242,255,.45); }
+.a2r .hero h2 span { color: var(--cyan); }
+.a2r .hero p { color: var(--dim); max-width: 660px; margin: 12px auto 0; }
+
+/* Relógios */
+.a2r .clocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.a2r .clk { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 12px; padding: 12px 14px; }
+.a2r .clk small { display: block; font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: 1px; }
+.a2r .clk strong { display: block; font-family: 'Rajdhani', sans-serif; font-size: 1.9rem; line-height: 1.1; color: #fff; font-variant-numeric: tabular-nums; }
+.a2r .clk span { font-size: 12.5px; color: var(--dim); }
+
+/* Barra de controle */
+.a2r .ctrl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 14px 0; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.a2r .chars { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.a2r .ch { font: 700 13px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; cursor: pointer; }
+.a2r .ch.on { background: rgba(0,242,255,.12); border-color: var(--cyan); color: var(--cyan); }
+.a2r .ch.add { color: var(--dim); border-style: dashed; }
+.a2r .lvsel { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--dim); }
+.a2r select, .a2r input[type=number] { font: 700 14px 'Segoe UI', sans-serif; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; }
+.a2r .btn { font: 700 12.5px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 8px; padding: 7px 11px; cursor: pointer; }
+.a2r .btn:hover { border-color: var(--cyan); color: var(--cyan); }
+
+/* Listas */
+.a2r .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.a2r .list { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.a2r .lh { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.a2r .ring { --p: 0; width: 54px; height: 54px; border-radius: 50%; background: conic-gradient(var(--c) calc(var(--p) * 1%), #1a222e 0); display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.a2r .ring span { width: 42px; height: 42px; border-radius: 50%; background: #0d1117; display: flex; align-items: center; justify-content: center; font: 700 .95rem 'Rajdhani', sans-serif; }
+.a2r .lh .tt { font-size: 1.35rem; color: #fff; text-transform: uppercase; }
+.a2r .lh small { display: block; font-size: 12.5px; color: var(--dim); }
+.a2r .it { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; padding: 9px 8px; border-radius: 10px; border: 1px solid transparent; transition: .15s; }
+.a2r .it + .it { border-top-color: #161d27; }
+.a2r .it:hover { background: rgba(255,255,255,.025); }
+.a2r .it.done { opacity: .55; }
+.a2r .it.done .nm { text-decoration: line-through; text-decoration-color: rgba(57,229,140,.7); }
+.a2r .it.lock { opacity: .35; }
+.a2r .ico { width: 34px; height: 34px; border-radius: 9px; background: #0b1018; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.a2r .nm { font-weight: 700; font-size: 14px; line-height: 1.25; }
+.a2r .meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
+.a2r .tg { font-size: 10.5px; font-weight: 700; letter-spacing: .5px; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); color: var(--dim); }
+.a2r .tg.hi { color: var(--red); border-color: rgba(255,77,109,.45); }
+.a2r .tg.md { color: var(--gold); border-color: rgba(255,194,61,.45); }
+.a2r .tg.lo { color: var(--dim); }
+.a2r .tg.sv { color: var(--purple); border-color: rgba(189,0,255,.45); }
+.a2r .tip { font-size: 12.5px; color: var(--dim); margin-top: 3px; display: none; }
+.a2r .it.open .tip { display: block; }
+.a2r .more { background: none; border: none; color: var(--dim); cursor: pointer; font-size: 12px; padding: 0; margin-left: 4px; }
+.a2r .cnt { display: flex; align-items: center; gap: 5px; }
+.a2r .cnt button { width: 28px; height: 28px; border-radius: 8px; border: 1px solid var(--line); background: #111823; color: var(--txt); font: 700 15px 'Segoe UI', sans-serif; cursor: pointer; line-height: 1; }
+.a2r .cnt button:hover { border-color: var(--cyan); color: var(--cyan); }
+.a2r .cnt b { min-width: 42px; text-align: center; font-family: 'Rajdhani', sans-serif; font-size: 1.05rem; }
+.a2r .chk { width: 30px; height: 30px; border-radius: 8px; border: 2px solid var(--line); background: #0b1018; cursor: pointer; color: #000; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.a2r .it.done .chk, .a2r .chk.on { background: var(--green); border-color: var(--green); }
+.a2r .note { font-size: 12px; color: var(--dim); margin-top: 8px; }
+
+/* Odyle */
+.a2r .ody { display: grid; grid-template-columns: 1fr 1.2fr; gap: 16px; background: linear-gradient(135deg, rgba(189,0,255,.1), rgba(0,242,255,.06)); border: 1px solid rgba(189,0,255,.45); border-radius: 14px; padding: 16px; margin-top: 14px; }
+.a2r .ody .tt { font-size: 1.3rem; color: #fff; }
+.a2r .ebar { height: 18px; background: #0b0f16; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin: 10px 0 4px; }
+.a2r .ebar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #8b2be2, var(--purple), #ff6ec7); transition: width .3s; }
+.a2r .eout { font-size: 14px; }
+.a2r .eout .big { font-family: 'Rajdhani', sans-serif; font-size: 1.7rem; color: #fff; line-height: 1.1; }
+.a2r label.cb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--dim); margin-top: 8px; cursor: pointer; }
+.a2r label.cb input { accent-color: #bd00ff; width: 16px; height: 16px; }
+
+.a2r .route { margin-top: 14px; background: rgba(0,242,255,.06); border: 1px solid rgba(0,242,255,.35); border-radius: 14px; padding: 14px 16px; }
+.a2r .route .tt { font-size: 1.2rem; color: #fff; margin-bottom: 6px; }
+.a2r .route ol { margin: 0; padding-left: 20px; font-size: 14px; }
+.a2r .route li { margin: 4px 0; }
+.a2r .foot { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--dim); }
+.a2r .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: #111823; border: 1px solid var(--green); color: var(--txt); border-radius: 10px; padding: 9px 16px; font-size: 13px; opacity: 0; transition: .25s; pointer-events: none; z-index: 50; }
+.a2r .toast.show { opacity: 1; transform: translateX(-50%); }
+
+/* Agenda de hoje */
+.a2r .ag { margin-top: 14px; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.a2r .ag-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; margin-bottom: 10px; }
+.a2r .ag-h .tt { font-size: 1.35rem; color: #fff; text-transform: uppercase; }
+.a2r .ag-h small { font-size: 12.5px; color: var(--dim); }
+.a2r .nx { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.a2r .nxc { background: #0b1018; border: 1px solid var(--line); border-left: 3px solid var(--c); border-radius: 10px; padding: 8px 10px; min-width: 0; }
+.a2r .nxc small { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: var(--c); }
+.a2r .nxc b { display: block; font-size: 13.5px; line-height: 1.25; margin: 2px 0; }
+.a2r .nxc .cdn { font: 700 1.2rem 'Rajdhani', sans-serif; color: #fff; font-variant-numeric: tabular-nums; }
+.a2r .nxc.live { box-shadow: 0 0 0 1px var(--c), 0 0 14px rgba(57,229,140,.18); }
+.a2r .nxc.live .cdn { color: var(--green); }
+.a2r .hrs { display: grid; grid-template-columns: repeat(12, 1fr); gap: 5px; margin-top: 12px; }
+.a2r .hr { position: relative; background: #0b1018; border: 1px solid var(--line); border-radius: 8px; padding: 5px 2px 4px; text-align: center; cursor: pointer; color: var(--txt); font: 700 12px 'Segoe UI', sans-serif; min-height: 50px; }
+.a2r .hr em { display: block; font-style: normal; font-size: 13px; line-height: 1.3; letter-spacing: -1px; }
+.a2r .hr.past { opacity: .38; }
+.a2r .hr.now { border-color: var(--cyan); background: rgba(0,242,255,.12); box-shadow: 0 0 10px rgba(0,242,255,.3); }
+.a2r .hr.sel { outline: 2px solid var(--gold); outline-offset: 1px; }
+.a2r .hdet { margin-top: 10px; background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; }
+.a2r .hdet .tt { font-size: 1.1rem; color: #fff; margin-bottom: 4px; }
+.a2r .hdet ul { margin: 0; padding-left: 18px; }
+.a2r .hdet li { margin: 3px 0; }
+.a2r .lgd { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 8px; font-size: 12px; color: var(--dim); }
+
+@media (max-width: 780px) {
+  .a2r { padding: 20px 12px 28px; font-size: 14.5px; }
+  .a2r .hero h2 { font-size: 1.75rem; }
+  .a2r .clocks { grid-template-columns: 1fr; }
+  .a2r .cols, .a2r .ody { grid-template-columns: 1fr; }
+  .a2r .clk strong { font-size: 1.6rem; }
+  .a2r .nx { grid-template-columns: 1fr 1fr; }
+  .a2r .hrs { grid-template-columns: repeat(6, 1fr); }
+}
+</style>
+
+<div class="a2r">
+<div class="wrap">
+  <div class="hero">
+    <span class="tag">Rotina · Servidor Global</span>
+    <h2>Rotina <span>diária e semanal</span></h2>
+    <p>O checklist que zera sozinho no reset do jogo. Marque o que já fez, acompanhe quanto falta para o próximo reset e não perca mais nenhuma recompensa que não acumula.</p>
+  </div>
+
+  <div class="clocks">
+    <div class="clk" style="--c:var(--cyan)"><small>⏰ Próximo reset diário</small><strong id="a2r-cd">--:--:--</strong><span id="a2r-cdt"></span></div>
+    <div class="clk" style="--c:var(--purple)"><small>📅 Próximo reset semanal</small><strong id="a2r-cw">--</strong><span id="a2r-cwt"></span></div>
+    <div class="clk" style="--c:var(--gold)"><small>🌎 Horário dos resets</small><strong id="a2r-hr">04:00</strong><span>Horário de Brasília · semanal na quarta-feira</span></div>
+  </div>
+
+  <div class="ag" id="a2r-ag">
+    <div class="ag-h"><div class="tt">📆 Agenda de hoje</div><small id="a2r-agd">Horário de Brasília</small></div>
+    <div class="nx" id="a2r-nx"></div>
+    <div class="hrs" id="a2r-hrs"></div>
+    <div class="hdet" id="a2r-hdet"></div>
+    <div class="lgd"><span>⏳ Fenda Espaço-Temporal</span><span>🔄 Reset</span><span>👹 Chefes do Abismo</span><span>⚔️ Cerco do Artefato</span><span>👑 Argo, Rei dos Espíritos</span><span>🔧 Manutenção (previsão)</span><span>Toda hora: 🎪 Shugo Festa no :00 e 🌌 Invasão Dimensional no :30</span><span>Na quarta, durante a manutenção, nada disso acontece.</span></div>
+  </div>
+
+  <div class="ctrl">
+    <div class="chars" id="a2r-chars"></div>
+    <div class="lvsel"><span>Nível do personagem:</span><select id="a2r-lv"><option value="1">1 a 19</option><option value="20">20 a 21</option><option value="22">22 a 44</option><option value="45" selected>45</option></select>
+      <button type="button" class="btn" id="a2r-clear">↺ Desmarcar tudo</button></div>
+  </div>
+
+  <div class="cols">
+    <div class="list" id="a2r-day"></div>
+    <div class="list" id="a2r-week"></div>
+  </div>
+
+  <div class="ody">
+    <div>
+      <div class="tt">🔮 Energia de Od</div>
+      <p class="muted">Recarrega <b>15 a cada 3 horas</b> (120 por dia) a partir do nível 22. O que passar do limite é perdido. Gaste nos baús de Conquista e Exploração primeiro, depois na Transcendência.</p>
+      <label class="muted" for="a2r-en">Quanto você tem agora?</label>
+      <input type="number" id="a2r-en" min="0" max="840" value="300" style="width:120px;margin-left:6px">
+      <label class="cb"><input type="checkbox" id="a2r-mem"> Tenho assinatura (limite 840)</label>
+    </div>
+    <div class="eout">
+      <div class="ebar"><i id="a2r-eb"></i></div>
+      <div class="muted" id="a2r-ec"></div>
+      <div class="big" id="a2r-et"></div>
+      <div id="a2r-ed"></div>
+    </div>
+  </div>
+
+  <div class="route">
+    <div class="tt">🗺️ Rotina sugerida (30 a 40 minutos por dia)</div>
+    <ol>
+      <li>Pegue a <b>recompensa de presença</b> e faça as <b>Missões de Dever</b> no seu personagem principal.</li>
+      <li>Use as <b>chaves da Shugo Festa</b> na próxima Shugo Festa (de hora em hora, no minuto 00).</li>
+      <li>Gaste as tentativas de <b>Pesadelo</b>. Elas só são gastas quando o chefe morre.</li>
+      <li>Gaste a <b>Energia de Od</b> se estiver perto do limite.</li>
+      <li><b>Uma vez por semana</b>, na terça à noite: Rito de Ascensão, o resto da Masmorra Diária, os Pergaminhos de Ordem, o craft de Od (Transmutação) e o Passe de Daeva.</li>
+    </ol>
+  </div>
+
+  <div class="foot">
+    Reset diário às 07:00 UTC (04:00 em Brasília) e semanal na quarta-feira, no mesmo horário, no servidor global. Contadores e níveis: <a href="https://daevaguides.com/en/guides/daily-weekly-checklist/" target="_blank" rel="noopener">Daeva Guides</a> e <a href="https://metabot.gg/en/aion-2/weekly-reset" target="_blank" rel="noopener">MetaBot.gg</a> (dados do cliente global), com prints do jogo. Algumas fontes discordam dos limites; confira os contadores dentro do jogo. As marcações ficam salvas só neste navegador.
+  </div>
+  <div class="toast" id="a2r-toast"></div>
+</div>
+</div>
+
+<script>
+//<![CDATA[
+(function () {
+  var root = document.querySelector('.a2r');
+  if (!root) return;
+  function $(s) { return root.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(root.querySelectorAll(s)); }
+
+  /* itens: id, emoji, nome, n\u00EDvel, m\u00E1ximo (0 = s\u00F3 marcar), escopo (c = personagem, s = servidor), prioridade, detalhe, dica */
+  var DAY = [
+    ['att', '\uD83C\uDF81', 'Recompensa de presen\u00E7a', 1, 0, 'c', 'hi', '1 por dia', 'Pegue logo que entrar no jogo. Na aba Presen\u00E7a tamb\u00E9m est\u00E3o Registros da Segunda Jornada (at\u00E9 20/01) e a Presen\u00E7a da Temporada 2 (at\u00E9 10/03). At\u00E9 31/12, entrar no jogo tamb\u00E9m rende um presente por dia pelo correio, por conta.'],
+    ['duty', '\uD83D\uDCDC', 'Miss\u00F5es de Dever (Di\u00E1rio, tecla J)', 45, 5, 's', 'hi', '5 conclus\u00F5es por dia por servidor', 'D\u00E1 para ter at\u00E9 20 em andamento, mas s\u00F3 5 pagam por dia. Cada uma d\u00E1 Kinah e 2.500 Pontos do Abismo. Fa\u00E7a no personagem principal.'],
+    ['night', '\uD83D\uDC79', 'Pesadelo', 45, 2, 'c', 'hi', 'o ideal \u00e9 2 por dia \u00b7 acumula at\u00e9 14', 'A tentativa s\u00F3 \u00E9 gasta quando o chefe morre: d\u00E1 para testar a luta de gra\u00E7a. Ordem: chefes cinza, verdes e por \u00FAltimo o chefe final. Depois de vencer um chefe, o Bilhete de Conclus\u00E3o Imediata repete a recompensa sem lutar (ainda gasta 1 tentativa).'],
+    ['shugo', '\uD83C\uDFAA', 'Chaves da Shugo Festa', 45, 2, 's', 'md', '2 por dia \u00B7 acumula at\u00E9 12 (21 com assinatura)', 'A Shugo Festa abre de 1 em 1 hora, na hora cheia. N\u00E3o deixe as chaves chegarem no limite.'],
+    ['dim', '\uD83D\uDD37', 'Invas\u00E3o Dimensional', 45, 1, 's', 'lo', '1 chave por dia \u00B7 acumula at\u00E9 7', 'Participar da luta contra o chefe da fenda d\u00E1 cartas de recompensa.']
+  ];
+  var WEEK = [
+    ['asc', '\uD83C\uDFDB\uFE0F', 'Rito de Ascens\u00E3o', 45, 3, 's', 'hi', '3 entradas por semana por servidor', 'Fica na aba Masmorra de Crescimento e pede Poder de Combate. At\u00E9 5 mortes e 18 minutos por entrada. Fa\u00E7a no principal, antes do reset de quarta.'],
+    ['dd', '\uD83D\uDD73\uFE0F', 'Masmorra Di\u00E1ria (Fresta Desconhecida)', 30, 14, 's', 'hi', '14 entradas por semana por servidor', 'Apesar do nome, o limite \u00E9 semanal. A recompensa depende da velocidade. S\u00E3o tr\u00EAs masmorras dividindo as entradas: Base de Pesquisa Biol\u00F3gica de Daevas, Reposit\u00F3rio de Odium (d\u00E1 Ba\u00FAs de Cristal com Cristais da Alma para pets) e Dep\u00F3sito Secreto de Crobakhi (d\u00E1 kinah Vinculado pelos pontos de conclus\u00E3o, at\u00E9 500 mil).'],
+    ['morph', '\u2697\uFE0F', 'Craft de Od (Transmuta\u00E7\u00E3o)', 22, 4, 'c', 'hi', '4 por personagem', 'Se n\u00E3o fizer, perde. Vale em cada personagem, inclusive nos alts.'],
+    ['morphs', '\u2697\uFE0F', 'Craft de Od do servidor', 22, 16, 's', 'hi', '16 por servidor', 'Os 16 do servidor s\u00E3o divididos entre os personagens: fa\u00E7a no principal.'],
+    ['pass', '\uD83C\uDFAB', 'Passe de Daeva e Miss\u00F5es de Temporada', 1, 0, 'c', 'hi', 'Nova Onda: 50.000 de EXP por semana \u00B7 Chamado de AION: 15.000', 'S\u00E3o dois passes ao mesmo tempo: Nova Onda (at\u00E9 10/03) e Chamado de AION (at\u00E9 13/01). O limite \u00E9 por personagem.'],
+    ['cmd', '\uD83D\uDCE6', 'Pergaminhos de Ordem', 45, 12, 's', 'md', 'Regi\u00E3o: 12 por semana \u00B7 Abismo (Leste de Latesran): 20, 5 de cada grau', 'Compre na Loja de Pergaminho de Ordem. Cada miss\u00E3o tem recompensa b\u00E1sica fixa e uma aleat\u00F3ria, que d\u00E1 para sortear de novo at\u00E9 10 vezes, mas s\u00F3 antes de aceitar a miss\u00E3o.'],
+    ['conq', '\uD83D\uDDE1\uFE0F', 'Conquista e Transcend\u00EAncia', 45, 20, 's', 'hi', '20 cubos por semana por servidor, somando as duas', 'Contador \u00FAnico das duas. Sair sem abrir o Cubo de Energia de Od gasta a tentativa do mesmo jeito; quando zera, s\u00F3 volta na quarta. As miss\u00F5es semanais da Transcend\u00EAncia d\u00E3o 4 Pedras de Sintoniza\u00E7\u00E3o cada, at\u00E9 12 por semana. Cada cubo gasta a Energia de Od 1 vez sem assinatura e 2 vezes com.'],
+    ['expl', '\uD83E\uDDED', 'Explora\u00E7\u00E3o', 20, 0, 's', 'md', 'Sem limite de entradas \u00B7 Kinah cheio at\u00E9 40 partidas', 'Depois de 40 partidas na semana (por servidor), o Kinah do cubo cai: 80% at\u00E9 50, 60% at\u00E9 60, 40% at\u00E9 70 e 20% depois. A barra de Recompensa garantida d\u00E1 um ba\u00FA quando enche.'],
+    ['campo', '\uD83C\uDFD4\uFE0F', 'Chefes de campo (Enfrente os Fortes)', 45, 5, 'c', 'md', '5 passos por semana', 'Derrote de 1 a 5 chefes de campo nomeados. As miss\u00F5es d\u00E3o Moedas da Temporada 2 e Pedras de Sintoniza\u00E7\u00E3o. Veja quando cada um renasce no Boss Timer.'],
+    ['shugow', '\uD83C\uDFAA', 'Miss\u00E3o semanal da Shugo Festa', 45, 1, 'c', 'md', '1 por semana', 'D\u00E1 Pontos do Abismo sem precisar de JxJ.'],
+    ['sanct', '\uD83D\uDC32', 'Santu\u00E1rio (raides)', 45, 4, 'c', 'md', '4 tentativas por raide', 'Chefe final por semana: 1 na Ludra (F\u00E1cil, M\u00E9dio e Dif\u00EDcil juntos).'],
+    ['abyss', '\u23F3', 'Tempo no Abismo', 45, 2, 'c', 'lo', '1 h no Piso Inferior e 1 h no Piso Exterior', 'Para somar tempo, compre Pedras da Fenda na Associa\u00E7\u00E3o Brisa por 10.000 de Kinah: 6 do Piso Inferior e 2 do Piso Exterior por semana, por servidor.']
+  ];
+
+  /* Reset: 07:00 UTC; semanal na quarta (getUTCDay 3) */
+  function lastDaily(now) { var d = new Date(now); d.setUTCHours(7, 0, 0, 0); if (d > now) d.setUTCDate(d.getUTCDate() - 1); return d.getTime(); }
+  function lastWeekly(now) { var d = new Date(lastDaily(now)); while (d.getUTCDay() !== 3) d.setUTCDate(d.getUTCDate() - 1); return d.getTime(); }
+
+  var KEY = 'a2r-rotina-v1';
+  var st = { chars: ['Principal'], cur: 0, lv: 45, d: {}, w: {}, ds: 0, ws: 0, en: 300, mem: false, srv: { d: {}, w: {} } };
+  try { var sv = JSON.parse(localStorage.getItem(KEY) || 'null'); if (sv && sv.chars) st = Object.assign(st, sv); } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function checkReset(silent) {
+    var now = new Date(), ld = lastDaily(now), lw = lastWeekly(now), msg = [];
+    if (st.ds && st.ds < ld) { st.d = {}; st.srv.d = {}; msg.push('di\u00E1rio'); }
+    if (st.ws && st.ws < lw) { st.w = {}; st.srv.w = {}; msg.push('semanal'); }
+    st.ds = ld; st.ws = lw; save();
+    if (msg.length && !silent) toast('\uD83D\uDD04 Reset ' + msg.join(' e ') + ': a lista foi zerada.');
+    return msg.length;
+  }
+  function bucket(kind, scope) {
+    if (scope === 's') return st.srv[kind];
+    var all = st[kind]; if (!all[st.cur]) all[st.cur] = {}; return all[st.cur];
+  }
+  function toast(m) { var t = $('#a2r-toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove('show'); }, 2200); }
+
+  function renderList(el, kind, list, title, sub, color) {
+    var done = 0, tot = 0, h = '';
+    list.forEach(function (x) {
+      var lock = st.lv < x[3], b = bucket(kind, x[5]), v = b[x[0]] || 0, max = x[4], isDone = max ? v >= max : !!v;
+      if (!lock) { tot++; if (isDone) done++; }
+      h += '<div class="it' + (isDone ? ' done' : '') + (lock ? ' lock' : '') + '" data-id="' + x[0] + '"><div class="ico">' + x[1] + '</div><div>' +
+        '<div class="nm">' + x[2] + '<button type="button" class="more" data-more="1" aria-label="Dica">\u24D8</button></div>' +
+        '<div class="meta"><span class="tg ' + x[6] + '">' + ({ hi: 'PRIORIDADE ALTA', md: 'M\u00C9DIA', lo: 'BAIXA' })[x[6]] + '</span>' + (x[5] === 's' ? '<span class="tg sv">POR SERVIDOR</span>' : '') +
+        '<span class="tg">' + (lock ? '\uD83D\uDD12 n\u00EDvel ' + x[3] : x[7]) + '</span></div><div class="tip">\uD83D\uDCA1 ' + x[8] + '</div></div>' +
+        (lock ? '<span></span>' : max ? '<div class="cnt"><button type="button" data-k="' + kind + '" data-d="-1">\u2212</button><b>' + v + '/' + max + '</b><button type="button" data-k="' + kind + '" data-d="1">+</button></div>' :
+          '<button type="button" class="chk" data-k="' + kind + '" data-t="1">' + (v ? '\u2713' : '') + '</button>') + '</div>';
+    });
+    var p = tot ? Math.round(done / tot * 100) : 0;
+    el.innerHTML = '<div class="lh"><div class="ring" style="--c:' + color + ';--p:' + p + '"><span>' + p + '%</span></div><div><div class="tt">' + title + '</div><small>' + sub + ' \u00B7 ' + done + ' de ' + tot + ' feitos</small></div></div>' + h +
+      '<div class="note">Itens <b>POR SERVIDOR</b> valem para todos os seus personagens: marcar em um marca em todos.</div>';
+  }
+  function render() {
+    $('#a2r-chars').innerHTML = st.chars.map(function (c, i) { return '<button type="button" class="ch' + (i === st.cur ? ' on' : '') + '" data-c="' + i + '">\uD83D\uDC64 ' + c + '</button>'; }).join('') +
+      (st.chars.length < 4 ? '<button type="button" class="ch add" data-add="1">\uFF0B Personagem</button>' : '');
+    $('#a2r-lv').value = st.lv;
+    renderList($('#a2r-day'), 'd', DAY, 'Di\u00E1rias', 'Zeram todo dia', 'var(--cyan)');
+    renderList($('#a2r-week'), 'w', WEEK, 'Semanais', 'Zeram toda quarta-feira', 'var(--purple)');
+    energy();
+  }
+
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function fmtLocal(t) { var d = new Date(t); return ['domingo', 'segunda', 'ter\u00E7a', 'quarta', 'quinta', 'sexta', 's\u00E1bado'][d.getDay()] + ', ' + two(d.getDate()) + '/' + two(d.getMonth() + 1) + ' \u00E0s ' + two(d.getHours()) + ':' + two(d.getMinutes()); }
+  function tick() {
+    var now = new Date(), nd = lastDaily(now) + 864e5, nw = lastWeekly(now) + 7 * 864e5, s = Math.max(0, Math.floor((nd - now) / 1000));
+    $('#a2r-cd').textContent = two(Math.floor(s / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60);
+    $('#a2r-cdt').textContent = 'No seu hor\u00E1rio: ' + fmtLocal(nd);
+    var w = Math.max(0, Math.floor((nw - now) / 1000)), dd = Math.floor(w / 86400), hh = Math.floor(w % 86400 / 3600), mm = Math.floor(w % 3600 / 60);
+    $('#a2r-cw').textContent = (dd ? dd + 'd ' : '') + hh + 'h ' + two(mm) + 'min';
+    $('#a2r-cwt').textContent = 'No seu hor\u00E1rio: ' + fmtLocal(nw);
+    if (checkReset(false)) render();
+  }
+  /* hor\u00E1rio local do reset */
+  (function () { var d = new Date(); d.setUTCHours(7, 0, 0, 0); var brt = ((7 - 3) + 24) % 24; var loc = two(d.getHours()) + ':' + two(d.getMinutes()); $('#a2r-hr').textContent = two(brt) + ':00'; if (d.getHours() !== brt) $('#a2r-hr').parentNode.querySelector('span').textContent = 'Hor\u00E1rio de Bras\u00EDlia (' + loc + ' no seu fuso) \u00B7 semanal na quarta'; })();
+
+  function energy() {
+    var cap = st.mem ? 840 : 560, cur = Math.max(0, Math.min(cap, +st.en || 0)), left = cap - cur;
+    $('#a2r-en').value = st.en; $('#a2r-mem').checked = st.mem;
+    $('#a2r-eb').style.width = (cur / cap * 100) + '%';
+    $('#a2r-ec').textContent = cur + ' de ' + cap + ' de energia';
+    if (left <= 0) { $('#a2r-et').textContent = '\u26A0\uFE0F Cheia!'; $('#a2r-ed').innerHTML = 'Voc\u00EA est\u00E1 <b>perdendo energia</b> agora. Gaste nos ba\u00FAs de Conquista ou Explora\u00E7\u00E3o.'; return; }
+    var hrs = Math.ceil(left / 15) * 3, when = Date.now() + hrs * 36e5;
+    $('#a2r-et').textContent = 'Enche em cerca de ' + (hrs >= 24 ? Math.floor(hrs / 24) + 'd ' + (hrs % 24) + 'h' : hrs + 'h');
+    $('#a2r-ed').innerHTML = 'Por volta de <b>' + fmtLocal(when) + '</b>. ' + (hrs <= 12 ? '\u23F0 Falta pouco: programe-se para gastar antes.' : 'Ainda d\u00E1 tempo, sem pressa.');
+  }
+
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var row = b.closest('.it');
+    if (b.hasAttribute('data-more')) { row.classList.toggle('open'); return; }
+    if (b.hasAttribute('data-c')) { st.cur = +b.getAttribute('data-c'); save(); render(); return; }
+    if (b.hasAttribute('data-add')) { var n = prompt('Nome do personagem:', 'Alt ' + st.chars.length); if (n) { st.chars.push(n.slice(0, 16)); st.cur = st.chars.length - 1; save(); render(); } return; }
+    if (b.id === 'a2r-clear') { if (confirm('Desmarcar tudo deste personagem (e os itens por servidor)?')) { st.d[st.cur] = {}; st.w[st.cur] = {}; st.srv = { d: {}, w: {} }; save(); render(); } return; }
+    if (row && b.hasAttribute('data-k')) {
+      var kind = b.getAttribute('data-k'), id = row.getAttribute('data-id'), list = kind === 'd' ? DAY : WEEK, x = list.filter(function (i) { return i[0] === id; })[0], bk = bucket(kind, x[5]);
+      if (b.hasAttribute('data-t')) bk[id] = bk[id] ? 0 : 1;
+      else bk[id] = Math.max(0, Math.min(x[4], (bk[id] || 0) + (+b.getAttribute('data-d'))));
+      save(); render();
+    }
+  });
+  $('#a2r-lv').addEventListener('change', function () { st.lv = +this.value; save(); render(); });
+  $('#a2r-en').addEventListener('input', function () { st.en = Math.max(0, Math.min(840, +this.value || 0)); save(); energy(); });
+  $('#a2r-mem').addEventListener('change', function () { st.mem = this.checked; save(); energy(); });
+
+
+  /* ===== AGENDA DE HOJE (hor\u00E1rio de Bras\u00EDlia, UTC-3) =====
+     O servidor da Am\u00E9rica Latina usa o hor\u00E1rio de Bras\u00EDlia.
+     Fenda: a cada 3 h (02, 05 ... 23), entrada 10 min. Shugo Festa: toda hora no :00, entrada 3 min.
+     Invas\u00E3o Dimensional: toda hora no :30. Reset: 04:00 (semanal na quarta).
+     Vigilante Kairah: a cada 3 h (01, 04 ... 22). Cerco do Artefato: quinta e s\u00E1bado 21:00,
+     Executores 21:30. Argo, Rei dos Esp\u00EDritos: todo dia 10:30 e 22:30. Senhor Guardi\u00E3o Nahma (e Nahma Furioso na Intermedi\u00E1ria): sexta e domingo 21:00.
+     Reshanta Intermedi\u00E1ria: Ducal, Marakha e Dramos quinta e s\u00E1bado 21:30.
+     Manuten\u00E7\u00E3o: quarta 03:30 (previs\u00E3o pelo padr\u00E3o). */
+  var BR = 3 * 36e5, agSel = null;
+  function brNow() { return new Date(Date.now() - BR); }
+  function special(dow, h) {
+    var l = [];
+    if (dow === 3 && h === 3) l.push(['\uD83D\uDD27', 'Manuten\u00E7\u00E3o semanal (previs\u00E3o)', '03:30', 'Come\u00E7a por volta das 03:30. Confira o aviso oficial.']);
+    if (h === 4) l.push(['\uD83D\uDD04', dow === 3 ? 'Reset di\u00E1rio e semanal' : 'Reset di\u00E1rio', '04:00', dow === 3 ? 'Zeram as listas di\u00E1ria e semanal.' : 'Zera a lista di\u00E1ria.']);
+    if (h % 3 === 2) l.push(['\u23F3', 'Fenda Espa\u00E7o-Temporal', p2h(h) + ':00', 'O portal aceita entrada por 10 minutos. N\u00EDvel 45.']);
+    if (h % 3 === 1) l.push(['\uD83D\uDC79', 'Vigilante Kairah', p2h(h) + ':00', 'Chefe do Abismo na Reshanta Inferior. Fica uns 30 minutos.']);
+    if ((dow === 4 || dow === 6) && h === 21) { l.push(['\u2694\uFE0F', 'Cerco do Artefato', '21:00', 'Reshanta Inferior. Dura at\u00E9 1 hora.']); l.push(['\uD83D\uDC79', 'Executores do Abismo', '21:30', 'Argo, Kairah e Tamasa, depois do cerco.']); }
+    var meio = Date.now() >= Date.UTC(2026, 11, 30, 6, 30); /* Reshanta Intermediaria abre em 30/12 */
+    if ((dow === 5 || dow === 0) && h === 21) { l.push(['\uD83D\uDC79', 'Senhor Guardi\u00E3o Nahma', '21:00', 'Chefe do Abismo na Reshanta Inferior.']); if (meio) l.push(['\uD83D\uDC79', 'Senhor Guardi\u00E3o Nahma Furioso', '21:00', 'Chefe do Abismo na Reshanta Intermedi\u00E1ria.']); }
+    if (meio && (dow === 4 || dow === 6) && h === 21) l.push(['\uD83D\uDC79', 'Chefes da Reshanta Intermedi\u00E1ria', '21:30', 'Traidor Ducal, Destruidor Marakha e Carrasco Dramos.']);
+    if (h === 10 || h === 22) l.push(['\uD83D\uDC51', 'Argo, Rei dos Esp\u00EDritos', p2h(h) + ':30', 'Chefe de campo do Abismo.']);
+    return l;
+  }
+  function p2h(n) { return (n < 10 ? '0' : '') + n; }
+  function mmss(ms) { var s = Math.max(0, Math.floor(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return h ? h + 'h ' + p2h(m) + 'm' : p2h(m) + ':' + p2h(x); }
+  function nextAt(minute, everyH, openMin, off) {
+    off = off || 0;
+    var n = brNow(), h = n.getUTCHours(), m = n.getUTCMinutes(), s = n.getUTCSeconds(), cur = h * 60 + m + s / 60;
+    if ((h - off + 24) % everyH === 0 && m >= minute && m < minute + openMin) return { live: true, ms: ((minute + openMin) - (m + s / 60)) * 6e4, at: p2h(h) + ':' + p2h(minute) };
+    var t = h * 60 + minute; while (t <= cur || (Math.floor(t / 60) - off + 24) % everyH !== 0) t += 60;
+    var hh = Math.floor(t / 60) % 24; return { live: false, ms: (t - cur) * 6e4, at: p2h(hh) + ':' + p2h(minute) };
+  }
+  function nextReset() { var n = brNow(), h = n.getUTCHours(), m = n.getUTCMinutes(), s = n.getUTCSeconds(), cur = h * 3600 + m * 60 + s, t = 4 * 3600; if (cur >= t) t += 86400; return { ms: (t - cur) * 1000, at: '04:00' }; }
+  function agenda() {
+    var n = brNow(), dow = n.getUTCDay(), h = n.getUTCHours();
+    var DIAS = ['domingo', 'segunda-feira', 'ter\u00E7a-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 's\u00E1bado'];
+    $('#a2r-agd').textContent = DIAS[dow] + ', ' + p2h(n.getUTCDate()) + '/' + p2h(n.getUTCMonth() + 1) + ' \u00B7 agora ' + p2h(h) + ':' + p2h(n.getUTCMinutes()) + ' em Bras\u00EDlia';
+    var f = nextAt(0, 3, 10, 2), sg = nextAt(0, 1, 3), iv = nextAt(30, 1, 3), rs = nextReset();
+    var C = [['var(--purple)', '\u23F3 Fenda', f], ['var(--gold)', '\uD83C\uDFAA Shugo Festa', sg], ['var(--cyan)', '\uD83C\uDF0C Invas\u00E3o', iv], ['var(--green)', '\uD83D\uDD04 Reset di\u00E1rio', rs]];
+    $('#a2r-nx').innerHTML = C.map(function (c) { var r = c[2]; return '<div class="nxc' + (r.live ? ' live' : '') + '" style="--c:' + c[0] + '"><small>' + c[1] + '</small><b>' + (r.live ? 'Entrada aberta!' : '\u00C0s ' + r.at) + '</b><span class="cdn">' + (r.live ? 'fecha em ' : '') + mmss(r.ms) + '</span></div>'; }).join('');
+    var key = dow + '-' + h;
+    if (agenda.k !== key) {
+      agenda.k = key;
+      var hs = '';
+      for (var i = 0; i < 24; i++) { var sp = special(dow, i); hs += '<button type="button" class="hr' + (i < h ? ' past' : '') + (i === h ? ' now' : '') + (agSel === i ? ' sel' : '') + '" data-h="' + i + '">' + p2h(i) + 'h<em>' + sp.map(function (x) { return x[0]; }).join('') + '</em></button>'; }
+      $('#a2r-hrs').innerHTML = hs;
+      showHour(agSel === null ? h : agSel);
+    }
+  }
+  function showHour(i) {
+    var dow = brNow().getUTCDay(), sp = special(dow, i);
+    sp.push(['\uD83C\uDFAA', 'Shugo Festa', p2h(i) + ':00', 'Entrada aberta por 3 minutos.']);
+    sp.push(['\uD83C\uDF0C', 'Invas\u00E3o Dimensional', p2h(i) + ':30', 'Verteron e Altgard. N\u00EDvel 45.']);
+    sp.sort(function (a, b) { return a[2].localeCompare(b[2]); });
+    $('#a2r-hdet').innerHTML = '<div class="tt">Das ' + p2h(i) + ':00 \u00E0s ' + p2h(i) + ':59</div><ul>' + sp.map(function (x) { return '<li>' + x[0] + ' <b>' + x[2] + '</b> \u00B7 ' + x[1] + ' <span class="muted">' + x[3] + '</span></li>'; }).join('') + '</ul>';
+    Array.prototype.forEach.call(root.querySelectorAll('.hr'), function (b) { b.classList.toggle('sel', +b.getAttribute('data-h') === i); });
+  }
+  $('#a2r-hrs').addEventListener('click', function (e) { var b = e.target.closest('.hr'); if (!b) return; agSel = +b.getAttribute('data-h'); showHour(agSel); });
+  agenda(); setInterval(agenda, 1000);
+
+  checkReset(true); render(); tick(); setInterval(tick, 1000);
+})();
+//]]>
+</script>

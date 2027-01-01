@@ -1,0 +1,307 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== GUIA DO NINHO DE DRAMATA MORTO - AION 2 BRASIL (29/12/2026) ===== */
+.a2dn {
+  --bg: #05070b; --panel: #0d1117; --line: #222b38;
+  --cyan: #00f2ff; --blue: #4d9bff; --purple: #b46cff; --gold: #ffc23d; --red: #ff4d6d; --green: #39e58c; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2;
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at top, rgba(77,155,255,.16), transparent 50%), radial-gradient(ellipse at bottom, rgba(57,229,140,.08), transparent 55%), linear-gradient(rgba(77,155,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(77,155,255,.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.55;
+  border-radius: 14px; padding: 26px 16px 34px; box-sizing: border-box; overflow: hidden;
+}
+.a2dn *, .a2dn *::before, .a2dn *::after { box-sizing: border-box; }
+.a2dn .wrap { max-width: 1060px; margin: 0 auto; }
+.a2dn h2, .a2dn h3, .a2dn .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2dn p { margin: 0 0 10px; }
+.a2dn a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+.a2dn b { color: #fff; }
+.a2dn .muted { color: var(--dim); font-size: 13px; }
+.a2dn ul, .a2dn ol { margin: 6px 0 0; padding-left: 20px; }
+.a2dn li { margin: 4px 0; }
+.a2dn *::first-letter { float: none !important; font-size: inherit !important; line-height: inherit !important; margin: 0 !important; padding: 0 !important; color: inherit !important; font-family: inherit !important; font-weight: inherit !important; background: none !important; }
+
+.a2dn .hero { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(57,229,140,.45); min-height: 260px; display: flex; align-items: flex-end; background: #0b1018 center/cover no-repeat; }
+.a2dn .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.15) 0%, rgba(5,7,11,.55) 45%, rgba(5,7,11,.95) 100%); }
+.a2dn .hero .in { position: relative; padding: 18px 18px 16px; width: 100%; }
+.a2dn .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--green); border: 1px solid rgba(57,229,140,.6); background: rgba(5,7,11,.6); border-radius: 999px; padding: 4px 12px; margin-bottom: 10px; }
+.a2dn .hero h2 { font-size: 2.6rem; line-height: 1.02; text-transform: uppercase; color: #fff; text-shadow: 0 0 26px rgba(57,229,140,.5); letter-spacing: 3px; }
+.a2dn .hero h2 span { color: var(--green); }
+.a2dn .hero p { color: #c9d3dd; max-width: 720px; margin: 8px 0 0; }
+
+.a2dn .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+.a2dn .kv div { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
+.a2dn .kv span { display: block; font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: 1px; }
+.a2dn .kv b { font: 700 1.15rem 'Rajdhani', sans-serif; color: var(--gold); }
+
+.a2dn .nav { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 16px -4px 0; padding: 8px 4px; background: rgba(5,7,11,.92); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.a2dn .nav::-webkit-scrollbar { display: none; }
+.a2dn .nav a { flex: 0 0 auto; font: 700 13px 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2dn .nav a:hover { border-color: var(--green); color: var(--green); }
+
+.a2dn .sec { margin-top: 26px; scroll-margin-top: 56px; }
+.a2dn .sec > h3 { font-size: 1.6rem; text-transform: uppercase; color: #fff; margin-bottom: 4px; display: flex; align-items: center; gap: 10px; }
+.a2dn .sec > h3::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(57,229,140,.6), transparent); }
+.a2dn .sec > .muted { margin-bottom: 12px; }
+.a2dn .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.a2dn .card { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; min-width: 0; }
+.a2dn .card .tt { font-size: 1.2rem; color: #fff; margin-bottom: 6px; }
+
+.a2dn .boss { background: rgba(13,17,23,.94); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--blue)); border-radius: 14px; padding: 16px; }
+.a2dn .boss .hd { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.a2dn .boss .num { font: 700 1.9rem 'Rajdhani', sans-serif; color: var(--c, var(--blue)); line-height: 1; }
+.a2dn .boss .nm { font: 700 1.45rem 'Rajdhani', sans-serif; text-transform: uppercase; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.a2dn .boss .nm small { display: block; font: 600 12px 'Segoe UI', sans-serif; color: var(--dim); text-transform: none; letter-spacing: 0; }
+.a2dn .lvl { margin-left: auto; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; color: var(--c, var(--blue)); border: 1px solid var(--c, var(--blue)); }
+
+.a2dn .mec { display: grid; gap: 8px; }
+.a2dn .m { display: grid; grid-template-columns: 34px 1fr; gap: 10px; background: #0b1018; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.a2dn .m .ic { font-size: 22px; line-height: 1.2; text-align: center; }
+.a2dn .m .t { font-weight: 700; color: #fff; }
+.a2dn .m .d { font-size: 14px; color: #cfd8e1; margin-top: 2px; }
+.a2dn .m.kill { border-color: rgba(255,77,109,.55); background: linear-gradient(90deg, rgba(255,77,109,.10), #0b1018 60%); }
+.a2dn .m.kill .t { color: var(--red); }
+.a2dn .m .who { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
+.a2dn .w-tk { color: #04140b; background: var(--gold); }
+.a2dn .w-all { color: #04140b; background: var(--cyan); }
+.a2dn .w-rg { color: #04140b; background: var(--purple); }
+.a2dn .w-kill { color: #fff; background: var(--red); }
+
+.a2dn .ph { margin: 14px 0 8px; font: 700 1.05rem 'Rajdhani', sans-serif; text-transform: uppercase; letter-spacing: 1px; color: var(--c, var(--blue)); }
+.a2dn .note { margin-top: 10px; font-size: 14px; background: rgba(77,155,255,.08); border-left: 3px solid var(--blue); border-radius: 0 10px 10px 0; padding: 9px 12px; }
+.a2dn .note.warn { background: rgba(255,157,46,.09); border-left-color: var(--orange); }
+.a2dn .note.ok { background: rgba(57,229,140,.08); border-left-color: var(--green); }
+
+.a2dn .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; counter-reset: f; }
+.a2dn .flow div { position: relative; background: #0b1018; border: 1px solid rgba(57,229,140,.4); border-radius: 12px; padding: 26px 10px 10px; font-size: 13.5px; text-align: center; }
+.a2dn .flow div::before { counter-increment: f; content: counter(f); position: absolute; top: 6px; left: 50%; transform: translateX(-50%); font: 700 13px 'Rajdhani', sans-serif; color: #04140b; background: var(--green); border-radius: 999px; width: 20px; height: 20px; line-height: 20px; }
+.a2dn .flow b { display: block; color: var(--green); font-size: 14px; }
+
+.a2dn .ck { display: grid; gap: 6px; }
+.a2dn .ck label { display: flex; gap: 10px; align-items: flex-start; background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: 14px; }
+.a2dn .ck input { margin-top: 4px; accent-color: #39e58c; flex: 0 0 auto; }
+.a2dn .ck label.on { border-color: rgba(57,229,140,.5); color: var(--dim); }
+.a2dn .ckb { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+.a2dn .ckb button { font: 600 12px 'Segoe UI', sans-serif; color: var(--dim); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+
+.a2dn .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.a2dn .links a { font-size: 13px; background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2dn .foot { margin-top: 26px; font-size: 12.5px; color: var(--dim); border-top: 1px solid var(--line); padding-top: 12px; }
+
+.a2dn .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
+.a2dn .fig { margin: 10px 0 4px; background: #0b1018; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.a2dn .figs .fig { margin: 0; }
+.a2dn .fig img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+.a2dn .fig figcaption { font-size: 12.5px; color: var(--dim); padding: 7px 10px; line-height: 1.4; }
+.a2dn .fig figcaption b { color: var(--gold); }
+
+.a2dn .tbl { overflow-x: auto; margin-top: 4px; }
+.a2dn table { width: 100%; border-collapse: collapse; font-size: 14px; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.a2dn th, .a2dn td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--txt); }
+.a2dn th { font: 700 13px 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--dim); }
+.a2dn td:first-child { color: var(--dim); font-size: 13px; }
+.a2dn td b { color: var(--gold); }
+.a2dn tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 760px) {
+  .a2dn { padding: 18px 10px 28px; }
+  .a2dn .hero { min-height: 220px; }
+  .a2dn .hero h2 { font-size: 1.9rem; letter-spacing: 2px; }
+  .a2dn .flow { grid-template-columns: 1fr 1fr; }
+  .a2dn .boss { padding: 14px 12px; }
+  .a2dn .m { grid-template-columns: 26px 1fr; gap: 8px; padding: 9px 10px; }
+  .a2dn .m .ic { font-size: 18px; }
+  .a2dn .lvl { margin-left: 0; }
+  .a2dn .figs { grid-template-columns: 1fr; }
+  .a2dn th, .a2dn td { padding: 7px 7px; font-size: 12.5px; }
+}
+</style>
+
+<div class="a2dn" id="a2dn">
+<div class="wrap">
+
+  <div class="hero" style="background-image:url('https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/ninho-de-dramata-v2.webp')">
+    <div class="in">
+      <div class="tag">Expedição · Temporada 2 · aberta desde 23/12</div>
+      <h2>Ninho de <span>Dramata Morto</span></h2>
+      <p>O guia dos 3 chefes da <b>Dying Dramata's Nest</b>, no Normal e no Difícil: o que cada golpe faz, quem resolve cada mecânica e o que muda de um modo para o outro.</p>
+    </div>
+  </div>
+
+  <div class="kv">
+    <div><span>Poder de Combate</span><b>180 mil</b> <small class="muted">Normal</small></div>
+    <div><span>Poder de Combate</span><b>220 mil</b> <small class="muted">Difícil</small></div>
+    <div><span>Furor (enrage)</span><b>5 min</b> <small class="muted">Difícil: 4 min</small></div>
+    <div><span>Ressurreições</span><b>3 por jogador</b> <small class="muted">Difícil, chefe final</small></div>
+    <div><span>Chefes</span><b>3</b></div>
+  </div>
+
+  <nav class="nav" aria-label="Partes do guia">
+    <a href="#a2dn-modos">Normal × Difícil</a>
+    <a href="#a2dn-caminho">Caminho</a>
+    <a href="#a2dn-chefe1">1 · Nayatman</a>
+    <a href="#a2dn-chefe2">2 · Nasium</a>
+    <a href="#a2dn-chefe3">3 · Durvati</a>
+    <a href="#a2dn-resumo">Resumo</a>
+    <a href="#a2dn-loot">Recompensas</a>
+  </nav>
+
+  <div class="sec" id="a2dn-modos">
+    <h3>⚖️ Normal × Difícil</h3>
+    <div class="muted">As mecânicas são as mesmas nos dois modos. No Difícil, algumas ficam mais perigosas e o erro custa mais.</div>
+    <div class="tbl"><table>
+      <tr><th></th><th>Normal</th><th>Difícil</th></tr>
+      <tr><td>Poder de Combate</td><td><b>180 mil</b></td><td><b>220 mil</b></td></tr>
+      <tr><td>Furor (o chefe fica forte demais)</td><td>5 minutos</td><td>4 minutos</td></tr>
+      <tr><td>Ressurreições no chefe final</td><td>o aviso da NC só fala do Difícil</td><td><b>3 por jogador</b></td></tr>
+      <tr><td>Nuvem de veneno no Durvati</td><td>não tem: <b>dá para dividir a pedra</b></td><td>tem: <b>uma pessoa por pedra</b></td></tr>
+      <tr><td>Segundo veneno do Durvati (~25%)</td><td>basta estar em cima de uma pedra</td><td>versão mais forte: <b>topo de uma pedra de 3 degraus</b></td></tr>
+      <tr><td>Monstros do caminho</td><td colspan="2">não voltam para o lugar: limpe os que vierem atrás antes de puxar o chefe (no Difícil, com mais cuidado)</td></tr>
+    </table></div>
+    <div class="note">Os prints deste guia são de grupos no <b>Difícil</b> (Conquest [Hard]). Onde o Normal muda, está avisado.</div>
+  </div>
+
+  <div class="sec" id="a2dn-caminho">
+    <h3>🌊 O caminho</h3>
+    <div class="muted">A primeira parte é embaixo d'água e o resto é uma caverna cheia de monstros.</div>
+    <div class="grid">
+      <div class="card"><div class="tt">🫧 Orbes na água</div>
+        <ul><li><b>Orbe branco:</b> dá velocidade para nadar.</li><li><b>Orbe amarelo:</b> enche o fôlego.</li><li>Pegue <b>só um</b>: o resto do grupo também precisa deles.</li></ul></div>
+      <div class="card"><div class="tt">🧱 Sem puxar monstro</div>
+        <ul><li>Ao sair da água, corra <b>colado na parede da esquerda</b> até o primeiro chefe.</li><li>Os monstros <b>não voltam</b> para o lugar: se algum vier atrás, mate antes de começar a luta.</li><li>Ative o <b>Kibelisk</b> (ponto de retorno) antes do chefe.</li></ul></div>
+    </div>
+    <figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/agua.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/agua.webp" alt="Orbes na água do Ninho de Dramata Morto" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>Na água: os orbes <b>brancos</b> dão velocidade e os <b>amarelos</b>, fôlego.</figcaption></figure>
+  </div>
+
+  <div class="sec" id="a2dn-chefe1">
+    <h3>👑 Chefe 1</h3>
+    <div class="boss" style="--c:#b46cff">
+      <div class="hd"><div class="num">1</div><div class="nm">Guardiã da Ninhada Nayatman<small>Broodkeeper Nayatman</small></div><span class="lvl">1 mecânica que mata</span></div>
+      <div class="mec">
+        <div class="m"><div class="ic">✨</div><div><div class="t">Orbes que perseguem <span class="who w-all">todos</span></div><div class="d">Ela solta orbes brancos que vão atrás dos jogadores e explodem numa área pequena logo depois de chegar. Afaste-se antes de estourar, ou bloqueie.</div></div></div>
+        <div class="m"><div class="ic">🗡️</div><div><div class="t">Golpe em linha no tanque <span class="who w-tk">tanque</span></div><div class="d">Olhe para onde ela está virada: ela estoca o tanque e lança um ataque em linha na direção dele, que deixa uma <b>poça de raio por 30 a 35 segundos</b>. O tanque mira esse golpe para a <b>borda da arena</b>, nunca para o meio. Mas não se afaste demais: se o tanque fica longe, ela <b>se teleporta</b> até ele e solta uma área em volta do corpo.</div></div></div>
+        <div class="m"><div class="ic">⭕</div><div><div class="t">Área no corpo e depois a rosquinha <span class="who w-all">todos</span></div><div class="d">Ela faz uma área colada no corpo e logo depois uma <b>rosquinha</b> (anel que deixa o centro livre). A rosquinha também sai da <b>lança arremessada</b>, e mais para o fim ela joga <b>duas de uma vez</b>. Dica para quem luta de longe: faça a <b>esquiva perfeita</b> no primeiro acerto e fique <b>em cima da lança</b>, assim as ondas seguintes não pegam.</div></div></div>
+        <div class="m kill"><div class="ic">💞</div><div><div class="t">A corrente entre dois jogadores <span class="who w-kill">mata</span></div><div class="d">Ela recita um poema e <b>liga 2 jogadores</b> com uma corrente que machuca enquanto eles estão perto.<ol><li>Os dois <b>correm para longe um do outro</b> até a corrente quebrar.</li><li><b>Na mesma hora</b>, os dois <b>se juntam</b> (encostam) para apagar as marcas <b>vermelha e azul</b> antes que acabem.</li></ol>Se falhar, os dois levam muito dano e ficam <b>atordoados</b>.</div></div></div>
+      </div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-fogos.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-fogos.webp" alt="Orbes da Nayatman" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>Os <b>orbes</b> em volta da Nayatman: eles perseguem e explodem.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-linha.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-linha.webp" alt="Golpe em linha da Nayatman" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>O <b>golpe em linha</b> (faixa laranja) vai na direção do tanque: leve para a borda.</figcaption></figure></div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-corrente.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nay-corrente.webp" alt="Corrente da Nayatman" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>A <b>corrente rosa</b> ligando dois jogadores: afastem-se, depois juntem-se.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-nay-rosca.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-nay-rosca.webp" alt="Rosquinha da Nayatman" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>A <b>rosquinha</b>: o anel laranja deixa o centro livre.</figcaption></figure></div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2dn-chefe2">
+    <h3>🧑‍💼 Chefe 2</h3>
+    <div class="boss" style="--c:#ff9d2e">
+      <div class="hd"><div class="num">2</div><div class="nm">Gerente Nasium<small>Manager Nasium</small></div><span class="lvl">1 mecânica que mata</span></div>
+      <div class="mec">
+        <div class="m"><div class="ic">🔱</div><div><div class="t">Lança no chão <span class="who w-all">todos</span></div><div class="d">A luta toda ele arremessa a lança. Ela deixa um <b>campo que causa dano</b> enquanto fica no chão: <b>saia de cima</b>.</div></div></div>
+        <div class="m"><div class="ic">💫</div><div><div class="t">Área no corpo e rosquinha que cresce 3 vezes <span class="who w-all">todos</span></div><div class="d">Ele faz uma área em volta do corpo e depois uma rosquinha que <b>se expande três vezes</b>. Espere do lado de fora e, a cada anel, entre no espaço que o anel anterior acabou de deixar. Não tente fugir correndo dela. Quem luta de perto pode bloquear ou fazer a esquiva perfeita.</div></div></div>
+        <div class="m kill"><div class="ic">🪨</div><div><div class="t">Lâminas atrás de cada jogador <span class="who w-kill">mata</span></div><div class="d">Quando ele fala "My blade will cut you clean through!", lâminas giratórias começam a <b>perseguir cada jogador</b>. Corra <b>na hora</b> para trás de um dos <b>dois pilares de pedra</b> e faça a lâmina bater nele. Abaixo de <b>30%</b> de vida isso acontece <b>duas vezes seguidas</b>: fique no pilar depois da primeira leva.</div></div></div>
+        <div class="m"><div class="ic">⚔️</div><div><div class="t">Anel de lâminas em volta dele <span class="who w-all">todos</span></div><div class="d">Abaixo de <b>75%</b>, de vez em quando se forma um anel de lâminas girando em volta do chefe, que <b>drena a vida rápido</b> de quem está nele. Se ficou do lado de fora, atravesse com um <b>rolamento</b> (esquiva) para chegar perto do chefe.</div></div></div>
+      </div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nas-laminas.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/nas-laminas.webp" alt="Lâminas do Gerente Nasium e o pilar de pedra" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>As <b>lâminas</b> (anéis azuis) vindo atrás dos jogadores, com o <b>pilar de pedra</b> no meio.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-nas-anel.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-nas-anel.webp" alt="Anel de lâminas do Nasium" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>O <b>anel de lâminas</b> em volta do Nasium (abaixo de 75%).</figcaption></figure></div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2dn-chefe3">
+    <h3>🐉 Chefe final</h3>
+    <div class="boss" style="--c:#39e58c">
+      <div class="hd"><div class="num">3</div><div class="nm">Durvati em Decomposição<small>Decaying Durvati</small></div><span class="lvl">2 mecânicas que matam</span></div>
+
+      <div class="note ok"><b>Olhe a arena antes de puxar.</b> Ela tem várias <b>pedras</b> para subir (umas com <b>2 degraus</b>, outras com <b>3</b>) e ovos: <b>4 grandes</b> e <b>20 pequenos</b>. As pedras precisam ficar inteiras, porque é nelas que vocês sobrevivem. Os golpes de perto do chefe e as larvas dos ovos pequenos quebram as pedras.</div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-arena.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-arena.webp" alt="Arena do Durvati" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>A arena vista de cima: as <b>pedras</b> e os <b>ovos</b> espalhados.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-ovos.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-ovos.webp" alt="Pedra e ovos na arena do Durvati" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>De perto: uma <b>pedra</b> com degraus e ovos em volta.</figcaption></figure></div>
+
+      <div class="ph">Golpes de sempre</div>
+      <div class="mec">
+        <div class="m"><div class="ic">💥</div><div><div class="t">Leque, tiro espalhado e anéis <span class="who w-all">todos</span></div><div class="d">Golpes em leque na frente: fique <b>longe do lado do tanque</b>. Tem um tiro espalhado (tipo escopeta) e uma <b>cabeçada seguida de patada</b> que solta um <b>anel que cresce devagar</b>: <b>pule</b> por cima. Dá para bloquear esses golpes.</div></div></div>
+        <div class="m"><div class="ic">☠️</div><div><div class="t">Raio de veneno que varre <span class="who w-all">todos</span></div><div class="d">Um raio de veneno que varre para a esquerda ou para a direita. Ele <b>continua acertando mesmo se o chefe ficar atordoado</b>.</div></div></div>
+        <div class="m"><div class="ic">🔨</div><div><div class="t">Três pancadas e a rabada <span class="who w-all">todos</span></div><div class="d">Ela bate no chão <b>três vezes</b>, cada uma com uma área grande, e os <b>2 jogadores mais longe</b> ganham círculos no chão. Depois da terceira, <b>saia de trás dela</b>: vem a rabada.</div></div></div>
+        <div class="m"><div class="ic">💨</div><div><div class="t">Investidas e sopros <span class="who w-tk">tanque</span></div><div class="d">Duas investidas seguidas, que o tanque pode <b>bloquear</b>. Um sopro que dá para atravessar e outro que exige decorar a animação e <b>ficar atrás dela</b>.</div></div></div>
+      </div>
+      <figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-anel.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-anel.webp" alt="Anel que cresce do Durvati" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>O <b>anel verde</b> que cresce a partir do chefe: pule na hora em que ele passa por você.</figcaption></figure>
+
+      <div class="ph">Mecânica 1 · Chuva de veneno: quebre os ovos pequenos</div>
+      <div class="mec">
+        <div class="m"><div class="ic">🎯</div><div><div class="t">Círculo vermelho em cada jogador <span class="who w-all">todos</span></div><div class="d">Quando ela fala "Face my poison rain!", cada jogador ganha um círculo vermelho que <b>cai no chão perto do fim</b> e deixa uma <b>poça de veneno</b>. São <b>4 quedas</b>. Leve o círculo para cima dos ovos: <b>um círculo quebra um ovo pequeno</b>; um ovo grande precisa de três, então foque nos pequenos.</div></div></div>
+        <div class="m"><div class="ic">🚫</div><div><div class="t">Nunca solte a poça numa pedra <span class="who w-all">todos</span></div><div class="d">A poça fica até a hora de subir nas pedras e machuca muito quem estiver em cima. Solte longe delas.</div></div></div>
+        <div class="m"><div class="ic">😱</div><div><div class="t">Depois da 4ª queda: rugido e investidas <span class="who w-all">todos</span></div><div class="d">Volte <b>direto para perto do chefe</b>. Ela dá um <b>rugido que deixa com medo por 3 segundos</b> (quem tem bloqueio pode bloquear, se acertar o tempo). Logo depois: investida para a frente e de volta, garra virando para a esquerda e um <b>sopro na frente</b> que derruba. Espere o sopro acabar antes de usar a habilidade que tira você do controle (Defiance, no inglês).</div></div></div>
+      </div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-circulo.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-circulo.webp" alt="Círculo vermelho de veneno do Durvati" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>O <b>círculo vermelho</b> em cima do jogador, com um ovo dentro.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-ovo-circulo.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-ovo-circulo.webp" alt="Círculo vermelho em cima de um ovo" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>Círculo caindo em cima de um <b>ovo pequeno</b>, longe da pedra.</figcaption></figure></div>
+
+      <div class="ph">Mecânica 2 · O chão vira veneno: suba nas pedras</div>
+      <div class="mec">
+        <div class="m kill"><div class="ic">🪨</div><div><div class="t">Perto de 65%: Pântano de Veneno Mortal <span class="who w-kill">mata</span></div><div class="d">Ela lança o <b>Deadly Poison Swamp</b>. Quando a barra acaba, o <b>chão inteiro mata</b>: suba numa pedra. No <b>Difícil</b>, cada jogador fica com uma <b>nuvem de veneno</b> que machuca quem está perto, então é <b>uma pessoa por pedra</b>. No <b>Normal</b> não tem nuvem e dá para dividir a pedra.</div></div></div>
+        <div class="m"><div class="ic">🐣</div><div><div class="t">Perto de 30%: os ovos chocam <span class="who w-all">todos</span></div><div class="d">Ela acorda os ovos que sobraram. <b>Ovo pequeno:</b> nasce uma <b>larva que quebra as pedras</b>. <b>Ovo grande:</b> nasce um brutamontes que persegue o grupo, mas quase sempre dá para ignorar. Por isso os pequenos têm que ter sido quebrados antes.</div></div></div>
+        <div class="m kill"><div class="ic">⛰️</div><div><div class="t">Perto de 25%: veneno de novo, agora mais forte <span class="who w-kill">mata</span></div><div class="d">No <b>Difícil</b> vem o <b>Surging Deadly Poison Swamp</b>: você precisa estar <b>no topo de uma pedra de 3 degraus</b>. Ficar num degrau mais baixo <b>mata</b> (no primeiro vídeo, o autor ficou no primeiro degrau e morreu). Depois dessa, <b>todas as pedras se quebram</b>.</div></div></div>
+      </div>
+      <div class="figs"><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-pedra.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-pedra.webp" alt="Jogador em cima da pedra no veneno" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption><b>Primeira vez (~65%):</b> uma pessoa em cima da pedra enquanto o veneno cobre a arena.</figcaption></figure><figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-surging.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/b-dur-surging.webp" alt="Barra do Surging Deadly Poison Swamp" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption><b>Segunda vez:</b> a barra do <b>Surging Deadly Poison Swamp</b> e o jogador no alto da pedra.</figcaption></figure></div>
+      <figure class="fig"><a href="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-topo.webp" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/dramata/dur-topo.webp" alt="Ataque da segunda vez do Durvati" loading="lazy" width="1000" height="562" onerror="this.closest('figure').style.display='none'"></a><figcaption>Na segunda vez, quem fica no primeiro degrau morre: aqui o autor do primeiro vídeo ficou embaixo. <b>Suba até o topo.</b></figcaption></figure>
+      <div class="note warn"><b>Resumindo o Durvati:</b> veneno vermelho nos ovos pequenos, nunca nas pedras → em ~65%, uma pessoa por pedra → em ~25%, topo de pedra de 3 degraus.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2dn-resumo">
+    <h3>📋 Resumo de bolso</h3>
+    <div class="muted">Para olhar na fila. Marque o que o grupo já combinou (fica salvo neste aparelho).</div>
+    <div class="flow">
+      <div><b>Nayatman</b>Corrente: separa e junta na hora. Golpe em linha na borda.</div>
+      <div><b>Nasium</b>Lâminas: atrás do pilar. Abaixo de 30%, duas vezes.</div>
+      <div><b>Durvati: ovos</b>Círculo vermelho nos ovos pequenos, nunca nas pedras.</div>
+      <div><b>Durvati: pedras</b>~65% uma por pedra. ~25% topo da pedra de 3 degraus.</div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <div class="ckb"><div class="tt">✅ Antes de entrar</div><button type="button" id="a2dn-limpa">Desmarcar tudo</button></div>
+      <div class="ck" id="a2dn-ck">
+        <label><input type="checkbox" data-k="1"> Na água, cada um pega só um orbe.</label>
+        <label><input type="checkbox" data-k="2"> O tanque leva o golpe em linha da Nayatman para a borda, sem se afastar demais.</label>
+        <label><input type="checkbox" data-k="3"> Todos sabem a corrente: separar e juntar na mesma hora.</label>
+        <label><input type="checkbox" data-k="4"> No Nasium, cada um sabe qual dos dois pilares vai usar.</label>
+        <label><input type="checkbox" data-k="5"> No Durvati, combinar quem sobe em qual pedra (as de 3 degraus para a segunda vez).</label>
+        <label><input type="checkbox" data-k="6"> Círculo vermelho só nos ovos pequenos, nunca perto das pedras.</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2dn-loot">
+    <h3>🎁 Recompensas</h3>
+    <div class="muted">Das notas oficiais da atualização de 23/12. Os nomes em inglês ficam assim até aparecerem em português no jogo.</div>
+    <div class="grid">
+      <div class="card"><div class="tt">🛡️ Equipamento</div>
+        <ul><li>Partes do Heroico <b>Espírito Ancestral</b> (Ancient Spirit): Guarda-braço, Elmo e Grevas. As outras partes chegam nas próximas Expedições.</li><li>Guarda-braço e armaduras <b>Durvati</b>.</li></ul></div>
+      <div class="card"><div class="tt">💎 Garantidos</div>
+        <ul><li><b>Pedaço de Marchutan</b> (Marchutan Fragment): 100%. Vira Cristal de Daevanion: Marchutan ou Pedaços de Ariel.</li><li>Vale de troca (Substance Change Voucher), que vira um baú de escolha (Ancient Treasure Selection Chest).</li></ul></div>
+      <div class="card"><div class="tt">🎲 Com chance</div>
+        <ul><li>Obra-prima e asas (Única no Normal; Heroica também no Difícil).</li><li>Mente Temível e Desenfreada (Rampaging Fearsome Mind).</li><li>Malefício da Fúria (Wrathful Curse).</li><li>Conquistas do Normal e do Difícil.</li></ul></div>
+    </div>
+    <div class="links">
+      <a href="https://www.aion2brasil.com.br/2025/12/dungeons-expedicao-e-conquista.html#temporada2">Todas as dungeons da Temporada 2</a>
+      <a href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Tudo da Temporada 2</a>
+      <a href="https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html">Rotação de skills</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    <b style="color:#e6edf3">Créditos.</b> Mecânicas e imagens: vídeos <a href="https://www.youtube.com/watch?v=AYHps93-t74" target="_blank" rel="noopener">Dying Dramata's Nest Guide · Aion 2 Global</a>, do canal <b>NoBS Game Guides</b>, e <a href="https://www.youtube.com/watch?v=QjupdFiYXRE" target="_blank" rel="noopener">Dying Dramata's Nest · Normal &amp; Hard Explained in Under 5 Minutes</a> (YouTube). As imagens das mecânicas são quadros desses vídeos, gravados no modo Difícil. As porcentagens de vida são aproximadas. Poder de Combate, Furor e recompensas: notas oficiais da NC de 23/12/2026. Os nomes dos chefes e dos golpes em português são tradução nossa até aparecerem em português no jogo; entre parênteses ou em inglês, o nome do jogo. Capa: Aion 2 Brasil.<br>
+    Aion 2 Brasil · <a href="https://www.aion2brasil.com.br/">aion2brasil.com.br</a>
+  </div>
+
+</div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('a2dn'); if (!root) return;
+  var KEY = 'a2dn-check', S = {};
+  try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  var boxes = Array.prototype.slice.call(root.querySelectorAll('#a2dn-ck input'));
+  function paint() { boxes.forEach(function (b) { b.checked = !!S[b.getAttribute('data-k')]; b.parentNode.classList.toggle('on', b.checked); }); }
+  boxes.forEach(function (b) { b.addEventListener('change', function () { S[b.getAttribute('data-k')] = b.checked ? 1 : 0; save(); paint(); }); });
+  document.getElementById('a2dn-limpa').addEventListener('click', function () { S = {}; save(); paint(); });
+  Array.prototype.forEach.call(root.querySelectorAll('.nav a'), function (a) {
+    a.addEventListener('click', function (e) { var t = root.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  });
+  paint();
+})();
+</script>
