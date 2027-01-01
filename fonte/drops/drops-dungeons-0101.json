@@ -1557,7 +1557,11 @@
      },
      "sem armas Épicas",
      "D:img/itens/icon_gm_0048_t04_torso.webp",
-     []
+     [
+      "Peitoral · nível do item 45",
+      "Atributos base: PV 180 · Defesa 330",
+      "Exemplo: Peitoral de Dramata."
+     ]
     ]
    ]
   },
@@ -1815,7 +1819,11 @@
      },
      "sem armas Épicas",
      "D:img/itens/icon_gm_0161_t03_torso.webp",
-     []
+     [
+      "Peitoral · nível do item 45",
+      "Atributos base: PV 180 · Defesa 330",
+      "Exemplo: Peitoral do Limiar."
+     ]
     ]
    ]
   },
@@ -1890,7 +1898,11 @@
      },
      "",
      "D:img/itens/icon_acc_ring_n_02.webp",
-     []
+     [
+      "Anel · nível do item 86",
+      "Atributos base: Defesa 212 · Ataque 88",
+      "Amplificação de Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Brinco Abissal",
@@ -1903,7 +1915,11 @@
      },
      "",
      "D:img/itens/icon_acc_er_sun_02.webp",
-     []
+     [
+      "Brinco · nível do item 86",
+      "Atributos base: Defesa 265 · Ataque 111",
+      "Amplificação de Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Colar Abissal",
@@ -1916,7 +1932,11 @@
      },
      "",
      "D:img/itens/icon_acc_nl_sun_02.webp",
-     []
+     [
+      "Colar · nível do item 86",
+      "Atributos base: Defesa 318 · Ataque 133",
+      "Amplificação de Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Luvas e Capa Abissais",
@@ -1929,7 +1949,12 @@
      },
      "",
      "D:img/itens/icon_gm_0108_t04_gloves.webp",
-     []
+     [
+      "Luvas · nível do item 86",
+      "Atributos base: PV 172 · Defesa 424",
+      "Tolerância a Dano em JvJ 2% (Potencial 4)",
+      "Exemplo: Luvas Abissais."
+     ]
     ],
     [
      "Elmo, Espaldeiras e Botas Abissais",
@@ -1942,7 +1967,12 @@
      },
      "",
      "D:img/itens/icon_gm_0108_t04_helmet.webp",
-     []
+     [
+      "Elmo · nível do item 86",
+      "Atributos base: PV 215 · Defesa 477",
+      "Tolerância a Dano em JvJ 2% (Potencial 4)",
+      "Exemplo: Elmo Abissal."
+     ]
     ],
     [
      "Grevas Abissais",
@@ -1955,7 +1985,11 @@
      },
      "",
      "D:img/itens/icon_gm_0108_t04_pants.webp",
-     []
+     [
+      "Grevas · nível do item 86",
+      "Atributos base: PV 258 · Defesa 531",
+      "Tolerância a Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Peitoral Abissal",
@@ -1968,7 +2002,11 @@
      },
      "",
      "D:img/itens/icon_gm_0108_t04_torso.webp",
-     []
+     [
+      "Peitoral · nível do item 86",
+      "Atributos base: PV 344 · Defesa 637",
+      "Tolerância a Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Armas Abissais (todas as classes)",
@@ -1981,7 +2019,12 @@
      },
      "",
      "D:img/itens/icon_equip_wp_l_gs_0086_t06.webp",
-     []
+     [
+      "Montante · nível do item 86",
+      "Atributos base: Ataque 376 a 508 · Precisão 100 · Acerto Crítico 150 · Bloqueio 150",
+      "Amplificação de Dano em JvJ 2% (Potencial 4)",
+      "Exemplo: Espadão Abissal."
+     ]
     ],
     [
      "Guarda-braço Abissal",
@@ -1994,7 +2037,11 @@
      },
      "",
      "D:img/itens/icon_weapon_guarder_u_009.webp",
-     []
+     [
+      "Guarda-braço · nível do item 86",
+      "Atributos base: Ataque 177 · Precisão 50 · Acerto Crítico 50",
+      "Amplificação de Dano em JvJ 2% (Potencial 4)"
+     ]
     ],
     [
      "Peças Únicas de Kromede Furiosa, Bakarma, Vakron e Nuakum",

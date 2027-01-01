@@ -1,0 +1,204 @@
+{
+ "fonte": "Questlog (questlog.gg/aion-2/pt), lido página por página em 01/01/2027",
+ "extra": {
+  "Anel Abissal": [
+   "Anel",
+   86,
+   "Defesa 212 · Ataque 88",
+   "Amplificação de Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Brinco Abissal": [
+   "Brinco",
+   86,
+   "Defesa 265 · Ataque 111",
+   "Amplificação de Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Colar Abissal": [
+   "Colar",
+   86,
+   "Defesa 318 · Ataque 133",
+   "Amplificação de Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Luvas e Capa Abissais": [
+   "Luvas",
+   86,
+   "PV 172 · Defesa 424",
+   "Tolerância a Dano em JvJ 2% (Potencial 4)",
+   "Luvas Abissais"
+  ],
+  "Elmo, Espaldeiras e Botas Abissais": [
+   "Elmo",
+   86,
+   "PV 215 · Defesa 477",
+   "Tolerância a Dano em JvJ 2% (Potencial 4)",
+   "Elmo Abissal"
+  ],
+  "Grevas Abissais": [
+   "Grevas",
+   86,
+   "PV 258 · Defesa 531",
+   "Tolerância a Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Peitoral Abissal": [
+   "Peitoral",
+   86,
+   "PV 344 · Defesa 637",
+   "Tolerância a Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Armas Abissais (todas as classes)": [
+   "Montante",
+   86,
+   "Ataque 376 a 508 · Precisão 100 · Acerto Crítico 150 · Bloqueio 150",
+   "Amplificação de Dano em JvJ 2% (Potencial 4)",
+   "Espadão Abissal"
+  ],
+  "Guarda-braço Abissal": [
+   "Guarda-braço",
+   86,
+   "Ataque 177 · Precisão 50 · Acerto Crítico 50",
+   "Amplificação de Dano em JvJ 2% (Potencial 4)"
+  ],
+  "Conjunto de Dramata (armaduras) e Anel, Brinco e Colar de Dramata": [
+   "Peitoral",
+   45,
+   "PV 180 · Defesa 330",
+   "",
+   "Peitoral de Dramata"
+  ],
+  "Conjunto do Limiar (armaduras) e Anel, Brinco e Colar do Limiar": [
+   "Peitoral",
+   45,
+   "PV 180 · Defesa 330",
+   "",
+   "Peitoral do Limiar"
+  ]
+ },
+ "textos": {
+  "Obra-prima: Krao": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Urugugu": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Templo Divino do Fogo": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Draupnir": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Ilha Aérea de Vakron": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Gruta do Chifre Feroz": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Ninho do Dramata Morto": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Berço do Vazio": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Ludra Abissal": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria de Krao": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria do Urugugu": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria do Templo Divino do Fogo": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria de Draupnir": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria da Ilha Aérea de Vakron": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Fúria da Gruta do Chifre Feroz": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Ninho do Dramata Morto da Fúria": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Obra-prima: Berço do Vazio da Fúria": [
+   "Obra-prima: uma moldura que vai no Panteão.",
+   "Colocada no Panteão, dá o efeito da obra-prima."
+  ],
+  "Mente da Fúria": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Vontade da Fúria": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Ego da Fúria": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Mente, Vontade e Ego da Fúria": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Mente, Vontade e Ego da Fúria (Vinculado)": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Malefício da Fúria": [
+   "Recurso de criação (nível 40).",
+   "Material dos Balaures usado para criar Equipamento Dracônico."
+  ],
+  "Mente Temível e Desenfreada": [
+   "Recurso de criação (nível 40).",
+   "Aura temível e desenfreada de Balaur, usada para fabricar os equipamentos do Rei Dragão Nobre e do Lorde Dragão de Chifres."
+  ],
+  "Pedra Filosofal: Revelação": [
+   "Fusão de Alma.",
+   "Pedra bruta mística que adiciona novos atributos ao equipamento.",
+   "Use em equipamento com a Vinculação da Alma concluída para vincular um poder novo."
+  ],
+  "Pedaço de Marchutan: Ninho do Dramata Morto": [
+   "Recurso de conversão especial.",
+   "Pela Transmutação vira Cristal de Daevanion: Marchutan."
+  ],
+  "Pedaço de Marchutan: Berço do Vazio": [
+   "Recurso de conversão especial.",
+   "Pela Transmutação vira Cristal de Daevanion: Marchutan."
+  ],
+  "Pedaço de Pedra de Superação (Única)": [
+   "Fragmento de Pedra de Superação, usado para despertar a habilidade única de equipamentos.",
+   "Pela Transmutação vira Pedra de Superação."
+  ],
+  "Od Radiante": [
+   "Recurso de coleta (nível 40).",
+   "Usado para infundir o poder de Od em um item; material de Criação e Transmutação."
+  ],
+  "Pedra de Mana e Pedra Vital Intermediárias": [
+   "Pedra de Mana: vai nos espaços de Pedra de Mana de armas e armaduras e dá um atributo sorteado (Ataque, Defesa, Precisão, Evasão, Acerto Crítico, Bloqueio, PV, PM...)."
+  ],
+  "Pedra de Mana e Pedra Vital Inferiores": [
+   "Pedra de Mana: vai nos espaços de Pedra de Mana de armas e armaduras e dá um atributo sorteado."
+  ],
+  "Máscara de Auldor Divino (Visual: Elmo)": [
+   "Visual de elmo: ao usar, o visual fica no Armário."
+  ]
+ }
+}
