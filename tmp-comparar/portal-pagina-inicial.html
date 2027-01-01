@@ -1,0 +1,1550 @@
+<link rel="preconnect" href="https://fonts.googleapis.com planejador de farm agenda" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+<!-- v4: refinamento visual. Destaque da Temporada no topo, selos HOT/NOVO nas cores da marca (e com prazo opcional), textos cinza mais legíveis, cards de Sistemas sem buracos, sugestão de conteúdo no rodapé e, no celular, título em duas linhas e cards de Sistemas que abrem e fecham. -->
+
+<style>
+/* =========================================
+   0. VARIÁVEIS DE MARCA
+   ========================================= */
+:root {
+  --aion-bg: #030508;
+  --aion-panel: #0d1117;
+  --aion-cyan: #00f2ff;
+  --aion-purple: #bd00ff;
+  --aion-purple-text: #cf5cff;   /* roxo um pouco mais claro, para títulos legíveis */
+  --aion-text: #ffffff;
+  --aion-text-dim: #c9d1d9;
+  --aion-muted: #9aa5b1;         /* descrições: um pouco mais claro que antes */
+  --aion-faint: #7d8896;         /* legendas e dicas: um pouco mais claro que antes */
+  --aion-border: #21262d;
+}
+
+/* =========================================
+   1. ESTILOS DO MENU NAVBAR
+   ========================================= */
+#aion-navbar {
+   background: var(--aion-panel);
+   font-family: 'Segoe UI', Tahoma, sans-serif;
+   border-bottom: 2px solid var(--aion-cyan);
+   position: relative;
+   z-index: 9999;
+   width: 100%;
+}
+.mp-container {
+   list-style: none; margin: 0; padding: 0;
+   display: flex; flex-wrap: wrap; justify-content: center;
+}
+.mp-item { position: relative; }
+.mp-item > a {
+   display: block; padding: 15px 20px; color: #fff;
+   text-decoration: none; font-size: 13px; font-weight: bold;
+   text-transform: uppercase; transition: 0.3s;
+}
+.mp-item:hover > a { background: #161b22; color: var(--aion-cyan); }
+
+.submenu {
+   display: none; position: absolute; top: 100%; left: 0;
+   background: var(--aion-panel); border: 1px solid #333;
+   border-top: 2px solid var(--aion-purple);
+   min-width: 220px; list-style: none; margin: 0; padding: 0;
+   box-shadow: 0 8px 16px rgba(0,0,0,0.8);
+}
+/* :focus-within além de :hover -> permite abrir o submenu navegando por
+   Tab (teclado / leitor de tela), não só passando o mouse por cima. */
+.mp-item:hover > .submenu,
+.mp-item:focus-within > .submenu { display: block; }
+.submenu li { position: relative; }
+.submenu li a {
+   display: block; padding: 10px 15px; color: var(--aion-text-dim);
+   text-decoration: none; font-size: 12px; border-bottom: 1px solid var(--aion-border);
+   transition: 0.2s;
+}
+.submenu li a:hover { background: #15101a; color: var(--aion-purple); padding-left: 20px; }
+
+.sub-submenu {
+   display: none; position: absolute; top: 0; left: 100%;
+   background: #111; border: 1px solid #444;
+   min-width: 240px; list-style: none; margin: 0; padding: 0;
+}
+.has-children:hover > .sub-submenu,
+.has-children:focus-within > .sub-submenu { display: block; }
+.sub-submenu li a { border-bottom: 1px solid #333; }
+.sub-submenu li a:hover { color: var(--aion-cyan); }
+.arrow { font-size: 10px; margin-left: 5px; opacity: 0.6; }
+
+/* Esconde o menu superior apenas na Home se o portal estiver ativo */
+.is-homepage-portal #aion-navbar {
+   display: none !important;
+}
+
+/* --- Menu mobile (hambúrguer) --- */
+.mp-toggle {
+   display: none;
+   width: 100%;
+   background: var(--aion-panel);
+   color: #fff;
+   border: none;
+   padding: 14px 18px;
+   font-family: 'Rajdhani', sans-serif;
+   font-size: 15px;
+   font-weight: 700;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+   text-align: left;
+   cursor: pointer;
+   align-items: center;
+   justify-content: space-between;
+}
+.mp-toggle .burger {
+   display: inline-flex; flex-direction: column; gap: 4px; width: 20px;
+}
+.mp-toggle .burger span {
+   display: block; height: 2px; width: 100%; background: var(--aion-cyan);
+   transition: transform 0.25s ease, opacity 0.25s ease;
+}
+#aion-navbar.mp-open .mp-toggle .burger span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+#aion-navbar.mp-open .mp-toggle .burger span:nth-child(2) { opacity: 0; }
+#aion-navbar.mp-open .mp-toggle .burger span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 780px) {
+   .mp-toggle { display: flex; }
+   .mp-container {
+      display: none;
+      flex-direction: column;
+      justify-content: flex-start;
+      max-height: 70vh;
+      overflow-y: auto;
+   }
+   #aion-navbar.mp-open .mp-container { display: flex; }
+   .mp-item { width: 100%; }
+   .mp-item > a {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--aion-border);
+   }
+   /* No mobile, o submenu vira um accordion embutido em vez de flutuar */
+   .submenu, .sub-submenu {
+      display: none;
+      position: static;
+      border: none;
+      box-shadow: none;
+      min-width: 0;
+      background: #0a0d12;
+   }
+   .mp-item.mp-expanded > .submenu,
+   .has-children.mp-expanded > .sub-submenu { display: block; }
+   .submenu li a { padding-left: 30px; }
+   .sub-submenu li a { padding-left: 45px; }
+}
+
+
+/* =========================================
+   2. ESTILOS DO PORTAL (versão compacta)
+   ========================================= */
+.homepage-portal-active ~ .blog-posts,
+.homepage-portal-active ~ .main-inner .column-center-outer,
+.homepage-portal-active ~ #main,
+.homepage-portal-active ~ .sidebar,
+.homepage-portal-active ~ .content-wrapper { display: none !important; }
+
+.portal-container {
+   width: 100%; max-width: 100%; min-height: 80vh;
+   background: var(--aion-bg);
+   background-image:
+      linear-gradient(rgba(0, 242, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 242, 255, 0.05) 1px, transparent 1px);
+   background-size: 42px 42px;
+   display: flex; flex-direction: column; align-items: center;
+   font-family: 'Segoe UI', Tahoma, sans-serif; color: #fff; padding: 30px 18px 40px;
+   box-sizing: border-box; position: relative; margin: 0 auto; border-radius: 10px;
+   overflow: hidden;
+}
+.portal-container *, .portal-container *::before, .portal-container *::after { box-sizing: border-box; }
+.portal-container::before {
+   content: ''; position: absolute; inset: 0;
+   background: radial-gradient(ellipse at center, transparent 45%, var(--aion-bg) 95%);
+   pointer-events: none;
+}
+.portal-container > * { position: relative; z-index: 1; }
+
+/* Cabeçalho */
+.portal-header-group { text-align: center; margin-bottom: 14px; animation: fadeInUp .8s ease-out both; }
+.portal-big-title {
+   font-family: 'Rajdhani', sans-serif; font-size: 2.5rem; font-weight: 700; color: #fff;
+   text-shadow: 0 0 20px rgba(0, 242, 255, 0.5); margin: 0; letter-spacing: 3px; text-transform: uppercase; line-height: 1.1;
+}
+.portal-big-title .tt-sep { color: var(--aion-cyan); opacity: .55; margin: 0 .25em; }
+.portal-big-title .tt-db { color: var(--aion-cyan); }
+.portal-sub {
+   font-family: 'Rajdhani', sans-serif; color: var(--aion-text-dim); letter-spacing: 5px;
+   text-transform: uppercase; margin-top: 6px; font-size: .95rem; font-weight: 600;
+}
+
+/* Destaques do topo em carrossel (Temporada -> Shugo Festa -> Fenda -> volta).
+   Os slides ficam empilhados no mesmo lugar: a caixa tem sempre a altura do
+   maior, então a página não "pula" quando o slide troca. */
+.portal-hero {
+   width: 100%; max-width: 1200px; margin: 18px 0 0; position: relative;
+   background: linear-gradient(100deg, rgba(189,0,255,.16), rgba(0,242,255,.07) 60%, rgba(13,17,23,.6));
+   border: 1px solid rgba(189,0,255,.45); border-radius: 14px; padding: 14px 18px 30px;
+   transition: border-color .45s;
+}
+.portal-hero.is-cyan { border-color: rgba(0,242,255,.5); }
+.hero-track { display: grid; }
+.hero-slide {
+   grid-area: 1 / 1; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+   opacity: 0; visibility: hidden; transform: translateX(10px);
+   transition: opacity .45s ease, transform .45s ease, visibility .45s;
+}
+.hero-slide.is-active { opacity: 1; visibility: visible; transform: none; }
+.portal-hero-tag {
+   font: 700 10px 'Segoe UI', sans-serif; letter-spacing: 1.5px; text-transform: uppercase;
+   color: var(--aion-cyan); display: block; margin-bottom: 2px;
+}
+.portal-hero-main { flex: 1 1 260px; min-width: 0; text-decoration: none; color: #fff; }
+.portal-hero-main b { display: block; font-family: 'Rajdhani', sans-serif; font-size: 1.45rem; letter-spacing: 1px; line-height: 1.1; }
+.portal-hero-main small { display: block; font-size: 12.5px; color: var(--aion-text-dim); margin-top: 3px; }
+.portal-hero-main:hover b { color: var(--aion-cyan); }
+.hero-slide .links { flex: 0 1 auto; align-items: center; }
+.hero-links-label { font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--aion-muted); margin-right: 2px; }
+.portal-hero-main small.hero-ev-depois { color: var(--aion-faint); margin-top: 4px; }
+.portal-hero-main small.hero-ev-depois:empty { display: none; }
+
+/* Contagem regressiva */
+.hero-timer {
+   display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-top: 6px;
+   font-family: 'Rajdhani', sans-serif; font-weight: 700;
+}
+.hero-timer-label { font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--aion-muted); }
+.hero-timer-val { font-size: 1.35rem; letter-spacing: 1px; color: var(--aion-cyan); font-variant-numeric: tabular-nums; text-shadow: 0 0 12px rgba(0,242,255,.35); }
+.hero-timer-at { font: 400 12px 'Segoe UI', sans-serif; color: var(--aion-faint); }
+.hero-timer.is-live .hero-timer-label { color: #3ef0a1; }
+.hero-timer.is-live .hero-timer-label::before {
+   content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #3ef0a1;
+   margin-right: 6px; vertical-align: 1px; box-shadow: 0 0 8px #3ef0a1; animation: heroLive 1.4s ease-in-out infinite;
+}
+.hero-timer.is-live .hero-timer-val { color: #3ef0a1; text-shadow: 0 0 12px rgba(62,240,161,.35); }
+@keyframes heroLive { 50% { opacity: .35; } }
+
+/* Bolinhas de navegação + pausa */
+.hero-nav { position: absolute; left: 18px; right: 18px; bottom: 9px; display: flex; align-items: center; gap: 6px; }
+.hero-dot {
+   width: 8px; height: 8px; padding: 0; border-radius: 999px; border: none; cursor: pointer;
+   background: rgba(255,255,255,.22); position: relative; overflow: hidden; transition: width .3s, background .3s;
+}
+.hero-dot:hover { background: rgba(255,255,255,.45); }
+.hero-dot.is-active { width: 34px; background: rgba(0,242,255,.22); }
+.hero-dot.is-active::after {
+   content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: var(--aion-cyan);
+   transform-origin: left; animation: heroFill var(--hero-ms, 7000ms) linear forwards;
+}
+.portal-hero.is-paused .hero-dot.is-active::after { animation-play-state: paused; }
+.portal-hero.no-auto .hero-dot.is-active::after { animation: none; transform: none; }
+@keyframes heroFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.hero-pause {
+   margin-left: auto; background: transparent; border: 1px solid #2a323d; color: var(--aion-faint);
+   border-radius: 6px; height: 20px; min-width: 24px; font-size: 10px; cursor: pointer; line-height: 1;
+}
+.hero-pause:hover { color: var(--aion-cyan); border-color: var(--aion-cyan); }
+/* Ícone desenhado em CSS (não depende de fonte, então nunca vira "quadradinho com código") */
+.hero-pause { display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.hero-pause .hp-ic { display: block; width: 7px; height: 8px; border-left: 2px solid currentColor; border-right: 2px solid currentColor; box-sizing: border-box; }
+.hero-pause.is-play .hp-ic { width: 0; height: 0; border-left: 7px solid currentColor; border-right: 0; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; margin-left: 2px; }
+@media (prefers-reduced-motion: reduce) {
+   .hero-slide { transition: none; transform: none; }
+   .hero-timer.is-live .hero-timer-label::before { animation: none; }
+}
+
+/* Sugestão de conteúdo (rodapé do portal) */
+.portal-suggest {
+   margin: 34px auto 0; padding: 8px 18px; font-size: 12.5px; color: var(--aion-muted);
+   background: rgba(13, 17, 23, 0.6); border: 1px solid var(--aion-border);
+   border-radius: 999px; text-align: center; max-width: 100%;
+}
+.portal-suggest a { color: var(--aion-cyan); text-decoration: none; font-weight: 600; word-break: break-all; }
+.portal-suggest a:hover { text-decoration: underline; }
+
+/* Busca */
+.portal-search-wrap { width: 100%; max-width: 460px; margin: 16px auto 0; }
+.portal-search-wrap input {
+   width: 100%; background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(0, 242, 255, 0.35);
+   border-radius: 999px; padding: 11px 20px 11px 42px; color: #fff; font-size: 14px;
+   font-family: 'Segoe UI', sans-serif; outline: none; transition: border-color .25s, box-shadow .25s;
+}
+.portal-search-wrap input::placeholder { color: var(--aion-faint); }
+.portal-search-wrap input:focus { border-color: var(--aion-cyan); box-shadow: 0 0 14px rgba(0, 242, 255, 0.25); }
+.portal-search-wrap .search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--aion-faint); font-size: 14px; pointer-events: none; }
+.portal-search-wrap { position: relative; }
+.portal-search-empty { display: none; text-align: center; color: var(--aion-muted); font-size: 13px; margin: 12px 0 0; }
+
+/* Atalhos para as seções */
+.portal-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 12px 0 0; }
+.portal-jump a {
+   font-size: 12px; font-weight: 700; color: #c9d1d9; text-decoration: none;
+   background: rgba(13, 17, 23, 0.85); border: 1px solid var(--aion-border);
+   border-radius: 999px; padding: 6px 12px; transition: .2s;
+}
+.portal-jump a:hover { border-color: var(--aion-cyan); color: var(--aion-cyan); }
+.portal-legend { margin: 8px 0 0; font-size: 11px; color: var(--aion-faint); text-align: center; }
+.portal-legend i { display: inline-block; font-style: normal; border: 1px dashed #3a4350; border-radius: 4px; padding: 0 5px; color: #6f7a87; }
+
+/* Separadores */
+.section-separator {
+   width: 100%; max-width: 1200px; display: flex; align-items: center; gap: 14px;
+   margin: 30px 0 12px; scroll-margin-top: 14px;
+}
+.section-separator::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, rgba(189,0,255,.6), rgba(33,38,45,0)); }
+.section-title {
+   color: var(--aion-purple-text); font-weight: 700; font-size: 1.2rem; text-transform: uppercase;
+   letter-spacing: 2px; font-family: 'Rajdhani', sans-serif; text-shadow: 0 0 10px rgba(189, 0, 255, 0.3); white-space: nowrap;
+}
+.portal-grid { display: grid; gap: 12px; width: 100%; max-width: 1200px; }
+.portal-grid.is-empty-section { display: none !important; }
+.grid-ess { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.grid-cls { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.grid-cls > *, .grid-cards > *, .grid-ess > * { min-width: 0; }
+/* Cards de Sistemas/Ferramentas/Geral: colunas que se encaixam (sem buracos
+   quando um card tem 2 links e o vizinho tem 8). */
+.portal-grid.grid-cards { display: block; columns: 4 250px; column-gap: 12px; }
+.grid-cards > .pcard { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 12px; }
+.grid-cards.is-empty-section { display: none !important; }
+/* Ferramentas e Geral: poucos cards, ocupam a largura toda (sem coluna vazia no fim). */
+.portal-grid.grid-cards.grid-fill { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; align-items: start; }
+.grid-cards.grid-fill > .pcard { margin: 0; }
+
+/* Guias essenciais (link direto) */
+.ess {
+   display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff;
+   background: linear-gradient(135deg, rgba(0,242,255,.08), rgba(189,0,255,.08));
+   border: 1px solid rgba(0, 242, 255, 0.35); border-radius: 12px; padding: 10px 12px; transition: .25s;
+}
+.ess:hover { border-color: var(--aion-cyan); box-shadow: 0 0 18px rgba(0,242,255,.25); transform: translateY(-2px); }
+.ess-i { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; background: rgba(5,7,11,.8); border: 1px solid rgba(255,255,255,.06); }
+.ess b { display: block; font-family: 'Rajdhani', sans-serif; font-size: 1.02rem; letter-spacing: .5px; line-height: 1.15; }
+.ess small { display: block; font-size: 11.5px; color: var(--aion-muted); line-height: 1.3; }
+
+/* Comece aqui */
+.portal-container .comece { margin: 18px 0 6px; padding: 14px; border-radius: 14px; border: 1px solid rgba(57,229,140,.4); background: linear-gradient(135deg, rgba(57,229,140,.07), rgba(0,242,255,.05)); }
+.portal-container .cmc-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 10px; }
+.portal-container .cmc-tag { font-size: 12px; font-weight: 700; color: #39e58c; letter-spacing: .5px; }
+.portal-container .cmc-tt { font-family: 'Rajdhani', sans-serif; font-size: 1.35rem; text-transform: uppercase; letter-spacing: 1px; color: #fff; }
+.portal-container .cmc-sub { font-size: 12px; color: var(--aion-muted); }
+.portal-container .cmc-x { margin-left: auto; background: none; border: 1px solid #2e3847; color: #9aa6b2; border-radius: 999px; padding: 3px 12px; font-size: 12px; cursor: pointer; }
+.portal-container .cmc-x:hover { color: #fff; border-color: #9aa6b2; }
+.portal-container .cmc-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.portal-container .cmc-step { position: relative; display: flex; align-items: center; gap: 8px; text-decoration: none; color: #fff; background: rgba(5,7,11,.6); border: 1px solid rgba(57,229,140,.3); border-radius: 12px; padding: 10px 10px 10px 12px; transition: .2s; min-width: 0; }
+.portal-container .cmc-step:hover { border-color: #39e58c; transform: translateY(-2px); box-shadow: 0 0 16px rgba(57,229,140,.2); }
+.portal-container .cmc-n { position: absolute; top: -8px; left: -6px; width: 20px; height: 20px; border-radius: 50%; background: #39e58c; color: #05070b; font: 700 12px/20px 'Rajdhani', sans-serif; text-align: center; }
+.portal-container .cmc-i { flex: 0 0 auto; font-size: 20px; }
+.portal-container .cmc-step b { display: block; font-family: 'Rajdhani', sans-serif; font-size: 1rem; line-height: 1.1; }
+.portal-container .cmc-step small { display: block; font-size: 11.5px; color: var(--aion-muted); line-height: 1.25; }
+.portal-container .cmc-mini { display: block; margin: 14px 0 0; background: none; border: 1px dashed rgba(57,229,140,.45); color: #9aa6b2; border-radius: 999px; padding: 6px 14px; font-size: 12.5px; cursor: pointer; }
+.portal-container .cmc-mini b { color: #39e58c; }
+@media (max-width: 900px) { .portal-container .cmc-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .portal-container .cmc-step:last-child { grid-column: 1 / -1; } }
+
+/* Classes */
+.cls {
+   background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(46, 56, 71, 0.8); border-radius: 12px;
+   padding: 12px 10px 10px; text-align: center; transition: .25s;
+}
+.cls:hover { border-color: var(--aion-cyan); box-shadow: 0 0 16px rgba(0,242,255,.2); }
+.cls-ic { width: 46px; height: 46px; margin: 0 auto 4px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(22,27,34,.9); border: 1px solid rgba(255,255,255,.06); font-size: 20px; }
+.cls-ic img { max-width: 88%; max-height: 88%; object-fit: contain; }
+/* Nome da classe nunca quebra no meio ("Elementalist" + "a"): fica numa linha só
+   e, se não couber, o script reduz a letra um pouquinho só naquele card. */
+.cls b { display: block; font-family: 'Rajdhani', sans-serif; font-size: 1rem; letter-spacing: 1px; margin-bottom: 8px; white-space: nowrap; overflow: hidden; }
+.cls .links { justify-content: center; }
+
+/* Cards com os links à mostra */
+.pcard {
+   background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(46, 56, 71, 0.8); border-radius: 12px;
+   padding: 12px 14px; transition: border-color .25s, box-shadow .25s;
+}
+.pcard:hover { border-color: rgba(0, 242, 255, 0.6); box-shadow: 0 0 16px rgba(0,242,255,.15); }
+.pcard--cyan { border-color: rgba(0, 242, 255, 0.55); }
+.pcard--purple { border-color: rgba(189, 0, 255, 0.55); }
+.pcard--purple .pcard-t { color: var(--aion-purple-text); }
+.pcard-h { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; }
+.pcard-ic { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 17px; background: rgba(22,27,34,.9); border: 1px solid rgba(255,255,255,.06); }
+.pcard-t { font-family: 'Rajdhani', sans-serif; font-size: 1.1rem; font-weight: 700; letter-spacing: 1px; line-height: 1.1; }
+.pcard-t small { display: block; font-family: 'Segoe UI', sans-serif; font-size: 11px; font-weight: 400; letter-spacing: 0; color: var(--aion-muted); }
+.pcard.is-soon { opacity: .55; }
+.pcard.is-soon .pcard-t::after { content: 'EM BREVE'; margin-left: 8px; font: 700 9px 'Segoe UI', sans-serif; letter-spacing: 1px; color: var(--aion-muted); border: 1px solid #374151; border-radius: 4px; padding: 1px 5px; vertical-align: middle; }
+
+/* Selos HOT (mais acessado) e NOVO - basta colocar class="hot" ou class="novo" no link.
+   Use HOT com moderação (1 ou 2 no portal): quando tudo é destaque, nada se destaca.
+   Prazo opcional: data-ate="2026-11-30" no link faz o selo sumir sozinho depois dessa data. */
+@keyframes aionHot { 0%,100% { box-shadow: 0 0 0 0 rgba(189,0,255,.5); } 50% { box-shadow: 0 0 10px 2px rgba(189,0,255,.35); } }
+.ess { position: relative; }
+.ess.hot { border-color: rgba(189,0,255,.75); }
+.ess.hot::after, .ess.novo::after { position: absolute; top: -8px; right: 8px; font: 800 9px 'Segoe UI', sans-serif; letter-spacing: .8px; border-radius: 999px; padding: 2px 8px; pointer-events: none; }
+.ess.hot::after { content: 'MAIS ACESSADO'; color: #fff; background: linear-gradient(135deg, #8a00d4, #bd00ff); animation: aionHot 2.4s ease-in-out infinite; }
+.cls.novo { position: relative; }
+.cls.novo::after { content: 'NOVO'; position: absolute; top: -8px; right: 8px; font: 800 9px 'Segoe UI', sans-serif; letter-spacing: .8px; border-radius: 999px; padding: 2px 8px; pointer-events: none; color: var(--aion-cyan); background: var(--aion-bg); border: 1px solid rgba(0,242,255,.6); }
+.ess.novo::after { content: 'NOVO'; color: var(--aion-cyan); background: var(--aion-bg); border: 1px solid rgba(0,242,255,.6); }
+.ess.atu::after { position: absolute; top: -8px; right: 8px; font: 800 9px 'Segoe UI', sans-serif; letter-spacing: .8px; border-radius: 999px; padding: 2px 8px; pointer-events: none; content: 'ATUALIZADO'; color: #39e58c; background: var(--aion-bg); border: 1px solid rgba(57,229,140,.6); }
+.links a.atu::after, .submenu li a.atu::after { display: inline-block; margin-left: 6px; font: 800 8.5px 'Segoe UI', sans-serif; letter-spacing: .6px; border-radius: 999px; content: 'ATUALIZADO'; color: #39e58c; border: 1px solid rgba(57,229,140,.5); padding: 0 5px; }
+.links a.hot::after, .links a.novo::after, .submenu li a.hot::after, .submenu li a.novo::after { display: inline-block; margin-left: 6px; font: 800 8.5px 'Segoe UI', sans-serif; letter-spacing: .6px; border-radius: 999px; padding: 1px 6px; vertical-align: 1px; }
+.links a.hot::after, .submenu li a.hot::after { content: 'HOT'; color: #fff; background: linear-gradient(135deg, #8a00d4, #bd00ff); }
+.links a.novo::after, .submenu li a.novo::after { content: 'NOVO'; color: var(--aion-cyan); border: 1px solid rgba(0,242,255,.5); padding: 0 5px; }
+.links a.hot { border-color: rgba(189,0,255,.6); }
+.links a.hot:hover::after, .links a.novo:hover::after { color: #000; border-color: #000; background: transparent; }
+@media (prefers-reduced-motion: reduce) { .ess.hot::after { animation: none; } }
+
+.submenu li a.soon { color: #5b6673; font-style: italic; pointer-events: none; }
+.submenu li a.soon::after { content: 'EM BREVE'; display: inline-block; margin-left: 6px; font: 700 8.5px 'Segoe UI', sans-serif; letter-spacing: .6px; border: 1px solid #374151; border-radius: 4px; padding: 0 5px; color: var(--aion-muted); font-style: normal; }
+
+/* Botões de link */
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links a {
+   font-size: 12px; font-weight: 600; color: #d6dde5; text-decoration: none; line-height: 1.2;
+   background: #161b22; border: 1px solid #2a323d; border-radius: 7px; padding: 6px 9px; transition: .2s;
+}
+.links a:hover { color: #000; background: var(--aion-cyan); border-color: var(--aion-cyan); }
+
+/* Link que ainda não existe: qualquer href que começa com # vira "em breve".
+   Basta trocar o href pelo link real que ele acende sozinho. */
+.portal-container a[href^="#"]:not(.jump) { pointer-events: none; cursor: default; }
+.links a[href^="#"] { color: #6f7a87; background: transparent; border-style: dashed; border-color: #2f3742; }
+.ess[href^="#"] { opacity: .5; border-style: dashed; border-color: #3a4350; background: rgba(13,17,23,.6); }
+.ess[href^="#"] small::after { content: ' \00B7  em breve'; color: var(--aion-faint); }
+
+/* Busca: destaca o link encontrado */
+.links a.is-match { border-color: var(--aion-cyan); color: var(--aion-cyan); }
+
+
+/* Classes: o card vira botão e os links abrem numa gaveta */
+.grid-cls .cls { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+.grid-cls .cls .links { display: none; }
+.grid-cls .cls b { margin-bottom: 0; }
+.grid-cls .cls .cls-hint { display: block; font-size: 10.5px; color: var(--aion-faint); margin-top: 2px; }
+.grid-cls .cls.on { border-color: var(--aion-purple); box-shadow: 0 0 18px rgba(189,0,255,.4); background: rgba(189,0,255,.08); }
+.grid-cls .cls.on .cls-hint { color: var(--aion-purple); }
+.cls-drawer { display: none; width: 100%; max-width: 1200px; margin-top: 10px; background: rgba(13,17,23,.92); border: 1px solid rgba(189,0,255,.55); border-radius: 12px; padding: 12px 14px; box-shadow: 0 0 20px rgba(189,0,255,.18); animation: clsIn .2s ease-out; }
+.cls-drawer.show { display: block; }
+@keyframes clsIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.cls-drawer-h { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.cls-drawer-h .cls-ic { margin: 0; width: 38px; height: 38px; }
+.cls-drawer-h b { font-family: 'Rajdhani', sans-serif; font-size: 1.15rem; letter-spacing: 1px; flex: 1; }
+.cls-drawer-x { background: transparent; border: 1px solid #2a323d; color: #9aa6b2; border-radius: 7px; width: 30px; height: 30px; cursor: pointer; font-size: 14px; }
+.cls-drawer-x:hover { border-color: var(--aion-cyan); color: var(--aion-cyan); }
+/* "X" desenhado em CSS (sem depender de fonte) */
+.cls-drawer-x { position: relative; }
+.cls-drawer-x::before, .cls-drawer-x::after { content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 2px; background: currentColor; border-radius: 1px; }
+.cls-drawer-x::before { transform: translate(-50%, -50%) rotate(45deg); }
+.cls-drawer-x::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.cls-drawer .links { justify-content: flex-start; }
+.cls-drawer .links a { font-size: 13px; padding: 9px 13px; }
+
+/* Botão voltar ao topo */
+.aion-back-to-top {
+   position: fixed; right: 18px; bottom: 18px; width: 46px; height: 46px; border-radius: 50%;
+   background: rgba(13, 17, 23, 0.9); border: 1px solid var(--aion-cyan); color: var(--aion-cyan);
+   display: flex; align-items: center; justify-content: center; font-size: 18px; cursor: pointer;
+   box-shadow: 0 0 15px rgba(0, 242, 255, 0.3); opacity: 0; visibility: hidden; transform: translateY(10px);
+   transition: opacity .25s ease, transform .25s ease, visibility .25s; z-index: 9998;
+}
+.aion-back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+   .portal-header-group { animation: none !important; }
+   .ess:hover { transform: none; }
+}
+
+@media (max-width: 700px) {
+   .portal-container { padding: 22px 12px 32px; }
+   .portal-big-title { font-size: 1.9rem; letter-spacing: 1.5px; }
+   /* Título em duas linhas limpas: "AION 2 BRASIL" / "DATABASE" */
+   .portal-big-title .tt-sep { display: none; }
+   .portal-big-title .tt-db { display: block; font-size: .62em; letter-spacing: 6px; margin-top: 2px; }
+   .portal-sub { letter-spacing: 3px; font-size: .78rem; }
+   .portal-hero { padding: 12px 14px 30px; }
+   .hero-slide { gap: 10px; }
+   .hero-nav { left: 14px; right: 14px; }
+   .hero-timer-val { font-size: 1.2rem; }
+   .portal-hero-main b { font-size: 1.25rem; }
+   .grid-ess { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+   .ess small { display: none; }  /* no celular, só o nome: cards mais limpos */
+   .ess { min-height: 52px; }
+   .grid-cls { grid-template-columns: repeat(3, 1fr); gap: 7px; }
+   .cls { padding: 10px 5px 8px; min-width: 0; }
+   .cls b { font-size: .92rem; letter-spacing: 0; }
+   .cls-ic { width: 40px; height: 40px; }
+   .cls .links a { padding: 5px 7px; font-size: 11.5px; }
+   .portal-grid.grid-cards { columns: 1; }
+   .grid-cards > .pcard { margin-bottom: 8px; }
+   .ess { padding: 9px; gap: 8px; }
+   .ess-i { width: 30px; height: 30px; font-size: 15px; }
+   .ess b { font-size: .95rem; }
+   .section-separator { margin: 24px 0 10px; }
+
+   /* Cards de Sistemas viram "sanfona": toque no título para ver os links */
+   .pcard.is-collapsible .pcard-h { cursor: pointer; margin-bottom: 0; -webkit-tap-highlight-color: transparent; }
+   .pcard.is-collapsible .links { display: none; margin-top: 10px; }
+   .pcard.is-collapsible.open .links { display: flex; }
+   .pcard.is-collapsible .pcard-count { margin-left: auto; font-size: 11px; color: var(--aion-faint); white-space: nowrap; }
+   .pcard.is-collapsible .pcard-count::after { content: ' \25BE'; display: inline-block; transition: transform .2s; }
+   .pcard.is-collapsible.open .pcard-count::after { transform: rotate(180deg); }
+   .pcard.is-collapsible.open { border-color: rgba(0, 242, 255, 0.5); }
+}
+.pcard-count { display: none; }
+@media (max-width: 700px) { .pcard.is-collapsible .pcard-count { display: inline; } }
+
+/* =========================================
+   v5 (28/12): página inicial sem as sobras do tema e com a largura toda
+   ========================================= */
+/* Tema do Blogger: some o cabeçalho padrão, a barra lateral, o "Não há nada aqui" e os créditos do tema (só na página inicial) */
+body.is-homepage-portal header.centered-top-container, body.feed-view:has(.portal-container) header.centered-top-container, body.is-homepage-portal .centered-top-placeholder, body.feed-view:has(.portal-container) .centered-top-placeholder, body.is-homepage-portal aside.sidebar-container, body.feed-view:has(.portal-container) aside.sidebar-container, body.is-homepage-portal #Blog1, body.feed-view:has(.portal-container) #Blog1, body.is-homepage-portal #Attribution1 .blogger, body.feed-view:has(.portal-container) #Attribution1 .blogger, body.is-homepage-portal #Attribution1 .image-attribution, body.feed-view:has(.portal-container) #Attribution1 .image-attribution { display: none !important; }
+body.is-homepage-portal .main_content_container, body.feed-view:has(.portal-container) .main_content_container { width: 100% !important; max-width: 1340px !important; margin: 0 auto !important; padding: 0 12px !important; box-sizing: border-box; }
+body.is-homepage-portal .page, body.feed-view:has(.portal-container) .page, body.is-homepage-portal .page_body, body.feed-view:has(.portal-container) .page_body, body.is-homepage-portal .centered, body.feed-view:has(.portal-container) .centered, body.is-homepage-portal main.centered-bottom, body.feed-view:has(.portal-container) main.centered-bottom { width: 100% !important; max-width: 100% !important; }
+body.is-homepage-portal #Attribution1 .copyright, body.feed-view:has(.portal-container) #Attribution1 .copyright { font: 12px 'Segoe UI', sans-serif; color: #6f7a87; text-align: center; }
+body.is-homepage-portal footer#footer, body.feed-view:has(.portal-container) footer#footer { padding-top: 6px !important; }
+/* Checklist e Mapa (vinham da barra lateral) agora ficam dentro do portal */
+.portal-side { width: 100%; max-width: 1200px; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 12px; margin-top: 14px; align-items: start; }
+.portal-side:empty { display: none; }
+.portal-side > .widget { margin: 0 !important; padding: 0 !important; min-width: 0; }
+.portal-side .chk-wrapper, .portal-side .map-shortcut-container { margin-bottom: 0 !important; }
+/* Mapa em formato de faixa, da mesma altura do Checklist fechado */
+.portal-side .map-shortcut-container { display: grid; grid-template-columns: 42px 1fr auto; column-gap: 12px; align-items: center; text-align: left; padding: 8px 12px; }
+.portal-side .map-icon-wrapper { grid-row: 1 / 3; margin: 0; width: 42px; height: 42px; }
+.portal-side .map-title, .portal-side .map-subtitle { grid-column: 2; margin: 0 !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.portal-side .map-btn-action { grid-column: 3; grid-row: 1 / 3; margin: 0 !important; white-space: nowrap; }
+/* Destaque mais alto, com arte oficial da NC ao fundo */
+.portal-container .portal-hero { min-height: 168px; padding: 22px 24px 34px; display: flex; flex-direction: column; justify-content: center;
+   background: linear-gradient(90deg, rgba(5,7,11,.96) 0%, rgba(5,7,11,.78) 45%, rgba(5,7,11,.15) 100%), url('https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/arte-hero-portal.webp') center 35% / cover no-repeat; }
+.portal-container .portal-hero-main b { font-size: 1.75rem; }
+/* Arte de fundo de cada slide (data-bg no slide ou no evento). A troca é com fade. */
+.portal-container .portal-hero { overflow: hidden; }
+.hero-bgs { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.hero-bg { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease;
+   background-color: #06090e; background-repeat: no-repeat; background-position: right center; background-size: auto 100%; }
+.hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5,7,11,.92) 0%, rgba(5,7,11,.7) 38%, rgba(5,7,11,.12) 72%, rgba(5,7,11,.25) 100%); }
+.hero-bg.is-on { opacity: 1; }
+.portal-container .hero-track { position: relative; z-index: 1; }
+.portal-container .hero-nav { z-index: 2; }
+.portal-container .portal-hero .links a { background: rgba(8,11,17,.78); }
+/* Botões de cada destaque no rodapé do slide, à esquerda, para não cobrir a arte */
+.portal-container .hero-slide { flex-direction: column; align-items: flex-start; gap: 10px; }
+.portal-container .portal-hero-main { flex: 0 0 auto; max-width: 640px; }
+.portal-container .hero-slide .links { justify-content: flex-start; max-width: 62%; }
+@media (max-width: 700px) { .portal-container .hero-slide .links { max-width: none; } }
+@media (max-width: 700px) {
+   .hero-bg { background-size: cover; background-position: 72% 30%; }
+   .hero-bg::after { background: linear-gradient(180deg, rgba(5,7,11,.78) 0%, rgba(5,7,11,.86) 100%); }
+}
+/* Classes: as 9 numa linha e Habilidades como faixa própria */
+.portal-container .grid-cls { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.grid-cls > .cls-skills { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; text-align: left; padding: 10px 14px; order: 99; }
+.grid-cls > .cls-skills .cls-ic { margin: 0; width: 38px; height: 38px; flex: 0 0 38px; }
+.grid-cls > .cls-skills b { margin: 0; }
+.grid-cls > .cls-skills .cls-hint { margin-left: auto; }
+@media (max-width: 1100px) { .portal-container .grid-cls { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); } }
+@media (max-width: 700px) {
+   .portal-container .grid-cls { grid-template-columns: repeat(3, 1fr); }
+   .portal-side { grid-template-columns: 1fr; }
+   .portal-container .portal-hero { min-height: 0; padding: 14px 14px 30px; background-position: 70% 35%; }
+   .portal-container .portal-hero-main b { font-size: 1.3rem; }
+   .portal-side .map-shortcut-container { grid-template-columns: 42px 1fr; }
+   .portal-side .map-btn-action { grid-column: 1 / -1; grid-row: auto; margin-top: 8px !important; }
+}
+/* Outros jogos virou uma linha pequena no fim */
+.portal-other { margin: 14px auto 0; font-size: 12.5px; color: var(--aion-muted); text-align: center; }
+.portal-other a { color: var(--aion-cyan); text-decoration: none; font-weight: 600; }
+</style>
+
+<nav id="aion-navbar">
+  <button type="button" class="mp-toggle" aria-expanded="false" aria-controls="aion-mp-container">
+    <span>Menu</span>
+    <span class="burger"><span></span><span></span><span></span></span>
+  </button>
+  <ul class="mp-container" id="aion-mp-container">
+    <li class="mp-item"><a href="/">Início</a></li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Classes <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a href="https://www.aion2brasil.com.br/2026/10/quiz.html">Quiz: qual classe combina com você?</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/01/interface-de-habilidade-skill.html#_">Interface de Habilidades</a></li>
+        <li><a class="atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html">Rotação de Skills</a></li>
+        <li class="has-children"><a href="#" tabindex="0">Arqueiro <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2025/12/guia-completo-arqueiro.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2025/12/arqueiro-pve-pvp-mista.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/daevanion-arqueiro-nezekan-zikel-vaizel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Assassino <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2025/12/guia-do-assassino.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2025/12/assassino-pve-pvp-mista.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/daevanion-assassino-nezekan-zikel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Clérigo <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2026/01/guia-do-clerigo.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/clerigo-pve-pvp-mista.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/daevanion-clerigo-nezekan-zikel-vaizel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Encantador <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2026/01/guia-do-chanter.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/chanter-pve-pvp-mista.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/daevanion-chanter-nezekan-zikel-vaizel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Espiritualista <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2025/12/guia-do-elementalist.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2025/12/elementalist-pve-pvp.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/elemetalistdaevanion.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Gladiador <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2025/12/guia-do-gladiador.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2025/12/gladiador-pve.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/02/daevanion-gladiador-nezekan-zikel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a class="novo" data-ate="2026-12-30" href="#" tabindex="0">Lutador <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-de-lutador-tank-skills-e.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2026/12/aion-2-build-de-lutador-pve-e-pvp.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/12/aion-2-daevanion-do-lutador-guia-de.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Mago <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2026/01/guia-do-feiticeiro.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2026/01/sorcerer-feiticeiro-pve-pvp-hibrida.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/02/daevanion-sorcerer-nezekan-zikel-vaizel.html">Daevanion</a></li></ul></li>
+        <li class="has-children"><a href="#" tabindex="0">Templário <span class="arrow">▶</span></a><ul class="sub-submenu"><li><a href="https://www.aion2brasil.com.br/2026/10/guia-templario.html">Guia da classe</a></li><li><a href="https://www.aion2brasil.com.br/2026/10/templario-builds-skills.html">Skills e Builds</a></li><li><a href="https://www.aion2brasil.com.br/2026/10/daevanion-templario.html">Daevanion</a></li></ul></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Arcanas <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#guia">Guia passo a passo</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#sets">Sets</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#cartas">Todas as cartas</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#montar">Monte sua build</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#melhorar">Melhorar e Síntese</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#onde">Onde cair</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Eventos <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a href="https://www.aion2brasil.com.br/2026/02/spacetime-rift-timer.html">Fenda Espaço-Temporal</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/02/shugo-festival.html">Shugo Festa</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/10/boss-timer.html">Boss Timer</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Daevanion <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a href="https://www.aion2brasil.com.br/2026/10/daevanion-marchutan.html">Guia de Daevanion</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/04/pvp-daevanion-azphel.html">Azphel PVP</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/04/pve-daevanion.html">Ariel PVE</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/11/daevanion-marchuthan.html">Marchutan</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/11/planejador-yustiel.html">Yustiel (Coreia)</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Guias <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a href="https://www.aion2brasil.com.br/2026/10/o-inicio.html">Guia do Iniciante</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/linha-do-tempo.html">Do 1 ao 45</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/guiade-atributos.html">Atributos</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/01/status-habilidade-dicionario.html">Guia de Status</a></li>
+        <li><a class="atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/equipamentos.html">Equipamento</a></li>
+        <li><a class="novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-pedras-divinas-todas-as-51-e-qual.html">Pedras Divinas</a></li>
+        <li><a class="novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-montarias-onde-farmar-cada-uma-e.html">Montarias</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/skills-e-stigma.html">Skills e Estigmas</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/macro.html">Macros</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/titulos.html">Títulos</a></li>
+        <li><a class="novo" data-ate="2026-12-28" href="https://www.aion2brasil.com.br/2026/12/aion-2-como-ganhar-ataque-e-defesa.html">Armário: Efeito de Coleção</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/conquistas.html">Conquistas</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/rotinas-diarias-e-semanais.html">Rotina Diária e Semanal</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/10/missoes.html">Missões</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/profissoes.html">Profissões</a></li>
+        <li><a class="novo" data-ate="2026-12-30" href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Temporada 2</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/temporada-1.html#geral">Temporada 1</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/monolito.html">Monólito</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/10/aion-2-guia-do-panteao-estatuas-obras.html">Panteão</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2025/12/dungeons-expedicao-e-conquista.html#geral">Guia de Dungeons</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/dungeons-solo.html">Dungeons Seladas e Fortalezas</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Ferramentas <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a class="hot" href="https://www.aion2brasil.com.br/2026/07/aion2-stat-calc-bg-dark-121212-bg-panel.html">Calculadora de Build</a></li>
+        <li><a class="novo" data-ate="2026-12-20" href="https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html">Editor de Build</a></li>
+        <li><a class="novo" data-ate="2026-12-26" href="https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html">Banco de Dados</a></li>
+        <li><a class="novo" data-ate="2026-12-21" href="https://www.aion2brasil.com.br/2026/11/busca-de-personagem.html">Busca de Personagem</a></li>
+        <li><a class="novo" data-ate="2026-12-22" href="https://www.aion2brasil.com.br/2026/11/otimizador-de-daevanion.html">Otimizador de Daevanion</a></li>
+        <li><a class="novo" data-ate="2026-12-14" href="https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html">Calculadora de Criação</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/simulador-de-encantamento.html">Simulador de Encantamento</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/simulador-de-extracao.html">Simulador de Extração</a></li>
+        <li><a class="novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html">Censo LatAm e seu CP</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Mundo <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a href="https://www.aion2brasil.com.br/2025/12/elyos.html">Elyos</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2025/12/asmodians.html">Asmodianos</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2025/12/a-historia.html">História</a></li>
+        <li><a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/biblioteca-de-atreia.html">Biblioteca de Atreia</a></li>
+        <li><a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/os-lords-empireos.html">Senhores Empíreos</a></li>
+        <li><a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/campanhas-em-capitulos.html">Campanha em Capítulos</a></li>
+        <li><a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/personagens-e-viloes.html">Personagens e Vilões</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2025/12/mapa-interativo.html">Mapa Interativo</a></li>
+        <li><a class="novo" data-ate="2026-12-13" href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html">Rotas de Coleta</a></li>
+        <li><a class="novo" data-ate="2027-01-15" href="https://www.aion2brasil.com.br/2026/12/aion-2-planejador-de-farm.html">Planejador de Farm</a></li>
+      </ul>
+    </li>
+
+    <li class="mp-item"><a href="#" tabindex="0">Notícias <span class="arrow">▼</span></a>
+      <ul class="submenu">
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#ultimas">Últimas Notícias</a></li>
+        <li><a class="atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#patch">Patch Notes</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#grandes">Grandes Atualizações</a></li>
+        <li><a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#eventos">Eventos e Promoções</a></li>
+        <li><a class="novo" data-ate="2027-01-10" href="https://www.aion2brasil.com.br/2026/12/aion-2-calendario.html">Calendário de Eventos</a></li>
+        <li><a class="novo" href="https://www.aion2brasil.com.br/2026/11/o-que-vem-por-ai-no-aion-2-previsoes.html">O que vem por aí (previsões)</a></li>
+      </ul>
+    </li>
+    <li class="mp-item"><a href="https://www.aion2brasil.com.br/2026/11/sobre.html">Sobre</a></li>
+    <!-- Para adicionar um item novo, copie a linha de Notícias acima e troque o link e o nome. -->
+  </ul>
+</nav>
+
+<!--
+  COMO TROCAR UM LINK "EM BREVE":
+  Todo link cujo endereço começa com # aparece apagado (em breve).
+  Troque o href="#" pelo endereço real da página e ele acende sozinho.
+  Não precisa mexer em mais nada.
+-->
+<div class="homepage-portal-active"></div>
+
+<div class="portal-container">
+    <div class="portal-header-group">
+        <h1 class="portal-big-title">AION 2 Brasil<span class="tt-sep">|</span><span class="tt-db">Database</span></h1>
+        <div class="portal-sub">Guias & Estratégias</div>
+    </div>
+
+    <div class="portal-search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="aion-portal-search" placeholder="Buscar classe, sistema ou guia..." autocomplete="off" />
+    </div>
+    <p class="portal-search-empty" id="aion-portal-search-empty">Nada encontrado. Tenta outro termo.</p>
+
+    <nav class="portal-jump">
+        <a class="jump" href="#ap-guias">🚀 Guias</a>
+        <a class="jump" href="#ap-classes">⚔️ Classes</a>
+        <a class="jump" href="#ap-sistemas">💎 Sistemas</a>
+        <a class="jump" href="#ap-ferramentas">📊 Ferramentas</a>
+        <a class="jump" href="#ap-geral">🌍 Geral</a>
+    </nav>
+    <p class="portal-legend">Botões tracejados <i>assim</i> são conteúdos que ainda vão sair.</p>
+
+    <!-- ===== DESTAQUES EM CARROSSEL =====
+         Cada <div class="hero-slide"> é um slide. Eles passam sozinhos a cada 7 segundos
+         e voltam para o primeiro. Para mudar a ordem, mude a ordem dos blocos.
+
+         SLIDE "PRÓXIMO EVENTO": mostra sozinho o evento que vem primeiro (ou o que está
+         acontecendo agora). Cada evento é uma linha <span class="hero-evento" ...> com:
+           data-nome, data-link, data-desc  -> texto e link do evento
+           data-a-cada="60"        -> minutos entre cada início
+           data-desde-utc="00:00"  -> um horário de início qualquer, em UTC
+           data-aberto="8"         -> quantos minutos fica acontecendo
+         Para incluir outro evento, copie uma linha <span class="hero-evento"> e troque os dados.
+         Temporada: data-fim="2026-12-16T23:59:59-03:00" (horário de Brasília = -03:00).
+         Quem visita vê a contagem e o horário já convertidos para o fuso da pessoa.
+         CONFIRA estes horários com os timers das suas páginas e ajuste se precisar. -->
+    <div class="portal-hero" id="aion-hero" role="region" aria-roledescription="carrossel" aria-label="Destaques do momento">
+      <div class="hero-track">
+
+        <!-- Slide 1: Destaque - Mapa de Rotas de Coleta -->
+        <div class="hero-slide is-active" data-bg="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/hero-mapa-rotas.webp">
+            <a class="portal-hero-main" href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html">
+                <span class="portal-hero-tag">Novo · Mais acessado</span>
+                <b>⛏️ Mapa de Rotas de Coleta</b>
+                <small>Minérios, gemas, Od, madeira e plantas de Verteron e Altgard: até 3 mini rotas por material, numeradas no mapa.</small>
+            </a>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html">Abrir o mapa</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/mapa-interativo.html">Mapa Interativo</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/rotinas-diarias-e-semanais.html">Rotina diária</a>
+            </div>
+        </div>
+
+        <!-- Slide 2: Temporada -->
+        <div class="hero-slide" data-fim="2027-03-10T03:30:00-03:00" data-bg="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/hero-temporada2-lutador.webp">
+            <a class="portal-hero-main" href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">
+                <span class="portal-hero-tag">Agora no jogo</span>
+                <b>🆕 Temporada 2 · até 10/03</b>
+                <span class="hero-timer"><span class="hero-timer-label">Termina em</span><span class="hero-timer-val">--</span></span>
+                <small>Lutador, Berço do Vazio, Templo Divino da Vida Submerso, 3 sets de Arcana e equipamento Heroico</small>
+            </a>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html">Notas de 16/12</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/dungeons-expedicao-e-conquista.html">Dungeons e Poder de Combate</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html">Arcanas novas</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html">O que mudou nas classes</a>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-calendario.html">Calendário</a>
+            </div>
+        </div>
+
+        <!-- Slide 3: Próximo evento (escolhe sozinho entre os eventos abaixo) -->
+        <div class="hero-slide hero-slide--evento" data-cor="cyan">
+            <a class="portal-hero-main hero-ev-link" href="https://www.aion2brasil.com.br/2026/02/shugo-festival.html">
+                <span class="portal-hero-tag">Próximo evento</span>
+                <b class="hero-ev-nome">Eventos do jogo</b>
+                <span class="hero-timer"><span class="hero-timer-label">Começa em</span><span class="hero-timer-val">--</span><span class="hero-timer-at"></span></span>
+                <small class="hero-ev-desc"></small>
+                <small class="hero-ev-depois"></small>
+            </a>
+            <!-- Eventos que podem aparecer neste slide (CONFIRA os horários com os seus timers) -->
+            <span class="hero-evento" hidden
+                  data-nome="Shugo Festa"
+                  data-link="https://www.aion2brasil.com.br/2026/02/shugo-festival.html"
+                  data-desc="Minijogos em Verteron e Altgard. Chegue antes para pegar o saguão."
+                  data-a-cada="60" data-desde-utc="00:00" data-aberto="8"
+                  data-bg="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/hero-shugo.webp"></span>
+            <span class="hero-evento" hidden
+                  data-nome="Fenda Espaço-Temporal"
+                  data-link="https://www.aion2brasil.com.br/2026/02/spacetime-rift-timer.html"
+                  data-desc="O portal fica aberto só alguns minutos. Lá dentro você tem 1 hora."
+                  data-a-cada="180" data-desde-utc="02:00" data-aberto="10"
+                  data-bg="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/hero-fenda.webp"></span>
+        </div>
+
+        <!-- Slide 4: Novo no site - troque quando publicar um guia novo -->
+        <div class="hero-slide" data-bg="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/hero-farm-materiais.webp">
+            <a class="portal-hero-main" href="https://www.aion2brasil.com.br/2026/12/aion-2-planejador-de-farm.html">
+                <span class="portal-hero-tag">Novo no site</span>
+                <b>🌾 Planejador de Farm</b>
+                <small>Monte a sua semana: coleta, drops e caça de pet, com a rota de cada material no mapa e as suas metas.</small>
+            </a>
+            <div class="links">
+                <span class="hero-links-label">Também novos:</span>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-calendario.html">Calendário de Eventos</a>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-de-lutador-tank-skills-e.html">Guia do Lutador</a>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html">Banco de Dados</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html">Calculadora de Criação</a>
+            </div>
+        </div>
+
+      </div>
+      <div class="hero-nav">
+        <!-- as bolinhas são criadas automaticamente, uma por slide -->
+        <button type="button" class="hero-pause" aria-label="Pausar destaques"><span class="hp-ic" aria-hidden="true"></span></button>
+      </div>
+    </div>
+
+    <!-- Checklist e Mapa: o script traz os gadgets da barra lateral para cá (só na página inicial) -->
+    <div class="portal-side" id="aion-side-slot"></div>
+
+    <!-- ===== COMECE AQUI (novatos; quem fecha vê só uma linha, guardado no navegador) ===== -->
+    <div class="comece" id="aion-comece">
+      <div class="cmc-top"><span class="cmc-tag">🧭 Novo no Aion 2?</span><b class="cmc-tt">Comece aqui</b><span class="cmc-sub">5 passos, na ordem</span><button type="button" class="cmc-x" id="aion-comece-x" aria-label="Ocultar">Ocultar</button></div>
+      <div class="cmc-steps">
+        <a class="cmc-step" href="https://www.aion2brasil.com.br/2026/10/quiz.html"><span class="cmc-n">1</span><span class="cmc-i">🎲</span><span><b>Qual classe?</b><small>Quiz de 1 minuto</small></span></a>
+        <a class="cmc-step" href="https://www.aion2brasil.com.br/2026/10/o-inicio.html"><span class="cmc-n">2</span><span class="cmc-i">🚀</span><span><b>Primeiros passos</b><small>Guia do Iniciante</small></span></a>
+        <a class="cmc-step" href="https://www.aion2brasil.com.br/2026/10/linha-do-tempo.html"><span class="cmc-n">3</span><span class="cmc-i">🗺️</span><span><b>Do 1 ao 45</b><small>O que libera em cada nível</small></span></a>
+        <a class="cmc-step" href="https://www.aion2brasil.com.br/2026/10/rotinas-diarias-e-semanais.html"><span class="cmc-n">4</span><span class="cmc-i">📅</span><span><b>Rotina diária</b><small>O que fazer todo dia</small></span></a>
+        <a class="cmc-step" href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html"><span class="cmc-n">5</span><span class="cmc-i">🃏</span><span><b>No nível 45</b><small>Arcanas e Daevanion</small></span></a>
+      </div>
+    </div>
+    <button type="button" class="cmc-mini" id="aion-comece-mini">🧭 Novo no Aion 2? <b>Comece aqui</b></button>
+    <script>
+    (function () {
+      var box = document.getElementById('aion-comece'), mini = document.getElementById('aion-comece-mini'), K = 'a2p-comece-oculto';
+      function mostra(oculto) { box.style.display = oculto ? 'none' : ''; mini.style.display = oculto ? '' : 'none'; }
+      var oculto = false; try { oculto = localStorage.getItem(K) === '1'; } catch (e) {}
+      mostra(oculto);
+      document.getElementById('aion-comece-x').onclick = function () { try { localStorage.setItem(K, '1'); } catch (e) {} mostra(true); };
+      mini.onclick = function () { try { localStorage.removeItem(K); } catch (e) {} mostra(false); };
+    })();
+    </script>
+
+    <!-- ===== GUIAS ESSENCIAIS ===== -->
+    <div class="section-separator" id="ap-guias" data-section-title><span class="section-title">Guias Essenciais</span></div>
+    <div class="portal-grid grid-ess" data-section>
+        <a class="ess pi novo" data-ate="2026-12-21" href="https://www.aion2brasil.com.br/2026/11/busca-de-personagem.html" data-title="Busca de Personagem ficha personagem buscar nome CP combat power item level gear score equipamento arcanas legião armory perfil"><span class="ess-i">🔍</span><span><b>Busca de Personagem</b><small>A ficha de qualquer jogador</small></span></a>
+        <a class="ess pi novo" data-ate="2026-12-26" href="https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html" data-title="Banco de Dados database itens equipamentos arcanas cartas habilidades skills pets mascotes criação receitas consumíveis comida poção pergaminho"><span class="ess-i">🗃️</span><span><b>Banco de Dados</b><small>Itens, skills, pets e receitas</small></span></a>
+        <a class="ess pi novo" data-ate="2026-12-30" href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html" data-title="Temporada 2 season 2 brawler cupom SEASON2CELEBRATION calendário poder de combate combat power berço do vazio ninho de dramata outland abismo casa housing broche balança"><span class="ess-i">🆕</span><span><b>Temporada 2</b><small>Datas, dungeons e novidades</small></span></a>
+        <a class="ess pi novo" data-ate="2027-01-13" href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-vastidao-do-abismo.html" data-title="Vastidão do Abismo outland battle royale abismo jvj pvp solo moedas do andarilho loja estilhaço de estigma horários prêmios colocação"><span class="ess-i">🌌</span><span><b>Vastidão do Abismo</b><small>Horários, prêmios e loja</small></span></a>
+        <a class="ess pi novo" data-ate="2027-01-10" href="https://www.aion2brasil.com.br/2026/12/aion-2-calendario.html" data-title="Calendário de Eventos agenda datas eventos lojas manutenção dungeons novas temporada 2 contagem regressiva quando começa quando acaba"><span class="ess-i">📅</span><span><b>Calendário de Eventos</b><small>O que começa e o que acaba</small></span></a>
+        <a class="ess pi novo" data-ate="2027-01-12" href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html#v/x" data-title="Cubos Ocultos Traços Empíreos coletáveis monólito materiais hidden cube checklist peguei mapa onde fica"><span class="ess-i">🧊</span><span><b>Cubos e Traços</b><small>No mapa, com checklist</small></span></a>
+        <a class="ess pi novo" data-ate="2027-01-15" href="https://www.aion2brasil.com.br/2026/12/aion-2-planejador-de-farm.html" data-title="Planejador de Farm agenda semana farm coleta drops caça de pet rota orichalcum safira od pedra espiritual metas live"><span class="ess-i">🌾</span><span><b>Planejador de Farm</b><small>Sua semana de farm</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/temporada-1.html#geral" data-title="Temporada 1 season transcendência pesadelo abismo arena oath coin daeva pass"><span class="ess-i">⏳</span><span><b>Temporada 1</b><small>Recompensas até 10/03</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/o-inicio.html" data-title="Guia do Iniciante Guia Básico como começar classes"><span class="ess-i">🚀</span><span><b>Guia do Iniciante</b><small>Os primeiros passos</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/linha-do-tempo.html" data-title="Do nível 1 ao 45 linha do tempo o que libera em cada nível desbloqueio estigma expedição conquista"><span class="ess-i">🗺️</span><span><b>Do 1 ao 45</b><small>O que libera em cada nível</small></span></a>
+        <a class="ess pi hot" href="https://www.aion2brasil.com.br/2026/07/aion2-stat-calc-bg-dark-121212-bg-panel.html" data-title="Calculadora de Build atributos stats combat power CP gear score item level"><span class="ess-i">🧮</span><span><b>Calculadora de Build</b><small>Atributos e Combat Power</small></span></a>
+        <a class="ess pi novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html" data-title="Censo LatAm Ranking de CP top maiores CP estatísticas servidor Elyos Asmodianos classes mais jogadas CP combat power ranking legiões kisk"><span class="ess-i">🌎</span><span><b>Censo LatAm</b><small>Onde está o seu CP</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/guiade-atributos.html" data-title="Guia de Atributos status panteão divindades"><span class="ess-i">📊</span><span><b>Atributos</b><small>O que cada status faz</small></span></a>
+        <a class="ess pi atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/equipamentos.html" data-title="Guia de Equipamento Aprimoramento gear amplificação"><span class="ess-i">⚒️</span><span><b>Equipamento</b><small>Gear e aprimoramento</small></span></a>
+        <a class="ess pi novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-pedras-divinas-todas-as-51-e-qual.html" data-title="Pedras Divinas Godstones Theostones pedra divina arma efeito combinar"><span class="ess-i">💠</span><span><b>Pedras Divinas</b><small>As 51 e qual usar</small></span></a>
+        <a class="ess pi novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-montarias-onde-farmar-cada-uma-e.html" data-title="Montarias montaria mascote mount onde farmar almas feral natural variante intelectual especial títulos"><span class="ess-i">🐎</span><span><b>Montarias</b><small>Onde farmar cada uma</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/skills-e-stigma.html" data-title="Skills e Estigmas Stigmas habilidades fragmentos"><span class="ess-i">⚜️</span><span><b>Skills e Estigmas</b><small>Ranks e fragmentos</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/daevanion-marchutan.html" data-title="Daevanion 8 tabuleiros Ariel Azphel Marchutan Yustiel nós"><span class="ess-i">💎</span><span><b>Daevanion</b><small>Os 8 tabuleiros (7 no global)</small></span></a>
+        <a class="ess pi atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#guia" data-title="Guia de Arcanas sets cartas build síntese transcendência vigor primordial armadura mágica PvE PvP"><span class="ess-i">🔮</span><span><b>Guia de Arcanas</b><small>Sets, cartas, build e onde cair</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/missoes.html" data-title="Missões quests missão de região passo a passo recompensas Elyos Asmodianos"><span class="ess-i">📜</span><span><b>Missões</b><small>Passo a passo e recompensas</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/conquistas.html" data-title="Guia de Conquistas achievements temporada recompensas progresso"><span class="ess-i">🏆</span><span><b>Conquistas</b><small>Recompensas e progresso</small></span></a>
+        <a class="ess pi" href="https://www.aion2brasil.com.br/2026/10/rotinas-diarias-e-semanais.html" data-title="Rotina Diária e Semanal checklist diárias semanais"><span class="ess-i">📅</span><span><b>Rotina Diária</b><small>Checklist do dia e da semana</small></span></a>
+    </div>
+
+    <!-- ===== CLASSES ===== -->
+    <div class="section-separator" id="ap-classes" data-section-title><span class="section-title">Classes</span></div>
+    <div class="portal-grid grid-cls" data-section>
+        <div class="cls cls-skills pi novo" data-ate="2026-11-30" role="button" tabindex="0" aria-expanded="false" data-title="Habilidades Interface de Usuário Skills Estigmas Stigmas Rotação de Skills Macros">
+            <div class="cls-ic">🖥️</div><b>Habilidades</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/01/interface-de-habilidade-skill.html#_">Interface</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/skills-e-stigma.html">Skills e Estigmas</a>
+                <a class="atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html">Rotação de Skills</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/macro.html">Macros</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Arqueiro Ranger">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_ranger_large.webp" alt="Arqueiro" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🏹'}))"/></div><b>Arqueiro</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/guia-completo-arqueiro.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/arqueiro-pve-pvp-mista.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/daevanion-arqueiro-nezekan-zikel-vaizel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Assassino Assassin">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_assassin_large.webp" alt="Assassino" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🗡️'}))"/></div><b>Assassino</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/guia-do-assassino.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/assassino-pve-pvp-mista.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/daevanion-assassino-nezekan-zikel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Clérigo Clerigo Cleric">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_cleric_large.webp" alt="Clérigo" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'✚'}))"/></div><b>Clérigo</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/01/guia-do-clerigo.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/clerigo-pve-pvp-mista.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/daevanion-clerigo-nezekan-zikel-vaizel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Encantador Chanter">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_chanter_large.webp" alt="Encantador" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🎵'}))"/></div><b>Encantador</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/01/guia-do-chanter.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/chanter-pve-pvp-mista.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/daevanion-chanter-nezekan-zikel-vaizel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Elementalista Elementalist Espiritualista">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_elementalist_large.webp" alt="Espiritualista" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🔥'}))"/></div><b>Espiritualista</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/guia-do-elementalist.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/elementalist-pve-pvp.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/elemetalistdaevanion.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Gladiador Gladiator">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut_class_gladiator_large.webp" alt="Gladiador" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'⚔️'}))"/></div><b>Gladiador</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/guia-do-gladiador.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/gladiador-pve.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/02/daevanion-gladiador-nezekan-zikel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi novo" data-ate="2026-12-30" role="button" tabindex="0" aria-expanded="false" data-title="Lutador Brawler">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/classes/lutador.webp" alt="Lutador" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'👊'}))"/></div><b>Lutador</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-de-lutador-tank-skills-e.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-build-de-lutador-pve-e-pvp.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/12/aion-2-daevanion-do-lutador-guia-de.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Mago Feiticeiro Sorcerer">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/UT_Class_Sorcerer_Large.webp" alt="Mago" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'✨'}))"/></div><b>Mago</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/01/guia-do-feiticeiro.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/01/sorcerer-feiticeiro-pve-pvp-hibrida.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/02/daevanion-sorcerer-nezekan-zikel-vaizel.html">💎 Daevanion</a>
+            </div>
+        </div>
+        <div class="cls pi" role="button" tabindex="0" aria-expanded="false" data-title="Templário Templario Templar">
+            <div class="cls-ic"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/ut-class-templar-large.webp" alt="Templário" width="46" height="46" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🛡️'}))"/></div><b>Templário</b><span class="cls-hint">Ver opções ▾</span>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/guia-templario.html">📖 Guia da classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/templario-builds-skills.html">⚔️ Skills e Builds</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/daevanion-templario.html">💎 Daevanion</a>
+            </div>
+        </div>
+    </div>
+    <div class="cls-drawer" id="aion-cls-drawer" aria-live="polite"></div>
+
+    <!-- ===== SISTEMAS DE JOGO ===== -->
+    <div class="section-separator" id="ap-sistemas" data-section-title><span class="section-title">Sistemas de Jogo</span></div>
+    <div class="portal-grid grid-cards" data-section>
+        <div class="pcard pi" data-title="Daevanion tabuleiros Azphel Ariel Marchutan Yustiel PvP PvE planejador">
+            <div class="pcard-h"><div class="pcard-ic">💎</div><div class="pcard-t">Daevanion</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/daevanion-marchutan.html">Guia dos 8 tabuleiros</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/otimizador-de-daevanion.html">Otimizador de Daevanion</a>
+                <a href="https://www.aion2brasil.com.br/2026/04/pvp-daevanion-azphel.html">Azphel (PvP)</a>
+                <a href="https://www.aion2brasil.com.br/2026/04/pve-daevanion.html">Ariel (PvE)</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/daevanion-marchuthan.html">Marchutan</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/planejador-yustiel.html">Yustiel (Coreia)</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Arcanas arcana cartas sets build vigor primordial armadura mágica cálice manuscrito bússola sino espelho síntese cristal misterioso transcendência divindade">
+            <div class="pcard-h"><div class="pcard-ic">🔮</div><div class="pcard-t">Arcanas</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html">Guia de Arcanas: sets, cartas e onde cair</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html#montar">Monte sua build</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Ninho de Dramata Morto Durvati Nayatman Nasium guia dos chefes Dungeons masmorras selada sealed fortaleza stronghold solo roah expedição exploração conquista transcendência diária santuário ludra ascension trial subjugação energia odyle item level">
+            <div class="pcard-h"><div class="pcard-ic">💀</div><div class="pcard-t">Dungeons</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/dungeons-expedicao-e-conquista.html">Guia de Dungeons</a>
+                <a class="novo" data-ate="2027-01-13" href="https://www.aion2brasil.com.br/2026/12/aion-2-ninho-de-dramata-morto-guia-dos.html">Ninho de Dramata Morto</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/dungeons-solo.html">Dungeons Seladas e Fortalezas</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/groggy.html">Barra de Desequilíbrio</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Eventos e Timers Fenda Espaço-Temporal spacetime rift Shugo Festa festival minijogos invasão dimensional Campo field world boss timer chefes chefe de campo abismo reshanta kaira nahma executores dartan kashapa lagta gartua rastreador renascer">
+            <div class="pcard-h"><div class="pcard-ic">⏰</div><div class="pcard-t">Eventos e Timers</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/boss-timer.html">Boss Timer</a>
+                <a href="https://www.aion2brasil.com.br/2026/02/spacetime-rift-timer.html">Fenda Espaço-Temporal</a>
+                <a href="https://www.aion2brasil.com.br/2026/02/shugo-festival.html">Shugo Festa</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Armário coleção visuais aparência closet wardrobe Progresso Crescimento progressão missões missão missoes quests região daevanion pontos de skill rota de nível asas conquistas títulos macros monólito monolito rastros empíreos panteão panteao obra-prima estátua colossal divindades">
+            <div class="pcard-h"><div class="pcard-ic">📈</div><div class="pcard-t">Progresso</div></div>
+            <div class="links">
+                <a class="novo" href="https://www.aion2brasil.com.br/2026/10/missoes.html">Missões</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/monolito.html">Monólito</a>
+                <a class="novo" href="https://www.aion2brasil.com.br/2026/10/aion-2-guia-do-panteao-estatuas-obras.html">Panteão</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/conquistas.html">Conquistas</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/titulos.html">Títulos</a>
+                <a class="novo" data-ate="2026-12-28" href="https://www.aion2brasil.com.br/2026/12/aion-2-como-ganhar-ataque-e-defesa.html">Armário: Efeito de Coleção</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Pets & Asas pet asa wings genus insight cogni fera natura varian feral natural variante intelectual banco de dados montarias montaria mascote onde farmar almas">
+            <div class="pcard-h"><div class="pcard-ic">🐾</div><div class="pcard-t">Pets & Asas</div></div>
+            <div class="links">
+                <a class="hot" href="https://www.aion2brasil.com.br/2026/05/pet-aion2.html">Guia de Pets</a>
+                <a href="https://www.aion2brasil.com.br/2026/05/guia-completao-sistema-de-asas-no-aion.html">Guia de Asas</a>
+                <a href="https://www.aion2brasil.com.br/2026/09/banco-de-dados-asa.html">Banco de Dados de Asas</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/aion2-montarias-onde-farmar-cada-uma-e.html">Montarias: onde farmar</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Profissões coleta extração simulador planejador crafting criação calculadora materiais receitas poção pergaminho comida ferraria armoraria artesanato alquimia culinária">
+            <div class="pcard-h"><div class="pcard-ic">🌿</div><div class="pcard-t">Profissões</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/10/profissoes.html">Guia de Profissões</a>
+                <a class="novo" data-ate="2026-12-14" href="https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html">Calculadora de Criação</a>
+                <a href="https://www.aion2brasil.com.br/2026/02/extracao-guia-de-interface-de-usuario.html">Interface de Extração</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Temporada season 1 transcendência pesadelo nightmare abismo abyss guerra artifact siege arena ascension trial oath coin daeva pass loja ranking">
+            <div class="pcard-h"><div class="pcard-ic">⏳</div><div class="pcard-t">Temporada</div></div>
+            <div class="links">
+                <a class="novo" data-ate="2027-01-13" href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Temporada 2 (atual)</a>
+                <a class="novo" data-ate="2027-01-13" href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-vastidao-do-abismo.html">Vastidão do Abismo</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/temporada-1.html">Temporada 1 (arquivo)</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== DATABASE & FERRAMENTAS ===== -->
+    <div class="section-separator" id="ap-ferramentas" data-section-title><span class="section-title">Database & Ferramentas</span></div>
+    <div class="portal-grid grid-cards grid-fill" data-section>
+        <div class="pcard pcard--purple pi" data-title="Banco de Dados database itens equipamentos arcanas cartas habilidades skills pets mascotes criação receitas consumíveis comida poção pergaminho">
+            <div class="pcard-h"><div class="pcard-ic">🗃️</div><div class="pcard-t">Banco de Dados<small>Tudo do Global num lugar só</small></div></div>
+            <div class="links">
+                <a class="novo" data-ate="2026-12-26" href="https://www.aion2brasil.com.br/2026/12/aion-2-banco-de-dados.html">Abrir o Banco de Dados</a>
+            </div>
+        </div>
+
+        <div class="pcard pcard--cyan pi" data-title="Guia de Status Códice Dicionário Calculadora Atributos Efeitos de Combate Central de Dados Database Status de Habilidades">
+            <div class="pcard-h"><div class="pcard-ic">📖</div><div class="pcard-t">Guia de Status<small>Dicionário, calculadora e efeitos de combate</small></div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2026/01/status-habilidade-dicionario.html">Abrir o Guia de Status</a>
+            </div>
+        </div>
+
+        <div class="pcard pcard--purple pi" data-title="Simuladores Ferramentas editor de build montar build skills estigmas equipamentos GS calculadora de build atributos combat power CP gear score simulador encantamento extração quiz classe">
+            <div class="pcard-h"><div class="pcard-ic">🧪</div><div class="pcard-t">Simuladores<small>Teste antes de gastar no jogo</small></div></div>
+            <div class="links">
+                <a class="hot" href="https://www.aion2brasil.com.br/2026/07/aion2-stat-calc-bg-dark-121212-bg-panel.html">Calculadora de Build</a>
+                <a class="novo" data-ate="2026-12-20" href="https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html">Editor de Build</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/simulador-de-encantamento.html">Simulador de Encantamento</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/simulador-de-extracao.html">Simulador de Extração</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/quiz.html">Quiz: Qual classe combina com você?</a>
+            </div>
+        </div>
+
+        <div class="pcard pcard--cyan pi" data-title="Censo LatAm o que os mais fortes usam elite equipamento encantamento títulos pets asas estatísticas servidor Elyos Asmodianos classes mais jogadas CP combat power ranking legiões asas títulos kisk personagem">
+            <div class="pcard-h"><div class="pcard-ic">🌎</div><div class="pcard-t">Censo LatAm<small>Estatísticas do servidor a cada 15 dias</small></div></div>
+            <div class="links">
+                <a class="novo" data-ate="2027-01-12" href="https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html">Ranking de CP do LatAm</a>
+                <a class="novo" data-ate="2027-01-12" href="https://www.aion2brasil.com.br/2026/12/aion-2-o-que-os-mais-fortes-usam.html">O que os mais fortes usam</a>
+                <a class="novo" data-ate="2026-12-02" href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html#a2cs-cp">Onde está o seu CP?</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html#a2cs-mt">Metas de CP por classe</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html#a2cs-sv">Servidores e facções</a>
+                <a href="https://www.aion2brasil.com.br/2026/11/aion2-censo-do-servidor-latam-elyos-x.html#a2cs-cl">Classes mais jogadas</a>
+            </div>
+        </div>
+
+        <!-- Recrutamento de Guild (em breve): volte com este card quando a página existir.
+        <div class="pcard pi" data-title="Recrutamento de Guild guilda">
+            <div class="pcard-h"><div class="pcard-ic">🛡️</div><div class="pcard-t">Recrutamento de Guild</div></div>
+            <div class="links">
+                <a href="#">Mural de Guildas</a>
+                <a href="#">Cadastrar Guilda</a>
+            </div>
+        </div>
+        -->
+    </div>
+
+    <!-- ===== GERAL ===== -->
+    <div class="section-separator" id="ap-geral" data-section-title><span class="section-title">Geral</span></div>
+    <div class="portal-grid grid-cards grid-fill" data-section>
+        <div class="pcard pi" data-title="Mundo lore história mapa rotas coleta minérios plantas biblioteca livros notas lordes empíreos campanha capítulos personagens vilões">
+            <div class="pcard-h"><div class="pcard-ic">🌍</div><div class="pcard-t">Mundo</div></div>
+            <div class="links">
+                <a href="https://www.aion2brasil.com.br/2025/12/elyos.html">Elyos</a>
+                <a href="https://www.aion2brasil.com.br/2025/12/asmodians.html">Asmodianos</a>
+                <a class="novo" href="https://www.aion2brasil.com.br/2025/12/a-historia.html">História</a>
+                <a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/biblioteca-de-atreia.html">Biblioteca de Atreia</a>
+                <a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/os-lords-empireos.html">Senhores Empíreos</a>
+                <a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/campanhas-em-capitulos.html">Campanha em Capítulos</a>
+                <a class="novo" data-ate="2026-12-11" href="https://www.aion2brasil.com.br/2026/11/personagens-e-viloes.html">Personagens e Vilões</a>
+                <a class="novo" href="https://www.aion2brasil.com.br/2025/12/mapa-interativo.html">Mapa Interativo</a>
+                <a class="novo" data-ate="2026-12-13" href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas-de-coleta-aion-2-brasil.html">Rotas de Coleta</a>
+                <a class="novo" data-ate="2027-01-15" href="https://www.aion2brasil.com.br/2026/12/aion-2-planejador-de-farm.html">Planejador de Farm</a>
+            </div>
+        </div>
+
+        <div class="pcard pi" data-title="Notícias calendário de eventos agenda patch notes atualização manutenção eventos promoções halloween grandes atualizações capítulo coreano kr previsões vem por aí temporada 2 temporada 3 comunidade campanhas drops códigos">
+            <div class="pcard-h"><div class="pcard-ic">📰</div><div class="pcard-t">Notícias</div></div>
+            <div class="links">
+                <a class="novo" href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#ultimas">Últimas Notícias</a>
+                <a class="atu" data-ate="2027-01-06" href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#patch">Patch Notes</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#grandes">Grandes Atualizações</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html#eventos">Eventos e Promoções</a>
+                <a class="novo" data-ate="2027-01-10" href="https://www.aion2brasil.com.br/2026/12/aion-2-calendario.html">Calendário de Eventos</a>
+                <a class="novo" href="https://www.aion2brasil.com.br/2026/11/o-que-vem-por-ai-no-aion-2-previsoes.html">O que vem por aí (previsões)</a>
+            </div>
+        </div>
+
+        <div class="pcard pcard--purple pi" data-title="Premium passe membership assinatura special quai daeva pass quna loja preço reais founders pack pay to win cosméticos">
+            <div class="pcard-h"><div class="pcard-ic">👑</div><div class="pcard-t">Premium</div></div>
+            <div class="links">
+                <a class="novo" href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#resumo">Guia Premium</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#membership">Membership</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#passe">Passe de Daeva</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#loja">Quna e Loja</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#founder">Founder's Pack</a>
+                <a href="https://www.aion2brasil.com.br/2026/10/premium-e-valores.html#p2w">É pay to win?</a>
+            </div>
+        </div>
+
+        <!-- Wallpaper (em breve): volte com este card quando a página existir.
+        <div class="pcard pi" data-title="Wallpaper papel de parede">
+            <div class="pcard-h"><div class="pcard-ic">🖼️</div><div class="pcard-t">Wallpaper Aion 2</div></div>
+            <div class="links">
+                <a href="#">Desktop</a>
+                <a href="#">Mobile</a>
+            </div>
+        </div>
+        -->
+    </div>
+
+    <p class="portal-other pi" data-title="Outros Jogos Cabal Wuthering Waves">🎮 Outros jogos no site: <a href="https://www.aion2brasil.com.br/2026/02/cabal.html">Cabal</a></p>
+    <p class="portal-suggest">💡 Tem sugestão de conteúdo? Envie para <a href="mailto:ladymyrae@gmail.com?subject=Sugest%C3%A3o%20-%20AION%202%20Brasil">ladymyrae@gmail.com</a></p>
+    <p class="portal-suggest">📜 <a href="https://www.aion2brasil.com.br/2026/11/sobre.html">Sobre o site</a>: sem fins lucrativos, sem propaganda e como citar a fonte.</p>
+</div>
+
+<button type="button" class="aion-back-to-top" id="aion-back-to-top" aria-label="Voltar ao topo">↑</button>
+
+<script>
+(function () {
+    // location.pathname \u00E9 independente de protocolo/host (http vs https,
+    // com ou sem "www."), ent\u00E3o \u00E9 uma checagem mais robusta do que montar
+    // e comparar a URL inteira como antes.
+    var path = window.location.pathname.replace(/\/index\.html$/, '/');
+    var search = window.location.search;
+    var isPaginatedFeed = /[?&](updated-max|max-results)=/.test(search);
+    var isHome = (path === '/' || path === '') && !isPaginatedFeed;
+
+    /* ---------- Menu de cima (roda em TODAS as p\u00E1ginas) ----------
+       Antes este bloco ficava depois do "return" das p\u00E1ginas que n\u00E3o s\u00E3o a
+       inicial, ent\u00E3o nos posts o bot\u00E3o "Menu" do celular n\u00E3o abria. */
+    var nav = document.getElementById('aion-navbar');
+    if (nav) {
+        var toggle = nav.querySelector('.mp-toggle');
+        toggle.addEventListener('click', function () {
+            var open = nav.classList.toggle('mp-open');
+            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+
+        // Itens que s\u00F3 abrem submenu (href="#"): nunca pulam para o topo da p\u00E1gina.
+        // No celular, abrem/fecham o accordion. No computador, o submenu abre ao passar o mouse.
+        nav.querySelectorAll('.mp-item > a[href="#"], .has-children > a[href="#"]').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                if (window.innerWidth > 780) return;
+                var parentLi = link.parentElement;
+                var wasExpanded = parentLi.classList.contains('mp-expanded');
+                // Fecha irm\u00E3os no mesmo n\u00EDvel para manter o accordion organizado
+                Array.prototype.forEach.call(parentLi.parentElement.children, function (sib) {
+                    if (sib !== parentLi) sib.classList.remove('mp-expanded');
+                });
+                if (wasExpanded) parentLi.classList.remove('mp-expanded'); else parentLi.classList.add('mp-expanded');
+            });
+        });
+
+        // Toque/clique fora do menu fecha tudo (celular)
+        document.addEventListener('click', function (e) {
+            if (window.innerWidth > 780 || nav.contains(e.target)) return;
+            nav.classList.remove('mp-open');
+            toggle.setAttribute('aria-expanded', 'false');
+            nav.querySelectorAll('.mp-expanded').forEach(function (li) { li.classList.remove('mp-expanded'); });
+        });
+    }
+
+    if (isHome) {
+        document.body.classList.add('is-homepage-portal');
+    } else {
+        var portal = document.querySelector('.portal-container');
+        var marker = document.querySelector('.homepage-portal-active');
+        var backTop0 = document.getElementById('aion-back-to-top');
+        if (portal) portal.remove();
+        if (marker) marker.remove();
+        if (backTop0) backTop0.remove();
+        return; // o resto (portal) s\u00F3 roda na p\u00E1gina inicial
+    }
+
+    var box = document.querySelector('.portal-container');
+    if (!box) return;
+
+    /* ---------- Links "em breve" (href come\u00E7ando com #) ---------- */
+    box.querySelectorAll('a[href^="#"]:not(.jump)').forEach(function (a) {
+        a.setAttribute('aria-disabled', 'true');
+        a.setAttribute('tabindex', '-1');
+        a.title = 'Em breve';
+        a.addEventListener('click', function (e) { e.preventDefault(); });
+    });
+    // Card em que nenhum link est\u00E1 pronto ganha o selo EM BREVE
+    box.querySelectorAll('.pcard').forEach(function (card) {
+        var live = card.querySelectorAll('.links a:not([href^="#"])').length;
+        card.classList.toggle('is-soon', live === 0);
+    });
+
+    /* ---------- Selos com prazo: data-ate="AAAA-MM-DD" tira o HOT/NOVO depois da data ---------- */
+    var hoje = new Date().toISOString().slice(0, 10);
+    document.querySelectorAll('[data-ate]').forEach(function (a) {
+        if (hoje > a.getAttribute('data-ate')) { a.classList.remove('novo'); a.classList.remove('hot'); a.classList.remove('atu'); }
+    });
+    // NOVO e ATUALIZADO sem data (data-ate) n\u00E3o ficam para sempre: s\u00F3 aparecem com prazo
+    box.querySelectorAll('.novo:not([data-ate]), .atu:not([data-ate])').forEach(function (a) { a.classList.remove('novo'); a.classList.remove('atu'); });
+
+    /* ---------- Checklist e Mapa: saem da barra lateral (escondida na inicial) e entram no portal ---------- */
+    var slot = document.getElementById('aion-side-slot');
+    if (slot) {
+        ['HTML10', 'HTML4'].forEach(function (id) {
+            var w = document.getElementById(id);
+            if (w && w.closest('aside')) slot.appendChild(w);
+        });
+    }
+
+    /* ---------- Celular: cards de Sistemas abrem e fecham ao tocar no t\u00EDtulo ---------- */
+    var mqMobile = window.matchMedia('(max-width: 700px)');
+    var pcards = box.querySelectorAll('.grid-cards .pcard');
+    pcards.forEach(function (card) {
+        var head = card.querySelector('.pcard-h');
+        var n = card.querySelectorAll('.links a').length;
+        if (!head || n < 2) return; // card com 1 link s\u00F3 n\u00E3o precisa de sanfona
+        var cnt = document.createElement('span');
+        cnt.className = 'pcard-count';
+        cnt.textContent = n + ' links';
+        head.appendChild(cnt);
+        card.classList.add('is-collapsible');
+        function syncA11y() {
+            // S\u00F3 vira bot\u00E3o no celular; no computador os links ficam sempre \u00E0 mostra.
+            if (mqMobile.matches) {
+                head.setAttribute('role', 'button'); head.setAttribute('tabindex', '0');
+                head.setAttribute('aria-expanded', card.classList.contains('open') ? 'true' : 'false');
+            } else {
+                head.removeAttribute('role'); head.removeAttribute('tabindex'); head.removeAttribute('aria-expanded');
+            }
+        }
+        syncA11y();
+        if (mqMobile.addEventListener) mqMobile.addEventListener('change', syncA11y); else if (mqMobile.addListener) mqMobile.addListener(syncA11y);
+        function toggleCard() {
+            if (!mqMobile.matches) return;
+            var open = card.classList.toggle('open');
+            head.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        head.addEventListener('click', toggleCard);
+        head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleCard(); } });
+    });
+    var hero = box.querySelector('.portal-hero');
+
+    /* ---------- Carrossel de destaques com contagem regressiva ---------- */
+    (function () {
+        if (!hero) return;
+        var slides = hero.querySelectorAll('.hero-slide');
+        if (!slides.length) return;
+        var nav = hero.querySelector('.hero-nav');
+        var pauseBtn = hero.querySelector('.hero-pause');
+        var INTERVALO = 7000; // ms que cada slide fica na tela
+        hero.style.setProperty('--hero-ms', INTERVALO + 'ms');
+        // Camadas de fundo (uma por slide). O slide de eventos troca a arte conforme o evento escolhido.
+        var bgBox = document.createElement('div'); bgBox.className = 'hero-bgs'; bgBox.setAttribute('aria-hidden', 'true');
+        hero.insertBefore(bgBox, hero.firstChild);
+        var bgs = [];
+        slides.forEach(function (s) { var d = document.createElement('div'); d.className = 'hero-bg'; bgBox.appendChild(d); bgs.push(d); });
+        function poeBg(i) {
+            var u = slides[i].getAttribute('data-bg') || '', d = bgs[i];
+            if (d.getAttribute('data-u') === u) return;
+            d.setAttribute('data-u', u);
+            d.style.backgroundImage = u ? 'url("' + u + '")' : 'none';
+        }
+        function mostraBg() { bgs.forEach(function (d, k) { poeBg(k); d.classList.toggle('is-on', k === atual && !!d.getAttribute('data-u')); }); }
+        var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var atual = 0, timer = null, pausadoPeloUsuario = reduz, pausadoPorHover = false;
+
+        function pad(n) { return (n < 10 ? '0' : '') + n; }
+        function fmt(ms) {
+            var s = Math.max(0, Math.floor(ms / 1000));
+            var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), ss = s % 60;
+            if (d > 0) return d + 'd ' + pad(h) + 'h ' + pad(m) + 'm';
+            if (h > 0) return h + ':' + pad(m) + ':' + pad(ss);
+            return pad(m) + ':' + pad(ss);
+        }
+        function horaLocal(ms) {
+            try { return new Date(ms).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }
+            catch (e) { var d = new Date(ms); return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+        }
+
+        // Guarda o texto original do r\u00F3tulo ("Pr\u00F3xima em", "Abre em"...)
+        slides.forEach(function (s) {
+            var lb = s.querySelector('.hero-timer-label');
+            if (lb) s.setAttribute('data-rotulo', lb.textContent);
+        });
+
+        // Calcula um evento que se repete: est\u00E1 acontecendo? quanto falta?
+        function ciclo(el, agora) {
+            var cada = parseFloat(el.getAttribute('data-a-cada'));
+            if (!cada) return null;
+            var desde = (el.getAttribute('data-desde-utc') || '00:00').split(':');
+            var aberto = parseFloat(el.getAttribute('data-aberto') || '0') * 60000;
+            var periodo = cada * 60000;
+            var hoje = new Date(agora);
+            var ancora = Date.UTC(hoje.getUTCFullYear(), hoje.getUTCMonth(), hoje.getUTCDate(), +desde[0] || 0, +desde[1] || 0);
+            var passou = ((agora - ancora) % periodo + periodo) % periodo; // tempo desde o \u00FAltimo in\u00EDcio
+            if (passou < aberto) return { aoVivo: true, falta: aberto - passou, proximo: agora + periodo - passou };
+            return { aoVivo: false, falta: periodo - passou, proximo: agora + periodo - passou };
+        }
+        function mostraCiclo(t, c, rotulo) {
+            var lb = t.querySelector('.hero-timer-label'), val = t.querySelector('.hero-timer-val'), at = t.querySelector('.hero-timer-at');
+            t.classList.toggle('is-live', c.aoVivo);
+            lb.textContent = c.aoVivo ? 'Acontecendo agora' : rotulo;
+            val.textContent = fmt(c.falta);
+            if (at) at.textContent = c.aoVivo ? 'para terminar' : '\u00E0s ' + horaLocal(c.proximo);
+        }
+
+        function atualizaTimers() {
+            var agora = Date.now();
+            slides.forEach(function (s) {
+                var t = s.querySelector('.hero-timer'); if (!t) return;
+                var lb = t.querySelector('.hero-timer-label'), val = t.querySelector('.hero-timer-val');
+
+                // Slide com prazo final (Temporada)
+                var fim = s.getAttribute('data-fim');
+                if (fim) {
+                    var resta = new Date(fim).getTime() - agora;
+                    if (isNaN(resta)) { t.style.display = 'none'; return; }
+                    lb.textContent = resta > 0 ? s.getAttribute('data-rotulo') : 'Encerrada';
+                    val.textContent = resta > 0 ? fmt(resta) : '';
+                    return;
+                }
+
+                // Slide "Pr\u00F3ximo evento": escolhe o que est\u00E1 acontecendo ou o que come\u00E7a primeiro
+                var evs = s.querySelectorAll('.hero-evento');
+                if (evs.length) {
+                    var lista = [];
+                    evs.forEach(function (e) { var c = ciclo(e, agora); if (c) { c.el = e; lista.push(c); } });
+                    if (!lista.length) return;
+                    lista.sort(function (x, y) {
+                        if (x.aoVivo !== y.aoVivo) return x.aoVivo ? -1 : 1;           // ao vivo primeiro
+                        var dif = x.aoVivo ? 0 : (x.falta - y.falta);                  // depois, o mais pr\u00F3ximo
+                        if (Math.abs(dif) > 60000) return dif;
+                        // empate (mesmo hor\u00E1rio): o evento mais raro ganha o destaque
+                        return parseFloat(y.el.getAttribute('data-a-cada')) - parseFloat(x.el.getAttribute('data-a-cada'));
+                    });
+                    var ev = lista[0], el = ev.el;
+                    var nome = s.querySelector('.hero-ev-nome'), desc = s.querySelector('.hero-ev-desc'), link = s.querySelector('.hero-ev-link');
+                    if (nome.textContent !== el.getAttribute('data-nome')) nome.textContent = el.getAttribute('data-nome');
+                    desc.textContent = el.getAttribute('data-desc') || '';
+                    if (link.getAttribute('href') !== el.getAttribute('data-link')) link.setAttribute('href', el.getAttribute('data-link'));
+                    if (el.getAttribute('data-bg') && s.getAttribute('data-bg') !== el.getAttribute('data-bg')) { s.setAttribute('data-bg', el.getAttribute('data-bg')); mostraBg(); }
+                    mostraCiclo(t, ev, s.getAttribute('data-rotulo'));
+                    var tag = s.querySelector('.portal-hero-tag');
+                    if (tag) tag.textContent = ev.aoVivo ? 'Evento agora' : 'Pr\u00F3ximo evento';
+                    // Linha "Depois:" com o pr\u00F3ximo evento que ainda n\u00E3o come\u00E7ou
+                    var dep = s.querySelector('.hero-ev-depois');
+                    var seguinte = lista[1] || null; // a lista j\u00E1 est\u00E1 em ordem: ao vivo primeiro, depois o mais pr\u00F3ximo
+                    if (dep) dep.textContent = !seguinte ? '' : seguinte.aoVivo
+                        ? 'Tamb\u00E9m acontecendo agora: ' + seguinte.el.getAttribute('data-nome')
+                        : (!ev.aoVivo && Math.abs(seguinte.proximo - ev.proximo) <= 60000
+                            ? 'No mesmo hor\u00E1rio: ' + seguinte.el.getAttribute('data-nome')
+                            : 'Depois: ' + seguinte.el.getAttribute('data-nome') + ' \u00E0s ' + horaLocal(seguinte.proximo));
+                    return;
+                }
+
+                // Slide de um evento s\u00F3 (data-a-cada direto no slide)
+                var c1 = ciclo(s, agora);
+                if (c1) mostraCiclo(t, c1, s.getAttribute('data-rotulo'));
+            });
+        }
+
+        // Bolinhas (uma por slide)
+        var dots = [];
+        slides.forEach(function (s, i) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'hero-dot';
+            var titulo = s.querySelector('b');
+            b.setAttribute('aria-label', 'Mostrar: ' + (titulo ? titulo.textContent.replace(/^[^A-Za-z\u00C0-\u00FF]+/, '') : 'slide ' + (i + 1)));
+            b.addEventListener('click', function () { vaiPara(i, true); });
+            nav.insertBefore(b, pauseBtn);
+            dots.push(b);
+        });
+
+        function vaiPara(i, peloUsuario) {
+            atual = (i + slides.length) % slides.length;
+            slides.forEach(function (s, k) {
+                var on = k === atual;
+                s.classList.toggle('is-active', on);
+                s.setAttribute('aria-hidden', on ? 'false' : 'true');
+                s.querySelectorAll('a').forEach(function (a) { if (on) { if (a.getAttribute('aria-disabled') !== 'true') a.removeAttribute('tabindex'); } else a.setAttribute('tabindex', '-1'); });
+            });
+            dots.forEach(function (d, k) {
+                d.classList.remove('is-active');
+                if (k === atual) { void d.offsetWidth; d.classList.add('is-active'); } // reinicia a barrinha
+                d.setAttribute('aria-current', k === atual ? 'true' : 'false');
+            });
+            hero.classList.toggle('is-cyan', slides[atual].getAttribute('data-cor') === 'cyan');
+            mostraBg();
+            agenda();
+        }
+        function rodando() { return !pausadoPeloUsuario && !pausadoPorHover && !document.hidden; }
+        function agenda() {
+            clearTimeout(timer);
+            hero.classList.toggle('no-auto', pausadoPeloUsuario);
+            hero.classList.toggle('is-paused', !rodando());
+            if (rodando()) timer = setTimeout(function () { vaiPara(atual + 1); }, INTERVALO);
+        }
+        function atualizaBotaoPausa() {
+            pauseBtn.classList.toggle('is-play', pausadoPeloUsuario);
+            pauseBtn.setAttribute('aria-label', pausadoPeloUsuario ? 'Continuar destaques' : 'Pausar destaques');
+        }
+        pauseBtn.addEventListener('click', function () {
+            pausadoPeloUsuario = !pausadoPeloUsuario; atualizaBotaoPausa(); vaiPara(atual);
+        });
+        // Pausa enquanto o mouse est\u00E1 em cima ou o foco do teclado est\u00E1 dentro
+        hero.addEventListener('mouseenter', function () { pausadoPorHover = true; agenda(); });
+        hero.addEventListener('mouseleave', function () { pausadoPorHover = false; vaiPara(atual); });
+        hero.addEventListener('focusin', function () { pausadoPorHover = true; agenda(); });
+        hero.addEventListener('focusout', function (e) { if (!hero.contains(e.relatedTarget)) { pausadoPorHover = false; vaiPara(atual); } });
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) vaiPara(atual); else agenda(); });
+        // Arrastar para o lado no celular troca o slide
+        var x0 = null;
+        hero.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+        hero.addEventListener('touchend', function (e) {
+            if (x0 === null) return;
+            var dx = e.changedTouches[0].clientX - x0; x0 = null;
+            if (Math.abs(dx) > 45) vaiPara(atual + (dx < 0 ? 1 : -1), true);
+        }, { passive: true });
+
+        atualizaBotaoPausa();
+        atualizaTimers();
+        setInterval(atualizaTimers, 1000);
+        vaiPara(0);
+    })();
+
+
+    /* ---------- Nomes das classes: encolhe a letra s\u00F3 se o nome n\u00E3o couber ---------- */
+    function fitClassNames() {
+        box.querySelectorAll('.grid-cls .cls > b').forEach(function (b) {
+            b.style.fontSize = ''; b.style.letterSpacing = '';
+            var size = parseFloat(window.getComputedStyle(b).fontSize);
+            var guard = 0;
+            while (b.scrollWidth > b.clientWidth + 1 && size > 10 && guard++ < 12) {
+                size -= 0.5;
+                b.style.fontSize = size + 'px';
+                b.style.letterSpacing = '0';
+            }
+        });
+    }
+    fitClassNames();
+    var fitTimer;
+    window.addEventListener('resize', function () { clearTimeout(fitTimer); fitTimer = setTimeout(fitClassNames, 120); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitClassNames);
+
+    /* ---------- Classes: toque no card abre a gaveta com os links ---------- */
+    var drawer = document.getElementById('aion-cls-drawer');
+    var clsCards = box.querySelectorAll('.grid-cls .cls');
+    function closeDrawer() {
+        drawer.classList.remove('show'); drawer.innerHTML = '';
+        clsCards.forEach(function (c) { c.classList.remove('on'); c.setAttribute('aria-expanded', 'false'); });
+    }
+    function openDrawer(card) {
+        if (card.classList.contains('on')) { closeDrawer(); return; }
+        clsCards.forEach(function (c) { c.classList.toggle('on', c === card); c.setAttribute('aria-expanded', c === card ? 'true' : 'false'); });
+        var ic = card.querySelector('.cls-ic').cloneNode(true);
+        drawer.innerHTML = '<div class="cls-drawer-h"></div>';
+        var h = drawer.firstChild; h.appendChild(ic);
+        var t = document.createElement('b'); t.textContent = card.querySelector('b').textContent; h.appendChild(t);
+        var x = document.createElement('button'); x.type = 'button'; x.className = 'cls-drawer-x'; x.setAttribute('aria-label', 'Fechar'); h.appendChild(x);
+        x.addEventListener('click', function (e) { e.stopPropagation(); closeDrawer(); });
+        drawer.appendChild(card.querySelector('.links').cloneNode(true));
+        drawer.querySelectorAll('a[href^="#"]').forEach(function (a) { a.setAttribute('aria-disabled', 'true'); a.setAttribute('tabindex', '-1'); a.title = 'Em breve'; a.addEventListener('click', function (e) { e.preventDefault(); }); });
+        drawer.classList.add('show');
+        var r = drawer.getBoundingClientRect();
+        if (r.bottom > window.innerHeight) drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+    clsCards.forEach(function (card) {
+        card.addEventListener('click', function () { openDrawer(card); });
+        card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDrawer(card); } });
+    });
+
+    /* ---------- Atalhos das se\u00E7\u00F5es (rolagem suave) ---------- */
+    box.querySelectorAll('a.jump').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+            var t = document.getElementById(a.getAttribute('href').slice(1));
+            if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        });
+    });
+
+    /* ---------- Busca r\u00E1pida: procura no nome do card e nos bot\u00F5es ---------- */
+    function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036F]/g, ''); }
+    var searchInput = document.getElementById('aion-portal-search');
+    var emptyMsg = document.getElementById('aion-portal-search-empty');
+    var sections = box.querySelectorAll('.portal-grid[data-section]');
+    if (searchInput) {
+        searchInput.addEventListener('input', function () {
+            var term = norm(searchInput.value.trim());
+            if (typeof closeDrawer === 'function') closeDrawer();
+            var anyVisible = false;
+            sections.forEach(function (grid) {
+                var gridHasMatch = false;
+                grid.querySelectorAll('.pi').forEach(function (item) {
+                    var base = norm(item.getAttribute('data-title') + ' ' + item.textContent);
+                    var match = term === '' || base.indexOf(term) !== -1;
+                    item.style.display = match ? '' : 'none';
+                    item.querySelectorAll('.links a').forEach(function (a) {
+                        a.classList.toggle('is-match', term !== '' && norm(a.textContent).indexOf(term) !== -1);
+                    });
+                    if (match) gridHasMatch = true;
+                });
+                var separator = grid.previousElementSibling;
+                grid.classList.toggle('is-empty-section', !gridHasMatch);
+                if (separator && separator.hasAttribute('data-section-title')) {
+                    separator.style.display = gridHasMatch ? '' : 'none';
+                }
+                if (gridHasMatch) anyVisible = true;
+            });
+            emptyMsg.style.display = (!anyVisible && term !== '') ? 'block' : 'none';
+            // Durante a busca: some o destaque do topo e, no celular, os cards encontrados abrem sozinhos
+            if (hero) hero.style.display = term === '' ? '' : 'none';
+            pcards.forEach(function (card) {
+                if (!card.classList.contains('is-collapsible')) return;
+                if (term !== '') card.classList.add('open', 'open-by-search');
+                else if (card.classList.contains('open-by-search')) card.classList.remove('open', 'open-by-search');
+            });
+        });
+    }
+
+    /* ---------- Bot\u00E3o voltar ao topo ---------- */
+    var backTop = document.getElementById('aion-back-to-top');
+    if (backTop) {
+        window.addEventListener('scroll', function () {
+            backTop.classList.toggle('is-visible', window.scrollY > 500);
+        }, { passive: true });
+        backTop.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+})();
+</script>
