@@ -16,7 +16,9 @@
      {
       "N": "0,76% cada",
       "D": "0,76% cada"
-     }
+     },
+     "",
+     "N:Icon_Equip_WP_L_GS_0031_T06.png"
     ],
     [
      "Anel de Berk",
@@ -25,7 +27,9 @@
      {
       "N": "3,41%",
       "D": "3,41%"
-     }
+     },
+     "",
+     "N:Icon_ACC_Ring_0066.png"
     ],
     [
      "Brinco de Berk",
@@ -34,7 +38,9 @@
      {
       "N": "2,56%",
       "D": "2,56%"
-     }
+     },
+     "",
+     "N:Icon_ACC_ER_0066.png"
     ],
     [
      "Colar de Berk",
@@ -43,7 +49,9 @@
      {
       "N": "2,06%",
       "D": "2,06%"
-     }
+     },
+     "",
+     "N:Icon_ACC_NL_0066.png"
     ],
     [
      "Obra-prima: Krao",
@@ -52,7 +60,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_kraocave.webp"
     ],
     [
      "Obra-prima: Fúria de Krao",
@@ -60,7 +70,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_kraocave.webp"
     ],
     [
      "Asas do Fragmento Negro Seladas",
@@ -69,7 +81,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-A-012.webp"
     ],
     [
      "Mente da Fúria",
@@ -78,7 +92,9 @@
      {
       "N": "5,9%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -86,7 +102,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -94,7 +112,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -102,7 +122,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto da Divisão",
@@ -112,7 +134,8 @@
       "N": "5,6% a 39,9%",
       "D": "5,6% a 39,9%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_GM_0139_T05_Torso.png"
     ],
     [
      "Conjunto de Ágata Vermelha e Anel da Cobaia Imperfeita",
@@ -121,7 +144,8 @@
      {
       "X": "6,3% a 20,6%"
      },
-     "só na Exploração"
+     "só na Exploração",
+     "N:Icon_GM_Nania_01_Torso.png"
     ]
    ]
   },
@@ -139,7 +163,9 @@
      {
       "N": "0,76% cada",
       "D": "0,76% cada"
-     }
+     },
+     "",
+     "N:Icon_Equip_WP_L_GS_0028_T05.png"
     ],
     [
      "Máscara de Auldor Divino (Visual: Elmo)",
@@ -148,7 +174,9 @@
      {
       "N": "2%",
       "D": "2%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ar_part_gm_owltros_01.webp"
     ],
     [
      "Anel de Aulamus",
@@ -157,7 +185,9 @@
      {
       "N": "3,41%",
       "D": "3,41%"
-     }
+     },
+     "",
+     "N:Icon_ACC_Ring_0072.png"
     ],
     [
      "Brinco de Aulamus",
@@ -166,7 +196,9 @@
      {
       "N": "2,57%",
       "D": "2,57%"
-     }
+     },
+     "",
+     "N:Icon_ACC_ER_0072.png"
     ],
     [
      "Colar de Aulamus",
@@ -175,7 +207,9 @@
      {
       "N": "2,06%",
       "D": "2,06%"
-     }
+     },
+     "",
+     "N:Icon_ACC_NL_0072.png"
     ],
     [
      "Obra-prima: Urugugu",
@@ -184,7 +218,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_urugugu_canyon.webp"
     ],
     [
      "Obra-prima: Fúria do Urugugu",
@@ -192,7 +228,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_urugugu_canyon.webp"
     ],
     [
      "Asas de Aullaeu Ancestral Seladas",
@@ -201,7 +239,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-E-002.webp"
     ],
     [
      "Mente da Fúria",
@@ -210,7 +250,9 @@
      {
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -219,7 +261,9 @@
      {
       "N": "4,93%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -227,7 +271,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -235,7 +281,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto do Desfiladeiro Divino",
@@ -245,7 +293,8 @@
       "N": "5,6% a 39,9%",
       "D": "5,6% a 39,9%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_GM_0072_T05_Torso.png"
     ],
     [
      "Conjunto da Fé e Brinco do Guerreiro Valente",
@@ -254,7 +303,8 @@
      {
       "X": "6,3% a 20,6%"
      },
-     "só na Exploração"
+     "só na Exploração",
+     "N:Icon_GM_0152_T04_Torso.png"
     ]
    ]
   },
@@ -272,7 +322,9 @@
      {
       "N": "0,76% cada",
       "D": "0,76% cada"
-     }
+     },
+     "",
+     "N:Icon_Equip_WP_L_GS_0041_T06.png"
     ],
     [
      "Armas de Kromede (todas as classes)",
@@ -280,7 +332,9 @@
      "arma",
      {
       "X": "1,66% cada"
-     }
+     },
+     "",
+     "N:Icon_WP_ST_0056_T06.png"
     ],
     [
      "Anel de Kromede Furiosa",
@@ -289,7 +343,9 @@
      {
       "N": "3,41%",
       "D": "3,41%"
-     }
+     },
+     "",
+     "N:Icon_ACC_Ring_0053.png"
     ],
     [
      "Brinco de Kromede Furiosa",
@@ -298,7 +354,9 @@
      {
       "N": "2,57%",
       "D": "2,57%"
-     }
+     },
+     "",
+     "N:Icon_ACC_ER_0053.png"
     ],
     [
      "Colar de Kromede Furiosa",
@@ -307,7 +365,9 @@
      {
       "N": "2,06%",
       "D": "2,06%"
-     }
+     },
+     "",
+     "N:Icon_ACC_NL_0053.png"
     ],
     [
      "Obra-prima: Templo Divino do Fogo",
@@ -316,7 +376,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_fire_temple.webp"
     ],
     [
      "Obra-prima: Fúria do Templo Divino do Fogo",
@@ -324,7 +386,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_fire_temple.webp"
     ],
     [
      "Asas de Kromede Seladas",
@@ -333,7 +397,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-B-014.webp"
     ],
     [
      "Mente da Fúria",
@@ -342,7 +408,9 @@
      {
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -351,7 +419,9 @@
      {
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -360,7 +430,9 @@
      {
       "N": "3,96%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -368,7 +440,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto do Juiz Corrompido e Brinco de Murute",
@@ -378,7 +452,8 @@
       "N": "5,6% a 39,9%",
       "D": "5,6% a 39,9%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_Equip_AR_Kromede_01_Torso.png"
     ],
     [
      "Conjunto do Juiz, Colar do Silêncio e Brinco do Juiz",
@@ -387,7 +462,8 @@
      {
       "X": "6,3% a 20,6%"
      },
-     "só na Exploração"
+     "só na Exploração",
+     "N:Icon_Equip_AR_L_0029_T04_Torso.png"
     ]
    ]
   },
@@ -406,7 +482,9 @@
       "X": "2,52%",
       "N": "2,52%",
       "D": "2,52%"
-     }
+     },
+     "",
+     "N:Icon_GM_0059_T05_Gloves.png"
     ],
     [
      "Elmo, Espaldeiras e Botas de Bakarma",
@@ -416,7 +494,9 @@
       "X": "2,02%",
       "N": "2,02%",
       "D": "2,02%"
-     }
+     },
+     "",
+     "N:Icon_GM_0059_T05_Helmet.png"
     ],
     [
      "Grevas de Bakarma",
@@ -426,7 +506,9 @@
       "X": "1,69%",
       "N": "1,69%",
       "D": "1,69%"
-     }
+     },
+     "",
+     "N:Icon_GM_0059_T05_Pants.png"
     ],
     [
      "Peitoral de Bakarma",
@@ -436,7 +518,9 @@
       "X": "1,27%",
       "N": "1,27%",
       "D": "1,27%"
-     }
+     },
+     "",
+     "N:Icon_GM_0059_T05_Torso.png"
     ],
     [
      "Guarda-braço de Bakarma",
@@ -446,7 +530,9 @@
       "X": "0,85%",
       "N": "0,85%",
       "D": "0,85%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_L_011.png"
     ],
     [
      "Obra-prima: Draupnir",
@@ -455,7 +541,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_draupnir.webp"
     ],
     [
      "Obra-prima: Fúria de Draupnir",
@@ -463,7 +551,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_draupnir.webp"
     ],
     [
      "Asas da Onda Azulada Seladas",
@@ -472,7 +562,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-D-004-1.webp"
     ],
     [
      "Mente da Fúria",
@@ -482,7 +574,9 @@
       "X": "5,9%",
       "N": "5,9%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -490,7 +584,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -498,7 +594,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -506,7 +604,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto da Agonia, Anel da Agonia, Brinco de Saraswati e Colar de Lakshmi",
@@ -517,7 +617,8 @@
       "N": "7,5% a 43,9%",
       "D": "7,5% a 43,9%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_GM_0032_T05_Torso.png"
     ]
    ]
   },
@@ -536,7 +637,9 @@
       "X": "2,52%",
       "N": "2,52%",
       "D": "2,52%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_0028_T05_Gloves.png"
     ],
     [
      "Elmo, Espaldeiras e Botas de Vakron",
@@ -546,7 +649,9 @@
       "X": "2,02%",
       "N": "2,02%",
       "D": "2,02%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_0028_T05_Helmet.png"
     ],
     [
      "Grevas de Vakron",
@@ -556,7 +661,9 @@
       "X": "1,69%",
       "N": "1,69%",
       "D": "1,69%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_0028_T05_Pants.png"
     ],
     [
      "Peitoral de Vakron",
@@ -566,7 +673,9 @@
       "X": "1,27%",
       "N": "1,27%",
       "D": "1,27%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_0028_T05_Torso.png"
     ],
     [
      "Guarda-braço de Vakron",
@@ -576,7 +685,9 @@
       "X": "0,85%",
       "N": "0,85%",
       "D": "0,85%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_U_003.png"
     ],
     [
      "Obra-prima: Ilha Aérea de Vakron",
@@ -585,7 +696,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_bakronisland.webp"
     ],
     [
      "Obra-prima: Fúria da Ilha Aérea de Vakron",
@@ -593,7 +706,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_bakronisland.webp"
     ],
     [
      "Asas do Espírito da Floresta Seladas",
@@ -602,7 +717,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-A-010.webp"
     ],
     [
      "Mente da Fúria",
@@ -612,7 +729,9 @@
       "X": "1%",
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -622,7 +741,9 @@
       "X": "4,93%",
       "N": "4,93%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -630,7 +751,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -638,7 +761,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto do Indomável, Brinco e Colar do Indomável e Anel da Floresta de Ventos",
@@ -649,7 +774,8 @@
       "N": "10,4% a 32,5%",
       "D": "10,4% a 32,5%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_GM_0049_T05_Torso.png"
     ]
    ]
   },
@@ -668,7 +794,9 @@
       "X": "2,52%",
       "N": "2,52%",
       "D": "2,52%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Idris_01_Gloves.png"
     ],
     [
      "Elmo, Espaldeiras e Botas de Nuakum",
@@ -678,7 +806,9 @@
       "X": "2,02%",
       "N": "2,02%",
       "D": "2,02%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Idris_01_Helmet.png"
     ],
     [
      "Grevas de Nuakum",
@@ -688,7 +818,9 @@
       "X": "1,69%",
       "N": "1,69%",
       "D": "1,69%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Idris_01_Pants.png"
     ],
     [
      "Peitoral de Nuakum",
@@ -698,7 +830,9 @@
       "X": "1,27%",
       "N": "1,27%",
       "D": "1,27%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Idris_01_Torso.png"
     ],
     [
      "Guarda-braço de Nuakum",
@@ -708,7 +842,9 @@
       "X": "0,85%",
       "N": "0,85%",
       "D": "0,85%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_L_012.png"
     ],
     [
      "Obra-prima: Gruta do Chifre Feroz",
@@ -717,7 +853,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_horncave.webp"
     ],
     [
      "Obra-prima: Fúria da Gruta do Chifre Feroz",
@@ -725,7 +863,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_horncave.webp"
     ],
     [
      "Asas do Véu da Escuridão Seladas",
@@ -734,7 +874,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-B-019.webp"
     ],
     [
      "Mente da Fúria",
@@ -744,7 +886,9 @@
       "X": "1%",
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Vontade da Fúria",
@@ -754,7 +898,9 @@
       "X": "1%",
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv2_04.webp"
     ],
     [
      "Ego da Fúria",
@@ -764,7 +910,9 @@
       "X": "3,96%",
       "N": "3,96%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv3_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -772,7 +920,9 @@
      "material",
      {
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Conjunto da Garra Negra, Anel e Brinco da Garra Negra e Colar Selvagem",
@@ -783,7 +933,8 @@
       "N": "10,2% a 40,7%",
       "D": "10,2% a 40,7%"
      },
-     "armas, armaduras e acessórios"
+     "armas, armaduras e acessórios",
+     "N:Icon_GM_0042_T04_Helmet.png"
     ]
    ]
   },
@@ -801,7 +952,9 @@
      {
       "N": "0,4%",
       "D": "0,8%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_E_001.png"
     ],
     [
      "Grevas do Espírito Ancestral",
@@ -810,7 +963,9 @@
      {
       "N": "0,3%",
       "D": "0,6%"
-     }
+     },
+     "",
+     "N:Icon_GM_0050_T05_Pants.png"
     ],
     [
      "Elmo do Espírito Ancestral",
@@ -819,7 +974,9 @@
      {
       "N": "0,3%",
       "D": "0,6%"
-     }
+     },
+     "",
+     "N:Icon_GM_0050_T05_Helmet.png"
     ],
     [
      "Luvas e Capa de Durvati",
@@ -829,7 +986,9 @@
       "X": "2,52%",
       "N": "2,52%",
       "D": "2,52%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Hugo_01_Gloves.png"
     ],
     [
      "Elmo, Espaldeiras e Botas de Durvati",
@@ -839,7 +998,9 @@
       "X": "2,02%",
       "N": "2,02%",
       "D": "2,02%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Hugo_01_Helmet.png"
     ],
     [
      "Grevas de Durvati",
@@ -849,7 +1010,9 @@
       "X": "1,69%",
       "N": "1,69%",
       "D": "1,69%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Hugo_01_Pants.png"
     ],
     [
      "Peitoral de Durvati",
@@ -859,7 +1022,9 @@
       "X": "1,27%",
       "N": "1,27%",
       "D": "1,27%"
-     }
+     },
+     "",
+     "N:Icon_Equip_AR_L_Hugo_01_Torso.png"
     ],
     [
      "Guarda-braço de Durvati",
@@ -869,7 +1034,9 @@
       "X": "0,85%",
       "N": "0,85%",
       "D": "0,85%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_U_007.png"
     ],
     [
      "Obra-prima: Ninho do Dramata Morto",
@@ -878,7 +1045,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_deaddramatanest.webp"
     ],
     [
      "Obra-prima: Ninho do Dramata Morto da Fúria",
@@ -886,7 +1055,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_deaddramatanest.webp"
     ],
     [
      "Asas do Ninho de Dramata Seladas",
@@ -895,7 +1066,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-B-007A.webp"
     ],
     [
      "Malefício da Fúria",
@@ -905,7 +1078,9 @@
       "X": "3,96%",
       "N": "3,96%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_craft_drop_draconic_soul_a_l_004.webp"
     ],
     [
      "Mente, Vontade e Ego da Fúria",
@@ -915,7 +1090,9 @@
       "X": "1,99% cada",
       "N": "1,5% a 2% cada",
       "D": "1,5% a 2% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Mente Temível e Desenfreada",
@@ -924,7 +1101,9 @@
      {
       "N": "0,01%",
       "D": "0,01%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_craft_drop_draconic_t6_a_01.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -934,7 +1113,9 @@
       "X": "1%",
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Pedaço de Marchutan: Ninho do Dramata Morto",
@@ -943,7 +1124,9 @@
      {
       "N": "sempre (60 a 90)",
       "D": "sempre (60 a 90)"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_usable_potion_skillpoint_011.webp"
     ],
     [
      "Conjunto de Dramata (armaduras) e Anel, Brinco e Colar de Dramata",
@@ -954,7 +1137,8 @@
       "N": "21,4% a 50,3%",
       "D": "21,4% a 50,3%"
      },
-     "sem armas Épicas"
+     "sem armas Épicas",
+     "D:img/itens/icon_gm_0048_t04_torso.webp"
     ]
    ]
   },
@@ -972,7 +1156,9 @@
      {
       "N": "0,3%",
       "D": "0,6%"
-     }
+     },
+     "",
+     "N:Icon_GM_0050_T05_Torso.png"
     ],
     [
      "Espaldeiras do Espírito Ancestral",
@@ -981,7 +1167,9 @@
      {
       "N": "0,3%",
       "D": "0,6%"
-     }
+     },
+     "",
+     "N:Icon_GM_0050_T05_Shoulder.png"
     ],
     [
      "Armas do Espírito Ancestral (todas as classes)",
@@ -990,7 +1178,9 @@
      {
       "N": "0,04% cada",
       "D": "0,09% cada"
-     }
+     },
+     "",
+     "N:Icon_WP_GS_0137_T06.png"
     ],
     [
      "Armas do Bakarma Agonizado (todas as classes)",
@@ -1000,7 +1190,9 @@
       "X": "0,76% cada",
       "N": "0,76% cada",
       "D": "0,76% cada"
-     }
+     },
+     "",
+     "N:Icon_WP_SW_0106_T06.png"
     ],
     [
      "Anel do Bakarma Agonizado",
@@ -1010,7 +1202,9 @@
       "X": "3,41%",
       "N": "3,41%",
       "D": "3,41%"
-     }
+     },
+     "",
+     "N:Icon_ACC_Ring_Sun_09.png"
     ],
     [
      "Brinco do Bakarma Agonizado",
@@ -1020,7 +1214,9 @@
       "X": "2,57%",
       "N": "2,57%",
       "D": "2,57%"
-     }
+     },
+     "",
+     "N:Icon_ACC_ER_Sun_09.png"
     ],
     [
      "Colar do Bakarma Agonizado",
@@ -1030,7 +1226,9 @@
       "X": "2,06%",
       "N": "2,06%",
       "D": "2,06%"
-     }
+     },
+     "",
+     "N:Icon_ACC_NL_Sun_09.png"
     ],
     [
      "Obra-prima: Berço do Vazio",
@@ -1039,7 +1237,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_cradlenihility.webp"
     ],
     [
      "Obra-prima: Berço do Vazio da Fúria",
@@ -1047,7 +1247,9 @@
      "obra",
      {
       "D": "0,3%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_cradlenihility.webp"
     ],
     [
      "Asas da Abnegação Seladas",
@@ -1056,7 +1258,9 @@
      {
       "N": "1,25%",
       "D": "1,1%"
-     }
+     },
+     "",
+     "D:img/site/Icon-Wing-B-020.webp"
     ],
     [
      "Malefício da Fúria",
@@ -1066,7 +1270,9 @@
       "X": "3,96%",
       "N": "3,96%",
       "D": "3,96%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_craft_drop_draconic_soul_a_l_004.webp"
     ],
     [
      "Mente, Vontade e Ego da Fúria",
@@ -1076,7 +1282,9 @@
       "X": "1,99% cada",
       "N": "1,5% a 2% cada",
       "D": "1,5% a 2% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Mente Temível e Desenfreada",
@@ -1085,7 +1293,9 @@
      {
       "N": "0,01%",
       "D": "0,01%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_craft_drop_draconic_t6_a_01.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -1095,7 +1305,9 @@
       "X": "1%",
       "N": "1%",
       "D": "1%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Pedaço de Marchutan: Berço do Vazio",
@@ -1104,7 +1316,9 @@
      {
       "N": "sempre (60 a 90)",
       "D": "sempre (60 a 90)"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_usable_potion_skillpoint_011.webp"
     ],
     [
      "Conjunto do Limiar (armaduras) e Anel, Brinco e Colar do Limiar",
@@ -1115,7 +1329,8 @@
       "N": "21,4% a 50,3%",
       "D": "21,4% a 50,3%"
      },
-     "sem armas Épicas"
+     "sem armas Épicas",
+     "D:img/itens/icon_gm_0161_t03_torso.webp"
     ]
    ]
   },
@@ -1139,7 +1354,9 @@
       "X": "7,5%",
       "N": "7,5%",
       "D": "7,5%"
-     }
+     },
+     "",
+     "N:Icon_Weapon_Guarder_U_010.png"
     ],
     [
      "Armas de Ludra (Lâmina da Extinção, Espada de Escama, Garra, Arco da Extinção, Livro Proibido, Jade Abissal, Maça da Extinção, Cajado do Mandato do Céu, Punho da Extinção)",
@@ -1149,7 +1366,9 @@
       "X": "0,83% cada",
       "N": "0,83% cada",
       "D": "0,83% cada"
-     }
+     },
+     "",
+     "N:Icon_WP_SW_0108_T06.png"
     ],
     [
      "Bracelete Abissal",
@@ -1158,7 +1377,9 @@
      {
       "N": "10%",
       "D": "20%"
-     }
+     },
+     "",
+     "N:Icon_ACC_Bracelet_n_02.png"
     ],
     [
      "Anel Abissal",
@@ -1168,7 +1389,9 @@
       "X": "1,71%",
       "N": "1,54%",
       "D": "3,05%"
-     }
+     },
+     "",
+     "D:img/itens/icon_acc_ring_n_02.webp"
     ],
     [
      "Brinco Abissal",
@@ -1178,7 +1401,9 @@
       "X": "1,28%",
       "N": "1,15%",
       "D": "2,29%"
-     }
+     },
+     "",
+     "D:img/itens/icon_acc_er_sun_02.webp"
     ],
     [
      "Colar Abissal",
@@ -1188,7 +1413,9 @@
       "X": "1,03%",
       "N": "0,92%",
       "D": "1,84%"
-     }
+     },
+     "",
+     "D:img/itens/icon_acc_nl_sun_02.webp"
     ],
     [
      "Luvas e Capa Abissais",
@@ -1198,7 +1425,9 @@
       "X": "1,28%",
       "N": "1,15%",
       "D": "2,29%"
-     }
+     },
+     "",
+     "D:img/itens/icon_gm_0108_t04_gloves.webp"
     ],
     [
      "Elmo, Espaldeiras e Botas Abissais",
@@ -1208,7 +1437,9 @@
       "X": "1,03%",
       "N": "0,92%",
       "D": "1,84%"
-     }
+     },
+     "",
+     "D:img/itens/icon_gm_0108_t04_helmet.webp"
     ],
     [
      "Grevas Abissais",
@@ -1218,7 +1449,9 @@
       "X": "0,85%",
       "N": "0,77%",
       "D": "1,53%"
-     }
+     },
+     "",
+     "D:img/itens/icon_gm_0108_t04_pants.webp"
     ],
     [
      "Peitoral Abissal",
@@ -1228,7 +1461,9 @@
       "X": "0,64%",
       "N": "0,58%",
       "D": "1,15%"
-     }
+     },
+     "",
+     "D:img/itens/icon_gm_0108_t04_torso.webp"
     ],
     [
      "Armas Abissais (todas as classes)",
@@ -1238,7 +1473,9 @@
       "X": "0,38% cada",
       "N": "0,34% cada",
       "D": "0,68% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_equip_wp_l_gs_0086_t06.webp"
     ],
     [
      "Guarda-braço Abissal",
@@ -1248,7 +1485,9 @@
       "X": "0,43%",
       "N": "0,38%",
       "D": "0,77%"
-     }
+     },
+     "",
+     "D:img/itens/icon_weapon_guarder_u_009.webp"
     ],
     [
      "Peças Únicas de Kromede Furiosa, Bakarma, Vakron e Nuakum",
@@ -1259,7 +1498,8 @@
       "N": "0,3% a 3%",
       "D": "0,3% a 3%"
      },
-     "as mesmas das Expedições, com chance menor"
+     "as mesmas das Expedições, com chance menor",
+     "N:Icon_Equip_WP_L_GS_0041_T06.png"
     ],
     [
      "Obra-prima: Ludra Abissal",
@@ -1268,7 +1508,9 @@
      {
       "N": "2,5%",
       "D": "2,5%"
-     }
+     },
+     "",
+     "D:img/itens/icon_ad_pic_a_u_mob_durbati_01_v01.webp"
     ],
     [
      "Asas da Onda Abissal Seladas",
@@ -1277,7 +1519,9 @@
      {
       "N": "2,5%",
       "D": "2,5%"
-     }
+     },
+     "",
+     "N:Icon_WingB_021.png"
     ],
     [
      "Mente, Vontade e Ego da Fúria (Vinculado)",
@@ -1287,7 +1531,9 @@
       "X": "23,33% cada",
       "N": "23,33% cada",
       "D": "23,33% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Mente, Vontade e Ego da Fúria",
@@ -1297,7 +1543,9 @@
       "X": "10% cada",
       "N": "10% cada",
       "D": "10% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_material_craft_draconic_l_lv1_04.webp"
     ],
     [
      "Pedra Filosofal: Revelação",
@@ -1307,7 +1555,9 @@
       "X": "20%",
       "N": "20%",
       "D": "50%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_soulselect_addslot_a_004.webp"
     ],
     [
      "Pedaço de Pedra de Superação (Única)",
@@ -1317,7 +1567,9 @@
       "X": "sempre (4 a 9)",
       "N": "sempre (4 a 9)",
       "D": "sempre (4 a 9)"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_enchant_amplifyfragment_a_001.webp"
     ]
    ]
   },
@@ -1341,7 +1593,9 @@
       "1": "9,13% cada",
       "2": "12,07% cada",
       "3": "14,95% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Parchment_u_PveSet1.png"
     ],
     [
      "Arcana: Cálice e Balança (Punição, Proteção e Indomabilidade)",
@@ -1351,7 +1605,9 @@
       "1": "6,14% cada",
       "2": "8,14% cada",
       "3": "10,12% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet1.png"
     ],
     [
      "Arcana: Manuscrito, Bússola, Sino e Espelho (Punição, Proteção e Indomabilidade)",
@@ -1361,7 +1617,9 @@
       "1": "20,56% cada",
       "2": "17,78% cada",
       "3": "14,95% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Parchment_u_PveSet1.png"
     ],
     [
      "Arcana: Cálice e Balança (Punição, Proteção e Indomabilidade)",
@@ -1371,7 +1629,9 @@
       "1": "14% cada",
       "2": "12,07% cada",
       "3": "10,12% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet1.png"
     ],
     [
      "Pedra de Mana e Pedra Vital Intermediárias",
@@ -1381,7 +1641,9 @@
       "1": "9,72% cada",
       "2": "9,72% cada",
       "3": "9,72% cada"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_usable_enchant_magicstone_a_c_002.webp"
     ],
     [
      "Od Radiante",
@@ -1391,7 +1653,9 @@
       "1": "1,5%",
       "2": "1,5%",
       "3": "1,5%"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_gather_od_a_u_001.webp"
     ]
    ]
   },
@@ -1412,7 +1676,9 @@
      "arcana",
      {
       "2": "17,78% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Compass_u_PveSet2.png"
     ],
     [
      "Arcana: Cálice do Vigor e da Mana",
@@ -1420,7 +1686,9 @@
      "arcana",
      {
       "2": "12,07% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet2.png"
     ],
     [
      "Arcana: Bússola e Sino (Vigor e Mana)",
@@ -1429,7 +1697,9 @@
      {
       "1": "23,29% cada",
       "2": "25,96% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Compass_u_PveSet2.png"
     ],
     [
      "Arcana: Cálice do Vigor e da Mana",
@@ -1437,7 +1707,9 @@
      "arcana",
      {
       "2": "17,78% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet2.png"
     ],
     [
      "Pedra de Mana e Pedra Vital Inferiores",
@@ -1446,7 +1718,9 @@
      {
       "1": "43,3% (2 de cada)",
       "2": "35,67% (4 de cada)"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_usable_enchant_magicstone_a_c_001.webp"
     ]
    ]
   },
@@ -1467,7 +1741,9 @@
      "arcana",
      {
       "2": "17,78% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Parchment_u_PveSet2.png"
     ],
     [
      "Arcana: Cálice do Vigor e da Mana",
@@ -1475,7 +1751,9 @@
      "arcana",
      {
       "2": "12,07% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet2.png"
     ],
     [
      "Arcana: Manuscrito e Espelho (Vigor e Mana)",
@@ -1484,7 +1762,9 @@
      {
       "1": "23,29% cada",
       "2": "25,96% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Parchment_u_PveSet2.png"
     ],
     [
      "Arcana: Cálice do Vigor e da Mana",
@@ -1492,7 +1772,9 @@
      "arcana",
      {
       "2": "17,78% cada"
-     }
+     },
+     "",
+     "N:Icon_Arcana_Card_Grail_u_PveSet2.png"
     ],
     [
      "Pedra de Mana e Pedra Vital Inferiores",
@@ -1501,7 +1783,9 @@
      {
       "1": "43,3% (2 de cada)",
       "2": "35,67% (4 de cada)"
-     }
+     },
+     "",
+     "D:img/itens/icon_item_usable_enchant_magicstone_a_c_001.webp"
     ]
    ]
   }
