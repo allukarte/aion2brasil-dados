@@ -1,0 +1,171 @@
+{
+ "conferido": "2027-01-01",
+ "fonte": "Avisos oficiais da NC (aion2.plaync.com/pt-br/board/notice), lidos pelo Chrome",
+ "ativos": [
+  {
+   "codigo": "AION2WITHYOU",
+   "nome": "Cupom de Comemoração de Fim de Ano e Ano-Novo 2026",
+   "aviso": "https://aion2.plaync.com/pt-br/board/notice/view?articleId=6b218e30b91033e0fd946877",
+   "publicado": "2026-12-16",
+   "fim": null,
+   "regras": "Válido em todos os servidores; uma vez por conta",
+   "itens": [
+    [
+     "Pedra Espiritual da Ressurreição (Vinculado)",
+     5
+    ],
+    [
+     "Energia de Od (Vinculado)",
+     5
+    ],
+    [
+     "Baú de Pedra de Mana do Desenvolvimento (Vinculado)",
+     5
+    ],
+    [
+     "Pergaminho de Aprimoramento de Combate (Vinculado)",
+     25
+    ],
+    [
+     "Doce da Conexão (Vinculado)",
+     5
+    ],
+    [
+     "Bilhete de Personalização (Vinculado)",
+     2
+    ],
+    [
+     "Baú de Mascote Misterioso (Vinculado)",
+     5
+    ],
+    [
+     "Bengala Doce (Vinculado) — só durante o evento de fim de ano",
+     25
+    ]
+   ]
+  },
+  {
+   "codigo": "THANKSFROMAION2",
+   "nome": "Korea Game Awards - Presente de Agradecimento",
+   "aviso": "https://aion2.plaync.com/pt-br/board/notice/view?articleId=6afd74c0bfe47989843b9f28",
+   "inicio": "2026-11-18 06h BRT",
+   "fim": "2027-03-03 04h BRT (08h CET / 02/03 23h PST)",
+   "regras": "Todos os servidores; um resgate por conta; itens vinculados à conta",
+   "itens": [
+    [
+     "Pedra de Sintonização (Única) (Vinculado)",
+     10
+    ],
+    [
+     "Códice da Alma: Redefinição (Vinculado)",
+     15
+    ],
+    [
+     "Baú de Mascote de Desenvolvimento (Vinculado)",
+     100
+    ],
+    [
+     "Baú de Visual (10 vezes) (Vinculado)",
+     10
+    ],
+    [
+     "Energia de Od (Vinculado)",
+     5
+    ],
+    [
+     "Bilhete de Troca de Visual (30D) (Vinculado)",
+     1
+    ],
+    [
+     "Bilhete de Personalização (Vinculado)",
+     3
+    ],
+    [
+     "Bilhete de Conclusão Imediata: Pesadelo (Vinculado)",
+     20
+    ],
+    [
+     "Pergaminho de Aprimoramento de Combate (Vinculado)",
+     20
+    ],
+    [
+     "Cristal de Vida (Vinculado)",
+     100
+    ],
+    [
+     "Pergaminho de Disparada Superior (Vinculado)",
+     20
+    ],
+    [
+     "Pergaminho de Coragem Superior (Vinculado)",
+     20
+    ],
+    [
+     "Pergaminho de Bendição Superior (Vinculado)",
+     20
+    ]
+   ]
+  },
+  {
+   "codigo": "SEASON2CELEBRATION",
+   "nome": "Presente da Temporada 2",
+   "aviso": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3 (Season 2 Preview, cupom em imagem)",
+   "inicio": "2026-12-11",
+   "fim": "manutenção de 10/03/2027",
+   "itens": [
+    [
+     "Abyssal Forge Reward Voucher",
+     1
+    ],
+    [
+     "Pedra Espiritual da Ressurreição",
+     25
+    ],
+    [
+     "Pedra de Sintonização",
+     5
+    ],
+    [
+     "Baú de Seleção de Material de Fúria",
+     1
+    ],
+    [
+     "Baú de Seleção de Pedra Divina Rara",
+     1
+    ],
+    [
+     "Chave do Cubo Oculto",
+     5
+    ],
+    [
+     "Growth Pet Chest (Baú de Mascote de Desenvolvimento)",
+     20
+    ],
+    [
+     "Ascension Binding Chest",
+     20
+    ],
+    [
+     "Skin Chest (10 vezes)",
+     10
+    ]
+   ]
+  }
+ ],
+ "encerrados": [
+  {
+   "codigo": "TAKEFLIGHTAION2",
+   "aviso": "https://aion2.plaync.com/pt-br/board/notice/view?articleId=6abd6423f70acb6723beffdf",
+   "fim": "fim do Acesso Antecipado (out/2026)"
+  },
+  {
+   "codigo": "DAEVADRESSUP",
+   "fonte": "ExpCarry",
+   "fim": "manutenção de 25/11/2026"
+  }
+ ],
+ "correio": {
+  "Presente de Ano-Novo": "a partir de 01/01/2027 10h PST / 19h CET; o correio expira 7 dias depois de recebido",
+  "aviso": "https://aion2.plaync.com/pt-br/board/notice/view?articleId=6b349de01252642c842def84"
+ }
+}

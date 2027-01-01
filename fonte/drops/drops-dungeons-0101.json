@@ -1,0 +1,1516 @@
+{
+ "atualizado": "2027-01-01",
+ "fonte": "Questlog (questlog.gg/aion-2), banco do cliente Global em pt-BR",
+ "masmorras": [
+  {
+   "id": "krao",
+   "n": "Caverna de Krao",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Harcon Aprimorado, Gadioton Abandonado, Berk em Forma Final",
+   "itens": [
+    [
+     "Armas da Ruptura (Espadão, Espada, Punhal, Arco, Livro, Orbe, Martelo, Bastão, Manopla)",
+     "U",
+     "arma",
+     {
+      "N": "0,76% cada",
+      "D": "0,76% cada"
+     }
+    ],
+    [
+     "Anel de Berk",
+     "U",
+     "acessorio",
+     {
+      "N": "3,41%",
+      "D": "3,41%"
+     }
+    ],
+    [
+     "Brinco de Berk",
+     "U",
+     "acessorio",
+     {
+      "N": "2,56%",
+      "D": "2,56%"
+     }
+    ],
+    [
+     "Colar de Berk",
+     "U",
+     "acessorio",
+     {
+      "N": "2,06%",
+      "D": "2,06%"
+     }
+    ],
+    [
+     "Obra-prima: Krao",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria de Krao",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas do Fragmento Negro Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "N": "5,9%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto da Divisão",
+     "E",
+     "conjunto",
+     {
+      "N": "5,6% a 39,9%",
+      "D": "5,6% a 39,9%"
+     },
+     "armas, armaduras e acessórios"
+    ],
+    [
+     "Conjunto de Ágata Vermelha e Anel da Cobaia Imperfeita",
+     "E",
+     "conjunto",
+     {
+      "X": "6,3% a 20,6%"
+     },
+     "só na Exploração"
+    ]
+   ]
+  },
+  {
+   "id": "urugugu",
+   "n": "Desfiladeiro de Urugugu",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Capitão Guardião Raur, Juiz Urahum, Auldor Divino",
+   "itens": [
+    [
+     "Armas de Aulamus (todas as classes)",
+     "U",
+     "arma",
+     {
+      "N": "0,76% cada",
+      "D": "0,76% cada"
+     }
+    ],
+    [
+     "Máscara de Auldor Divino (Visual: Elmo)",
+     "U",
+     "visual",
+     {
+      "N": "2%",
+      "D": "2%"
+     }
+    ],
+    [
+     "Anel de Aulamus",
+     "U",
+     "acessorio",
+     {
+      "N": "3,41%",
+      "D": "3,41%"
+     }
+    ],
+    [
+     "Brinco de Aulamus",
+     "U",
+     "acessorio",
+     {
+      "N": "2,57%",
+      "D": "2,57%"
+     }
+    ],
+    [
+     "Colar de Aulamus",
+     "U",
+     "acessorio",
+     {
+      "N": "2,06%",
+      "D": "2,06%"
+     }
+    ],
+    [
+     "Obra-prima: Urugugu",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria do Urugugu",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas de Aullaeu Ancestral Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "N": "4,93%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto do Desfiladeiro Divino",
+     "E",
+     "conjunto",
+     {
+      "N": "5,6% a 39,9%",
+      "D": "5,6% a 39,9%"
+     },
+     "armas, armaduras e acessórios"
+    ],
+    [
+     "Conjunto da Fé e Brinco do Guerreiro Valente",
+     "E",
+     "conjunto",
+     {
+      "X": "6,3% a 20,6%"
+     },
+     "só na Exploração"
+    ]
+   ]
+  },
+  {
+   "id": "fogo",
+   "n": "Templo Divino do Fogo",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Ignus da Chama Vermelha, Murute da Fumaça Negra, Desejo de Kromede",
+   "itens": [
+    [
+     "Armas de Kromede Furiosa (todas as classes)",
+     "U",
+     "arma",
+     {
+      "N": "0,76% cada",
+      "D": "0,76% cada"
+     }
+    ],
+    [
+     "Armas de Kromede (todas as classes)",
+     "U",
+     "arma",
+     {
+      "X": "1,66% cada"
+     }
+    ],
+    [
+     "Anel de Kromede Furiosa",
+     "U",
+     "acessorio",
+     {
+      "N": "3,41%",
+      "D": "3,41%"
+     }
+    ],
+    [
+     "Brinco de Kromede Furiosa",
+     "U",
+     "acessorio",
+     {
+      "N": "2,57%",
+      "D": "2,57%"
+     }
+    ],
+    [
+     "Colar de Kromede Furiosa",
+     "U",
+     "acessorio",
+     {
+      "N": "2,06%",
+      "D": "2,06%"
+     }
+    ],
+    [
+     "Obra-prima: Templo Divino do Fogo",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria do Templo Divino do Fogo",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas de Kromede Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "N": "3,96%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto do Juiz Corrompido e Brinco de Murute",
+     "E",
+     "conjunto",
+     {
+      "N": "5,6% a 39,9%",
+      "D": "5,6% a 39,9%"
+     },
+     "armas, armaduras e acessórios"
+    ],
+    [
+     "Conjunto do Juiz, Colar do Silêncio e Brinco do Juiz",
+     "E",
+     "conjunto",
+     {
+      "X": "6,3% a 20,6%"
+     },
+     "só na Exploração"
+    ]
+   ]
+  },
+  {
+   "id": "draupnir",
+   "n": "Draupnir",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Lakshmi Onírica, Predador Saraswati, Bakarma Transcendido",
+   "itens": [
+    [
+     "Luvas e Capa de Bakarma",
+     "U",
+     "armadura",
+     {
+      "X": "2,52%",
+      "N": "2,52%",
+      "D": "2,52%"
+     }
+    ],
+    [
+     "Elmo, Espaldeiras e Botas de Bakarma",
+     "U",
+     "armadura",
+     {
+      "X": "2,02%",
+      "N": "2,02%",
+      "D": "2,02%"
+     }
+    ],
+    [
+     "Grevas de Bakarma",
+     "U",
+     "armadura",
+     {
+      "X": "1,69%",
+      "N": "1,69%",
+      "D": "1,69%"
+     }
+    ],
+    [
+     "Peitoral de Bakarma",
+     "U",
+     "armadura",
+     {
+      "X": "1,27%",
+      "N": "1,27%",
+      "D": "1,27%"
+     }
+    ],
+    [
+     "Guarda-braço de Bakarma",
+     "U",
+     "arma",
+     {
+      "X": "0,85%",
+      "N": "0,85%",
+      "D": "0,85%"
+     }
+    ],
+    [
+     "Obra-prima: Draupnir",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria de Draupnir",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas da Onda Azulada Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "X": "5,9%",
+      "N": "5,9%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto da Agonia, Anel da Agonia, Brinco de Saraswati e Colar de Lakshmi",
+     "E",
+     "conjunto",
+     {
+      "X": "7,5% a 43,9%",
+      "N": "7,5% a 43,9%",
+      "D": "7,5% a 43,9%"
+     },
+     "armas, armaduras e acessórios"
+    ]
+   ]
+  },
+  {
+   "id": "vakron",
+   "n": "Ilha Aérea de Vakron",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Thamon, Tiere, Vakron",
+   "itens": [
+    [
+     "Luvas e Capa de Vakron",
+     "U",
+     "armadura",
+     {
+      "X": "2,52%",
+      "N": "2,52%",
+      "D": "2,52%"
+     }
+    ],
+    [
+     "Elmo, Espaldeiras e Botas de Vakron",
+     "U",
+     "armadura",
+     {
+      "X": "2,02%",
+      "N": "2,02%",
+      "D": "2,02%"
+     }
+    ],
+    [
+     "Grevas de Vakron",
+     "U",
+     "armadura",
+     {
+      "X": "1,69%",
+      "N": "1,69%",
+      "D": "1,69%"
+     }
+    ],
+    [
+     "Peitoral de Vakron",
+     "U",
+     "armadura",
+     {
+      "X": "1,27%",
+      "N": "1,27%",
+      "D": "1,27%"
+     }
+    ],
+    [
+     "Guarda-braço de Vakron",
+     "U",
+     "arma",
+     {
+      "X": "0,85%",
+      "N": "0,85%",
+      "D": "0,85%"
+     }
+    ],
+    [
+     "Obra-prima: Ilha Aérea de Vakron",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria da Ilha Aérea de Vakron",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas do Espírito da Floresta Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "X": "1%",
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "X": "4,93%",
+      "N": "4,93%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto do Indomável, Brinco e Colar do Indomável e Anel da Floresta de Ventos",
+     "E",
+     "conjunto",
+     {
+      "X": "10,4% a 32,5%",
+      "N": "10,4% a 32,5%",
+      "D": "10,4% a 32,5%"
+     },
+     "armas, armaduras e acessórios"
+    ]
+   ]
+  },
+  {
+   "id": "chifre",
+   "n": "Gruta do Chifre Feroz",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Cão de Ataque Kwapo, Necromante Duanka, Nuakum do Chifre Feroz",
+   "itens": [
+    [
+     "Luvas e Capa de Nuakum",
+     "U",
+     "armadura",
+     {
+      "X": "2,52%",
+      "N": "2,52%",
+      "D": "2,52%"
+     }
+    ],
+    [
+     "Elmo, Espaldeiras e Botas de Nuakum",
+     "U",
+     "armadura",
+     {
+      "X": "2,02%",
+      "N": "2,02%",
+      "D": "2,02%"
+     }
+    ],
+    [
+     "Grevas de Nuakum",
+     "U",
+     "armadura",
+     {
+      "X": "1,69%",
+      "N": "1,69%",
+      "D": "1,69%"
+     }
+    ],
+    [
+     "Peitoral de Nuakum",
+     "U",
+     "armadura",
+     {
+      "X": "1,27%",
+      "N": "1,27%",
+      "D": "1,27%"
+     }
+    ],
+    [
+     "Guarda-braço de Nuakum",
+     "U",
+     "arma",
+     {
+      "X": "0,85%",
+      "N": "0,85%",
+      "D": "0,85%"
+     }
+    ],
+    [
+     "Obra-prima: Gruta do Chifre Feroz",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Fúria da Gruta do Chifre Feroz",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas do Véu da Escuridão Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Mente da Fúria",
+     "U",
+     "material",
+     {
+      "X": "1%",
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Vontade da Fúria",
+     "U",
+     "material",
+     {
+      "X": "1%",
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Ego da Fúria",
+     "U",
+     "material",
+     {
+      "X": "3,96%",
+      "N": "3,96%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "D": "1%"
+     }
+    ],
+    [
+     "Conjunto da Garra Negra, Anel e Brinco da Garra Negra e Colar Selvagem",
+     "E",
+     "conjunto",
+     {
+      "X": "10,2% a 40,7%",
+      "N": "10,2% a 40,7%",
+      "D": "10,2% a 40,7%"
+     },
+     "armas, armaduras e acessórios"
+    ]
+   ]
+  },
+  {
+   "id": "dramata",
+   "n": "Ninho de Dramata Morto",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Gestor Nasium, Nayatman da Eclosão, Durvati Putrefata",
+   "itens": [
+    [
+     "Guarda-braço do Espírito Ancestral",
+     "H",
+     "arma",
+     {
+      "N": "0,4%",
+      "D": "0,8%"
+     }
+    ],
+    [
+     "Grevas do Espírito Ancestral",
+     "H",
+     "armadura",
+     {
+      "N": "0,3%",
+      "D": "0,6%"
+     }
+    ],
+    [
+     "Elmo do Espírito Ancestral",
+     "H",
+     "armadura",
+     {
+      "N": "0,3%",
+      "D": "0,6%"
+     }
+    ],
+    [
+     "Luvas e Capa de Durvati",
+     "U",
+     "armadura",
+     {
+      "X": "2,52%",
+      "N": "2,52%",
+      "D": "2,52%"
+     }
+    ],
+    [
+     "Elmo, Espaldeiras e Botas de Durvati",
+     "U",
+     "armadura",
+     {
+      "X": "2,02%",
+      "N": "2,02%",
+      "D": "2,02%"
+     }
+    ],
+    [
+     "Grevas de Durvati",
+     "U",
+     "armadura",
+     {
+      "X": "1,69%",
+      "N": "1,69%",
+      "D": "1,69%"
+     }
+    ],
+    [
+     "Peitoral de Durvati",
+     "U",
+     "armadura",
+     {
+      "X": "1,27%",
+      "N": "1,27%",
+      "D": "1,27%"
+     }
+    ],
+    [
+     "Guarda-braço de Durvati",
+     "U",
+     "arma",
+     {
+      "X": "0,85%",
+      "N": "0,85%",
+      "D": "0,85%"
+     }
+    ],
+    [
+     "Obra-prima: Ninho do Dramata Morto",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Ninho do Dramata Morto da Fúria",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas do Ninho de Dramata Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Malefício da Fúria",
+     "H",
+     "material",
+     {
+      "X": "3,96%",
+      "N": "3,96%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Mente, Vontade e Ego da Fúria",
+     "U",
+     "material",
+     {
+      "X": "1,99% cada",
+      "N": "1,5% a 2% cada",
+      "D": "1,5% a 2% cada"
+     }
+    ],
+    [
+     "Mente Temível e Desenfreada",
+     "H",
+     "material",
+     {
+      "N": "0,01%",
+      "D": "0,01%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "X": "1%",
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedaço de Marchutan: Ninho do Dramata Morto",
+     "U",
+     "material",
+     {
+      "N": "sempre (60 a 90)",
+      "D": "sempre (60 a 90)"
+     }
+    ],
+    [
+     "Conjunto de Dramata (armaduras) e Anel, Brinco e Colar de Dramata",
+     "E",
+     "conjunto",
+     {
+      "X": "21,4% a 50,3%",
+      "N": "21,4% a 50,3%",
+      "D": "21,4% a 50,3%"
+     },
+     "sem armas Épicas"
+    ]
+   ]
+  },
+  {
+   "id": "berco",
+   "n": "Berço do Vazio",
+   "tipo": "Expedição",
+   "difs": "XND",
+   "chefes": "Veltiras Multidimensional, Valkan Solene, Bakarma Agonizado",
+   "itens": [
+    [
+     "Peitoral do Espírito Ancestral",
+     "H",
+     "armadura",
+     {
+      "N": "0,3%",
+      "D": "0,6%"
+     }
+    ],
+    [
+     "Espaldeiras do Espírito Ancestral",
+     "H",
+     "armadura",
+     {
+      "N": "0,3%",
+      "D": "0,6%"
+     }
+    ],
+    [
+     "Armas do Espírito Ancestral (todas as classes)",
+     "H",
+     "arma",
+     {
+      "N": "0,04% cada",
+      "D": "0,09% cada"
+     }
+    ],
+    [
+     "Armas do Bakarma Agonizado (todas as classes)",
+     "U",
+     "arma",
+     {
+      "X": "0,76% cada",
+      "N": "0,76% cada",
+      "D": "0,76% cada"
+     }
+    ],
+    [
+     "Anel do Bakarma Agonizado",
+     "U",
+     "acessorio",
+     {
+      "X": "3,41%",
+      "N": "3,41%",
+      "D": "3,41%"
+     }
+    ],
+    [
+     "Brinco do Bakarma Agonizado",
+     "U",
+     "acessorio",
+     {
+      "X": "2,57%",
+      "N": "2,57%",
+      "D": "2,57%"
+     }
+    ],
+    [
+     "Colar do Bakarma Agonizado",
+     "U",
+     "acessorio",
+     {
+      "X": "2,06%",
+      "N": "2,06%",
+      "D": "2,06%"
+     }
+    ],
+    [
+     "Obra-prima: Berço do Vazio",
+     "U",
+     "obra",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Obra-prima: Berço do Vazio da Fúria",
+     "H",
+     "obra",
+     {
+      "D": "0,3%"
+     }
+    ],
+    [
+     "Asas da Abnegação Seladas",
+     "U",
+     "asa",
+     {
+      "N": "1,25%",
+      "D": "1,1%"
+     }
+    ],
+    [
+     "Malefício da Fúria",
+     "H",
+     "material",
+     {
+      "X": "3,96%",
+      "N": "3,96%",
+      "D": "3,96%"
+     }
+    ],
+    [
+     "Mente, Vontade e Ego da Fúria",
+     "U",
+     "material",
+     {
+      "X": "1,99% cada",
+      "N": "1,5% a 2% cada",
+      "D": "1,5% a 2% cada"
+     }
+    ],
+    [
+     "Mente Temível e Desenfreada",
+     "H",
+     "material",
+     {
+      "N": "0,01%",
+      "D": "0,01%"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "X": "1%",
+      "N": "1%",
+      "D": "1%"
+     }
+    ],
+    [
+     "Pedaço de Marchutan: Berço do Vazio",
+     "U",
+     "material",
+     {
+      "N": "sempre (60 a 90)",
+      "D": "sempre (60 a 90)"
+     }
+    ],
+    [
+     "Conjunto do Limiar (armaduras) e Anel, Brinco e Colar do Limiar",
+     "E",
+     "conjunto",
+     {
+      "X": "21,4% a 50,3%",
+      "N": "21,4% a 50,3%",
+      "D": "21,4% a 50,3%"
+     },
+     "sem armas Épicas"
+    ]
+   ]
+  },
+  {
+   "id": "ludra",
+   "n": "Reforja Abissal: Ludra",
+   "tipo": "Santuário",
+   "difs": "XND",
+   "chefes": "Rahu da Disjunção, Asas Abissais Ketu, Reator de Fusão Central Abissal, Ludra da Eternidade",
+   "nomesDif": {
+    "X": "Fácil",
+    "N": "Normal",
+    "D": "Difícil"
+   },
+   "itens": [
+    [
+     "Coração de Ludra (Guarda-braço)",
+     "H",
+     "arma",
+     {
+      "X": "7,5%",
+      "N": "7,5%",
+      "D": "7,5%"
+     }
+    ],
+    [
+     "Armas de Ludra (Lâmina da Extinção, Espada de Escama, Garra, Arco da Extinção, Livro Proibido, Jade Abissal, Maça da Extinção, Cajado do Mandato do Céu, Punho da Extinção)",
+     "H",
+     "arma",
+     {
+      "X": "0,83% cada",
+      "N": "0,83% cada",
+      "D": "0,83% cada"
+     }
+    ],
+    [
+     "Bracelete Abissal",
+     "U",
+     "acessorio",
+     {
+      "N": "10%",
+      "D": "20%"
+     }
+    ],
+    [
+     "Anel Abissal",
+     "U",
+     "acessorio",
+     {
+      "X": "1,71%",
+      "N": "1,54%",
+      "D": "3,05%"
+     }
+    ],
+    [
+     "Brinco Abissal",
+     "U",
+     "acessorio",
+     {
+      "X": "1,28%",
+      "N": "1,15%",
+      "D": "2,29%"
+     }
+    ],
+    [
+     "Colar Abissal",
+     "U",
+     "acessorio",
+     {
+      "X": "1,03%",
+      "N": "0,92%",
+      "D": "1,84%"
+     }
+    ],
+    [
+     "Luvas e Capa Abissais",
+     "U",
+     "armadura",
+     {
+      "X": "1,28%",
+      "N": "1,15%",
+      "D": "2,29%"
+     }
+    ],
+    [
+     "Elmo, Espaldeiras e Botas Abissais",
+     "U",
+     "armadura",
+     {
+      "X": "1,03%",
+      "N": "0,92%",
+      "D": "1,84%"
+     }
+    ],
+    [
+     "Grevas Abissais",
+     "U",
+     "armadura",
+     {
+      "X": "0,85%",
+      "N": "0,77%",
+      "D": "1,53%"
+     }
+    ],
+    [
+     "Peitoral Abissal",
+     "U",
+     "armadura",
+     {
+      "X": "0,64%",
+      "N": "0,58%",
+      "D": "1,15%"
+     }
+    ],
+    [
+     "Armas Abissais (todas as classes)",
+     "U",
+     "arma",
+     {
+      "X": "0,38% cada",
+      "N": "0,34% cada",
+      "D": "0,68% cada"
+     }
+    ],
+    [
+     "Guarda-braço Abissal",
+     "U",
+     "arma",
+     {
+      "X": "0,43%",
+      "N": "0,38%",
+      "D": "0,77%"
+     }
+    ],
+    [
+     "Peças Únicas de Kromede Furiosa, Bakarma, Vakron e Nuakum",
+     "U",
+     "conjunto",
+     {
+      "X": "0,3% a 3%",
+      "N": "0,3% a 3%",
+      "D": "0,3% a 3%"
+     },
+     "as mesmas das Expedições, com chance menor"
+    ],
+    [
+     "Obra-prima: Ludra Abissal",
+     "H",
+     "obra",
+     {
+      "N": "2,5%",
+      "D": "2,5%"
+     }
+    ],
+    [
+     "Asas da Onda Abissal Seladas",
+     "U",
+     "asa",
+     {
+      "N": "2,5%",
+      "D": "2,5%"
+     }
+    ],
+    [
+     "Mente, Vontade e Ego da Fúria (Vinculado)",
+     "U",
+     "material",
+     {
+      "X": "23,33% cada",
+      "N": "23,33% cada",
+      "D": "23,33% cada"
+     }
+    ],
+    [
+     "Mente, Vontade e Ego da Fúria",
+     "U",
+     "material",
+     {
+      "X": "10% cada",
+      "N": "10% cada",
+      "D": "10% cada"
+     }
+    ],
+    [
+     "Pedra Filosofal: Revelação",
+     "",
+     "material",
+     {
+      "X": "20%",
+      "N": "20%",
+      "D": "50%"
+     }
+    ],
+    [
+     "Pedaço de Pedra de Superação (Única)",
+     "U",
+     "material",
+     {
+      "X": "sempre (4 a 9)",
+      "N": "sempre (4 a 9)",
+      "D": "sempre (4 a 9)"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "submerso",
+   "n": "Templo Divino da Vida Submerso",
+   "tipo": "Transcendência",
+   "difs": "123",
+   "chefes": "Ellyde Cantante, Pydeon Abissal, Emone Submerso",
+   "nomesDif": {
+    "1": "Etapa 1",
+    "2": "Etapa 2",
+    "3": "Etapa 3"
+   },
+   "itens": [
+    [
+     "Arcana: Manuscrito, Bússola, Sino e Espelho (Punição, Proteção e Indomabilidade)",
+     "U",
+     "arcana",
+     {
+      "1": "9,13% cada",
+      "2": "12,07% cada",
+      "3": "14,95% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice e Balança (Punição, Proteção e Indomabilidade)",
+     "U",
+     "arcana",
+     {
+      "1": "6,14% cada",
+      "2": "8,14% cada",
+      "3": "10,12% cada"
+     }
+    ],
+    [
+     "Arcana: Manuscrito, Bússola, Sino e Espelho (Punição, Proteção e Indomabilidade)",
+     "E",
+     "arcana",
+     {
+      "1": "20,56% cada",
+      "2": "17,78% cada",
+      "3": "14,95% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice e Balança (Punição, Proteção e Indomabilidade)",
+     "E",
+     "arcana",
+     {
+      "1": "14% cada",
+      "2": "12,07% cada",
+      "3": "10,12% cada"
+     }
+    ],
+    [
+     "Pedra de Mana e Pedra Vital Intermediárias",
+     "",
+     "material",
+     {
+      "1": "9,72% cada",
+      "2": "9,72% cada",
+      "3": "9,72% cada"
+     }
+    ],
+    [
+     "Od Radiante",
+     "U",
+     "material",
+     {
+      "1": "1,5%",
+      "2": "1,5%",
+      "3": "1,5%"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "deus",
+   "n": "Base de Pesquisa Deus",
+   "tipo": "Transcendência",
+   "difs": "12",
+   "chefes": "Nazmun, Gelcos, Atiel",
+   "nomesDif": {
+    "1": "Primeira versão",
+    "2": "Versão atual"
+   },
+   "itens": [
+    [
+     "Arcana: Bússola e Sino (Vigor e Mana)",
+     "U",
+     "arcana",
+     {
+      "2": "17,78% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice do Vigor e da Mana",
+     "U",
+     "arcana",
+     {
+      "2": "12,07% cada"
+     }
+    ],
+    [
+     "Arcana: Bússola e Sino (Vigor e Mana)",
+     "E",
+     "arcana",
+     {
+      "1": "23,29% cada",
+      "2": "25,96% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice do Vigor e da Mana",
+     "E",
+     "arcana",
+     {
+      "2": "17,78% cada"
+     }
+    ],
+    [
+     "Pedra de Mana e Pedra Vital Inferiores",
+     "",
+     "material",
+     {
+      "1": "43,3% (2 de cada)",
+      "2": "35,67% (4 de cada)"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "arcanis",
+   "n": "Arcanis Despedaçada",
+   "tipo": "Transcendência",
+   "difs": "12",
+   "chefes": "Siliator da Falsidade, Ruthilis da Dor, Talisra do Vazio",
+   "nomesDif": {
+    "1": "Primeira versão",
+    "2": "Versão atual"
+   },
+   "itens": [
+    [
+     "Arcana: Manuscrito e Espelho (Vigor e Mana)",
+     "U",
+     "arcana",
+     {
+      "2": "17,78% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice do Vigor e da Mana",
+     "U",
+     "arcana",
+     {
+      "2": "12,07% cada"
+     }
+    ],
+    [
+     "Arcana: Manuscrito e Espelho (Vigor e Mana)",
+     "E",
+     "arcana",
+     {
+      "1": "23,29% cada",
+      "2": "25,96% cada"
+     }
+    ],
+    [
+     "Arcana: Cálice do Vigor e da Mana",
+     "E",
+     "arcana",
+     {
+      "2": "17,78% cada"
+     }
+    ],
+    [
+     "Pedra de Mana e Pedra Vital Inferiores",
+     "",
+     "material",
+     {
+      "1": "43,3% (2 de cada)",
+      "2": "35,67% (4 de cada)"
+     }
+    ]
+   ]
+  }
+ ],
+ "semDados": [
+  "Corredor da Ilusão (13/01)",
+  "Ilha do Sopro Azul (20/01)",
+  "Cálice de Muspel (27/01)",
+  "Espelho do Afeto Escarlate (03/02)",
+  "Cidadela do Daeva Caído e Covil do Chifre do Abismo (Capítulo 1)"
+ ]
+}
