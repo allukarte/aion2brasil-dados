@@ -1,0 +1,526 @@
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== GUIA DE DUNGEONS - AION 2 BRASIL ===== */
+.a2v {
+  --bg: #05070b; --panel: #0d1117; --panel2: #0b1018; --line: #222b38;
+  --cyan: #00f2ff; --acc: #3fa9ff; --el: #eab308; --as: #818cf8; --ab: #c06bff; --red: #ff4d6d; --green: #39e58c; --gold: #ffc23d; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2; --faint: #5b6673;
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at top, rgba(63,169,255,.13), transparent 55%), radial-gradient(ellipse at bottom, rgba(192,107,255,.08), transparent 55%), linear-gradient(rgba(63,169,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(63,169,255,.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.55;
+  border-radius: 14px; padding: 22px 18px 34px; box-sizing: border-box; overflow: hidden;
+}
+.a2v *, .a2v *::before, .a2v *::after { box-sizing: border-box; }
+.a2v .wrap { max-width: 1080px; margin: 0 auto; }
+.a2v h2, .a2v h3, .a2v .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2v p { margin: 0 0 10px; }
+.a2v a { color: var(--acc); text-decoration: none; font-weight: 600; }
+.a2v a:hover { text-decoration: underline; }
+.a2v b { color: #fff; }
+.a2v ul { margin: 6px 0 10px; padding-left: 20px; }
+.a2v li { margin-bottom: 4px; }
+.a2v .muted { color: var(--dim); font-size: 13px; }
+.a2v button { font-family: inherit; }
+.a2v table { width: 100%; border-collapse: collapse; font-size: 13.5px; color: var(--txt); font-family: inherit; line-height: 1.4; }
+.a2v th, .a2v td { padding: 7px 8px; border-bottom: 1px solid #18202b; text-align: left; vertical-align: middle; }
+.a2v th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .8px; color: var(--dim); background: #0f1620; }
+.a2v td.r, .a2v th.r { text-align: right; white-space: nowrap; }
+.a2v td.c, .a2v th.c { text-align: center; }
+.a2v .tw { overflow-x: auto; }
+
+.a2v .banner { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #000; margin-bottom: 14px; }
+.a2v .banner img { display: block; width: 100%; max-height: 280px; object-fit: cover; }
+.a2v .hero { text-align: center; padding: 6px 10px 4px; }
+.a2v .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--acc); border: 1px solid var(--acc); border-radius: 999px; padding: 4px 12px; margin-bottom: 10px; }
+.a2v .hero h2 { font-family: 'Cinzel', 'Rajdhani', serif; font-size: 2.5rem; line-height: 1.05; text-transform: uppercase; color: #fff; text-shadow: 0 0 24px rgba(63,169,255,.5); letter-spacing: 3px; }
+.a2v .hero h2 span { color: var(--acc); }
+.a2v .hero p { color: var(--dim); max-width: 740px; margin: 10px auto 0; }
+.a2v .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0 4px; }
+.a2v .bigbtn { display: inline-flex; align-items: center; gap: 10px; font: 700 15px 'Segoe UI', sans-serif; color: #000 !important; background: linear-gradient(135deg, var(--acc), var(--cyan)); border-radius: 12px; padding: 14px 26px; text-transform: uppercase; letter-spacing: .5px; box-shadow: 0 10px 24px rgba(63,169,255,.25); transition: transform .15s, box-shadow .2s; }
+.a2v .bigbtn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(63,169,255,.45); text-decoration: none; }
+.a2v .bigbtn small { display: block; font-size: 11px; font-weight: 600; text-transform: none; letter-spacing: 0; opacity: .8; }
+.a2v .ghost { display: inline-flex; align-items: center; gap: 8px; font: 700 13.5px 'Segoe UI', sans-serif; color: var(--txt) !important; background: #111823; border: 1px solid var(--line); border-radius: 12px; padding: 13px 18px; }
+.a2v .ghost:hover { border-color: var(--acc); text-decoration: none; }
+.a2v .facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 14px; }
+.a2v .f { background: #111823; border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; }
+.a2v .f b { display: block; font: 700 1.55rem 'Rajdhani', sans-serif; color: var(--acc); line-height: 1.1; }
+.a2v .f small { font-size: 11.5px; color: var(--dim); }
+
+/* Abas */
+.a2v .tabs { position: sticky; top: 0; z-index: 6; display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 14px; padding: 8px; background: rgba(5,7,11,.95); border: 1px solid var(--line); border-radius: 14px; }
+.a2v .tab { flex: 1 1 auto; text-align: center; font: 700 13px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; cursor: pointer; white-space: nowrap; }
+.a2v .tab:hover { border-color: var(--acc); color: #fff; }
+.a2v .tab.on { color: #fff; border-color: var(--acc); background: rgba(63,169,255,.16); }
+.a2v .pane { display: none; animation: a2vIn .25s ease; }
+.a2v .pane.on { display: block; }
+@keyframes a2vIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.a2v .ph { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.a2v .ph .pi { width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; background: rgba(63,169,255,.15); border: 1px solid var(--acc); flex: 0 0 auto; }
+.a2v .ph h3 { font-size: 1.6rem; text-transform: uppercase; color: #fff; }
+.a2v .ph small { display: block; font-family: 'Segoe UI', sans-serif; letter-spacing: 0; font-size: 13px; color: var(--dim); text-transform: none; font-weight: 400; }
+.a2v .card { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.a2v .card .tt { font-size: 1.15rem; color: #fff; margin-bottom: 8px; }
+.a2v .card p:last-child { margin-bottom: 0; }
+.a2v .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.a2v .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.a2v .mt { margin-top: 12px; }
+.a2v .note { border-left: 3px solid var(--acc); background: rgba(63,169,255,.07); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 13.5px; margin: 12px 0; }
+.a2v .note.warn { border-color: var(--orange); background: rgba(255,157,46,.08); }
+.a2v .btn { font: 700 12.5px 'Segoe UI', sans-serif; color: var(--txt) !important; background: #111823; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; cursor: pointer; display: inline-block; text-decoration: none !important; }
+.a2v .btn:hover { border-color: var(--acc); color: var(--acc) !important; }
+.a2v .btn.pri { border-color: var(--acc); color: var(--acc) !important; background: rgba(63,169,255,.1); }
+
+/* Atlas */
+.a2v .atlas { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; align-items: start; }
+.a2v .mapbox { background: radial-gradient(ellipse at center, #10172a, #05070b 75%); border: 1px solid var(--line); border-radius: 16px; padding: 8px; }
+.a2v .mapbox svg { display: block; width: 100%; height: auto; }
+.a2v .rg { cursor: pointer; outline: none; }
+.a2v .rg path { stroke-width: 2; transition: fill-opacity .2s, stroke-width .2s; fill-opacity: .22; }
+.a2v .rg:hover path { fill-opacity: .4; }
+.a2v .rg.on path { fill-opacity: .55; stroke-width: 3.5; }
+.a2v .rg.lock path { stroke-dasharray: 6 5; fill-opacity: .08; }
+.a2v .rg text { font: 700 15px 'Rajdhani', sans-serif; letter-spacing: 1px; fill: #fff; pointer-events: none; text-anchor: middle; }
+.a2v .rg text.s { font: 600 11px 'Segoe UI', sans-serif; letter-spacing: 0; fill: #c9d1d9; }
+.a2v .zl { font: 700 12px 'Cinzel', serif; letter-spacing: 3px; text-anchor: middle; }
+.a2v .rinfo { position: sticky; top: 70px; border-top: 3px solid var(--rc); }
+.a2v .rinfo .tt { font-size: 1.6rem; }
+.a2v .rinfo .sub { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .7px; color: var(--rc); margin-bottom: 8px; }
+.a2v .kp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 10px 0; }
+.a2v .kp div { background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 7px 4px; text-align: center; }
+.a2v .kp b { display: block; font: 700 1.25rem 'Rajdhani', sans-serif; color: var(--rc); line-height: 1.1; }
+.a2v .kp small { font-size: 10.5px; color: var(--dim); }
+.a2v .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.a2v .rpick { display: none; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+
+/* Sub-regioes */
+.a2v .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.a2v .fb { font: 700 12.5px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; cursor: pointer; }
+.a2v .fb:hover { border-color: var(--acc); }
+.a2v .fb.on { border-color: var(--acc); color: var(--acc); background: rgba(63,169,255,.1); }
+.a2v .fb.el.on { border-color: var(--el); color: var(--el); background: rgba(234,179,8,.1); }
+.a2v .fb.as.on { border-color: var(--as); color: var(--as); background: rgba(129,140,248,.1); }
+.a2v .lvin { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dim); }
+.a2v .lvin input { width: 64px; height: 34px; border-radius: 8px; background: #0b1018; border: 1px solid var(--line); color: #fff; font: 700 16px 'Rajdhani', sans-serif; text-align: center; outline: none; }
+.a2v .lvin input:focus { border-color: var(--acc); }
+.a2v input[type=search] { flex: 1 1 200px; font: 14px 'Segoe UI', sans-serif; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; outline: none; }
+.a2v input[type=search]:focus { border-color: var(--acc); }
+.a2v tr.lv td { background: rgba(57,229,140,.07); }
+.a2v tr.lv td:first-child { box-shadow: inset 3px 0 0 var(--green); }
+.a2v tr.dn td { opacity: .5; }
+.a2v tr.dn td:first-child, .a2v tr.dn td:last-child { opacity: 1; }
+.a2v .ck { width: 20px; height: 20px; accent-color: #39e58c; cursor: pointer; }
+.a2v .bar { height: 8px; background: #0b0f16; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; min-width: 60px; }
+.a2v .bar i { display: block; height: 100%; background: var(--acc); }
+.a2v .sumrow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+.a2v .sumrow div { background: #0b1018; border: 1px solid var(--line); border-radius: 12px; padding: 9px; text-align: center; }
+.a2v .sumrow b { display: block; font: 700 1.4rem 'Rajdhani', sans-serif; color: var(--acc); }
+.a2v .sumrow small { font-size: 11.5px; color: var(--dim); }
+.a2v .tag2 { display: inline-block; font: 700 10px 'Segoe UI', sans-serif; padding: 1px 6px; border-radius: 4px; border: 1px solid #3a4350; color: var(--dim); margin-left: 4px; }
+
+/* Coletaveis */
+.a2v .cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.a2v .col { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 14px; padding: 12px 14px; }
+.a2v .col .ic { font-size: 26px; line-height: 1; }
+.a2v .col .tt { font-size: 1.15rem; color: #fff; margin: 6px 0 2px; }
+.a2v .col .n { font: 700 1.3rem 'Rajdhani', sans-serif; color: var(--c); }
+.a2v .col p { font-size: 13.5px; margin: 6px 0 0; }
+
+/* Mapas */
+.a2v .maps { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.a2v .mp { position: relative; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+.a2v .mp.best { border-color: var(--acc); box-shadow: 0 0 24px rgba(63,169,255,.18); }
+.a2v .mp .rib { position: absolute; top: -10px; right: 12px; font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: .6px; text-transform: uppercase; background: var(--acc); color: #000; border-radius: 6px; padding: 3px 9px; }
+.a2v .mp .tt { font-size: 1.3rem; color: #fff; }
+.a2v .mp .for { font-size: 12.5px; font-weight: 700; color: var(--acc); }
+.a2v .mp ul { font-size: 13px; margin: 2px 0 6px; }
+.a2v .mp .bt { margin-top: auto; }
+.a2v .yes { color: var(--green); font-weight: 700; }
+.a2v .no { color: var(--faint); }
+.a2v .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.a2v .steps li { counter-increment: s; position: relative; padding: 9px 12px 9px 46px; background: #0b1018; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 6px; font-size: 14px; }
+.a2v .steps li::before { content: counter(s); position: absolute; left: 10px; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--acc); color: #000; font: 700 14px 'Rajdhani', sans-serif; display: flex; align-items: center; justify-content: center; }
+.a2v kbd { font: 700 11.5px 'Segoe UI', sans-serif; background: #1a2230; border: 1px solid #2f3a4a; border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: #fff; }
+
+.a2v .foot { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--dim); }
+.a2v .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: #111823; border: 1px solid var(--acc); color: var(--txt); border-radius: 10px; padding: 9px 16px; font-size: 13px; opacity: 0; transition: .25s; pointer-events: none; z-index: 10000; }
+.a2v .toast.show { opacity: 1; transform: translateX(-50%); }
+
+@media (max-width: 860px) {
+  .a2v .tabs { position: static; display: grid; grid-template-columns: 1fr 1fr; }
+  .a2v .tab { white-space: normal; padding: 10px 8px; }
+  .a2v { padding: 16px 10px 28px; font-size: 14.5px; }
+  .a2v .hero h2 { font-size: 1.8rem; letter-spacing: 1.5px; }
+  .a2v .facts { grid-template-columns: repeat(2, 1fr); }
+  .a2v .g2, .a2v .g3, .a2v .atlas { grid-template-columns: 1fr; }
+  .a2v .rinfo { position: static; }
+  .a2v .sumrow { grid-template-columns: 1fr 1fr; }
+  .a2v .bigbtn { width: 100%; justify-content: center; }
+  .a2v .ghost { flex: 1 1 45%; justify-content: center; }
+  .a2v .hide-m { display: none; }
+}
+</style>
+<style>
+.a2v .dgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }
+.a2v .dc { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.a2v .dc.lock { opacity: .45; }
+.a2v .dc.ok { box-shadow: 0 0 0 1px rgba(57,229,140,.5); }
+.a2v .dc .th { position: relative; height: 120px; background: #000 center/cover no-repeat; }
+.a2v .dc .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.a2v .dc .th .st { position: absolute; top: 8px; right: 8px; font: 700 12px 'Segoe UI', sans-serif; color: #ffcc00; background: rgba(0,0,0,.65); border-radius: 6px; padding: 2px 7px; }
+.a2v .dc .th .md { position: absolute; left: 8px; bottom: 8px; font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: .6px; text-transform: uppercase; color: #000; background: var(--c); border-radius: 5px; padding: 2px 8px; }
+.a2v .dc.t2 .th { height: auto; aspect-ratio: 16 / 9; }
+.a2v .dc .soon { font-size: 12.5px; font-weight: 700; color: #9cc8ff; background: rgba(77,155,255,.10); border: 1px solid rgba(77,155,255,.40); border-radius: 8px; padding: 6px 10px; }
+.a2v .dc .bd { padding: 11px 13px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.a2v .dc .nm { font: 700 1.2rem 'Rajdhani', sans-serif; letter-spacing: .5px; color: #fff; }
+.a2v .dc .nm small { display: block; font: 400 12px 'Segoe UI', sans-serif; color: var(--dim); letter-spacing: 0; }
+.a2v .kv { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; font-size: 12.5px; }
+.a2v .kv div { background: #0b1018; border: 1px solid #18202b; border-radius: 8px; padding: 5px 8px; }
+.a2v .kv span { display: block; font-size: 10.5px; color: var(--dim); text-transform: uppercase; letter-spacing: .5px; }
+.a2v .kv b { font-size: 13.5px; }
+.a2v .loot { font-size: 12.5px; color: #c9d1d9; border-top: 1px dashed #1f2834; padding-top: 6px; }
+.a2v .loot b { color: var(--gold); }
+.a2v .gbtn { display: block; margin-top: 8px; text-align: center; font-size: 13px; font-weight: 700; color: #04140b !important; background: #39e58c; border-radius: 999px; padding: 7px 10px; text-decoration: none; }
+.a2v .gbtn:hover { filter: brightness(1.1); }
+.a2v .why { font-size: 12px; font-weight: 700; color: var(--green); }
+.a2v .why.no { color: var(--red); }
+.a2v .catg { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.a2v .ct { text-align: left; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-left: 3px solid var(--c); border-radius: 12px; padding: 10px 12px; cursor: pointer; color: var(--txt); font: inherit; }
+.a2v .ct:hover { border-color: var(--c); }
+.a2v .ct b { display: block; font: 700 1.1rem 'Rajdhani', sans-serif; letter-spacing: .4px; color: #fff; }
+.a2v .ct small { display: block; font-size: 12px; color: var(--dim); line-height: 1.35; margin-top: 2px; }
+.a2v .ct .n { float: right; font: 700 1.2rem 'Rajdhani', sans-serif; color: var(--c); }
+.a2v .chk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: end; }
+.a2v .chk label { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--dim); display: block; margin-bottom: 4px; }
+.a2v .chk input { width: 100%; height: 40px; border-radius: 10px; background: #0b1018; border: 1px solid var(--line); color: #fff; font: 700 18px 'Rajdhani', sans-serif; text-align: center; outline: none; }
+.a2v .chk input:focus { border-color: var(--acc); }
+.a2v .elist { display: grid; gap: 6px; margin-top: 10px; }
+.a2v .er { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; background: #0b1018; border: 1px solid var(--line); border-left: 3px solid var(--c); border-radius: 10px; padding: 7px 11px; font-size: 13.5px; }
+.a2v .er small { display: block; font-size: 11.5px; color: var(--dim); }
+.a2v .er .tg { font: 700 11px 'Segoe UI', sans-serif; padding: 2px 8px; border-radius: 999px; }
+.a2v .er .tg.y { color: #000; background: var(--green); }
+.a2v .er .tg.n { color: var(--dim); border: 1px solid #3a4350; }
+.a2v .er.no { opacity: .6; }
+.a2v .plan { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; }
+.a2v .prow { display: grid; grid-template-columns: 1fr 64px 70px; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px dashed #1a222e; font-size: 13.5px; }
+.a2v .prow small { display: block; font-size: 11.5px; color: var(--dim); }
+.a2v .prow input { width: 64px; height: 34px; border-radius: 8px; background: #0b1018; border: 1px solid var(--line); color: #fff; font: 700 16px 'Rajdhani', sans-serif; text-align: center; outline: none; }
+.a2v .prow .c { text-align: right; font: 700 1rem 'Rajdhani', sans-serif; color: var(--gold); }
+.a2v .bal { font: 700 2.2rem 'Rajdhani', sans-serif; line-height: 1; }
+.a2v .bal.ok { color: var(--green); }
+.a2v .bal.bad { color: var(--red); }
+.a2v .tgl { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--dim); cursor: pointer; }
+.a2v .tgl input { accent-color: #3fa9ff; width: 18px; height: 18px; }
+.a2v .boss { display: grid; grid-template-columns: 36px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px dashed #1a222e; font-size: 13.5px; }
+.a2v .zoomable { position: relative; cursor: zoom-in; }
+.a2v .zoomable .zhint { position: absolute; right: 10px; bottom: 10px; font: 700 12px 'Segoe UI', sans-serif; color: #fff; background: rgba(0,0,0,.7); border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 4px 10px; pointer-events: none; }
+.a2v .dc .th { cursor: zoom-in; }
+.a2v .zoom { display: none; position: fixed; inset: 0; z-index: 99999; background: rgba(0,0,0,.92); align-items: center; justify-content: center; cursor: zoom-out; padding: 12px; overflow: auto; }
+.a2v .zoom.on { display: flex; }
+.a2v .zoom img { max-width: 100%; max-height: 100%; border: 2px solid var(--acc); border-radius: 10px; }
+.a2v .zoom .zx { position: fixed; top: 12px; right: 12px; font: 700 13px 'Segoe UI', sans-serif; color: #fff; background: #111823; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2v .boss .bn { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 700 15px 'Rajdhani', sans-serif; color: #000; background: var(--red); }
+@media (max-width: 860px) { .a2v .chk, .a2v .plan { grid-template-columns: 1fr; } .a2v .dgrid { grid-template-columns: 1fr; } }
+</style>
+
+<div class="a2v">
+<div class="wrap">
+  <div class="hero">
+    <div class="tag">Aion 2 · Servidor Global</div>
+    <h2>Guia de <span>Dungeons</span></h2>
+    <p>Expedições (Exploração e Conquista), Transcendência, Dungeon Diária, Rito de Ascensão, Santuário e o planejador de Energia de Od. Digite seu nível e Poder de Combate para ver onde você já entra.</p>
+    <div class="facts">
+      <div class="f"><b>7</b><small>Expedições no global</small></div>
+      <div class="f"><b>3</b><small>Transcendências</small></div>
+      <div class="f"><b>20</b><small>cubos por semana (Conquista e Transcendência)</small></div>
+      <div class="f"><b>560</b><small>Energia de Od máx.</small></div>
+      <div class="f"><b id="a2v-f-ok">—</b><small>dungeons que você entra</small></div>
+    </div>
+  </div>
+
+  <div class="tabs" id="a2v-tabs"></div>
+
+  <!-- ===== ONDE ENTRO ===== -->
+  <section class="pane" data-p="geral">
+    <div class="ph"><div class="pi">🗝️</div><h3>Onde eu entro?<small>Digite o seu nível e o seu Poder de Combate</small></h3></div>
+    <div class="note" style="margin-bottom:10px">✅ <b>Temporada 2:</b> as dungeons pedem <b>Poder de Combate</b>, que conta equipamento, Daevanion e Arcanas. Os valores abaixo são os das notas oficiais da atualização.</div>
+    <div class="card">
+      <div class="chk">
+        <div><label for="a2v-lv">Nível</label><input type="number" id="a2v-lv" min="1" max="45" inputmode="numeric" placeholder="45"></div>
+        <div><label for="a2v-il">Poder de Combate</label><input type="number" id="a2v-il" min="0" max="999999" step="1000" inputmode="numeric" placeholder="150000"></div>
+        <div><button type="button" class="btn pri" id="a2v-clr" style="height:40px;width:100%">Limpar</button></div>
+      </div>
+      <div class="elist" id="a2v-elist"></div>
+      <p class="muted mt" style="margin-bottom:0">Poder de Combate mínimo de cada modo segundo as notas oficiais de 16/12/2026. A janela de entrada do jogo é sempre a palavra final.</p>
+    </div>
+    <div class="ph mt" style="margin-top:18px"><div class="pi">📚</div><h3>Tipos de dungeon<small>Toque para ir direto</small></h3></div>
+    <div class="catg" id="a2v-cats"></div>
+  </section>
+
+  <!-- ===== EXPEDICAO ===== -->
+  <section class="pane" data-p="expedicao">
+    <div class="ph"><div class="pi">⚔️</div><h3>Expedição<small>Exploração (fácil) e Conquista (normal): as dungeons de grupo de todo dia</small></h3></div>
+    <div class="g2">
+      <div class="card"><div class="tt">🟢 Exploração</div><p>A versão mais leve. As 3 primeiras abrem enquanto você sobe de nível: <b>Caverna de Krao (20)</b>, <b>Desfiladeiro de Urugugu (28)</b> e <b>Templo Divino do Fogo (35)</b>. As outras 3 (Draupnir, Ilha Aérea de Vakron e Gruta do Chifre Feroz) abrem no nível 45.</p><p><b>Limite:</b> não tem limite de entradas. O Kinah do cubo vem cheio até 40 partidas por semana (por servidor); depois cai para 80% até 50, 60% até 60, 40% até 70 e 20% a partir daí.</p></div>
+      <div class="card"><div class="tt">🟣 Conquista</div><p>A versão para pegar equipamento, no nível 45. Precisa ter feito a dungeon na Exploração antes.</p><p><b>Limite:</b> 20 cubos por semana por servidor, somando Conquista e Transcendência. Renovam na quarta. O Médio e o Difícil da mesma dungeon somam na <b>mesma barra de Recompensa garantida</b>; a Exploração tem a sua.</p></div>
+    </div>
+    <div class="filters mt"><button type="button" class="fb on" data-xm="all">Todas</button><button type="button" class="fb" data-xm="exp">🟢 Exploração</button><button type="button" class="fb" data-xm="conq">🟣 Conquista Médio</button><button type="button" class="fb" data-xm="hard">🔴 Conquista Difícil</button></div>
+    <div class="dgrid" id="a2v-xp"></div>
+    <div class="note">Cubo de recompensa: <b>20</b> de Energia de Od na Exploração da Caverna de Krao e do Desfiladeiro de Urugugu, <b>30</b> no Templo Divino do Fogo e <b>40</b> na Exploração das outras 3 e em toda a Conquista. Toda semana você tem <b>20 cubos não abertos</b> por servidor: sair sem abrir o cubo também gasta, e com 0 não dá para entrar em Conquista nem Transcendência até o reset.</div>
+    <div class="card mt">
+      <div class="tt">🖥️ A tela de seleção</div>
+      <div class="tw"><table>
+        <tr><th class="c">Nº</th><th>Área</th><th>O que faz</th></tr>
+        <tr><td class="c"><b>1</b></td><td><b>Modo</b></td><td>Alterna entre Exploração e Conquista. A Conquista exige a dungeon concluída na Exploração.</td></tr>
+        <tr><td class="c"><b>2</b></td><td><b>Lista</b></td><td>As dungeons disponíveis e o seu grupo de entrada.</td></tr>
+        <tr><td class="c"><b>3</b></td><td><b>Info</b></td><td>Nível de entrada, Poder de Combate e recompensas do cubo.</td></tr>
+        <tr><td class="c"><b>4</b></td><td><b>Espera</b></td><td>Grupos aguardando jogadores. Crie uma equipe, entre numa aberta (<b>Entrada Imediata</b>), peça para entrar numa fechada (<b>Solicitar participação</b>) ou entre numa em andamento (<b>Incursão</b>). Use <b>Criar sala</b> para montar a sua.</td></tr>
+        <tr><td class="c"><b>5</b></td><td><b>Info de equipe</b></td><td>Quem ainda não confirmou (<b>Preparing</b>) e quem está pronto (<b>Good to Go</b>).</td></tr>
+        <tr><td class="c"><b>6</b></td><td><b>Início</b></td><td>Começa com o grupo atual, entra na fila automática (<b>Participação rápida</b>) ou confirma que está pronto (<b>Ready</b>). Para sair, <b>Exit</b>.</td></tr>
+      </table></div>
+    </div>
+    <div class="note warn">O modo <b>Conquista Difícil</b> pede <b>120 mil</b> de Poder de Combate na <b>Caverna de Krao</b>, em <b>Draupnir</b>, no <b>Desfiladeiro de Urugugu</b>, na <b>Ilha Aérea de Vakron</b>, no <b>Templo Divino do Fogo</b> e na <b>Gruta do Chifre Feroz</b>, e <b>220 mil</b> no <b>Berço do Vazio</b>. Fica na aba Médio / Difícil. Em todos, o chefe entra em fúria em <b>4 minutos</b> e cada jogador tem <b>3 ressurreições</b>. Dá Fragmentos de Ariel (cada dungeon tem o seu; 100 viram 1 Cristal de Ariel na Transmutação; a Exploração e o Médio também dão), Pedra Filosofal: Revelação, pinturas “Herói da Expedição”, todos os materiais Únicos de criação (inclusive Mente, Vontade e Ego da Fúria) e mais kinah que o modo normal. As Expedições da Temporada 2 (Berço do Vazio, Ninho de Dramata Morto, Corredor das Ilusões e Ilha do Sopro Azul) já aparecem aqui, com a data em que abrem e o <b>Poder de Combate</b> de entrada. O Berço do Vazio tem os 3 modos, e no Médio o chefe entra em fúria em <b>5 minutos</b>. O aviso da NC chama a Conquista Médio de Normal.</div>
+    <div class="note"><b>Kinah da Expedição:</b> o kinah cai conforme o número de runs que você já fez: <b>100%</b> até 40, <b>80%</b> de 41 a 50, <b>60%</b> de 51 a 60, <b>40%</b> de 61 a 70 e <b>20%</b> a partir de 71. Draupnir, Ilha Aérea de Vakron e Gruta do Chifre Feroz dão recompensas maiores, vinculadas ao personagem.</div>
+  </section>
+
+  <!-- ===== TRANSCENDENCIA ===== -->
+  <section class="pane" data-p="transcendencia">
+    <div class="ph"><div class="pi">🔱</div><h3>Transcendência<small>Grupo de 2 a 5, nível 45, em etapas por Poder de Combate</small></h3></div>
+    <div class="dgrid" id="a2v-tr"></div>
+    <div class="g2 mt">
+      <div class="card"><div class="tt">📈 Etapas</div><div class="tw"><table><tr><th>Dungeon</th><th class="r">Etapa 1</th><th class="r">Etapa 2</th><th class="r">Etapa 3</th></tr><tr><td>Base de Pesquisa Deus</td><td class="r"><b>60 mil</b></td><td class="r"><b>100 mil</b></td><td class="r">—</td></tr><tr><td>Arcanis Despedaçada</td><td class="r"><b>60 mil</b></td><td class="r"><b>100 mil</b></td><td class="r">—</td></tr><tr><td>Templo Divino da Vida Submerso</td><td class="r"><b>180 mil</b></td><td class="r"><b>210 mil</b></td><td class="r"><b>240 mil</b></td></tr></table></div><p class="muted" style="margin:8px 0 0">Poder de Combate de entrada, pelas notas oficiais.</p></div>
+      <div class="card"><div class="tt">⏱️ Limites</div><p>Divide com a Conquista <b>20 cubos por semana</b> por servidor. O <b>Transcendence Dungeon Challenge Ticket</b> dá +1.</p><p>Cada tentativa tem <b>1 hora</b>. No Templo Divino da Vida Submerso, a fúria chega em <b>5 minutos</b>, e a <b>recompensa garantida</b> soma em qualquer etapa. Na etapa 1 de Deus e Arcanis, o kinah vem Vinculado.</p><p>Cubo: <b>40</b> de Energia de Od. Dá <b>Arcanas</b>, Pedras de Mana e Pedras Vitais. As Arcanas da Temporada 2, com a Balança, só caem no Templo Divino da Vida Submerso, nos graus Épico e Único.</p><p><a href="https://www.aion2brasil.com.br/2026/10/temporada-1.html#transcendencia">Transcendência na Temporada 1 ›</a></p></div>
+    </div>
+  </section>
+
+  <!-- ===== SOLO ===== -->
+  <section class="pane" data-p="solo">
+    <div class="ph"><div class="pi">🧍</div><h3>Dungeons solo e de rotina<small>Diária, Rito de Ascensão, Seladas e Pesadelo</small></h3></div>
+    <div class="g2">
+      <div class="card" id="a2v-c-diaria"><div class="tt">📅 Dungeon Diária</div><p><b>Base de Pesquisa Biológica de Daevas</b> · nível 30 · solo.</p><p><b>14 entradas por semana</b>, divididas entre os personagens do servidor, renovam na quarta. Dá para fazer todas de uma vez ou aos poucos. Dá <b>Pedras de Aprimoramento</b>. O <b>Bilhete de Conclusão Imediata</b> conclui várias de uma vez (até 50).</p><p><b>Repositório de Odium</b>: a segunda dungeon diária. Dá <b>Cristais da Alma</b> pelos pontos de conclusão e divide as mesmas entradas com a Base de Pesquisa Biológica de Daevas.</p><p><b>Depósito Secreto de Crobakhi</b>: a terceira dungeon diária, nível 30. Dá <b>kinah (Vinculado)</b> pelos pontos de conclusão, até <b>500 mil</b>, e divide as mesmas entradas com as outras duas.</p><p>O Bilhete de Conclusão Imediata da Dungeon Diária custa <b>30.000 kinah</b> na loja, até <b>28 por semana por servidor</b>.</p></div>
+      <div class="card" id="a2v-c-asc"><div class="tt">🏛️ Rito de Ascensão</div><p>Nível 45 · solo · <b>3 entradas por semana por servidor</b> (quarta) · aba <b>Masmorra de Crescimento</b>. A entrada é por <b>Poder de Combate</b>: o valor aparece na tela do jogo. Seis dungeons, cada uma com 6 dificuldades:</p>
+        <div class="tw"><table><tr><th>Dificuldade</th><th class="r">Mortes</th></tr><tr><td>Easy</td><td class="r">5</td></tr><tr><td>Normal</td><td class="r">3</td></tr><tr><td>Hard</td><td class="r">2</td></tr><tr><td>Challenge</td><td class="r">2</td></tr><tr><td>Insane</td><td class="r">2</td></tr><tr><td>Hell</td><td class="r">2</td></tr></table></div>
+        <p class="muted" style="margin:8px 0 0">Nightmare Altar, Tyrant's Hideout, Sanctum of Loathing, Depository of Fates, Forgotten Repository e Chamber of the Dead (as duas últimas têm versão Doom). Dá Pedras de Aprimoramento, fragmento de Amplify Stone Única, baú de pet e Manastone ou Soulstone.</p></div>
+      <div class="card"><div class="tt">🔒 Dungeons Seladas</div><p><b>61 na região da sua facção</b> (Verteron ou Altgard): 60 do nível 10 ao 40 e as Ruínas da Cidade Ancestral de Roah no 45. Cada uma paga a recompensa uma vez só. Kinah, Pedras de Aprimoramento, Featherdown de asa, Cristais de Daevanion e títulos.</p><p><a href="https://www.aion2brasil.com.br/2026/10/dungeons-solo.html#seladas">Guia completo das Seladas ›</a></p></div>
+      <div class="card"><div class="tt">👹 Pesadelo (Nightmare)</div><p>Desafio de chefes solo: 26 chefes. As entradas recarregam 2 por dia e acumulam até 14: dá para fazer várias de uma vez, mas <b>o ideal é fazer 2 por dia</b>, para ter conteúdo a semana toda. Na <b>Camada Onírica I</b> dá para jogar qualquer nível direto, sem ter vencido os anteriores; a <b>Camada Onírica II</b> é a difícil e abre passo a passo. Dá Fragmentos Oníricos para a loja do Pesadelo.</p><p><a href="https://www.aion2brasil.com.br/2026/10/temporada-1.html#pesadelo">Pesadelo na Temporada 1 ›</a></p></div>
+    </div>
+  </section>
+
+  <!-- ===== SANTUARIO ===== -->
+  <section class="pane" data-p="santuario">
+    <div class="ph"><div class="pi">🏰</div><h3>Santuário (raide)<small>Reforja Abissal: Ludra · 10 jogadores, nível 45</small></h3></div>
+    <div class="dgrid" style="margin:12px 0"><div class="dc t2" style="--c:#ffc23d"><div class="th"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/calice-de-muspel.webp" alt="Cálice de Muspel" loading="lazy" onerror="this.style.display='none'"><span class="st">27/01</span><span class="md">Santuário · 10 jogadores</span></div><div class="bd"><div class="nm">Cálice de Muspel<small>Chalice of Muspel · Temporada 2</small></div><div class="soon" data-abre="27/01">📅 Abre em 27/01/2027, na Temporada 2</div><div class="kv"><div><span>Fácil</span><b>280 mil*</b></div><div><span>Normal</span><b>320 mil*</b></div><div><span>Difícil</span><b>360 mil*</b></div><div><span>Chefe</span><b>Kaldrix</b></div></div><div class="loot">🎁 <b>Recompensas:</b> Bracelete de Muspel (Heroico), Broche Único, materiais de criação Heroicos e obra-prima Heroica do Santuário. Normal e Difícil dão o mesmo equipamento: o Difícil só soma um bilhete de recompensa garantida.</div><div class="loot">💡 A lava se espalha pelo chão: pule para fugir do sopro de Kaldrix.</div><div class="muted" style="font-size:12px">Entrada por Poder de Combate. * = planejado pela NC, pode mudar.</div></div></div></div>
+    <div class="g2">
+      <div class="card"><div class="tt">📋 Como funciona</div><ul>
+        <li><b>Modos:</b> Fácil, Médio e Difícil. A entrada de cada um aparece na tela do jogo. São 10 jogadores, em 2 grupos de 5.</li>
+        <li><b>Fácil:</b> mesmo PV do Médio, mecânicas mais simples e ressurreições sem limite, <b>sem o tempo de fúria</b>. Também dá Arma e Coração de Ludra (Vinculados).</li><li><b>Recompensa garantida:</b> os pontos de Fácil, Médio e Difícil somam juntos, até <b>8</b>. Por cubo: Fácil 1, Médio 2, Difícil 4 (o dobro com Assinatura). O prêmio é o Bilhete de Troca de Transmutação: Ludra; 3 deles + 5 milhões de Kinah = Bracelete de Ludra.</li>
+        <li><b>Abates do Chefe Final:</b> 1 por semana. Só desconta quando o chefe final morre: se o grupo falhar, dá para tentar de novo.</li>
+        <li><b>Tempo:</b> 2 horas por tentativa.</li>
+        <li><b>Cubo:</b> 40 de Energia de Od.</li>
+      </ul></div>
+      <div class="card"><div class="tt">🐉 Chefes</div>
+        <div class="boss"><span class="bn">1</span><div><b>Reator de Fusão do Abismo</b><br><span class="muted">Destrua o núcleo e voe até os reatores laterais.</span></div></div>
+        <div class="boss"><span class="bn">2</span><div><b>Rahu da Disjunção</b> <span class="muted">(um grupo)</span><br><span class="muted">Bomba com contagem, buracos negros e ataques por quadrante.</span></div></div>
+        <div class="boss"><span class="bn">3</span><div><b>Asas Abissais Ketu</b> <span class="muted">(o outro grupo)</span><br><span class="muted">Paredes de laser, orbes caindo e olhos para olhar ou desviar.</span></div></div>
+        <div class="boss" style="border:none"><span class="bn">4</span><div><b>Ludra</b> <span class="muted">(raide inteira)</span><br><span class="muted">Postura defensiva nas orbes vermelhas, prova de bingo e zonas de cor.</span></div></div>
+        <p class="muted" style="margin:6px 0 0">No caminho aparecem os <b>Seguidores de Ludra</b> (soldados, oficiais, batedores, drakans e feras). As mecânicas acima são as da versão coreana: no global algumas são diferentes.</p></div>
+    </div>
+    <div class="g2" style="margin-top:12px">
+      <div class="card"><div class="tt">🎁 O que cai no Difícil</div>
+        <div class="tw"><table><tr><th>Sorteio</th><th>O que pode vir</th></tr>
+          <tr><td>15%</td><td><b>Arma de Ludra</b> (8 armas, 6,25% cada) ou <b>Coração de Ludra</b> (50%).</td></tr>
+          <tr><td>9 garantidos<br>+ 1 com 50%</td><td>Equipamento <b>Único</b>: Abissal, Kromede Furiosa, Aulamus, Ruptura, Nuakum, Vakron, Bakarma e Berk. O Bracelete Abissal tem 20% no primeiro deles.</td></tr>
+          <tr><td>Garantido</td><td><b>Mente</b>, <b>Vontade</b> ou <b>Ego da Fúria</b> (Vinculados).</td></tr>
+          <tr><td>Garantido</td><td><b>Essência de Balaur</b> (Épica).</td></tr>
+        </table></div>
+        <p class="muted" style="margin:6px 0 0">As armas de Ludra: Lâmina da Extinção, Espada de Escama, Garra, Arco da Extinção, Livro Proibido, Jade Abissal, Maça da Extinção e Cajado do Mandato do Céu. O Médio segue a mesma ideia, com um sorteio de equipamento a menos. A chance de Arma ou Coração de Ludra é de 15% nos três modos. A lista completa fica no jogo, no ícone de % da Recompensa do Cubo.</p>
+        <p class="muted" style="margin:6px 0 0"><b>Caixa de Seleção de Arma:</b> na Transmutação, 1 vale de troca de Ludra do Difícil, 2 do Médio ou 4 do Fácil, mais 5.000.000 de kinah, viram 1 caixa para escolher a arma de Ludra.</p>
+        <p class="muted" style="margin:6px 0 0"><b>Kinah:</b> a Reforja Abissal: Ludra dá o <b>dobro de kinah</b>.</p><p style="margin:10px 0 0"><a class="gbtn" href="https://www.aion2brasil.com.br/2027/01/aion-2-onde-cai-cada-item.html#d=ludra">🎁 Ver drops com chance de cada item ›</a></p></div>
+      <div class="card"><div class="tt">🏆 Conquistas e Salão da Fama</div>
+        <p>Em <b>Conquistas › Colisão › Santuário</b> são <b>8 conquistas</b> e <b>3 títulos</b>:</p><ul>
+        <li><b>Conhecedor da Reforja Abissal</b>: vencer 2 vezes (Médio ou Difícil). +2% de Tolerância a Dano JvA.</li>
+        <li><b>Habitante da Reforja Abissal</b>: vencer o Difícil 1 vez. +1,5% de velocidade de combate.</li>
+        <li><b>Dominador da Reforja Abissal</b>: vencer o Difícil em até 20 minutos. +30 de Acerto Crítico e +40 de Penetração de Bloqueio.</li></ul>
+        <p>As outras pedem vencer em até 40 minutos, vencer sem morrer, derrotar Seguidores de Ludra e derrotar Rahu e Ketu. Todas estão na página de <a href="https://www.aion2brasil.com.br/2026/10/conquistas.html">Conquistas</a>, onde dá para marcar o progresso.</p>
+        <p><b>Salão da Fama</b> não é missão: é a aba ao lado do Santuário que mostra os 3 primeiros grupos a vencer a Ludra (O Primeiro, O Segundo e O Terceiro). Enquanto ninguém vence, aparece "Nenhum personagem desbloqueado ainda".</p></div>
+    </div>
+  </section>
+
+  <!-- ===== ENERGIA ===== -->
+  <section class="pane" data-p="energia">
+    <div class="ph"><div class="pi">⚡</div><h3>Energia de Od<small>O que abre os cubos de recompensa. Planeje a sua semana.</small></h3></div>
+    <div class="g2">
+      <div class="card"><div class="tt">🔋 Quanto cabe</div><p><b>560</b> no máximo, ou <b>840</b> com assinatura.</p></div>
+      <div class="card"><div class="tt">⏳ Quanto recarrega</div><p><b>+15 a cada 3 horas</b>, ou seja, <b>120 por dia</b> e 840 por semana. Cheio, para de recarregar: gaste antes.</p></div>
+      <div class="card"><div class="tt">🎁 Quanto o cubo gasta</div><p>Sem Assinatura, cada cubo gasta a Energia <b>1 vez</b>; com Assinatura, <b>2 vezes</b>. O Od das Expedições vem dentro do Cubo de Energia de Od, no Médio e no Difícil. A Energia vendida na Associação Brisa e a da Transmutação valem por 4 semanas (as de agora, até 13/01).</p></div>
+      <div class="card"><div class="tt">🧪 Itens</div><p><b>Energia de Od</b> +40 e <b>Small Odyle Energy</b> +10. A loja vende até 4 Energia de Od (Vinculada) por semana por personagem e 16 por semana por servidor.</p></div>
+    </div>
+    <div class="plan mt">
+      <div class="card"><div class="tt">🧮 Planejador da semana</div><p class="muted">Quantos cubos você quer abrir por semana?</p><div id="a2v-plan"></div></div>
+      <div class="card"><div class="tt">Resultado</div>
+        <label class="tgl"><input type="checkbox" id="a2v-sub"> Tenho assinatura (máximo 840)</label>
+        <p class="muted" style="margin-top:10px">Precisa por semana</p><div class="bal" id="a2v-need">0</div>
+        <p class="muted" style="margin-top:10px">Recarrega por semana: <b>840</b></p>
+        <p class="muted" style="margin-top:6px">Saldo</p><div class="bal" id="a2v-bal">0</div>
+        <p id="a2v-msg" style="margin-top:10px"></p>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== ABISMO E PROXIMAS (antes: Chegam depois / Temporada 2) ===== -->
+  <section class="pane" data-p="coreano">
+    <div class="ph"><div class="pi">🌌</div><h3>Abismo e próximas<small>Conteúdos novos do Abismo e o que ainda não tem data no Global</small></h3></div>
+    <div class="note" style="border-left:3px solid #4d9bff;background:rgba(77,155,255,.08);border-radius:0 10px 10px 0;padding:10px 14px">As dungeons da Temporada 2 já estão nas abas de cada tipo (Expedição, Transcendência e Santuário), com a data em que abrem. A entrada é por <b>Poder de Combate</b>. Os nomes das que já abriram são os oficiais; os das próximas são tradução nossa até chegarem ao jogo. <a href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Tudo da Temporada 2</a></div>
+    <div class="dgrid" id="a2v-t2" style="margin-top:12px"></div>
+    <div class="card" style="margin-top:14px"><div style="font-weight:700;margin-bottom:8px">🇰🇷 Ainda sem data no Global</div><div class="tw"><table id="a2v-kr"></table></div></div>
+  </section>
+
+  <div class="foot">
+    Dados do cliente global: <a href="https://metabot.gg/en/aion-2/guides/dungeon-guide" target="_blank" rel="noopener">MetaBot</a> (15/10/2026) e <a href="https://daevaguides.com/en/guides/dungeons-list/" target="_blank" rel="noopener">DaevaGuides</a>. Ludra: conferido no jogo, <a href="https://metabot.gg/pt_BR/aion-2/achievements/sanctuary" target="_blank" rel="noopener">MetaBot</a> (conquistas) e <a href="https://thegameswiki.com/aion-2/wiki/abyssal-forge-ludra" target="_blank" rel="noopener">TheGamesWiki</a>. Imagens: Aion 2 Brasil; capas da Temporada 2: arte oficial da NC (aviso Season 2 Preview, 11/12/2026).<br>
+    Aion 2 Brasil · <a href="https://www.aion2brasil.com.br/">aion2brasil.com.br</a>
+  </div>
+  <div class="zoom" id="a2v-zoom"><img loading="lazy" alt="" id="a2v-zimg"><span class="zx">✕ Fechar</span></div>
+  <div class="toast" id="a2v-toast"></div>
+</div>
+</div>
+
+<script>
+//<![CDATA[
+(function () {
+  var root = document.querySelector('.a2v');
+  if (!root) return;
+  function $(s) { return root.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(root.querySelectorAll(s)); }
+  function int(v) { return Math.round(v).toLocaleString('pt-BR'); }
+  var IMG = { deus: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/transcendencia-deus.webp', ark: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/transcendencia-arcanis.webp', krao: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Karo-Cave-Gif.webp', uru: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Urugugu.webp', fire: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Fire-temple.webp', firex: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/videoframe-564.webp', drau: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/T15btv3blwjw-Tpbhe-Pq-Wgyab2y-8f-QM-4p-Lv-Dtis-Adh-VZjjr-F2h-E5M1HRES825Em-M-o-YL0m-Kp-To-TCbo-Tk4RM.webp', vak: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/dungeon-ilha-aerea-vakron.webp', fhd: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/dungeon-gruta-chifre-feroz.webp' };
+  /* [id, nome, estrelas, img, [nivelExp, ilExp] ou null, [nivelConq, ilConq], jogadores, loot exploracao, loot conquista, cubo exp, kinah exp, kinah conq] */
+  var XP = [
+    ['krao', 'Caverna de Krao', 1, IMG.krao, [20, 0], [45, 40000], '1 a 5', 'Equipamento \u00C9pico Red Agate (IL 25)', 'Armas Rupture e acess\u00F3rios Berk (IL 54)', 20, 75000, 200000, [120000, '1 a 5']],
+    ['uru', 'Desfiladeiro de Urugugu', 2, IMG.uru, [28, 0], [45, 60000], '2 a 5', 'Equipamento \u00C9pico Faith (IL 33)', 'Armas e acess\u00F3rios Aulamus (IL 70)', 20, 90000, 300000, [120000, '2 a 5']],
+    ['fire', 'Templo Divino do Fogo', 3, IMG.fire, [35, 0], [45, 80000], '1 a 5', 'Armaduras Judicator (IL 38) e armas \u00DAnicas de Kromede (IL 43)', 'Armas de Kromede Enfurecida (IL 86)', 30, 105000, 400000, [120000, '1 a 5']],
+    ['drau', 'Draupnir', 1, IMG.drau, [45, 40000], [45, 40000], '1 a 5', '', 'Conjunto de armadura Bakarma (IL 54)', 40, 120000, 200000, [120000, '1 a 5']],
+    ['vak', 'Ilha A\u00E9rea de Vakron', 2, IMG.vak, [45, 60000], [45, 60000], '2 a 5', '', 'Conjunto de armadura Vakron (IL 70)', 40, 150000, 300000, [120000, '2 a 5']],
+    ['fhd', 'Gruta do Chifre Feroz', 3, IMG.fhd, [45, 80000], [45, 80000], '1 a 5', '', 'Conjunto de armadura Nuakum (IL 86) e Wrathful Ego', 40, 180000, 400000, [120000, '1 a 5']]
+  ];
+  var TR = [['deus', 'Base de Pesquisa Deus'], ['ark', 'Arcanis Despeda\u00E7ada']];
+  var KEY = 'a2v-dungeons-v2', S = { tab: 'geral', lv: '', il: '', xm: 'all', plan: {}, sub: false };
+  try { var sv = JSON.parse(localStorage.getItem(KEY) || 'null'); if (sv) for (var k in sv) S[k] = sv[k]; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function lv() { return parseInt(S.lv, 10) || 0; } function il() { return parseInt(S.il, 10) || 0; }
+  function star(n) { return new Array(n + 1).join('\u2605'); }
+  function can(l, i) { if (!S.lv && !S.il) return null; return lv() >= l && (i < 0 || il() >= i); }
+  function why(l, i) { var c = can(l, i); if (c === null) return ''; if (c) return '<span class="why">\u2705 Voc\u00EA j\u00E1 entra</span>'; var f = []; if (lv() < l) f.push('n\u00EDvel ' + l); if (il() < i) f.push('mais ' + int(i - il()) + ' de Poder de Combate'); return '<span class="why no">\uD83D\uDD12 Falta ' + f.join(' e ') + '</span>'; }
+  function img(u, a) { return '<img src="' + u + '" alt="' + a + '" loading="lazy" onerror="this.style.display=\'none\'">'; }
+
+  /* lista de entrada (todas as atividades) */
+  var ALL = [];
+  XP.forEach(function (d) { if (d[4]) ALL.push(['Expedi\u00E7\u00E3o \u00B7 Explora\u00E7\u00E3o', d[1], d[4][0], d[4][1], '#39e58c', 'expedicao']); ALL.push(['Expedi\u00E7\u00E3o \u00B7 Conquista M\u00E9dio', d[1], d[5][0], d[5][1], '#bd00ff', 'expedicao']); });
+  ALL.push(['Expedi\u00E7\u00E3o \u00B7 Conquista Dif\u00EDcil', 'As 6 Expedi\u00E7\u00F5es da Temporada 1', 45, 120000, '#ff4d6d', 'expedicao']);
+  ALL.push(['Expedi\u00E7\u00E3o \u00B7 Explora\u00E7\u00E3o e Normal', 'Ber\u00E7o do Vazio', 45, 180000, '#bd00ff', 'expedicao']);
+  ALL.push(['Expedi\u00E7\u00E3o \u00B7 Conquista Dif\u00EDcil', 'Ber\u00E7o do Vazio', 45, 220000, '#ff4d6d', 'expedicao']);
+  [[1, 60000], [2, 100000]].forEach(function (s) { ALL.push(['Transcend\u00EAncia', 'Base de Pesquisa Deus e Arkanis Despeda\u00E7ada \u00B7 etapa ' + s[0], 45, s[1], '#00f2ff', 'transcendencia']); });
+  [[1, 180000], [2, 210000], [3, 240000]].forEach(function (s) { ALL.push(['Transcend\u00EAncia', 'Templo Divino da Vida Submerso \u00B7 etapa ' + s[0], 45, s[1], '#00f2ff', 'transcendencia']); });
+  ALL.push(['Dungeon Di\u00E1ria', 'Base de Pesquisa Biol\u00F3gica de Daevas', 30, 0, '#ffc23d', 'solo']);
+  ALL.push(['Rito de Ascens\u00E3o', 'Pede Poder de Combate (valor: veja no jogo)', 45, -1, '#ff9d2e', 'solo']);
+  ALL.push(['Santu\u00E1rio', 'Reforja Abissal: Ludra (valor de PC: veja no jogo)', 45, -1, '#ff4d6d', 'santuario']);
+
+  function renderElist() {
+    var has = S.lv || S.il, n = 0;
+    var L = has ? ALL.slice().sort(function (x, y) { return (can(y[2], y[3]) ? 1 : 0) - (can(x[2], x[3]) ? 1 : 0) || ((x[3] < 0 ? 1e9 : x[3]) - (y[3] < 0 ? 1e9 : y[3])); }) : [];
+    var firstNo = true;
+    $('#a2v-elist').innerHTML = has ? L.map(function (a) { var c = can(a[2], a[3]); if (c && a[1].indexOf('fora do ar') < 0) n++; var sep = ''; if (!c && firstNo) { firstNo = false; sep = '<div class="muted" style="margin:8px 0 2px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;font-size:11px">\uD83D\uDD12 Ainda n\u00E3o entra</div>'; }
+      return sep + '<div class="er' + (c ? '' : ' no') + '" style="--c:' + a[4] + '"><div><b>' + a[1] + '</b><small>' + a[0] + ' \u00B7 n\u00EDvel ' + a[2] + (a[3] > 0 ? ' \u00B7 PC ' + int(a[3]) : '') + '</small></div><span class="tg ' + (c ? 'y">Entra' : 'n">' + (lv() < a[2] ? 'N\u00EDvel ' + a[2] : 'Faltam ' + int(a[3] - il()) + ' de PC')) + '</span></div>'; }).join('') : '<p class="muted" style="margin:0">Digite o seu n\u00EDvel e Poder de Combate para ver a lista.</p>';
+    $('#a2v-f-ok').textContent = has ? n : '\u2014';
+  }
+  function renderXP() {
+    var h = '', cE = '', cM = '', cH = '';
+    function hd(t, c) { return '<div class="xh" style="grid-column:1/-1;margin:8px 0 0;padding:8px 14px;border-left:4px solid ' + c + ';background:rgba(255,255,255,.04);border-radius:8px;font-weight:700">' + t + '</div>'; }
+    XP.forEach(function (d) {
+      if (d[4]) cE += '<div class="dc' + (can(d[4][0], d[4][1]) === false ? ' lock' : can(d[4][0], d[4][1]) ? ' ok' : '') + '" style="--c:#39e58c"><div class="th">' + img(d[3], d[1]) + '<span class="st">' + star(d[2]) + '</span><span class="md">Explora\u00E7\u00E3o</span></div><div class="bd"><div class="nm">' + d[1] + '</div><div class="kv"><div><span>N\u00EDvel</span><b>' + d[4][0] + '+</b></div><div><span>Poder de Combate</span><b>' + (d[4][1] ? int(d[4][1]) : 'livre') + '</b></div><div><span>Jogadores</span><b>' + d[6] + '</b></div><div><span>Cubo</span><b>' + d[9] + ' de Energia</b></div><div><span>Kinah (todos os chefes)</span><b>' + int(d[10]) + '</b></div></div>' + (d[7] ? '<div class="loot">\uD83C\uDF81 <b>Loot:</b> ' + d[7] + '</div>' : '') + why(d[4][0], d[4][1]) + drops(d[0]) + '</div></div>';
+      cM += '<div class="dc' + (can(d[5][0], d[5][1]) === false ? ' lock' : can(d[5][0], d[5][1]) ? ' ok' : '') + '" style="--c:#bd00ff"><div class="th">' + img(d[0] === 'fire' ? IMG.fire : d[3], d[1]) + '<span class="st">' + star(d[2]) + '</span><span class="md">Conquista \u00B7 M\u00E9dio</span></div><div class="bd"><div class="nm">' + d[1] + '<small>Precisa ter feito a Explora\u00E7\u00E3o</small></div><div class="kv"><div><span>N\u00EDvel</span><b>' + d[5][0] + '</b></div><div><span>Poder de Combate</span><b>' + int(d[5][1]) + '</b></div><div><span>Jogadores</span><b>' + d[6] + '</b></div><div><span>Cubo</span><b>40 de Energia</b></div><div><span>Kinah (todos os chefes)</span><b>' + int(d[11]) + '</b></div></div><div class="loot">\uD83C\uDF81 <b>Loot:</b> ' + d[8] + '</div>' + why(d[5][0], d[5][1]) + drops(d[0]) + '</div></div>';
+      cH += '<div class="dc' + (can(45, d[12][0]) === false ? ' lock' : can(45, d[12][0]) ? ' ok' : '') + '" style="--c:#ff4d6d"><div class="th">' + img(d[0] === 'fire' ? IMG.fire : d[3], d[1]) + '<span class="st">' + star(d[2]) + '</span><span class="md">Conquista \u00B7 Dif\u00EDcil</span></div><div class="bd"><div class="nm">' + d[1] + '<small>Aba Dif\u00EDcil da Conquista</small></div><div class="kv"><div><span>N\u00EDvel</span><b>45</b></div><div><span>Poder de Combate</span><b>' + int(d[12][0]) + '</b></div><div><span>Jogadores</span><b>' + d[12][1] + '</b></div><div><span>Cubo</span><b>40 de Energia</b></div><div><span>Kinah (todos os chefes)</span><b>480.000</b></div></div>' + why(45, d[12][0]) + drops(d[0]) + '</div></div>';
+    });
+    NXP.forEach(function (d) { cE += exCard(d); cM += nxCard(d, false); cH += nxCard(d, true); });
+    if (S.xm === 'all' || S.xm === 'exp') h += hd('\uD83D\uDFE2 Explora\u00E7\u00E3o', '#39e58c') + cE;
+    if (S.xm === 'all' || S.xm === 'conq') h += hd('\uD83D\uDFE3 Conquista \u00B7 M\u00E9dio', '#bd00ff') + cM;
+    if (S.xm === 'all' || S.xm === 'hard') h += hd('\uD83D\uDD34 Conquista \u00B7 Dif\u00EDcil', '#ff4d6d') + cH;
+    $('#a2v-xp').innerHTML = h;
+    $$('[data-xm]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-xm') === S.xm); });
+  }
+  function renderTR() {
+    $('#a2v-tr').innerHTML = TR.map(function (t) { return '<div class="dc' + (can(45, 60000) === false ? ' lock' : can(45, 60000) ? ' ok' : '') + '" style="--c:#00f2ff"><div class="th">' + img(IMG[t[0]], t[1]) + '<span class="md">Transcend\u00EAncia</span></div><div class="bd"><div class="nm">' + t[1] + '</div><div class="kv"><div><span>N\u00EDvel</span><b>45</b></div><div><span>Etapas</span><b>2 (60 e 100 mil de PC)</b></div><div><span>Jogadores</span><b>2 a 5</b></div><div><span>Cubo</span><b>40 de Energia</b></div><div><span>Tempo</span><b>1 hora</b></div></div><div class="loot">\uD83C\uDF81 <b>Loot:</b> Arcanas, Pedras de Mana e Pedras Vitais</div>' + why(45, 60000) + drops(t[0]) + '</div></div>'; }).join('') + NTR.map(function (d) { return '<div class="dc t2" style="--c:#00f2ff"><div class="th">' + img(T2B + d[0] + '.webp', d[1]) + '<span class="st">' + d[3] + '</span><span class="md">Transcend\u00EAncia</span></div><div class="bd"><div class="nm">' + d[1] + '<small>' + d[2] + ' \u00B7 Temporada 2</small></div>' + soon(d[3]) + '<div class="kv"><div><span>Etapa 1</span><b>' + d[4] + '</b></div><div><span>Etapa 2</span><b>' + d[5] + '</b></div><div><span>Etapa 3</span><b>' + d[6] + '</b></div><div><span>Chefe</span><b>' + d[7] + '</b></div></div><div class="loot">\uD83C\uDF81 <b>Loot:</b> ' + d[8] + '</div><div class="loot">\uD83D\uDCA1 ' + d[9] + '</div>' + drops(d[0]) + '</div></div>'; }).join('');
+  }
+  var CATS = [['expedicao', '\u2694\uFE0F Expedi\u00E7\u00E3o', '7 dungeons \u00B7 Explora\u00E7\u00E3o e Conquista', '#bd00ff', 7], ['transcendencia', '\uD83D\uDD31 Transcend\u00EAncia', '3 dungeons \u00B7 por etapas', '#00f2ff', 3], ['solo', '\uD83D\uDCC5 Dungeon Di\u00E1ria', 'Base de Pesquisa Biol\u00F3gica de Daevas, Reposit\u00F3rio de Odium e Dep\u00F3sito Secreto de Crobakhi \u00B7 14 por semana', '#ffc23d', 1], ['solo', '\uD83C\uDFDB\uFE0F Rito de Ascens\u00E3o', '6 dungeons solo \u00B7 3 por semana', '#ff9d2e', 6], ['santuario', '\uD83C\uDFF0 Santu\u00E1rio', 'Raide de 10 \u00B7 Ludra', '#ff4d6d', 1], ['energia', '\u26A1 Energia de Od', 'Planejador da semana', '#3fa9ff', '']];
+  $('#a2v-cats').innerHTML = CATS.map(function (c) { return '<button type="button" class="ct" style="--c:' + c[3] + '" data-go="' + c[0] + '"><span class="n">' + c[4] + '</span><b>' + c[1] + '</b><small>' + c[2] + '</small></button>'; }).join('');
+
+  /* planejador de energia */
+  var PL = [['kx', 'Explora\u00E7\u00E3o Caverna de Krao / Desfiladeiro de Urugugu', 'sem limite de entradas', 20, 99], ['fx', 'Explora\u00E7\u00E3o Templo Divino do Fogo', 'sem limite de entradas', 30, 99], ['ox', 'Explora\u00E7\u00E3o Draupnir / Vakron / Gruta do Chifre Feroz', 'sem limite de entradas', 40, 99], ['cq', 'Conquista e Transcend\u00EAncia', 'at\u00E9 20 por semana, somando as duas', 40, 20]];
+  $('#a2v-plan').innerHTML = PL.map(function (p) { return '<div class="prow"><div>' + p[1] + '<small>' + p[2] + ' \u00B7 ' + p[3] + ' por cubo</small></div><input type="number" min="0" max="' + p[4] + '" data-pl="' + p[0] + '" inputmode="numeric" aria-label="' + p[1] + '"><span class="c" id="a2v-pc-' + p[0] + '">0</span></div>'; }).join('');
+  function renderPlan() {
+    var need = 0;
+    PL.forEach(function (p) { var v = Math.max(0, Math.min(p[4], parseInt(S.plan[p[0]], 10) || 0)); need += v * p[3]; $('#a2v-pc-' + p[0]).textContent = int(v * p[3]); var el = $('[data-pl="' + p[0] + '"]'); if (document.activeElement !== el) el.value = v || ''; });
+    var bal = 840 - need;
+    $('#a2v-need').textContent = int(need);
+    $('#a2v-bal').textContent = (bal >= 0 ? '+' : '') + int(bal);
+    $('#a2v-bal').className = 'bal ' + (bal >= 0 ? 'ok' : 'bad');
+    $('#a2v-msg').innerHTML = !need ? '<span class="muted">Preencha quantos cubos quer abrir.</span>' : bal >= 0 ? '\u2705 A recarga natural d\u00E1 conta. Sobram <b>' + int(bal) + '</b>: gaste para n\u00E3o travar no m\u00E1ximo de ' + (S.sub ? 840 : 560) + '.' : '\u26A0\uFE0F Faltam <b>' + int(-bal) + '</b> por semana: cerca de <b>' + Math.ceil(-bal / 40) + '</b> Energia de Od (+40).';
+    $('#a2v-sub').checked = !!S.sub;
+  }
+  root.addEventListener('input', function (e) { var t = e.target; if (t.getAttribute && t.getAttribute('data-pl')) { S.plan[t.getAttribute('data-pl')] = t.value; save(); renderPlan(); } });
+  $('#a2v-sub').addEventListener('change', function () { S.sub = this.checked; save(); renderPlan(); });
+
+  /* chegam depois */
+  /* Temporada 2 nas abas de cada tipo. NXP: [arquivo, nome, ingles, abre, Normal(=Medio), Hard(=Dificil), chefe, loot, dica]; NTR: [arquivo, nome, ingles, abre, fase1, fase2, fase3, chefe, loot, dica]; AB: [arquivo, nome, ingles, abre, tipo, entrada, texto] */
+  var T2B = 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/dungeons/';
+  var NXP = [
+    ['berco-do-vazio-v2', 'Ber\u00E7o do Vazio', 'Cradle of Nihility', '16/12', '180 mil', '220 mil', 'Bakarma Agonizado', 'Armas e acess\u00F3rios \u00DAnicos (conjunto Bakarma Agonizado), pe\u00E7as Heroicas do Esp\u00EDrito Ancestral, Peda\u00E7o de Marchutan (garantido), Malef\u00EDcio da F\u00FAria, obra-prima e asas \u00DAnicas', 'Ele vai para o centro e gira espadas em volta do corpo: corra em volta dele no mesmo sentido delas.'],
+    ['ninho-de-dramata-v2', 'Ninho de Dramata Morto', 'Dying Dramata\'s Nest', '23/12', '180 mil', '220 mil', 'Durvati em Decomposi\u00E7\u00E3o', 'Heroico Esp\u00EDrito Ancestral (Guarda-bra\u00E7o, Elmo e Grevas), Guarda-bra\u00E7o e armaduras Durvati, Peda\u00E7o de Marchutan (sempre), obra-prima e asas, Mente Tem\u00EDvel e Desenfreada e Malef\u00EDcio da F\u00FAria. Furor em 5 min (Dif\u00EDcil: 4 min e 3 ressurrei\u00E7\u00F5es no chefe final)', 'Ele faz chover veneno: atraia a chuva para cima dos ovos e quebre-os antes que chocem.'],
+    ['corredor-das-ilusoes', 'Corredor das Ilus\u00F5es', 'Hall of Illusion', '13/01', '200 mil*', '220 mil*', 'Nathara', 'Armas e acess\u00F3rios \u00DAnicos, Broche, Heroico, obra-prima \u00DAnica e asas Illusory Echo', 'Nathara se divide em ilus\u00F5es: no fim, junte duas delas e mate-as quase ao mesmo tempo.'],
+    ['ilha-do-sopro-azul-v2', 'Ilha do Sopro Azul', 'Azure Breath Island', '20/01', '200 mil*', '220 mil*', 'Alturadon Desperto', 'Prote\u00E7\u00F5es e armaduras \u00DAnicas, Broche, Heroico, obra-prima \u00DAnica e asas Azure Flash', 'Orbes de luz aparecem pela arena: dividam-se e peguem antes que o chefe os absorva.']
+  ];
+  var NTR = [
+    ['templo-vida-submerso', 'Templo Divino da Vida Submerso', 'Submerged Life Temple', '16/12', '180 mil', '210 mil', '240 mil', 'Emon Submerso e mais dois', 'Arcana \u00C9pica ou \u00DAnica: quanto maior a etapa, mais chance de \u00DAnica', 'Um chefe prende algu\u00E9m numa bolha que o grupo precisa estourar; outro manda ondas que voc\u00EA precisa pular.'],
+    ['espelho-afeto-escarlate', 'Espelho do Afeto Escarlate', 'Mirror of Scarlet Desire', '03/02', '240 mil*', '270 mil*', '300 mil* (depois)', 'Desola\u00E7\u00E3o de Kromede', 'Arcana \u00DAnica em todas as etapas, com tipos novos: Chave, Ampulheta, Dado e Lanterna', 'A luta final \u00E9 um quebra-cabe\u00E7a de espelhos que o grupo resolve antes do tempo acabar.']
+  ];
+  var AB = [
+    ['abismo-exterior', 'Vastid\u00E3o do Abismo', 'Outland', '30/12', 'Battle royale JvJ solo de ~100 jogadores \u00B7 n\u00EDvel 45 e item 1.000', 'Sem Poder de Combate: todos come\u00E7am no n\u00EDvel 1 com os mesmos atributos', 'Abra ba\u00FAs e derrote inimigos para subir de n\u00EDvel e escolher b\u00F4nus, use as correntes de vento, fuja da zona de veneno e seja o \u00FAltimo de p\u00E9. Partidas a cada 30 minutos, das 11h10 \u00E0s 13h40 e das 20h10 \u00E0s 23h40 (Bras\u00EDlia). Pr\u00EAmio em Moedas do Andarilho (at\u00E9 15.000 por semana): veja o Guia da Vastid\u00E3o do Abismo.'],
+    ['camada-intermediaria', 'Piso Intermedi\u00E1rio do Abismo de Reshanta', 'Middle Abyss', '30/12', 'Abismo JvJ no ch\u00E3o, sem voo', 'N\u00EDvel 45 e n\u00EDvel de item 3.000 (tela do jogo)', 'Lute contra a outra fac\u00E7\u00E3o por Kinah e Pontos do Abismo. Cerco de Artefatos na quinta e no s\u00E1bado. Chefes novos: Senhor Guardi\u00E3o Nahma Furioso (sexta e domingo) e Traidor Ducal, Carrasco Dramos e Destruidor Marakha (quinta e s\u00E1bado). 1 hora por semana, mais at\u00E9 7 horas com as Pedras da Fenda.']
+  ];
+  function aberta(d) { if (d === '16/12') return true; var p = d.split('/'), y = +p[1] >= 10 ? 2026 : 2027; return Date.now() >= Date.UTC(y, +p[1] - 1, +p[0], 10, 0); }
+  var GUIA = { 'ninho-de-dramata-v2': ['https://www.aion2brasil.com.br/2026/12/aion-2-ninho-de-dramata-morto-guia-dos.html', 'Guia completo dos chefes'], 'abismo-exterior': ['https://www.aion2brasil.com.br/2026/12/aion-2-guia-vastidao-do-abismo.html', 'Guia: hor\u00E1rios, pr\u00EAmios e loja'], 'camada-intermediaria': ['https://www.aion2brasil.com.br/2027/01/aion-2-guia-do-abismo.html', 'Guia do Abismo: pisos, chefes e Pontos'] };
+  function guia(k) { return GUIA[k] ? '<a class="gbtn" href="' + GUIA[k][0] + '">\uD83D\uDCD6 ' + GUIA[k][1] + ' \u203A</a>' : ''; }
+  /* Ver drops: abre a p\u00E1gina Onde cai cada item na dungeon certa */
+  var DROPS = { krao: 'krao', uru: 'urugugu', fire: 'fogo', drau: 'draupnir', vak: 'vakron', fhd: 'chifre', 'berco-do-vazio-v2': 'berco', 'ninho-de-dramata-v2': 'dramata', deus: 'deus', ark: 'arcanis', 'templo-vida-submerso': 'submerso' };
+  function drops(k) { return DROPS[k] ? '<a class="gbtn" href="https://www.aion2brasil.com.br/2027/01/aion-2-onde-cai-cada-item.html#d=' + DROPS[k] + '">\uD83C\uDF81 Ver drops \u203A</a>' : ''; }
+  function soon(d) { return aberta(d) ? '<div class="soon">\u2705 Aberta</div>' : '<div class="soon">\uD83D\uDCC5 Abre em ' + d + ', na Temporada 2</div>'; }
+  Array.prototype.forEach.call(document.querySelectorAll('.a2v [data-abre]'), function (x) { if (aberta(x.getAttribute('data-abre'))) x.textContent = '\u2705 Aberta'; });
+  function exCard(d) { return '<div class="dc t2" style="--c:#39e58c"><div class="th">' + img(T2B + d[0] + '.webp', d[1]) + '<span class="st">' + d[3] + '</span><span class="md">Explora\u00E7\u00E3o</span></div><div class="bd"><div class="nm">' + d[1] + '<small>' + d[2] + ' \u00B7 Temporada 2</small></div>' + soon(d[3]) + '<div class="kv"><div><span>Poder de Combate</span><b>' + (d[3] === '16/12' ? '180 mil' : 'ainda n\u00E3o divulgado') + '</b></div><div><span>Chefe final</span><b>' + d[6] + '</b></div></div><div class="loot">\u2139\uFE0F ' + (d[3] === '16/12' ? 'A entrada \u00E9 a mesma do M\u00E9dio. Tem barra de Recompensa garantida pr\u00F3pria, e o cubo n\u00E3o d\u00E1 Od.' : 'O modo Explora\u00E7\u00E3o j\u00E1 existe nos arquivos do jogo do Global, mas o aviso da NC s\u00F3 falou do Normal e do Dif\u00EDcil. Entrada e recompensas: quando abrir.') + '</div>' + guia(d[0]) + drops(d[0]) + '</div></div>'; }
+  function nxCard(d, hard) { return '<div class="dc t2" style="--c:' + (hard ? '#ff4d6d' : '#bd00ff') + '"><div class="th">' + img(T2B + d[0] + '.webp', d[1]) + '<span class="st">' + d[3] + '</span><span class="md">Conquista \u00B7 ' + (hard ? 'Dif\u00EDcil' : 'M\u00E9dio') + '</span></div><div class="bd"><div class="nm">' + d[1] + '<small>' + d[2] + ' \u00B7 Temporada 2</small></div>' + soon(d[3]) + '<div class="kv"><div><span>Poder de Combate</span><b>' + (hard ? d[5] : d[4]) + '</b></div><div><span>Chefe</span><b>' + d[6] + '</b></div></div><div class="loot">\uD83C\uDF81 <b>Loot:</b> ' + (hard ? 'tudo do M\u00E9dio, com mais chance de Heroico e obra-prima Heroica' : d[7]) + '</div>' + (hard ? '<div class="loot">\u26A0\uFE0F Limite de ressurrei\u00E7\u00F5es e f\u00FAria aos 240 s.</div>' : '<div class="loot">\uD83D\uDCA1 ' + d[8] + '</div>') + guia(d[0]) + drops(d[0]) + '</div></div>'; }
+  var KR = [['Citadel of the Fallen Daeva', 'Expedi\u00E7\u00E3o', 'Coreia: n\u00EDvel de item 3.800'], ['Abyssal Horn Den', 'Transcend\u00EAncia', 'Coreia: n\u00EDvel de item 3.800 a 4.800'], ['Posto de Purifica\u00E7\u00E3o da Eros\u00E3o', 'Santu\u00E1rio', 'Evento nivelado encerrado em 16/12; como raide normal, sem data']];
+  $('#a2v-kr').innerHTML = '<tr><th>Dungeon</th><th>Tipo</th><th class="r">Situa\u00E7\u00E3o</th></tr>' + KR.map(function (k) { return '<tr><td><b>' + k[0] + '</b></td><td class="muted">' + k[1] + '</td><td class="r">' + k[2] + '</td></tr>'; }).join('');
+  $('#a2v-t2').innerHTML = AB.map(function (d) { return '<div class="dc t2" style="--c:#ff9d2e"><div class="th">' + img(T2B + d[0] + '.webp', d[1]) + '<span class="st">' + d[3] + '</span><span class="md">Abismo \u00B7 PvP</span></div><div class="bd"><div class="nm">' + d[1] + '<small>' + d[2] + '</small></div>' + soon(d[3]) + '<div class="kv"><div><span>Tipo</span><b>' + d[4] + '</b></div><div><span>Entrada</span><b>' + d[5] + '</b></div></div><div class="loot">\uD83D\uDCA1 ' + d[6] + '</div>' + guia(d[0]) + '</div></div>'; }).join('');
+
+  root.addEventListener('click', function (e) { var b = e.target.closest('[data-xm]'); if (b) { S.xm = b.getAttribute('data-xm'); save(); renderXP(); } });
+  function setIn() { S.lv = $('#a2v-lv').value; S.il = $('#a2v-il').value; save(); renderElist(); renderXP(); renderTR(); }
+  $('#a2v-lv').addEventListener('input', setIn); $('#a2v-il').addEventListener('input', setIn);
+  $('#a2v-clr').addEventListener('click', function () { $('#a2v-lv').value = ''; $('#a2v-il').value = ''; setIn(); });
+  $('#a2v-lv').value = S.lv || ''; $('#a2v-il').value = S.il || '';
+
+  /* zoom do banner e das imagens das dungeons */
+  root.addEventListener('click', function (e) { var z = e.target.closest('.zoomable, .dc .th'); if (!z) return; var im = z.querySelector('img'); if (!im || !im.naturalWidth) return; $('#a2v-zimg').src = im.src; $('#a2v-zoom').classList.add('on'); });
+  $('#a2v-zoom').addEventListener('click', function () { this.classList.remove('on'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') $('#a2v-zoom').classList.remove('on'); });
+
+  var TABS = [['geral', '\uD83D\uDDDD\uFE0F Onde eu entro'], ['expedicao', '\u2694\uFE0F Expedi\u00E7\u00E3o'], ['transcendencia', '\uD83D\uDD31 Transcend\u00EAncia'], ['solo', '\uD83D\uDCC5 Di\u00E1ria e solo'], ['santuario', '\uD83C\uDFF0 Santu\u00E1rio'], ['energia', '\u26A1 Energia de Od'], ['coreano', '\uD83C\uDF0C Abismo e pr\u00F3ximas']];
+  var ALIAS = { exploracao: 'expedicao', conquista: 'expedicao', diaria: 'solo', 'dungeon-diaria': 'solo', ascensao: 'solo', subjugacao: 'solo', raide: 'santuario', ludra: 'santuario', odyle: 'energia', kr: 'coreano', temporada2: 'coreano', 't2': 'coreano', novas: 'coreano' };
+  function renderTabs() { $('#a2v-tabs').innerHTML = TABS.map(function (t) { return '<button type="button" class="tab' + (t[0] === S.tab ? ' on' : '') + '" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join(''); $$('.pane').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-p') === S.tab); }); }
+  function go(t, scroll) { S.tab = t; save(); renderTabs(); if (scroll) { var r = $('#a2v-tabs').getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .6) $('#a2v-tabs').scrollIntoView({ behavior: 'smooth', block: 'start' }); } }
+  root.addEventListener('click', function (e) { var b = e.target.closest('[data-t],[data-go]'); if (b) go(b.getAttribute('data-t') || b.getAttribute('data-go'), true); });
+  function fromHash() { var h = (location.hash || '').replace('#', '').toLowerCase(); h = ALIAS[h] || h; if (TABS.some(function (t) { return t[0] === h; })) { go(h); setTimeout(function () { $('#a2v-tabs').scrollIntoView({ block: 'start' }); }, 50); } }
+  window.addEventListener('hashchange', fromHash);
+  if (!TABS.some(function (t) { return t[0] === S.tab; })) S.tab = 'geral';
+  renderTabs(); renderElist(); renderXP(); renderTR(); renderPlan(); fromHash();
+})();
+//]]>
+</script>
