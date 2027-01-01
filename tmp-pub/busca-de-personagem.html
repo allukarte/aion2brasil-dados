@@ -1,0 +1,305 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+<style>
+.a2pc { --bg:#05070b; --pan:#0d1117; --p2:#121924; --line:#222b38; --cyan:#00f2ff; --gold:#ffc23d; --acc:#b46cff; --red:#ff4d6d; --green:#39e58c; --blue:#4d9bff; --teal:#2fd5c5; --txt:#e6edf3; --dim:#9aa6b2;
+  background:radial-gradient(ellipse at top,rgba(180,108,255,.12),transparent 55%),var(--bg); color:var(--txt); font-family:'Segoe UI',Tahoma,sans-serif; font-size:15px; line-height:1.5; border-radius:14px; padding:24px 14px 30px; box-sizing:border-box; overflow:hidden; }
+.a2pc [hidden] { display:none!important; }
+.a2pc *, .a2pc *::before, .a2pc *::after { box-sizing:border-box; }
+.a2pc::first-letter, .a2pc *::first-letter { float:none!important; font-size:inherit!important; line-height:inherit!important; margin:0!important; padding:0!important; color:inherit!important; font-family:inherit!important; font-weight:inherit!important; background:none!important; border:0!important; text-shadow:none!important; initial-letter:normal!important; }
+.a2pc .wrap { max-width:960px; margin:0 auto; }
+.a2pc h2, .a2pc .tt { font-family:'Rajdhani','Segoe UI',sans-serif; letter-spacing:1px; margin:0; }
+.a2pc p { margin:0 0 10px; }
+.a2pc a { color:var(--cyan); font-weight:600; text-decoration:none; }
+.a2pc b { color:#fff; }
+.a2pc .muted { color:var(--dim); font-size:13px; }
+.a2pc .hero { text-align:center; margin-bottom:18px; }
+.a2pc .hero h2 { font-size:32px; color:#fff; line-height:1.1; }
+.a2pc .hero h2 span { color:var(--acc); }
+.a2pc .hero p { color:var(--dim); margin-top:8px; }
+.a2pc .card { background:var(--pan); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:14px; }
+.a2pc .card > .tt { font-size:20px; color:#fff; margin-bottom:10px; }
+.a2pc .bus { display:grid; grid-template-columns:minmax(0,1fr) 210px 110px; gap:8px; }
+.a2pc .bus > * { min-width:0!important; max-width:100%!important; margin:0!important; }
+.a2pc input[type=search], .a2pc select { width:100%!important; height:44px; box-sizing:border-box!important; -webkit-appearance:none; appearance:none; background:var(--p2); color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:15px; font-family:inherit; }
+.a2pc .bus .btn { height:44px; }
+.a2pc .btn { background:var(--acc); color:#fff; border:0; border-radius:8px; padding:10px 14px; font:700 15px 'Segoe UI',sans-serif; cursor:pointer; }
+.a2pc .btn.sec { background:var(--p2); border:1px solid var(--line); font-weight:600; font-size:13px; padding:7px 12px; }
+.a2pc .res { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:8px; margin-top:12px; }
+.a2pc .rc { all:unset; box-sizing:border-box; cursor:pointer; display:flex; gap:10px; align-items:center; background:var(--p2); border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+.a2pc .rc:hover { border-color:var(--acc); }
+.a2pc .rc img, .a2pc .ph { width:44px; height:44px; border-radius:50%; object-fit:cover; background:#1b2330; flex:none; }
+.a2pc .rc b { display:block; font-size:15px; }
+.a2pc .rc small { color:var(--dim); font-size:12.5px; }
+.a2pc .e { color:#4dd6ff; } .a2pc .a { color:#c77dff; }
+.a2pc .msg { text-align:center; color:var(--dim); padding:16px 8px; }
+.a2pc .top { display:grid; grid-template-columns:96px minmax(0,1fr); gap:16px; align-items:center; }
+.a2pc .top img { width:96px; height:96px; border-radius:16px; object-fit:cover; background:#1b2330; border:2px solid var(--line); }
+.a2pc .top h3 { margin:0; font:700 28px 'Rajdhani','Segoe UI',sans-serif; color:#fff; line-height:1.1; overflow-wrap:anywhere; }
+.a2pc .top .sub { color:var(--dim); font-size:14px; }
+.a2pc .tit { color:var(--gold); font-size:14px; }
+.a2pc .kpi { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; margin-top:14px; }
+.a2pc .kpi div { background:var(--p2); border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+.a2pc .kpi b { display:block; font:700 22px 'Rajdhani','Segoe UI',sans-serif; }
+.a2pc .kpi small { color:var(--dim); font-size:12px; }
+.a2pc .acts { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.a2pc .eq { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:8px; }
+.a2pc .it { display:flex; gap:10px; align-items:center; background:var(--p2); border:1px solid var(--line); border-radius:10px; padding:7px 9px; min-width:0; }
+.a2pc .it img { width:40px; height:40px; border-radius:8px; background:#0b0f15; flex:none; }
+.a2pc .it .n { min-width:0; flex:1; }
+.a2pc .it .n b { display:block; font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:600; }
+.a2pc .it .n small { color:var(--dim); font-size:12px; }
+.a2pc .it .lv { font:700 15px 'Rajdhani','Segoe UI',sans-serif; color:#fff; white-space:nowrap; }
+.a2pc .it .lv i { font-style:normal; color:var(--acc); font-size:13px; margin-left:3px; }
+.a2pc .gUnique { color:var(--gold)!important; } .a2pc .gLegend { color:var(--blue)!important; } .a2pc .gRare { color:var(--green)!important; } .a2pc .gSpecial { color:var(--teal)!important; } .a2pc .gCommon { color:#fff!important; }
+.a2pc .sec { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--dim); font-weight:700; margin:14px 0 8px; }
+.a2pc .st { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:8px; }
+.a2pc .sv { background:var(--p2); border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+.a2pc .sv .h { display:flex; justify-content:space-between; gap:8px; }
+.a2pc .sv .h b { font-size:14px; font-weight:600; }
+.a2pc .sv .h span { font:700 18px 'Rajdhani','Segoe UI',sans-serif; color:#fff; }
+.a2pc .sv small { display:block; color:var(--dim); font-size:12px; }
+.a2pc .bar { height:8px; background:#0b0f15; border-radius:5px; overflow:hidden; margin-top:6px; }
+.a2pc .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--acc),var(--cyan)); }
+.a2pc .sk { display:flex; flex-wrap:wrap; gap:6px; }
+.a2pc .sk span { background:var(--p2); border:1px solid var(--line); border-radius:999px; padding:4px 10px; font-size:13px; }
+.a2pc .sk span i { font-style:normal; color:var(--gold); font-weight:700; margin-left:4px; }
+.a2pc .note { font-size:13px; color:var(--dim); border-left:3px solid var(--acc); padding:6px 10px; background:rgba(180,108,255,.05); border-radius:0 8px 8px 0; }
+.a2pc .cmpbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; background:rgba(255,194,61,.08); border:1px solid rgba(255,194,61,.45); border-radius:10px; padding:8px 12px; margin-top:12px; font-size:14px; }
+.a2pc .cmpbar b { color:var(--gold); }
+.a2pc .cmp { width:100%; border-collapse:collapse; table-layout:fixed; font-size:14px; }
+.a2pc .cmp th, .a2pc .cmp td { border-bottom:1px solid var(--line); padding:7px 8px; vertical-align:top; overflow-wrap:anywhere; }
+.a2pc .cmp th { color:var(--dim); font-weight:600; text-align:left; font-size:12.5px; width:28%; }
+.a2pc .cmp td { width:36%; color:var(--txt); }
+.a2pc .cmp thead td { font:700 18px 'Rajdhani','Segoe UI',sans-serif; color:#fff; border-bottom:2px solid var(--line); }
+.a2pc .cmp thead small { display:block; font:400 12px 'Segoe UI',sans-serif; color:var(--dim); }
+.a2pc .cmp tr.gr th { color:var(--acc); text-transform:uppercase; letter-spacing:1px; font-size:12px; padding-top:14px; border-bottom:0; }
+.a2pc .cmp td.win { color:var(--green); font-weight:700; background:rgba(57,229,140,.08); box-shadow:inset 3px 0 0 var(--green); }
+.a2pc .cmp td small { display:block; color:var(--dim); font-size:12px; }
+.a2pc .cmp .ci { display:flex; gap:6px; align-items:center; }
+.a2pc .cmp .ci img { width:26px; height:26px; border-radius:6px; background:#0b0f15; flex:none; }
+.a2pc .cmp .dif { color:var(--dim); font-size:12px; font-weight:400; }
+@media (max-width:640px) {
+  .a2pc .cmp { font-size:12.5px; }
+  .a2pc .cmp th { width:26%; font-size:11.5px; padding:6px 4px; }
+  .a2pc .cmp td { padding:6px 4px; }
+  .a2pc .cmp .ci img { display:none; }
+  .a2pc .hero h2 { font-size:26px; }
+  .a2pc .bus { grid-template-columns:1fr 1fr; }
+  .a2pc .bus input { grid-column:1 / -1; }
+  .a2pc .top { grid-template-columns:72px minmax(0,1fr); }
+  .a2pc .top img { width:72px; height:72px; }
+  .a2pc .top h3 { font-size:24px; }
+}
+</style>
+
+<div class="a2pc"><div class="wrap">
+  <div class="hero">
+    <h2>Busca de <span>Personagem</span></h2>
+    <p>Digite o nome e veja a ficha de qualquer personagem do servidor LatAm: CP, Item Level, equipamento, Arcanas, atributos, Daevanion e skills. Direto do site oficial. Dá para <b>comparar dois personagens lado a lado</b>.</p>
+  </div>
+
+  <div class="card">
+    <form class="bus" id="pcF">
+      <input type="search" id="pcQ" placeholder="Nome do personagem" minlength="2" maxlength="20" aria-label="Nome do personagem" autocomplete="off" />
+      <select id="pcS" aria-label="Servidor"><option value="">Todos os servidores</option></select>
+      <button class="btn" type="submit">Buscar</button>
+    </form>
+    <div id="pcCmp" hidden></div>
+    <div id="pcR"></div>
+  </div>
+
+  <div id="pcFicha"></div>
+
+  <div class="note">
+    <p>Os dados vêm da busca pública do site oficial do Aion 2 (aion2.plaync.com), na hora da consulta. A ficha pode demorar alguns minutos para mostrar mudanças feitas no jogo.</p>
+    <p style="margin:0">Compare o CP com os outros jogadores no <a href="https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html">Ranking de CP do LatAm</a> e veja o que fazer para subir o GS na <a href="https://www.aion2brasil.com.br/2026/07/aion2-stat-calc-bg-dark-121212-bg-panel.html#a2b-cp">Calculadora de Build</a>.</p>
+  </div>
+</div></div>
+
+<script>
+(function(){
+  var API = 'https://aion2brasil-ponte.paulinhulelisf.workers.dev';
+  var SV = [[1401,'Siel'],[1402,'Nezekan'],[1403,'Vaizel'],[1404,'Kaisinel'],[1405,'Yustiel'],[1406,'Ariel'],[2401,'Israphel'],[2402,'Zikel'],[2403,'Triniel'],[2404,'Lumiel'],[2405,'Marchutan'],[2406,'Azphel']];
+  var SLOT = {MainHand:'Arma',SubHand:'Secund\u00E1ria',Helmet:'Elmo',Torso:'Peitoral',Pants:'Grevas',Shoulder:'Espaldeira',Gloves:'Luvas',Boots:'Botas',Cape:'Capa',Belt:'Cinto',Necklace:'Colar',Earring1:'Brinco',Earring2:'Brinco',Ring1:'Anel',Ring2:'Anel',Bracelet1:'Bracelete',Bracelet2:'Bracelete',Rune1:'Runa',Rune2:'Runa',Amulet:'Amuleto'};
+  var GRAU = {Unique:'\u00DAnico',Legend:'\u00C9pico',Rare:'Raro',Special:'Especial',Common:'Comum',Epic:'\u00C9pico'};
+  var CLASSE = {'Feiticeiro':'Mago'};
+  var el = function(id){ return document.getElementById(id); };
+  function esc(t){ return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function fmt(n){ return (+n || 0).toLocaleString('pt-BR'); }
+  function raca(sv){ return String(sv).charAt(0) === '1' ? 'e' : 'a'; }
+  function nomeSv(id){ for (var i = 0; i < SV.length; i++) if (SV[i][0] == id) return SV[i][1]; return id; }
+  function pega(url, ok, erro){
+    var x = new XMLHttpRequest(); x.open('GET', url); x.timeout = 20000;
+    x.onload = function(){ var d = null; try { d = JSON.parse(x.responseText); } catch(e) {} if (x.status === 200 && d) ok(d); else erro(d && d.erro ? d.erro : 'O site oficial n\u00E3o respondeu agora.'); };
+    x.onerror = x.ontimeout = function(){ erro('N\u00E3o deu para falar com o site oficial agora. Tente de novo em instantes.'); };
+    x.send();
+  }
+  el('pcS').innerHTML += SV.map(function(s){ return '<option value="' + s[0] + '">' + s[1] + (String(s[0]).charAt(0) === '1' ? ' (Elyos)' : ' (Asmodiano)') + '</option>'; }).join('');
+  try { var g = JSON.parse(localStorage.getItem('a2pc-v1') || '{}'); if (g.sv) el('pcS').value = g.sv; } catch(e) {}
+
+  function buscar(){
+    var q = el('pcQ').value.trim(), sv = el('pcS').value;
+    try { localStorage.setItem('a2pc-v1', JSON.stringify({ sv: sv })); } catch(e) {}
+    if (q.length < 2) { el('pcR').innerHTML = '<div class="msg">Digite pelo menos 2 letras do nome.</div>'; return; }
+    el('pcR').innerHTML = '<div class="msg">Buscando...</div>';
+    pega(API + '/busca?nome=' + encodeURIComponent(q) + (sv ? '&servidor=' + sv : ''), function(d){
+      var L = d.lista || [];
+      if (!L.length) { el('pcR').innerHTML = '<div class="msg">Ningu\u00E9m com esse nome' + (sv ? ' em ' + esc(nomeSv(sv)) : '') + '. Confira a grafia.</div>'; return; }
+      var ex = L.filter(function(p){ return p.nome.toLowerCase() === q.toLowerCase(); });
+      if (ex.length === 1 && L.length === 1) { abrir(ex[0].servidor, ex[0].id); }
+      el('pcR').innerHTML = '<div class="res">' + L.map(function(p){
+        return '<button type="button" class="rc" data-sv="' + p.servidor + '" data-id="' + esc(p.id) + '">' + (p.foto ? '<img src="' + esc(p.foto) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="ph"></span>') + '<span><b>' + esc(p.nome) + '</b><small><span class="' + raca(p.servidor) + '">' + esc(p.nomeServidor || nomeSv(p.servidor)) + '</span> \u00B7 ' + esc(CLASSE[p.classe] || p.classe || '?') + ' \u00B7 Nv. ' + p.nivel + '</small></span></button>';
+      }).join('') + '</div>' + (d.total > L.length ? '<p class="muted" style="margin-top:8px">Mostrando ' + L.length + ' de ' + fmt(d.total) + '. Escolha o servidor ou digite o nome completo para achar mais r\u00E1pido.</p>' : '');
+    }, function(m){ el('pcR').innerHTML = '<div class="msg">' + esc(m) + '</div>'; });
+  }
+
+  var ATUAL = null, MODO = '';
+  function abrir(sv, id){
+    if (MODO === 'b' && ATUAL) { abrirB(sv, id); return; }
+    el('pcFicha').innerHTML = '<div class="card"><div class="msg">Abrindo a ficha...</div></div>';
+    try { history.replaceState(null, '', '#p=' + sv + '-' + encodeURIComponent(id)); } catch(e) {}
+    pega(API + '/ficha?servidor=' + sv + '&id=' + encodeURIComponent(id), function(d){ ATUAL = { sv: sv, id: id, d: d }; ficha(d, sv, id); el('pcFicha').scrollIntoView({ behavior:'smooth', block:'start' }); }, function(m){ el('pcFicha').innerHTML = '<div class="card"><div class="msg">' + esc(m) + '</div></div>'; });
+  }
+
+  function item(x, rot){
+    var g = 'g' + (x.grade || 'Common');
+    var lv = x.enchantLevel ? '+' + x.enchantLevel : '';
+    if (x.exceedLevel) lv += '<i title="Encantamento Amplificado">\u2726' + x.exceedLevel + '</i>';
+    return '<div class="it"><img src="' + esc(x.icon) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="n"><b class="' + g + '">' + esc(x.name) + '</b><small>' + esc(rot) + (GRAU[x.grade] ? ' \u00B7 ' + GRAU[x.grade] : '') + '</small></div>' + (lv ? '<span class="lv">' + lv + '</span>' : '') + '</div>';
+  }
+
+  function ficha(d, sv, id){
+    var info = d.info || {}, p = info.profile || {}, eq = d.equip || {}, stats = ((info.stat || {}).statList) || [];
+    var il = 0; stats.forEach(function(s){ if (s.type === 'ItemLevel') il = s.value; });
+    var cls = CLASSE[p.className] || p.className || '';
+    var h = '<div class="card"><div class="top"><img src="' + esc(p.profileImage) + '" alt="" onerror="this.style.visibility=\'hidden\'"><div><h3>' + esc(p.characterName) + '</h3><div class="sub">' + esc(cls) + ' \u00B7 Nv. ' + p.characterLevel + ' \u00B7 <span class="' + raca(sv) + '">' + esc(p.serverName || nomeSv(sv)) + ' (' + esc(p.raceName || '') + ')</span>' + (p.regionName ? ' \u00B7 Legi\u00E3o <b>' + esc(p.regionName) + '</b>' : '') + '</div>' + (p.titleName ? '<div class="tit">\u201C' + esc(p.titleName) + '\u201D</div>' : '') + '</div></div>';
+    var tt = info.title || {};
+    h += '<div class="kpi"><div><b style="color:var(--gold)">' + fmt(p.combatPower) + '</b><small>Poder de Combate (CP)</small></div><div><b style="color:var(--cyan)">' + fmt(il) + '</b><small>Item Level (GS)</small></div>' + (tt.totalCount ? '<div><b>' + fmt(tt.ownedCount) + '<span class="muted" style="font-size:14px"> / ' + fmt(tt.totalCount) + '</span></b><small>t\u00EDtulos</small></div>' : '') + '</div>';
+    h += '<div class="acts"><button type="button" class="btn sec" id="pcLink">Copiar link da ficha</button> <button type="button" class="btn" id="pcComp">Comparar com outro personagem</button></div></div>';
+
+    var L = ((eq.equipment || {}).equipmentList) || [];
+    var arm = L.filter(function(x){ return SLOT[x.slotPosName]; }), arc = L.filter(function(x){ return /^Arcana/.test(x.slotPosName); });
+    if (arm.length) h += '<div class="card"><div class="tt">Equipamento</div><div class="eq">' + arm.map(function(x){ return item(x, SLOT[x.slotPosName]); }).join('') + '</div>' +
+      (arc.length ? '<div class="sec">Arcanas</div><div class="eq">' + arc.map(function(x){ return item(x, 'Arcana \u00B7 Nv. ' + x.enchantLevel).replace(/<span class="lv">[^<]*(<i[^>]*>[^<]*<\/i>)?<\/span>/, ''); }).join('') + '</div>' : '');
+    var pw = eq.petwing || {};
+    if (pw.wing || pw.pet) {
+      h += '<div class="sec">Asas e pet</div><div class="eq">';
+      if (pw.wing) h += item(pw.wing, 'Asa equipada');
+      if (pw.wingSkin) h += item(pw.wingSkin, 'Visual da asa');
+      if (pw.pet) h += '<div class="it"><img src="' + esc(pw.pet.icon) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><div class="n"><b>' + esc(pw.pet.name) + '</b><small>Pet \u00B7 Nv. ' + pw.pet.level + '</small></div></div>';
+      h += '</div>';
+    }
+    if (arm.length) h += '</div>';
+
+    var pri = stats.filter(function(s){ return /^(STR|DEX|INT|CON|AGI|WIS)$/.test(s.type); }), lor = stats.filter(function(s){ return s.type !== 'ItemLevel' && !/^(STR|DEX|INT|CON|AGI|WIS)$/.test(s.type); });
+    function bloco(s){ return '<div class="sv"><div class="h"><b>' + esc(s.name) + '</b><span>' + fmt(s.value) + '</span></div>' + (s.statSecondList || []).map(function(t){ return '<small>' + esc(t) + '</small>'; }).join('') + '</div>'; }
+    if (stats.length) h += '<div class="card"><div class="tt">Atributos</div><div class="sec">Prim\u00E1rios</div><div class="st">' + pri.map(bloco).join('') + '</div><div class="sec">Lordes Emp\u00EDreos</div><div class="st">' + lor.map(bloco).join('') + '</div></div>';
+
+    var DB = ((info.daevanion || {}).boardList) || [];
+    if (DB.length) h += '<div class="card"><div class="tt">Daevanion</div><div class="st">' + DB.map(function(b){ return '<div class="sv"><div class="h"><b>' + esc(b.name) + '</b><span>' + (b.openPercent || 0) + '%</span></div><small>' + fmt(b.openNodeCount) + ' de ' + fmt(b.totalNodeCount) + ' n\u00F3s</small><div class="bar"><i style="width:' + Math.min(100, b.openPercent || 0) + '%"></i></div></div>'; }).join('') + '</div></div>';
+
+    var SK = ((eq.skill || {}).skillList) || [];
+    var at = SK.filter(function(s){ return s.category === 'Active' && s.skillLevel > 0; }), es = SK.filter(function(s){ return s.category === 'Dp' && s.skillLevel > 0 && s.equip; }), pa = SK.filter(function(s){ return s.category === 'Passive' && s.skillLevel > 0; });
+    function pil(s){ return '<span>' + esc(s.name) + '<i>' + s.skillLevel + '</i></span>'; }
+    if (SK.length) h += '<div class="card"><div class="tt">Skills</div>' + (es.length ? '<div class="sec">Estigmas equipadas</div><div class="sk">' + es.map(pil).join('') + '</div>' : '') + '<div class="sec">Ativas</div><div class="sk">' + at.map(pil).join('') + '</div><div class="sec">Passivas</div><div class="sk">' + pa.map(pil).join('') + '</div></div>';
+
+    el('pcFicha').innerHTML = h;
+    var bc = el('pcComp');
+    if (bc) bc.addEventListener('click', function(){ modoB(); });
+    var b = el('pcLink');
+    if (b) b.addEventListener('click', function(){
+      var u = location.href.split('#')[0] + '#p=' + sv + '-' + encodeURIComponent(id);
+      var feito = function(){ b.textContent = 'Link copiado!'; setTimeout(function(){ b.textContent = 'Copiar link da ficha'; }, 2000); };
+      try { navigator.clipboard.writeText(u).then(feito, function(){ prompt('Copie o link:', u); }); } catch(e) { prompt('Copie o link:', u); }
+    });
+  }
+
+  function modoB(){
+    MODO = 'b';
+    var p = ((ATUAL.d.info || {}).profile) || {};
+    el('pcCmp').hidden = false;
+    el('pcCmp').innerHTML = '<div class="cmpbar">Comparando com <b>' + esc(p.characterName || '') + '</b>. Busque o segundo personagem acima e clique nele. <button type="button" class="btn sec" id="pcCan">Cancelar</button></div>';
+    el('pcCan').addEventListener('click', function(){ MODO = ''; el('pcCmp').hidden = true; });
+    el('pcR').innerHTML = ''; el('pcQ').value = ''; el('pcQ').focus();
+    el('pcF').scrollIntoView({ behavior:'smooth', block:'center' });
+  }
+  function abrirB(sv, id){
+    el('pcFicha').innerHTML = '<div class="card"><div class="msg">Abrindo as duas fichas...</div></div>';
+    pega(API + '/ficha?servidor=' + sv + '&id=' + encodeURIComponent(id), function(d){
+      MODO = ''; el('pcCmp').hidden = true; el('pcR').innerHTML = '';
+      comparar(ATUAL, { sv: sv, id: id, d: d });
+      el('pcFicha').scrollIntoView({ behavior:'smooth', block:'start' });
+    }, function(m){ el('pcFicha').innerHTML = '<div class="card"><div class="msg">' + esc(m) + '</div></div>'; });
+  }
+  function resumo(o){
+    var d = o.d, info = d.info || {}, p = info.profile || {}, eq = d.equip || {}, st = ((info.stat || {}).statList) || [];
+    var r = { nome: p.characterName, cls: CLASSE[p.className] || p.className || '', nv: p.characterLevel, sv: p.serverName || nomeSv(o.sv), cp: +p.combatPower || 0, il: 0, tit: ((info.title || {}).ownedCount) || 0, st: {}, stOrd: [], bd: {}, bdOrd: [], eq: {}, arc: [], asa: null, pet: null, es: [] };
+    st.forEach(function(s){ if (s.type === 'ItemLevel') r.il = +s.value || 0; else { r.st[s.name] = +s.value || 0; r.stOrd.push(s.name); } });
+    (((info.daevanion || {}).boardList) || []).forEach(function(b){ r.bd[b.name] = b.openPercent || 0; r.bdOrd.push(b.name); });
+    (((eq.equipment || {}).equipmentList) || []).forEach(function(x){ if (SLOT[x.slotPosName]) r.eq[x.slotPosName] = x; else if (/^Arcana/.test(x.slotPosName)) r.arc.push(x); });
+    var pw = eq.petwing || {}; r.asa = pw.wing || null; r.pet = pw.pet || null;
+    (((eq.skill || {}).skillList) || []).forEach(function(s){ if (s.category === 'Dp' && s.skillLevel > 0 && s.equip) r.es.push(s); });
+    return r;
+  }
+  function comparar(A, B){
+    var a = resumo(A), b = resumo(B);
+    function num(rot, x, y, n2){
+      var wa = x > y ? ' class="win"' : '', wb = y > x ? ' class="win"' : '';
+      var df = x !== y ? ' <span class="dif">(' + (x > y ? '+' : '') + fmt(x - y) + ')</span>' : '';
+      return '<tr><th>' + esc(rot) + '</th><td' + wa + '>' + fmt(x) + (n2 || '') + df + '</td><td' + wb + '>' + fmt(y) + (n2 || '') + '</td></tr>';
+    }
+    function gr(t){ return '<tr class="gr"><th colspan="3">' + esc(t) + '</th></tr>'; }
+    function it(x){
+      if (!x) return '<span class="muted">\u2014</span>';
+      var lv = (x.enchantLevel ? ' +' + x.enchantLevel : '') + (x.exceedLevel ? ' \u2726' + x.exceedLevel : '');
+      return '<div class="ci"><img src="' + esc(x.icon) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span><b class="g' + (x.grade || 'Common') + '">' + esc(x.name) + '</b>' + (lv ? ' <span style="color:var(--gold);font-weight:700">' + lv + '</span>' : '') + '</span></div>';
+    }
+    function nivel(x){ return x ? (+x.enchantLevel || 0) * 100 + (+x.exceedLevel || 0) : -1; }
+    var h = '<div class="card"><div class="tt">Compara\u00E7\u00E3o lado a lado</div><p class="muted">Em <b style="color:var(--green)">verde</b>, quem tem mais. Entre par\u00EAnteses, a diferen\u00E7a do primeiro para o segundo.</p><div style="overflow-x:auto"><table class="cmp"><thead><tr><th></th>' +
+      [[a, A], [b, B]].map(function(z){ return '<td>' + esc(z[0].nome) + '<small>' + esc(z[0].cls) + ' \u00B7 Nv. ' + z[0].nv + ' \u00B7 ' + esc(z[0].sv) + '</small></td>'; }).join('') + '</tr></thead><tbody>';
+    h += num('Poder de Combate (CP)', a.cp, b.cp) + num('Item Level (GS)', a.il, b.il) + num('T\u00EDtulos', a.tit, b.tit);
+    var sts = a.stOrd.concat(b.stOrd.filter(function(n){ return a.stOrd.indexOf(n) < 0; }));
+    if (sts.length) { h += gr('Atributos'); sts.forEach(function(n){ h += num(n, a.st[n] || 0, b.st[n] || 0); }); }
+    var bds = a.bdOrd.concat(b.bdOrd.filter(function(n){ return a.bdOrd.indexOf(n) < 0; }));
+    if (bds.length) { h += gr('Daevanion (% aberto)'); bds.forEach(function(n){ h += num(n, a.bd[n] || 0, b.bd[n] || 0, '%'); }); }
+    h += gr('Equipamento');
+    Object.keys(SLOT).forEach(function(k){
+      var x = a.eq[k], y = b.eq[k]; if (!x && !y) return;
+      var na = nivel(x), nb = nivel(y);
+      h += '<tr><th>' + esc(SLOT[k]) + '</th><td' + (na > nb ? ' class="win"' : '') + '>' + it(x) + '</td><td' + (nb > na ? ' class="win"' : '') + '>' + it(y) + '</td></tr>';
+    });
+    var na = Math.max(a.arc.length, b.arc.length);
+    if (na) { h += gr('Arcanas'); for (var i = 0; i < na; i++) h += '<tr><th>Arcana ' + (i + 1) + '</th><td>' + it(a.arc[i]) + '</td><td>' + it(b.arc[i]) + '</td></tr>'; }
+    h += gr('Asa, pet e Estigmas');
+    h += '<tr><th>Asa</th><td>' + it(a.asa) + '</td><td>' + it(b.asa) + '</td></tr>';
+    function pt(x){ return x ? esc(x.name) + ' <small>Nv. ' + x.level + '</small>' : '<span class="muted">\u2014</span>'; }
+    h += '<tr><th>Pet</th><td>' + pt(a.pet) + '</td><td>' + pt(b.pet) + '</td></tr>';
+    function es(L){ return L.length ? L.map(function(s){ return esc(s.name) + ' <b style="color:var(--gold)">' + s.skillLevel + '</b>'; }).join('<br>') : '<span class="muted">\u2014</span>'; }
+    h += '<tr><th>Estigmas</th><td>' + es(a.es) + '</td><td>' + es(b.es) + '</td></tr>';
+    h += '</tbody></table></div><div class="acts" style="margin-top:12px"><button type="button" class="btn sec" id="pcCL">Copiar link da compara\u00E7\u00E3o</button> <button type="button" class="btn sec" id="pcVA">Ver ficha de ' + esc(a.nome) + '</button> <button type="button" class="btn sec" id="pcVB">Ver ficha de ' + esc(b.nome) + '</button></div></div>';
+    el('pcFicha').innerHTML = h;
+    var hs = '#p=' + A.sv + '-' + encodeURIComponent(A.id) + '&c=' + B.sv + '-' + encodeURIComponent(B.id);
+    try { history.replaceState(null, '', hs); } catch(e) {}
+    el('pcVA').addEventListener('click', function(){ ATUAL = A; ficha(A.d, A.sv, A.id); try { history.replaceState(null, '', '#p=' + A.sv + '-' + encodeURIComponent(A.id)); } catch(e) {} });
+    el('pcVB').addEventListener('click', function(){ ATUAL = B; ficha(B.d, B.sv, B.id); try { history.replaceState(null, '', '#p=' + B.sv + '-' + encodeURIComponent(B.id)); } catch(e) {} });
+    var bl = el('pcCL');
+    bl.addEventListener('click', function(){
+      var u = location.href.split('#')[0] + hs;
+      var feito = function(){ bl.textContent = 'Link copiado!'; setTimeout(function(){ bl.textContent = 'Copiar link da compara\u00E7\u00E3o'; }, 2000); };
+      try { navigator.clipboard.writeText(u).then(feito, function(){ prompt('Copie o link:', u); }); } catch(e) { prompt('Copie o link:', u); }
+    });
+  }
+
+  el('pcF').addEventListener('submit', function(e){ e.preventDefault(); buscar(); });
+  el('pcR').addEventListener('click', function(e){ var b = e.target.closest('[data-id]'); if (b) abrir(b.getAttribute('data-sv'), b.getAttribute('data-id')); });
+  var m = (location.hash || '').match(/p=(\d{4})-([^&]+)/), mc = (location.hash || '').match(/c=(\d{4})-([^&]+)/);
+  if (m && mc) {
+    el('pcFicha').innerHTML = '<div class="card"><div class="msg">Abrindo as duas fichas...</div></div>';
+    pega(API + '/ficha?servidor=' + m[1] + '&id=' + m[2], function(d){ ATUAL = { sv: m[1], id: decodeURIComponent(m[2]), d: d }; MODO = 'b'; abrirB(mc[1], decodeURIComponent(mc[2])); }, function(e){ el('pcFicha').innerHTML = '<div class="card"><div class="msg">' + esc(e) + '</div></div>'; });
+  }
+  else if (m) abrir(m[1], decodeURIComponent(m[2]));
+  else {
+    var mq = (location.hash || '').match(/q=([^&]+)/), ms = (location.hash || '').match(/s=(\d{4})/);
+    if (mq) { el('pcQ').value = decodeURIComponent(mq[1]); if (ms) el('pcS').value = ms[1]; buscar(); }
+  }
+})();
+</script>

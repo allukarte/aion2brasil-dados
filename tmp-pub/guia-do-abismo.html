@@ -1,0 +1,305 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== GUIA DO ABISMO (TEMPORADA 2) - AION 2 BRASIL (01/01/2027) ===== */
+.a2ab {
+  --bg: #05070b; --panel: #0d1117; --line: #222b38;
+  --cyan: #00f2ff; --blue: #4d9bff; --purple: #b46cff; --gold: #ffc23d; --red: #ff4d6d; --green: #39e58c; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2;
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at top, rgba(180,108,255,.16), transparent 50%), linear-gradient(rgba(77,155,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(77,155,255,.03) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.55;
+  border-radius: 14px; padding: 26px 16px 34px; box-sizing: border-box; overflow: hidden;
+}
+.a2ab *, .a2ab *::before, .a2ab *::after { box-sizing: border-box; }
+.a2ab .wrap { max-width: 1060px; margin: 0 auto; }
+.a2ab h2, .a2ab h3, .a2ab .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2ab p { margin: 0 0 10px; }
+.a2ab a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+.a2ab b { color: #fff; }
+.a2ab .muted { color: var(--dim); font-size: 13px; }
+.a2ab ul, .a2ab ol { margin: 6px 0 0; padding-left: 20px; }
+.a2ab li { margin: 4px 0; }
+.a2ab *::first-letter { float: none !important; font-size: inherit !important; line-height: inherit !important; margin: 0 !important; padding: 0 !important; color: inherit !important; font-family: inherit !important; font-weight: inherit !important; background: none !important; }
+
+.a2ab .hero { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(180,108,255,.5); min-height: 270px; display: flex; align-items: flex-end; background: #0b1018 center/cover no-repeat; }
+.a2ab .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.1) 0%, rgba(5,7,11,.55) 45%, rgba(5,7,11,.96) 100%); }
+.a2ab .hero .in { position: relative; padding: 18px; width: 100%; }
+.a2ab .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--purple); border: 1px solid rgba(180,108,255,.6); background: rgba(5,7,11,.6); border-radius: 999px; padding: 4px 12px; margin-bottom: 10px; }
+.a2ab .hero h2 { font-size: 2.6rem; line-height: 1.02; text-transform: uppercase; color: #fff; text-shadow: 0 0 26px rgba(180,108,255,.5); letter-spacing: 3px; }
+.a2ab .hero h2 span { color: var(--purple); }
+.a2ab .hero p { color: #c9d3dd; max-width: 740px; margin: 8px 0 0; }
+.a2ab .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+.a2ab .kv div { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
+.a2ab .kv span { display: block; font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: 1px; }
+.a2ab .kv b { font: 700 1.15rem 'Rajdhani', sans-serif; color: var(--gold); }
+
+.a2ab .nav { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 16px -4px 0; padding: 8px 4px; background: rgba(5,7,11,.92); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.a2ab .nav::-webkit-scrollbar { display: none; }
+.a2ab .nav a { flex: 0 0 auto; font: 700 13px 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2ab .nav a:hover { border-color: var(--purple); color: var(--purple); }
+
+.a2ab .sec { margin-top: 28px; scroll-margin-top: 56px; }
+.a2ab .sec > h3 { font-size: 1.6rem; text-transform: uppercase; color: #fff; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; }
+.a2ab .sec > h3::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(180,108,255,.6), transparent); }
+.a2ab .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.a2ab .card { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; min-width: 0; }
+.a2ab .card .tt { font-size: 1.2rem; color: #fff; margin-bottom: 6px; }
+.a2ab .card.c { border-left: 4px solid var(--c, var(--purple)); }
+.a2ab .tbl { overflow-x: auto; }
+.a2ab table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+.a2ab th, .a2ab td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--txt); }
+.a2ab th { color: var(--dim); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.a2ab .note { border-left: 3px solid var(--blue); background: rgba(77,155,255,.08); border-radius: 0 10px 10px 0; padding: 10px 12px; margin-top: 12px; font-size: 14px; }
+.a2ab .note.warn { border-left-color: var(--orange); background: rgba(255,157,46,.08); }
+.a2ab .note.ok { border-left-color: var(--green); background: rgba(57,229,140,.07); }
+
+.a2ab .live { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+.a2ab .lb { background: rgba(13,17,23,.94); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px; padding: 10px 12px; }
+.a2ab .lb.on { box-shadow: 0 0 0 1px var(--c), 0 0 18px rgba(180,108,255,.25); }
+.a2ab .lb .n { font: 700 1.1rem 'Rajdhani', sans-serif; color: #fff; }
+.a2ab .lb .w { font-size: 12.5px; color: var(--dim); }
+.a2ab .lb .t { font: 700 1.35rem 'Rajdhani', sans-serif; color: var(--c); margin-top: 2px; }
+.a2ab .lb .t small { font: 400 12px 'Segoe UI', sans-serif; color: var(--dim); margin-left: 6px; }
+
+.a2ab .calc { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.a2ab .calc input[type=range] { flex: 1 1 200px; accent-color: #b46cff; }
+.a2ab .calc output { font: 700 1.4rem 'Rajdhani', sans-serif; color: var(--gold); min-width: 90px; }
+.a2ab .bar { height: 10px; background: #0b0f15; border-radius: 6px; overflow: hidden; margin-top: 8px; border: 1px solid var(--line); }
+.a2ab .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--purple), var(--cyan)); }
+.a2ab .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.a2ab .chips span { font-size: 12.5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; background: #0b1018; }
+.a2ab .src { margin-top: 28px; font-size: 12.5px; color: var(--dim); }
+@media (max-width: 560px) { .a2ab .hero h2 { font-size: 1.95rem; } .a2ab .sec > h3 { font-size: 1.35rem; } }
+</style>
+
+<div class="a2ab">
+<div class="wrap">
+
+  <div class="hero" style="background-image:url('https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/arte-atreia-dividida.webp');background-position:center 40%">
+    <div class="in">
+      <span class="tag">Guia · Temporada 2 · Servidor Global</span>
+      <h2>Guia do <span>Abismo</span></h2>
+      <p>Tudo sobre o Abismo de Reshanta na Temporada 2: os três pisos, o Piso Intermediário novo, cercos e chefes com contagem ao vivo, Pedras da Fenda, Pontos do Abismo, chaves do Corredor e a classificação.</p>
+      <div class="kv">
+        <div><span>Piso Inferior</span><b>Nível de item 1.000</b></div>
+        <div><span>Piso Intermediário</span><b>Nível de item 3.000</b></div>
+        <div><span>Tempo grátis</span><b>1 h por semana</b></div>
+        <div><span>Cerco</span><b>Qui e sáb, 21h</b></div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="#ab-pisos">Pisos</a><a href="#ab-meio">Intermediário</a><a href="#ab-agora">Horários</a><a href="#ab-tempo">Tempo e Pedras</a><a href="#ab-pontos">Pontos do Abismo</a><a href="#ab-corr">Corredor</a><a href="#ab-rank">Classificação</a><a href="#ab-dicas">Dicas</a>
+  </nav>
+
+  <div class="sec" id="ab-pisos">
+    <h3>Os pisos do Abismo</h3>
+    <p>O Abismo é a Reshanta, a zona de JxJ entre Elyos e Asmodianos. Todos os pisos pedem <b>nível 45</b>. A Vastidão do Abismo também entra pela janela do Abismo, mas é uma batalha campal solo, com guia próprio.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Piso</th><th>Entrada</th><th>Como é</th><th>Tempo</th></tr></thead>
+      <tbody>
+        <tr><td><b>Piso Inferior</b> (Reshanta do Caos)</td><td>Nível de item 1.000</td><td>Piso com voo, 3 artefatos, Cerco de Artefatos, chefes nível 65. O seu equipamento conta.</td><td>1 h por semana + até 6 Pedras da Fenda do Piso Inferior</td></tr>
+        <tr><td><b>Piso Intermediário</b> (novo, 30/12)</td><td>Nível de item 3.000</td><td>Luta só no chão, sem voo. 3 artefatos e 4 chefes nível 80. O seu equipamento conta.</td><td>1 h por semana + Pedras da Fenda do Piso Intermediário</td></tr>
+        <tr><td><b>Piso Exterior</b> (Reshanta do Caos)</td><td>Nível 45</td><td>Atributos, níveis de skill e de Estigma iguais para todos. Sem artefatos e sem cerco.</td><td>1 h por semana + até 2 Pedras da Fenda do Piso Exterior</td></tr>
+        <tr><td><b>Vastidão do Abismo</b></td><td>Nível de item 1.000</td><td>Cerca de 100 jogadores, todos contra todos, até sobrar um.</td><td>Partidas a cada 30 min · <a href="https://www.aion2brasil.com.br/2026/12/aion-2-guia-vastidao-do-abismo.html">Guia da Vastidão</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="sec" id="ab-meio">
+    <h3>Piso Intermediário</h3>
+    <p>Chegou na atualização de <b>30/12</b>. É o piso de quem já tem equipamento forte: pede <b>nível de item 3.000</b>, e a NC tinha previsto cerca de <b>200 mil de Poder de Combate</b>. Não dá para voar: você anda, plana e usa as correntes de vento.</p>
+    <div class="grid">
+      <div class="card c" style="--c:var(--gold)">
+        <div class="tt">Chefes</div>
+        <ul>
+          <li><b>Senhor Guardião Nahma Furioso</b>: sexta e domingo, 21h.</li>
+          <li><b>Traidor Ducal</b>, <b>Carrasco Dramos</b> e <b>Destruidor Marakha</b>: quinta e sábado, 21h30 (meia hora depois do cerco).</li>
+          <li>Os chefes do Intermediário são nível <b>80</b>; os do Inferior, nível 65.</li>
+        </ul>
+      </div>
+      <div class="card c" style="--c:var(--purple)">
+        <div class="tt">Artefatos e cerco</div>
+        <ul>
+          <li>Cerco de Artefatos toda <b>quinta e sábado às 21h</b>, ao mesmo tempo que o do Piso Inferior.</li>
+          <li>3 artefatos: um no centro (Coração Corroído, onde fica o Dramos), um na floresta ao norte e um no pântano ao sul.</li>
+          <li>Segurar 1, 2 ou 3 artefatos dá <b>+2,5%, +5% ou +7,5%</b> de Pontos do Abismo para a facção.</li>
+        </ul>
+      </div>
+      <div class="card c" style="--c:var(--green)">
+        <div class="tt">O que dá</div>
+        <ul>
+          <li><b>2.000 Pontos do Abismo</b> por Ordem (no Inferior são 1.000).</li>
+          <li>Kinah (vinculado) e Pontos do Abismo por lutar contra a outra facção.</li>
+          <li>Até a manutenção de <b>20/01</b>, o Evento de Impulso do Abismo dá mais Kinah e Pontos no Inferior e no Intermediário.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">Nomes das áreas: só o do centro tem tradução nossa por enquanto; os outros aparecem no jogo e entram aqui quando conferirmos. O Piso Intermediário tem comandos, conquistas e missões próprias.</div>
+    <div class="card" style="margin-top:12px">
+      <div class="tt">Drops do Nahma Furioso</div>
+      <p class="muted" style="margin-bottom:6px">Chance por abate, segundo os dados do cliente coletados pelo MetaBot.</p>
+      <div class="tbl"><table style="min-width:0">
+        <thead><tr><th>Item</th><th>Chance</th></tr></thead>
+        <tbody>
+          <tr><td>Obra-prima: Senhor Guardião Nahma</td><td>25%</td></tr>
+          <tr><td>Estátua Colossal: Senhor Guardião Nahma</td><td>25%</td></tr>
+          <tr><td>Peitoral do Deus Antigo Caído</td><td>25,9% (no Piso Inferior: 12,9%)</td></tr>
+          <tr><td>Equipamento do Senhor Guardião Nahma</td><td>5,2% (peitoral) a 12,2% (anel, brincos, capa, luvas, botas)</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin:8px 0 0">Nomes dos itens em tradução nossa até aparecerem no jogo. Chances: MetaBot. A Obra-prima e a Estátua Colossal vão para o <a href="https://www.aion2brasil.com.br/2026/10/aion-2-guia-do-panteao-estatuas-obras.html">Panteão</a>.</p>
+    </div>
+  </div>
+
+  <div class="sec" id="ab-agora">
+    <h3>Horários do Abismo (ao vivo)</h3>
+    <p class="muted">Horário de Brasília. O servidor da América Latina usa o horário de Brasília, então vale o mesmo horário das notas "21h (PST/CET)". Veja todos no <a href="https://www.aion2brasil.com.br/2026/10/boss-timer.html">Boss Timer</a>.</p>
+    <div class="live" id="ab-live"></div>
+  </div>
+
+  <div class="sec" id="ab-tempo">
+    <h3>Tempo e Pedras da Fenda</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="tt">Quanto tempo você tem</div>
+        <p>Cada piso dá <b>1 hora por semana por personagem</b> (zera na quarta). O tempo que sobrou da semana anterior continua guardado. Cada Pedra da Fenda dá <b>+1 hora</b> no piso dela.</p>
+        <div class="calc"><label for="ab-pd" class="muted">Pedras da Fenda do Intermediário</label><input type="range" id="ab-pd" min="0" max="9" value="0" /><output id="ab-pdo">1 h</output></div>
+        <p class="muted" id="ab-pdt" style="margin-top:6px"></p>
+      </div>
+      <div class="card">
+        <div class="tt">Onde conseguir as Pedras</div>
+        <ul>
+          <li><b>Associação Brisa</b>, por 10.000 Kinah cada: Piso Inferior até <b>6 por semana</b> e Piso Exterior até <b>2 por semana</b> (por servidor). As da Temporada 2 valem até 13/01/2027.</li>
+          <li><b>Piso Intermediário</b>: até <b>6 por semana</b> por servidor na aba Especial da Associação Brisa.</li>
+          <li><b>Conversão de Matéria › Especial › Consumível</b>: projeto novo que cria a Pedra da Fenda do Piso Intermediário.</li>
+          <li><b>Baú de Suporte de Combate</b> (Loja › Evento, 2.027 Kinah, até 20/01): vem com 3 Pedras do Intermediário.</li>
+        </ul>
+        <p class="muted" style="margin:8px 0 0">A Pedra do Piso Inferior não serve no Intermediário.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="ab-pontos">
+    <h3>Pontos do Abismo</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="tt">Como ganhar</div>
+        <ul>
+          <li><b>Ordens</b> do Abismo: 1.000 no Inferior e 2.000 no Intermediário.</li>
+          <li>Derrotar jogadores e monstros no Abismo, e participar do cerco.</li>
+          <li><b>Pedidos de Suprimentos</b> Urgentes e Semanais (a Temporada 2 aumentou os pontos).</li>
+          <li><b>Comerciante de Ordens</b> no Piso Exterior: Ordens que só se completam lá, até 12 por servidor.</li>
+          <li>Artefatos da sua facção: +2,5% a +7,5%.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="tt">Limite semanal</div>
+        <p>Existe limite semanal de Pontos do Abismo. Desde a Temporada 2, <b>depois de bater 100% do limite</b> você continua ganhando <b>5% do valor</b> normal.</p>
+        <p class="muted" style="margin:0">Os Pontos do Abismo não zeram no fim da temporada.</p>
+      </div>
+      <div class="card">
+        <div class="tt">No que gastar (itens novos da Loja do Abismo)</div>
+        <ul>
+          <li>Pedra de Amplificação de Potencial: Abismo (Heroico)</li>
+          <li>Cinto da Luta e o pergaminho para aprimorá-lo (depois vira Único pela Transmutação)</li>
+          <li>Baú de Runa da Dedicação</li>
+          <li>Tribuno (Visual: Conjunto), só para Soldado Classe 1 ou acima</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="ab-corr">
+    <h3>Corredor do Abismo e chaves</h3>
+    <p>Na Temporada 2 o Corredor mudou. Ele não aparece mais nos artefatos: o resultado do cerco dá <b>chaves</b>, e você entra pelo botão <b>"Entrar no Corredor do Abismo"</b> na interface de Artefato, só dentro da fortaleza da sua facção. Lá dentro, as chaves abrem baús, e o tempo é de <b>5 minutos</b>.</p>
+    <div class="tbl"><table style="min-width:0">
+      <thead><tr><th>Resultado do cerco</th><th>Chaves</th></tr></thead>
+      <tbody>
+        <tr><td>Tomou os 3 corredores</td><td><b>6</b></td></tr>
+        <tr><td>Tomou 2, perdeu 1</td><td><b>5</b></td></tr>
+        <tr><td>Tomou 1, perdeu 2</td><td><b>4</b></td></tr>
+        <tr><td>Perdeu os 3</td><td><b>3</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted" style="margin-top:6px">Regra da NC: 2 chaves por corredor tomado e 1 por corredor perdido.</p>
+  </div>
+
+  <div class="sec" id="ab-rank">
+    <h3>Classificação do Abismo</h3>
+    <p>A classificação do Abismo agora vai em <b>metades de 6 semanas</b>: ela zera no meio da temporada. A NC também baixou os Pontos de Classificação que cada patente pede, e paga <b>recompensas semanais</b> depois da manutenção de quarta.</p>
+    <div class="grid">
+      <div class="card" id="ab-meta"></div>
+      <div class="card">
+        <div class="tt">Onde ver</div>
+        <p>A classificação fica na janela do Abismo, dentro do jogo. O site oficial do Global ainda <b>não mostra</b> a classificação do Abismo nem os Pontos do Abismo na ficha do personagem (conferimos em 01/01). Por isso ainda não dá para montar um ranking do LatAm aqui, como fazemos com o <a href="https://www.aion2brasil.com.br/2026/11/ranking-de-cp-do-latam.html">Ranking de CP</a>.</p>
+        <p class="muted" style="margin:0">Quando a NC abrir esse dado, o ranking entra nesta página.</p>
+      </div>
+    </div>
+    <div class="note warn">Quem estiver com saldo negativo de Kinah na hora do cálculo fica de fora das recompensas. A tabela de pontos por patente do Global ainda não foi publicada; as que circulam são da Coreia.</div>
+  </div>
+
+  <div class="sec" id="ab-dicas">
+    <h3>Dicas</h3>
+    <div class="grid">
+      <div class="card"><div class="tt">Antes do cerco</div><p style="margin:0">Guarde horas para quinta e sábado. O cerco e os chefes da meia hora seguinte dão mais pontos que farmar sozinho, e cada artefato da facção aumenta os pontos de todo mundo.</p></div>
+      <div class="card"><div class="tt">Compre as Pedras toda semana</div><p style="margin:0">São 10.000 Kinah cada e o limite é por servidor. Se você joga mais de um personagem no mesmo servidor, divida as Pedras entre eles.</p></div>
+      <div class="card"><div class="tt">Intermediário é no chão</div><p style="margin:0">Sem voo, quem aguenta luta longa ganha espaço. Use as correntes de vento para chegar aos artefatos e leve Pedras Espirituais da Ressurreição.</p></div>
+      <div class="card"><div class="tt">Dissipação de Poder</div><p style="margin:0">Dez minutos depois de começar a luta com um chefe do Abismo, ele fica mais fraco (a Tolerância a Dano cai). Vale insistir.</p></div>
+    </div>
+  </div>
+
+  <p class="src">Fontes: notas oficiais da NC em português de <a href="https://aion2.plaync.com/pt-br/board/update/list" target="_blank" rel="noopener">16/12 e 30/12</a> (Pisos, Pedras da Fenda, Corredor, classificação, Loja do Abismo, chefes e cerco); <a href="https://timesaver.gg/blog/aion-2-middle-abyss" target="_blank" rel="noopener">Timesaver</a> (entrada de nível de item 3.000 vista no cliente, mapa, nível dos chefes e pontos por Ordem); <a href="https://aion.nerfplz.com/guides/abyss/" target="_blank" rel="noopener">nerfplz</a>; chances de drop: MetaBot. Conferido em 01/01/2027. Os dados ficam guardados no repositório aion2brasil-dados.</p>
+
+</div>
+</div>
+
+<script>
+(function () {
+  var SRV = -3;
+  function srvAt(now, addDays, h, m) { var s = new Date(now + SRV * 36e5); s.setUTCDate(s.getUTCDate() + addDays); s.setUTCHours(h, m, 0, 0); return s.getTime() - SRV * 36e5; }
+  function prox(now, dias, h, m) { var best = null; for (var a = -1; a <= 8; a++) { var t = srvAt(now, a, h, m), d = new Date(t + SRV * 36e5).getUTCDay(); if (dias.indexOf(d) >= 0 && t + 30 * 6e4 > now && (best === null || t < best)) best = t; } return best; }
+  var DIAS = ['domingo', 'segunda', 'ter\u00E7a', 'quarta', 'quinta', 'sexta', 's\u00E1bado'];
+  var AB = [
+    ['Cerco de Artefatos', 'Inferior e Intermedi\u00E1rio \u00B7 qui e s\u00E1b 21h', '#b46cff', [4, 6], 21, 0],
+    ['Ducal, Dramos e Marakha', 'Intermedi\u00E1rio \u00B7 qui e s\u00E1b 21h30', '#ffc23d', [4, 6], 21, 30],
+    ['Executores Argo, Kairah e Tamasa', 'Inferior \u00B7 qui e s\u00E1b 21h30', '#c06bff', [4, 6], 21, 30],
+    ['Nahma Furioso', 'Intermedi\u00E1rio \u00B7 sex e dom 21h', '#ff6b9d', [0, 5], 21, 0],
+    ['Senhor Guardi\u00E3o Nahma', 'Inferior \u00B7 sex e dom 21h', '#ff4d6d', [0, 5], 21, 0]
+  ];
+  function dur(ms) { var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3); return (d ? d + 'd ' : '') + (d || h ? h + 'h ' : '') + m + 'min' + (d ? '' : ' ' + s + 's'); }
+  function live() {
+    var now = Date.now(), box = document.getElementById('ab-live');
+    var L = AB.map(function (a) { return { a: a, t: prox(now, a[3], a[4], a[5]) }; }).sort(function (x, y) { return x.t - y.t; });
+    box.innerHTML = L.map(function (o) {
+      var a = o.a, on = now >= o.t && now < o.t + 30 * 6e4, dt = new Date(o.t + SRV * 36e5);
+      var quando = DIAS[dt.getUTCDay()] + ', ' + ('0' + dt.getUTCHours()).slice(-2) + ':' + ('0' + dt.getUTCMinutes()).slice(-2);
+      return '<div class="lb' + (on ? ' on' : '') + '" style="--c:' + a[2] + '"><div class="n">' + a[0] + '</div><div class="w">' + a[1] + '</div><div class="t">' + (on ? 'AGORA' : dur(o.t - now)) + '<small>' + quando + '</small></div></div>';
+    }).join('');
+  }
+  live(); setInterval(live, 1000);
+
+  var META = [['Temporada 2, 1\u00AA metade', '2026-12-16T07:00:00Z', '2027-01-27T07:00:00Z'], ['Temporada 2, 2\u00AA metade', '2027-01-27T07:00:00Z', '2027-03-10T07:00:00Z']];
+  function meta() {
+    var now = Date.now(), el = document.getElementById('ab-meta'), m = null;
+    for (var i = 0; i < META.length; i++) if (now < Date.parse(META[i][2])) { m = META[i]; break; }
+    if (!m) { el.innerHTML = '<div class="tt">Classifica\u00E7\u00E3o</div><p>A Temporada 2 acabou. Confira a nova temporada nas notas da NC.</p>'; return; }
+    var a = Date.parse(m[1]), b = Date.parse(m[2]), p = Math.max(0, Math.min(100, (now - a) / (b - a) * 100));
+    el.innerHTML = '<div class="tt">' + m[0] + '</div><p style="margin:0">' + (now < a ? 'Come\u00E7a em ' : 'Zera em ') + '<b>' + dur((now < a ? a : b) - now) + '</b></p><div class="bar"><i style="width:' + p.toFixed(1) + '%"></i></div>' +
+      '<div class="chips"><span>1\u00AA metade: 16/12 a 27/01</span><span>2\u00AA metade: 27/01 a 10/03</span></div>';
+  }
+  meta(); setInterval(meta, 60000);
+
+  var r = document.getElementById('ab-pd'), o = document.getElementById('ab-pdo'), t = document.getElementById('ab-pdt');
+  function calc() {
+    var n = +r.value || 0; o.textContent = (1 + n) + ' h';
+    t.textContent = n ? 'Com ' + n + ' Pedra' + (n > 1 ? 's' : '') + ', s\u00E3o ' + (1 + n) + ' horas no Piso Intermedi\u00E1rio nesta semana. ' + (n > 6 ? 'Mais de 6 s\u00F3 com a Convers\u00E3o de Mat\u00E9ria ou o ba\u00FA de evento.' : '') : 'Sem Pedras, s\u00F3 a 1 hora gr\u00E1tis da semana.';
+    try { localStorage.setItem('a2ab-v1', JSON.stringify({ pd: n })); } catch (e) {}
+  }
+  try { var g = JSON.parse(localStorage.getItem('a2ab-v1') || '{}'); if (g.pd != null) r.value = g.pd; } catch (e) {}
+  r.addEventListener('input', calc); calc();
+})();
+</script>
