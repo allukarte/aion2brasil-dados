@@ -1,0 +1,71 @@
+<!--
+  Convite para comentar e compartilhar, no fim de cada postagem e página.
+  Como instalar: Blogger > Layout > Adicionar um gadget (barra lateral) > HTML/JavaScript > colar este bloco inteiro.
+  O gadget em si não mostra nada na barra lateral: o script põe o quadro no fim do texto da postagem, antes dos comentários.
+  Redes: preencher REDES abaixo (deixe vazio o que não tiver).
+-->
+<style>
+.a2cv { margin: 28px 0 8px; padding: 18px 18px 16px; border-radius: 14px; border: 1px solid #222b38; border-left: 4px solid #00f2ff;
+  background: linear-gradient(135deg, rgba(0,242,255,.07), rgba(180,108,255,.06)), #0d1117; color: #e6edf3;
+  font: 15px/1.5 'Segoe UI', Arial, sans-serif; text-align: left; box-sizing: border-box; width: auto; max-width: 100%; clear: both; }
+.a2cv-tt { display: block; font: 700 20px/1.2 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: #fff; margin-bottom: 4px; }
+.a2cv p { margin: 0 0 12px; color: #9aa6b2; }
+.a2cv-bt { display: flex; flex-wrap: wrap; gap: 8px; }
+.a2cv-bt a, .a2cv-bt button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font: 700 14px 'Segoe UI', Arial, sans-serif;
+  cursor: pointer; text-decoration: none; border: 1px solid #2e3847; background: #111823; color: #e6edf3; }
+.a2cv-bt .pri { background: #00f2ff; border-color: #00f2ff; color: #05070b; }
+.a2cv-bt a:hover, .a2cv-bt button:hover { filter: brightness(1.15); }
+@keyframes a2cvPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(0,242,255,0); } 30% { box-shadow: 0 0 0 4px rgba(0,242,255,.55); } }
+.a2cv-alvo { border-radius: 12px; animation: a2cvPulse 1.2s ease 2; }
+.a2cv-ok { font-size: 13px; color: #39e58c; margin-left: 4px; align-self: center; }
+</style>
+<script>
+(function () {
+  /* Redes do site: [rotulo, link]. Vazio = nao aparece. */
+  var REDES = [
+    // ['Instagram', 'https://www.instagram.com/...'],
+    // ['TikTok', 'https://www.tiktok.com/@...']
+  ];
+  function poe() {
+    var b = document.body;
+    if (!b || !/\bitem-view\b|\bstatic-page\b/.test(b.className)) return;
+    if (document.querySelector('.a2cv')) return;
+    var corpo = document.querySelector('.post-body');
+    if (!corpo) return;
+    var temCom = !!document.getElementById('comments');
+    var box = document.createElement('div');
+    box.className = 'a2cv';
+    box.innerHTML =
+      '<span class="a2cv-tt">\uD83D\uDCAC Ficou com d\u00FAvida?</span>' +
+      '<p>Pergunte nos coment\u00E1rios: eu leio todos. Viu algo diferente no jogo? Avise tamb\u00E9m, que o guia \u00E9 atualizado. \u00C9 s\u00F3 escrever na caixa de coment\u00E1rios logo abaixo.</p>' +
+      '<div class="a2cv-bt">' +
+      (temCom ? '<a class="pri" href="#comments">\u270D\uFE0F Comentar</a>' : '') +
+      '<button type="button" class="a2cv-sh">\uD83D\uDD17 Compartilhar</button>' +
+      REDES.filter(function (r) { return r[1]; }).map(function (r) {
+        return '<a href="' + r[1] + '" target="_blank" rel="noopener">' + r[0] + '</a>';
+      }).join('') +
+      '<span class="a2cv-ok" hidden>Link copiado!</span></div>';
+    /* dentro do .post-body: fica com a mesma largura do texto da postagem */
+    corpo.appendChild(box);
+    var bc = box.querySelector('a.pri');
+    if (bc) bc.onclick = function (ev) {
+      /* desce ate a caixa de escrever o comentario e pisca a borda dela */
+      var alvo = document.querySelector('#comments .comment-form') || document.getElementById('comments');
+      if (!alvo) return;
+      ev.preventDefault();
+      try { alvo.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { alvo.scrollIntoView(); }
+      alvo.classList.remove('a2cv-alvo'); void alvo.offsetWidth; alvo.classList.add('a2cv-alvo');
+    };
+    box.querySelector('.a2cv-sh').onclick = function () {
+      var url = location.href.split('#')[0].split('?')[0], ok = box.querySelector('.a2cv-ok');
+      try {
+        if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+      } catch (e) {}
+      try {
+        navigator.clipboard.writeText(url).then(function () { ok.hidden = false; setTimeout(function () { ok.hidden = true; }, 2500); });
+      } catch (e) { window.prompt('Copie o link:', url); }
+    };
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', poe); else poe();
+})();
+</script>
