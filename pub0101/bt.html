@@ -1,0 +1,380 @@
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== CHEFES - AION 2 BRASIL ===== */
+.a2f {
+  --bg: #05070b; --panel: #0d1117; --panel2: #0b1018; --line: #222b38;
+  --cyan: #00f2ff; --acc: #ff4d6d; --el: #eab308; --as: #818cf8; --ab: #c06bff; --red: #ff4d6d; --green: #39e58c; --gold: #ffc23d; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2; --faint: #5b6673;
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at top, rgba(255,77,109,.13), transparent 55%), radial-gradient(ellipse at bottom, rgba(192,107,255,.08), transparent 55%), linear-gradient(rgba(255,77,109,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,77,109,.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.55;
+  border-radius: 14px; padding: 22px 18px 34px; box-sizing: border-box; overflow: hidden;
+}
+.a2f *, .a2f *::before, .a2f *::after { box-sizing: border-box; }
+.a2f .wrap { max-width: 1080px; margin: 0 auto; }
+.a2f h2, .a2f h3, .a2f .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2f p { margin: 0 0 10px; }
+.a2f a { color: var(--acc); text-decoration: none; font-weight: 600; }
+.a2f a:hover { text-decoration: underline; }
+.a2f b { color: #fff; }
+.a2f ul { margin: 6px 0 10px; padding-left: 20px; }
+.a2f li { margin-bottom: 4px; }
+.a2f .muted { color: var(--dim); font-size: 13px; }
+.a2f button { font-family: inherit; }
+.a2f table { width: 100%; border-collapse: collapse; font-size: 13.5px; color: var(--txt); font-family: inherit; line-height: 1.4; }
+.a2f th, .a2f td { padding: 7px 8px; border-bottom: 1px solid #18202b; text-align: left; vertical-align: middle; }
+.a2f th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .8px; color: var(--dim); background: #0f1620; }
+.a2f td.r, .a2f th.r { text-align: right; white-space: nowrap; }
+.a2f td.c, .a2f th.c { text-align: center; }
+.a2f .tw { overflow-x: auto; }
+
+.a2f .banner { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #000; margin-bottom: 14px; }
+.a2f .banner img { display: block; width: 100%; max-height: 280px; object-fit: cover; }
+.a2f .hero { text-align: center; padding: 6px 10px 4px; }
+.a2f .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--acc); border: 1px solid var(--acc); border-radius: 999px; padding: 4px 12px; margin-bottom: 10px; }
+.a2f .hero h2 { font-family: 'Cinzel', 'Rajdhani', serif; font-size: 2.5rem; line-height: 1.05; text-transform: uppercase; color: #fff; text-shadow: 0 0 24px rgba(255,77,109,.5); letter-spacing: 3px; }
+.a2f .hero h2 span { color: var(--acc); }
+.a2f .hero p { color: var(--dim); max-width: 740px; margin: 10px auto 0; }
+.a2f .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 16px 0 4px; }
+.a2f .bigbtn { display: inline-flex; align-items: center; gap: 10px; font: 700 15px 'Segoe UI', sans-serif; color: #000 !important; background: linear-gradient(135deg, var(--acc), var(--cyan)); border-radius: 12px; padding: 14px 26px; text-transform: uppercase; letter-spacing: .5px; box-shadow: 0 10px 24px rgba(255,77,109,.25); transition: transform .15s, box-shadow .2s; }
+.a2f .bigbtn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(255,77,109,.45); text-decoration: none; }
+.a2f .bigbtn small { display: block; font-size: 11px; font-weight: 600; text-transform: none; letter-spacing: 0; opacity: .8; }
+.a2f .ghost { display: inline-flex; align-items: center; gap: 8px; font: 700 13.5px 'Segoe UI', sans-serif; color: var(--txt) !important; background: #111823; border: 1px solid var(--line); border-radius: 12px; padding: 13px 18px; }
+.a2f .ghost:hover { border-color: var(--acc); text-decoration: none; }
+.a2f .facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 14px; }
+.a2f .f { background: #111823; border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; }
+.a2f .f b { display: block; font: 700 1.55rem 'Rajdhani', sans-serif; color: var(--acc); line-height: 1.1; }
+.a2f .f small { font-size: 11.5px; color: var(--dim); }
+
+/* Abas */
+.a2f .tabs { position: sticky; top: 0; z-index: 6; display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 14px; padding: 8px; background: rgba(5,7,11,.95); border: 1px solid var(--line); border-radius: 14px; }
+.a2f .tab { flex: 1 1 auto; text-align: center; font: 700 13px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; cursor: pointer; white-space: nowrap; }
+.a2f .tab:hover { border-color: var(--acc); color: #fff; }
+.a2f .tab.on { color: #fff; border-color: var(--acc); background: rgba(255,77,109,.16); }
+.a2f .pane { display: none; animation: a2fIn .25s ease; }
+.a2f .pane.on { display: block; }
+@keyframes a2fIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.a2f .ph { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.a2f .ph .pi { width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; background: rgba(255,77,109,.15); border: 1px solid var(--acc); flex: 0 0 auto; }
+.a2f .ph h3 { font-size: 1.6rem; text-transform: uppercase; color: #fff; }
+.a2f .ph small { display: block; font-family: 'Segoe UI', sans-serif; letter-spacing: 0; font-size: 13px; color: var(--dim); text-transform: none; font-weight: 400; }
+.a2f .card { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.a2f .card .tt { font-size: 1.15rem; color: #fff; margin-bottom: 8px; }
+.a2f .card p:last-child { margin-bottom: 0; }
+.a2f .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.a2f .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.a2f .mt { margin-top: 12px; }
+.a2f .note { border-left: 3px solid var(--acc); background: rgba(255,77,109,.07); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 13.5px; margin: 12px 0; }
+.a2f .note.warn { border-color: var(--orange); background: rgba(255,157,46,.08); }
+.a2f .btn { font: 700 12.5px 'Segoe UI', sans-serif; color: var(--txt) !important; background: #111823; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; cursor: pointer; display: inline-block; text-decoration: none !important; }
+.a2f .btn:hover { border-color: var(--acc); color: var(--acc) !important; }
+.a2f .btn.pri { border-color: var(--acc); color: var(--acc) !important; background: rgba(255,77,109,.1); }
+
+/* Atlas */
+.a2f .atlas { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; align-items: start; }
+.a2f .mapbox { background: radial-gradient(ellipse at center, #10172a, #05070b 75%); border: 1px solid var(--line); border-radius: 16px; padding: 8px; }
+.a2f .mapbox svg { display: block; width: 100%; height: auto; }
+.a2f .rg { cursor: pointer; outline: none; }
+.a2f .rg path { stroke-width: 2; transition: fill-opacity .2s, stroke-width .2s; fill-opacity: .22; }
+.a2f .rg:hover path { fill-opacity: .4; }
+.a2f .rg.on path { fill-opacity: .55; stroke-width: 3.5; }
+.a2f .rg.lock path { stroke-dasharray: 6 5; fill-opacity: .08; }
+.a2f .rg text { font: 700 15px 'Rajdhani', sans-serif; letter-spacing: 1px; fill: #fff; pointer-events: none; text-anchor: middle; }
+.a2f .rg text.s { font: 600 11px 'Segoe UI', sans-serif; letter-spacing: 0; fill: #c9d1d9; }
+.a2f .zl { font: 700 12px 'Cinzel', serif; letter-spacing: 3px; text-anchor: middle; }
+.a2f .rinfo { position: sticky; top: 70px; border-top: 3px solid var(--rc); }
+.a2f .rinfo .tt { font-size: 1.6rem; }
+.a2f .rinfo .sub { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .7px; color: var(--rc); margin-bottom: 8px; }
+.a2f .kp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 10px 0; }
+.a2f .kp div { background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 7px 4px; text-align: center; }
+.a2f .kp b { display: block; font: 700 1.25rem 'Rajdhani', sans-serif; color: var(--rc); line-height: 1.1; }
+.a2f .kp small { font-size: 10.5px; color: var(--dim); }
+.a2f .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.a2f .rpick { display: none; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+
+/* Sub-regioes */
+.a2f .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.a2f .fb { font: 700 12.5px 'Segoe UI', sans-serif; color: var(--txt); background: #111823; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; cursor: pointer; }
+.a2f .fb:hover { border-color: var(--acc); }
+.a2f .fb.on { border-color: var(--acc); color: var(--acc); background: rgba(255,77,109,.1); }
+.a2f .fb.el.on { border-color: var(--el); color: var(--el); background: rgba(234,179,8,.1); }
+.a2f .fb.as.on { border-color: var(--as); color: var(--as); background: rgba(129,140,248,.1); }
+.a2f .lvin { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dim); }
+.a2f .lvin input { width: 64px; height: 34px; border-radius: 8px; background: #0b1018; border: 1px solid var(--line); color: #fff; font: 700 16px 'Rajdhani', sans-serif; text-align: center; outline: none; }
+.a2f .lvin input:focus { border-color: var(--acc); }
+.a2f input[type=search] { flex: 1 1 200px; font: 14px 'Segoe UI', sans-serif; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; outline: none; }
+.a2f input[type=search]:focus { border-color: var(--acc); }
+.a2f tr.lv td { background: rgba(57,229,140,.07); }
+.a2f tr.lv td:first-child { box-shadow: inset 3px 0 0 var(--green); }
+.a2f tr.dn td { opacity: .5; }
+.a2f tr.dn td:first-child, .a2f tr.dn td:last-child { opacity: 1; }
+.a2f .ck { width: 20px; height: 20px; accent-color: #39e58c; cursor: pointer; }
+.a2f .bar { height: 8px; background: #0b0f16; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; min-width: 60px; }
+.a2f .bar i { display: block; height: 100%; background: var(--acc); }
+.a2f .sumrow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+.a2f .sumrow div { background: #0b1018; border: 1px solid var(--line); border-radius: 12px; padding: 9px; text-align: center; }
+.a2f .sumrow b { display: block; font: 700 1.4rem 'Rajdhani', sans-serif; color: var(--acc); }
+.a2f .sumrow small { font-size: 11.5px; color: var(--dim); }
+.a2f .tag2 { display: inline-block; font: 700 10px 'Segoe UI', sans-serif; padding: 1px 6px; border-radius: 4px; border: 1px solid #3a4350; color: var(--dim); margin-left: 4px; }
+
+/* Coletaveis */
+.a2f .cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.a2f .col { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 14px; padding: 12px 14px; }
+.a2f .col .ic { font-size: 26px; line-height: 1; }
+.a2f .col .tt { font-size: 1.15rem; color: #fff; margin: 6px 0 2px; }
+.a2f .col .n { font: 700 1.3rem 'Rajdhani', sans-serif; color: var(--c); }
+.a2f .col p { font-size: 13.5px; margin: 6px 0 0; }
+
+/* Mapas */
+.a2f .maps { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.a2f .mp { position: relative; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+.a2f .mp.best { border-color: var(--acc); box-shadow: 0 0 24px rgba(255,77,109,.18); }
+.a2f .mp .rib { position: absolute; top: -10px; right: 12px; font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: .6px; text-transform: uppercase; background: var(--acc); color: #000; border-radius: 6px; padding: 3px 9px; }
+.a2f .mp .tt { font-size: 1.3rem; color: #fff; }
+.a2f .mp .for { font-size: 12.5px; font-weight: 700; color: var(--acc); }
+.a2f .mp ul { font-size: 13px; margin: 2px 0 6px; }
+.a2f .mp .bt { margin-top: auto; }
+.a2f .yes { color: var(--green); font-weight: 700; }
+.a2f .no { color: var(--faint); }
+.a2f .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.a2f .steps li { counter-increment: s; position: relative; padding: 9px 12px 9px 46px; background: #0b1018; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 6px; font-size: 14px; }
+.a2f .steps li::before { content: counter(s); position: absolute; left: 10px; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--acc); color: #000; font: 700 14px 'Rajdhani', sans-serif; display: flex; align-items: center; justify-content: center; }
+.a2f kbd { font: 700 11.5px 'Segoe UI', sans-serif; background: #1a2230; border: 1px solid #2f3a4a; border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: #fff; }
+
+.a2f .foot { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--dim); }
+.a2f .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: #111823; border: 1px solid var(--acc); color: var(--txt); border-radius: 10px; padding: 9px 16px; font-size: 13px; opacity: 0; transition: .25s; pointer-events: none; z-index: 10000; }
+.a2f .toast.show { opacity: 1; transform: translateX(-50%); }
+
+@media (max-width: 860px) {
+  .a2f .tabs { position: static; display: grid; grid-template-columns: 1fr 1fr; }
+  .a2f .tab { white-space: normal; padding: 10px 8px; }
+  .a2f { padding: 16px 10px 28px; font-size: 14.5px; }
+  .a2f .hero h2 { font-size: 1.8rem; letter-spacing: 1.5px; }
+  .a2f .facts { grid-template-columns: repeat(2, 1fr); }
+  .a2f .g2, .a2f .g3, .a2f .atlas { grid-template-columns: 1fr; }
+  .a2f .rinfo { position: static; }
+  .a2f .sumrow { grid-template-columns: 1fr 1fr; }
+  .a2f .bigbtn { width: 100%; justify-content: center; }
+  .a2f .ghost { flex: 1 1 45%; justify-content: center; }
+  .a2f .hide-m { display: none; }
+}
+</style>
+<style>
+.a2f .live { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.a2f .lb { position: relative; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 14px; padding: 12px 14px; }
+.a2f .lb.on { background: color-mix(in srgb, var(--c) 12%, rgba(13,17,23,.92)); border-color: var(--c); box-shadow: 0 0 20px color-mix(in srgb, var(--c) 30%, transparent); }
+.a2f .lb .ty { font: 700 10.5px 'Segoe UI', sans-serif; letter-spacing: .8px; text-transform: uppercase; color: var(--c); }
+.a2f .lb .nm { font: 700 1.2rem 'Rajdhani', sans-serif; letter-spacing: .4px; color: #fff; margin: 2px 0; }
+.a2f .lb .cd { font: 700 1.9rem 'Rajdhani', sans-serif; color: #fff; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.a2f .lb.on .cd { color: var(--c); }
+.a2f .lb .wh { font-size: 12.5px; color: var(--dim); }
+.a2f .lb .dot { position: absolute; top: 12px; right: 12px; width: 9px; height: 9px; border-radius: 50%; background: #2c3644; }
+.a2f .lb.on .dot { background: var(--green); box-shadow: 0 0 10px var(--green); animation: a2fP 1.4s infinite; }
+@keyframes a2fP { 50% { opacity: .35; } }
+.a2f .bt { width: 100%; border-collapse: collapse; }
+.a2f .bt td, .a2f .bt th { vertical-align: middle; }
+.a2f .bt tr.up td { background: rgba(57,229,140,.08); }
+.a2f .bt tr.up .st { color: var(--green); }
+.a2f .bt tr.soon td { background: rgba(255,194,61,.07); }
+.a2f .bt tr.soon .st { color: var(--gold); }
+.a2f .bt tr.elite td:first-child { box-shadow: inset 3px 0 0 var(--gold); }
+.a2f .bn b { display: block; font-size: 14px; }
+.a2f .bn small { display: block; font-size: 11.5px; color: var(--dim); }
+.a2f .rsp { font: 700 1rem 'Rajdhani', sans-serif; white-space: nowrap; }
+.a2f .st { font: 700 1.05rem 'Rajdhani', sans-serif; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.a2f .st small { display: block; font: 600 11px 'Segoe UI', sans-serif; color: var(--dim); }
+.a2f .kb { font: 700 12px 'Segoe UI', sans-serif; color: #000; background: var(--acc); border: none; border-radius: 8px; padding: 7px 10px; cursor: pointer; white-space: nowrap; }
+.a2f .kb.ghost { color: var(--dim); background: #111823; border: 1px solid var(--line); }
+.a2f .lvb { display: inline-block; font: 700 10.5px 'Segoe UI', sans-serif; padding: 1px 6px; border-radius: 5px; border: 1px solid #3a4350; color: var(--dim); margin-left: 4px; }
+.a2f .lvb.e { color: var(--gold); border-color: rgba(255,194,61,.5); }
+.a2f .ecard { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.a2f .ec { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: 14px; padding: 12px 14px; }
+.a2f .ec .ic { font-size: 30px; line-height: 1; }
+.a2f .ec .tt { font-size: 1.2rem; color: #fff; margin: 6px 0 2px; }
+.a2f .ec p { font-size: 13.5px; margin: 6px 0 0; }
+.a2f .opt { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 13px; color: var(--dim); }
+.a2f .opt label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.a2f .opt input[type=checkbox] { accent-color: #ff4d6d; width: 17px; height: 17px; }
+@media (max-width: 860px) { .a2f .hide-m { display: none; } .a2f .kb { padding: 7px 8px; } }
+</style>
+
+<div class="a2f">
+<div class="wrap">
+  <div class="hero">
+    <div class="tag">Aion 2 · Servidor Global</div>
+    <h2>Rastreador de <span>Chefes</span></h2>
+    <p>Os chefes do Abismo com contagem ao vivo e os 48 chefes de campo de Verteron e Altgard. Toque em “Matei” quando derrotar um chefe e a página conta quando ele volta. Horários de Brasília.</p>
+    <div class="facts">
+      <div class="f"><b>48</b><small>chefes de campo</small></div>
+      <div class="f"><b>8</b><small>do Abismo com horário</small></div>
+      <div class="f"><b id="a2f-f-up">—</b><small>já nasceram (seus)</small></div>
+      <div class="f"><b id="a2f-f-tr">0</b><small>que você está rastreando</small></div>
+      <div class="f"><b id="a2f-brt">--:--</b><small>agora em Brasília</small></div>
+    </div>
+  </div>
+
+  <div class="tabs" id="a2f-tabs"></div>
+
+  <section class="pane" data-p="abismo">
+    <div class="ph"><div class="pi">⚔️</div><h3>Chefes do Abismo<small>Reshanta Inferior e Piso Intermediário · o servidor da América Latina usa o horário de Brasília</small></h3></div>
+    <div class="live" id="a2f-live"></div>
+    <div class="card mt">
+      <div class="tt">📅 Agenda da semana (Brasília)</div>
+      <div class="tw"><table id="a2f-week"></table></div>
+    </div>
+    <div class="g2 mt">
+      <div class="card"><div class="tt">🎁 Recompensas</div><ul><li><b>Vigilante Kairah:</b> três tipos de Pedra de Refino (garantido) e 43,4% de chance de Essência de Balaur.</li><li><b>Senhor Guardião Nahma:</b> Pedras de Refino (garantido) e 25% de chance de Estátua Colossal e de Obra-prima.</li><li>Os Executores aparecem depois do cerco do Abismo, na quinta e no sábado.</li><li><b>Piso Intermediário</b> (desde 30/12): nível 45 e nível de item 3.000, 1 hora por semana. Traidor Ducal, Carrasco Dramos e Destruidor Marakha nascem meia hora depois do cerco.</li></ul></div>
+      <div class="card"><div class="tt">💡 Dicas</div><ul><li>Os chefes do Abismo são de nível 65: vá em grupo ou com a sua legião.</li><li>No coreano, eles saem do mapa 30 minutos depois de nascer. Chegue cedo.</li><li>O cerco é PvP: a outra facção também vai estar lá.</li></ul><p><a href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Abismo na Temporada 2 ›</a></p></div>
+    </div>
+  </section>
+
+  <section class="pane" data-p="campo">
+    <div class="ph"><div class="pi">🏔️</div><h3>Chefes de campo<small>No jogo: Mapa › Exploração › Monstro Único de Campo. Renascem um tempo depois de morrer. Toque em “Matei” e acompanhe.</small></h3></div>
+    <div class="filters">
+      <button type="button" class="fb el" data-rg="ver">☀️ Verteron (Elyos)</button>
+      <button type="button" class="fb as" data-rg="alt">🌙 Altgard (Asmodianos)</button>
+      <input type="search" id="a2f-q" placeholder="Buscar chefe ou local">
+    </div>
+    <div class="filters">
+      <span class="muted">Ordenar:</span>
+      <button type="button" class="fb" data-so="next">Próximo a nascer</button>
+      <button type="button" class="fb" data-so="rsp">Tempo de renascer</button>
+      <button type="button" class="fb" data-so="lv">Nível</button>
+      <button type="button" class="fb" data-so="nm">Nome</button>
+    </div>
+    <div class="opt"><label><input type="checkbox" id="a2f-snd"> 🔔 Tocar um aviso quando um chefe rastreado nascer (com a página aberta)</label><button type="button" class="btn" id="a2f-clr">Limpar tudo</button></div>
+    <div class="card mt" style="padding:6px 8px"><div class="tw"><table class="bt" id="a2f-tab"></table></div></div>
+    <p class="muted mt">“Matei” marca a hora da morte agora; “−5 min” ajusta se você matou um pouco antes. Os tempos de renascimento são os observados pela comunidade no global (Aion2Atlas) e podem variar: confira no jogo em <b>Mapa › Exploração › Monstro Único de Campo</b>, que mostra o tempo restante e a distância de cada um. Fica salvo só no seu navegador.</p>
+  </section>
+
+  <section class="pane" data-p="elite">
+    <div class="ph"><div class="pi">👑</div><h3>Chefes de elite<small>Os que valem a viagem: nível 48 e 51, com baú de saque garantido</small></h3></div>
+    <div class="ecard">
+      <div class="ec"><div class="ic">🗡️</div><div class="tt">Dartan do Silêncio</div><div class="muted">Nível 48 · Herói · renasce em 6 h</div><p>📍 Verteron: Sul do Planalto de Altamia · Altgard: Floresta da Purificação</p><p>🎁 Baú de Saque de Dartan garantido: peças de conjunto Único, Pedras de Refino e 25% de chance de Obra-prima.</p></div>
+      <div class="ec"><div class="ic">👻</div><div class="tt">Dominador das Almas Kashapa</div><div class="muted">Nível 48 · Herói · renasce em 6 h</div><p>📍 Verteron: Leste do Planalto de Altamia · Altgard: Jazida de Fafnite</p><p>🎁 Baú de Saque de Kashapa garantido: equipamento Único, Pedras de Mana, materiais de refino e 25% de chance de Obra-prima.</p></div>
+      <div class="ec"><div class="ic">🛡️</div><div class="tt">Brigadeiro Lagta</div><div class="muted">Nível 48 · Herói · renasce em 11 h</div><p>📍 Verteron: Plantação de Drana · Altgard: Fortaleza de Lagta</p><p>🎁 Baú de Saque de Lagta garantido: conjunto de armadura e acessório e 25% de chance de Obra-prima.</p></div>
+      <div class="ec"><div class="ic">🏝️</div><div class="tt">Gartua</div><div class="muted">Nível 51 · renasce em 11 h</div><p>📍 Verteron: Gartua da Eternidade, na Ilha da Eternidade · Altgard: Gartua Imortal, na Ilha Imortal</p><p>🪽 As ilhas são áreas de voo: chegue com o Poder de Voo cheio.</p></div>
+    </div>
+    <div class="note">Os chefes de elite estão marcados com uma faixa dourada na lista de chefes de campo.</div>
+  </section>
+
+  <div class="foot">
+    Horários do Abismo: <a href="https://kisk.app/timers/la" target="_blank" rel="noopener">kisk.app</a> (lutas registradas nos servidores da América Latina). Piso Intermediário: notas oficiais da atualização de 30/12 (quinta e sábado 21h30; sexta e domingo 21h, no horário do servidor). Chefes de campo e renascimento: Aion2Atlas (observado pela comunidade no global), níveis: Wikily. Nomes em português: <a href="https://metabot.gg/pt_BR/aion-2/bosses" target="_blank" rel="noopener">MetaBot</a>. Outros timers: <a href="https://www.aion2brasil.com.br/2026/02/spacetime-rift-timer.html">Fenda Espaço-Temporal</a> · <a href="https://www.aion2brasil.com.br/2026/02/shugo-festival.html">Shugo Festa</a>.<br>
+    Aion 2 Brasil · <a href="https://www.aion2brasil.com.br/">aion2brasil.com.br</a>
+  </div>
+  <div class="toast" id="a2f-toast"></div>
+</div>
+</div>
+
+<script>
+//<![CDATA[
+(function () {
+  var root = document.querySelector('.a2f');
+  if (!root) return;
+  function $(s) { return root.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(root.querySelectorAll(s)); }
+  function toast(m) { var t = $('#a2f-toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove('show'); }, 2200); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function norm(s) { s = String(s).toLowerCase(); return s.normalize ? s.normalize('NFD').replace(/[\u0300-\u036F]/g, '') : s; }
+  function p2(n) { return (n < 10 ? '0' : '') + n; }
+  var SRV = -3, BRT = -3; /* o servidor da America Latina usa o horario de Brasilia */
+  function brt(ms) { var d = new Date(ms + BRT * 36e5); return p2(d.getUTCHours()) + ':' + p2(d.getUTCMinutes()); }
+  var DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 's\u00E1b'];
+  function brtD(ms) { var d = new Date(ms + BRT * 36e5); return DIAS[d.getUTCDay()] + ' ' + p2(d.getUTCDate()) + '/' + p2(d.getUTCMonth() + 1) + ' ' + brt(ms); }
+  function left(ms) { if (ms <= 0) return '00:00:00'; var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3); return (d ? d + 'd ' : '') + p2(h) + ':' + p2(m) + ':' + p2(s); }
+  function srvAt(now, addDays, h, m) { var s = new Date(now + SRV * 36e5); s.setUTCDate(s.getUTCDate() + addDays); s.setUTCHours(h, m, 0, 0); return s.getTime() - SRV * 36e5; }
+  function nextWeekly(now, days, h, m) { var best = null; for (var a = -1; a <= 8; a++) { var t = srvAt(now, a, h, m), d = new Date(t + SRV * 36e5).getUTCDay(); if (days.indexOf(d) >= 0 && t + 30 * 6e4 > now && (best === null || t < best)) best = t; } return best; }
+  function nextEvery(now, startH, step) { var best = null; for (var a = -1; a <= 1; a++) for (var h = startH; h < 24; h += step) { var t = srvAt(now, a, h, 0); if (t + 30 * 6e4 > now && (best === null || t < best)) best = t; } return best; }
+
+  /* ===== Abismo: [nome, tipo, cor, funcao proximo, descricao] (dias e horas de Brasilia) ===== */
+  var AB = [
+    ['Vigilante Kairah', 'A cada 3 horas', '#ff9d2e', function (n) { return nextEvery(n, 1, 3); }, 'Ronda as ilhas da Reshanta Inferior'],
+    ['Senhor Guardi\u00E3o Nahma', 'Domingo e sexta', '#ff4d6d', function (n) { return nextWeekly(n, [0, 5], 21, 0); }, 'Tamb\u00E9m \u00E9 a hora do chefe do cerco do Abismo'],
+    ['Cerco do Artefato', 'Quinta e s\u00E1bado', '#bd00ff', function (n) { return nextWeekly(n, [4, 6], 21, 0); }, 'Inferior e Intermedi\u00E1rio \u00B7 at\u00E9 1 hora'],
+    ['Executores Argo, Kairah e Tamasa', 'Quinta e s\u00E1bado', '#c06bff', function (n) { return nextWeekly(n, [4, 6], 21, 30); }, 'Abertos por cerca de 30 minutos'],
+    ['Ducal, Dramos e Marakha', 'Quinta e s\u00E1bado', '#ffc23d', function (n) { return nextWeekly(n, [4, 6], 21, 30); }, 'Piso Intermedi\u00E1rio, depois do cerco'],
+    ['Nahma Furioso', 'Domingo e sexta', '#ff6b9d', function (n) { return nextWeekly(n, [0, 5], 21, 0); }, 'Piso Intermedi\u00E1rio'],
+    ['Argo, Rei dos Esp\u00EDritos', 'Todo dia, 10:30 e 22:30', '#00c2ff', function (n) { var D = [0, 1, 2, 3, 4, 5, 6]; return Math.min(nextWeekly(n, D, 10, 30), nextWeekly(n, D, 22, 30)); }, 'Chefe de campo do Abismo']
+  ];
+  function renderLive() {
+    var now = Date.now();
+    $('#a2f-live').innerHTML = AB.map(function (a) { var t = a[3](now), on = now >= t && now < t + 30 * 6e4; return '<div class="lb' + (on ? ' on' : '') + '" style="--c:' + a[2] + '"><span class="dot"></span><div class="ty">' + a[1] + '</div><div class="nm">' + a[0] + '</div><div class="cd">' + (on ? 'AGORA!' : left(t - now)) + '</div><div class="wh">' + (on ? 'Nasceu \u00E0s ' + brt(t) + ' \u00B7 ' + a[4] : brtD(t) + ' \u00B7 ' + a[4]) + '</div></div>'; }).join('');
+  }
+  (function week() {
+    var rows = [['Vigilante Kairah', 'Todo dia, a cada 3 horas', '01:00, 04:00, 07:00, 10:00, 13:00, 16:00, 19:00 e 22:00'], ['Senhor Guardi\u00E3o Nahma \u00B7 Chefe do cerco', 'Domingo e sexta', '21:00'], ['Cerco do Artefato (Inferior e Intermedi\u00E1rio)', 'Quinta e s\u00E1bado', '21:00 (at\u00E9 1 hora)'], ['Executores Argo, Kairah e Tamasa', 'Quinta e s\u00E1bado', '21:30'], ['Traidor Ducal, Carrasco Dramos e Destruidor Marakha \u00B7 Piso Intermedi\u00E1rio', 'Quinta e s\u00E1bado', '21:30'], ['Senhor Guardi\u00E3o Nahma Furioso \u00B7 Piso Intermedi\u00E1rio', 'Domingo e sexta', '21:00'], ['Argo, Rei dos Esp\u00EDritos \u00B7 Chefe de campo do Abismo', 'Todo dia', '10:30 e 22:30']];
+    $('#a2f-week').innerHTML = '<tr><th>Chefe</th><th>Quando</th><th>Hor\u00E1rio de Bras\u00EDlia</th></tr>' + rows.map(function (r) { return '<tr><td><b>' + r[0] + '</b></td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>'; }).join('');
+  })();
+
+  /* ===== Campo: [nome, sub-regiao, nivel, renascer em minutos] ===== */
+  var VER = [["Kernon do Oeste", "Vale do Kantas Ocidental", 45, 30], ["Neikel do Leste", "Vale do Kantas Oriental", 45, 30], ["Kutar Putrefato", "P\u00E2ntano do Rio Ellun", 45, 30], ["Korin em Flor", "Curso M\u00E9dio do Rio Ellun", 45, 60], ["Soldado de Escolta Teegant", "Portal do Abismo Destru\u00EDdo", 45, 90], ["Combatente Insano Kusan", "Ru\u00EDnas da Fortaleza de Verteron", 45, 120], ["Sacerdote-Mor Garshim", "Ru\u00EDnas da Fortaleza de Verteron", 45, 120], ["Erudito Aulla", "Aldeia Aullaeu", 45, 120], ["Perseguidor Taulo", "Floresta dos Exilados", 45, 120], ["Presa Sangrenta Pnyn", "Norte da Floresta de Tolbas", 45, 180], ["Saursus Furiosa", "Caverna do Orvalho Noturno", 45, 180], ["Gestor de Colheita Moshav", "\u00C1rea de Processamento de Drana", 45, 180], ["Ap\u00F3stata Layla", "Colina do T\u00FAmulo de Rocha", 45, 180], ["Lawa dos Tent\u00E1culos Negros", "Desfiladeiro de Altamia", 45, 240], ["Centuri\u00E3o Demiros", "Terras do Templo Divino Destru\u00EDdo", 45, 240], ["Guerreiro da Floresta Aullamu", "Aldeia Aullaeu", 45, 240], ["K\u2019nash, Arma de Vigil\u00E2ncia", "\u00C1rea de Processamento de Drana", 45, 240], ["Ansas Divino", "Sacr\u00E1rio Contaminado", 45, 360], ["Kasia do Sonho Ilus\u00F3rio", "Jardim do Deus da Ilus\u00E3o", 45, 360], ["Pesquisador Setram", "Fortaleza da Brigada de Nahid", 45, 360], ["Dartan do Sil\u00EAncio", "Sul do Planalto de Altamia", 48, 360, 1], ["Dominador das Almas Kashapa", "Leste do Planalto de Altamia", 48, 360, 1], ["Brigadeiro Lagta", "Planta\u00E7\u00E3o de Drana", 48, 660, 1], ["Gartua da Eternidade", "Ilha da Eternidade", 51, 660, 1]];
+  var ALT = [["Danar Derretido", "Local da Queda de Dredgion", 45, 30], ["Guerreiro Negro Aed", "Cemit\u00E9rio Sem Nome", 45, 30], ["Rajit Fiel", "Posto de Vigil\u00E2ncia do Sacr\u00E1rio", 45, 30], ["Berserker Vargor", "Posto de Vigil\u00E2ncia do Sacr\u00E1rio", 45, 60], ["Guerreiro Sanguin\u00E1rio Lannar", "Floresta de Moslan", 45, 90], ["Predador Garsan", "Floresta de Moslan", 45, 120], ["Trid Enganadora", "Urtumheim", 45, 120], ["Kelpina da Onda Azul", "Floresta da Purifica\u00E7\u00E3o", 45, 120], ["Supervisor Geral Nutah", "Dranactus", 45, 120], ["Assessor Resana", "Dranactus", 45, 180], ["Capit\u00E3o de Opera\u00E7\u00F5es Especiais Linx", "Ru\u00EDnas de Basfelt", 45, 180], ["Hardirun Envenenado", "Jazida de Fafnite", 45, 180], ["Veterano Shujakan", "Aldeia Garra Negra", 45, 180], ["Profanador Newbold", "Ru\u00EDnas da Base da Legi\u00E3o", 45, 240], ["Arconte da Alma Perdida Axios", "Ru\u00EDnas de Basfelt", 45, 240], ["Carrasco Barthien", "Oeste das Colinas de Gribade", 45, 240], ["Vision\u00E1rio Karuka", "Aldeia Garra Negra", 45, 240], ["Vishwada da Escurid\u00E3o", "Fortaleza de Lagta", 45, 360], ["Arma de Guerra Drakan Guruta", "Leste das Colinas de Gribade", 45, 360], ["Shylak Afiado", "P\u00E1tio Impetusium", 45, 360], ["Dartan do Sil\u00EAncio", "Floresta da Purifica\u00E7\u00E3o", 48, 360, 1], ["Dominador das Almas Kashapa", "Jazida de Fafnite", 48, 360, 1], ["Brigadeiro Lagta", "Fortaleza de Lagta", 48, 660, 1], ["Gartua Imortal", "Ilha Imortal", 51, 660, 1]];
+
+  var KEY = 'a2f-chefes-v1', S = { tab: 'abismo', rg: 'ver', so: 'next', k: {}, snd: false };
+  try { var sv = JSON.parse(localStorage.getItem(KEY) || 'null'); if (sv) for (var x in sv) S[x] = sv[x]; } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function bid(rg, b) { return rg + ':' + b[0]; }
+  function hm(min) { return min < 60 ? min + ' min' : (min % 60 ? Math.floor(min / 60) + 'h' + p2(min % 60) : (min / 60) + ' h'); }
+  var fired = {};
+  function renderTab() {
+    var rg = S.rg, d = (rg === 'alt' ? ALT : VER).slice(), q = norm($('#a2f-q').value.trim()), now = Date.now();
+    $$('[data-rg]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-rg') === rg); });
+    $$('[data-so]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-so') === S.so); });
+    function nxt(b) { var k = S.k[bid(rg, b)]; return k ? k + b[3] * 6e4 : null; }
+    d.sort(function (a, b) {
+      if (S.so === 'rsp') return a[3] - b[3] || a[0].localeCompare(b[0]);
+      if (S.so === 'lv') return b[2] - a[2] || a[0].localeCompare(b[0]);
+      if (S.so === 'nm') return a[0].localeCompare(b[0]);
+      var na = nxt(a), nb = nxt(b); if (na === null && nb === null) return a[3] - b[3]; if (na === null) return 1; if (nb === null) return -1; return na - nb;
+    });
+    var rows = d.filter(function (b) { return !q || norm(b[0] + ' ' + b[1]).indexOf(q) >= 0; }).map(function (b) {
+      var id = bid(rg, b), k = S.k[id], t = k ? k + b[3] * 6e4 : null, ms = t ? t - now : null;
+      var cls = (b[4] ? 'elite ' : '') + (t ? (ms <= 0 ? 'up' : ms < 10 * 6e4 ? 'soon' : '') : '');
+      var st = !t ? '<span class="muted">\u2014</span>' : ms <= 0 ? 'NASCEU<small>\u00E0s ' + brt(t) + '</small>' : left(ms) + '<small>nasce \u00E0s ' + brt(t) + '</small>';
+      return '<tr class="' + cls + '" data-id="' + esc(id) + '" data-r="' + b[3] + '" data-e="' + (b[4] ? 1 : 0) + '"><td class="bn"><b>' + esc(b[0]) + (b[4] ? ' \uD83D\uDC51' : '') + '</b><small>\uD83D\uDCCD ' + esc(b[1]) + ' <span class="lvb' + (b[4] ? ' e' : '') + '">Nv ' + b[2] + '</span></small></td><td class="c rsp hide-m">' + hm(b[3]) + '</td><td class="st">' + st + '</td><td class="r"><button type="button" class="kb" data-kill="' + esc(id) + '">\u2694\uFE0F Matei</button> ' + (k ? '<button type="button" class="kb ghost" data-adj="' + esc(id) + '" title="Matei 5 minutos antes">\u22125 min</button> <button type="button" class="kb ghost" data-del="' + esc(id) + '" aria-label="Parar de rastrear">\u2715</button>' : '') + '</td></tr>';
+    }).join('');
+    $('#a2f-tab').innerHTML = '<tr><th>Chefe</th><th class="c hide-m">Renasce em</th><th>Status</th><th class="r"></th></tr>' + (rows || '<tr><td colspan="4" class="muted">Nenhum chefe com esse nome.</td></tr>');
+    var tr = 0, up = 0; VER.forEach(function (b) { var k = S.k['ver:' + b[0]]; if (k) { tr++; if (k + b[3] * 6e4 <= now) up++; } }); ALT.forEach(function (b) { var k = S.k['alt:' + b[0]]; if (k) { tr++; if (k + b[3] * 6e4 <= now) up++; } });
+    $('#a2f-f-tr').textContent = tr; $('#a2f-f-up').textContent = tr ? up : '\u2014';
+  }
+  function updStatus() {
+    var now = Date.now(), tr = 0, up = 0;
+    $$('#a2f-tab tr[data-id]').forEach(function (r) {
+      var k = S.k[r.getAttribute('data-id')], t = k ? k + (+r.getAttribute('data-r')) * 6e4 : null, ms = t ? t - now : null;
+      r.className = (r.getAttribute('data-e') === '1' ? 'elite ' : '') + (t ? (ms <= 0 ? 'up' : ms < 10 * 6e4 ? 'soon' : '') : '');
+      var c = r.querySelector('.st'); if (c) c.innerHTML = !t ? '<span class="muted">\u2014</span>' : ms <= 0 ? 'NASCEU<small>\u00E0s ' + brt(t) + '</small>' : left(ms) + '<small>nasce \u00E0s ' + brt(t) + '</small>';
+    });
+    VER.forEach(function (b) { var k = S.k['ver:' + b[0]]; if (k) { tr++; if (k + b[3] * 6e4 <= now) up++; } }); ALT.forEach(function (b) { var k = S.k['alt:' + b[0]]; if (k) { tr++; if (k + b[3] * 6e4 <= now) up++; } });
+    $('#a2f-f-tr').textContent = tr; $('#a2f-f-up').textContent = tr ? up : '\u2014';
+  }
+  function beep() { try { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; var c = new C(), o = c.createOscillator(), g = c.createGain(); o.frequency.value = 880; o.connect(g); g.connect(c.destination); g.gain.setValueAtTime(.15, c.currentTime); g.gain.exponentialRampToValueAtTime(.001, c.currentTime + .8); o.start(); o.stop(c.currentTime + .8); } catch (e) {} }
+  function checkFire() {
+    var now = Date.now();
+    [['ver', VER], ['alt', ALT]].forEach(function (p) { p[1].forEach(function (b) { var id = p[0] + ':' + b[0], k = S.k[id]; if (!k) return; var t = k + b[3] * 6e4; if (t <= now && now - t < 5000 && !fired[id + t]) { fired[id + t] = 1; toast('\uD83D\uDC79 ' + b[0] + ' nasceu!'); if (S.snd) beep(); } }); });
+  }
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-kill]'); if (b) { S.k[b.getAttribute('data-kill')] = Date.now(); save(); renderTab(); toast('\u2694\uFE0F Rastreando: volta em ' + hm((S.rg === 'alt' ? ALT : VER).filter(function (x) { return bid(S.rg, x) === b.getAttribute('data-kill'); })[0][3])); return; }
+    b = e.target.closest('[data-adj]'); if (b) { S.k[b.getAttribute('data-adj')] -= 5 * 6e4; save(); renderTab(); return; }
+    b = e.target.closest('[data-del]'); if (b) { delete S.k[b.getAttribute('data-del')]; save(); renderTab(); return; }
+    b = e.target.closest('[data-rg]'); if (b) { S.rg = b.getAttribute('data-rg'); save(); renderTab(); return; }
+    b = e.target.closest('[data-so]'); if (b) { S.so = b.getAttribute('data-so'); save(); renderTab(); return; }
+    if (e.target.closest('#a2f-clr')) { if (!confirm('Parar de rastrear todos os chefes?')) return; S.k = {}; save(); renderTab(); }
+  });
+  $('#a2f-q').addEventListener('input', renderTab);
+  $('#a2f-snd').checked = !!S.snd;
+  $('#a2f-snd').addEventListener('change', function () { S.snd = this.checked; save(); if (S.snd) beep(); });
+
+  var TABS = [['abismo', '\u2694\uFE0F Chefes do Abismo'], ['campo', '\uD83C\uDFD4\uFE0F Chefes de campo'], ['elite', '\uD83D\uDC51 Chefes de elite']];
+  var ALIAS = { abyss: 'abismo', reshanta: 'abismo', 'world-boss': 'abismo', worldboss: 'abismo', field: 'campo', timer: 'campo', verteron: 'campo', altgard: 'campo' };
+  function renderTabs() { $('#a2f-tabs').innerHTML = TABS.map(function (t) { return '<button type="button" class="tab' + (t[0] === S.tab ? ' on' : '') + '" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join(''); $$('.pane').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-p') === S.tab); }); }
+  function go(t, scroll) { S.tab = t; save(); renderTabs(); if (scroll) { var r = $('#a2f-tabs').getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .6) $('#a2f-tabs').scrollIntoView({ behavior: 'smooth', block: 'start' }); } }
+  root.addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (b) go(b.getAttribute('data-t'), true); });
+  function fromHash() { var h = (location.hash || '').replace('#', '').toLowerCase(); h = ALIAS[h] || h; if (h === 'altgard') S.rg = 'alt'; if (h === 'verteron') S.rg = 'ver'; if (TABS.some(function (t) { return t[0] === h; })) { go(h); renderTab(); setTimeout(function () { $('#a2f-tabs').scrollIntoView({ block: 'start' }); }, 50); } }
+  window.addEventListener('hashchange', fromHash);
+  if (!TABS.some(function (t) { return t[0] === S.tab; })) S.tab = 'abismo';
+  function tick() { var n = Date.now(); $('#a2f-brt').textContent = brt(n); renderLive(); updStatus(); checkFire(); }
+  renderTabs(); renderTab(); renderLive(); fromHash(); tick(); setInterval(tick, 1000);
+})();
+//]]>
+</script>

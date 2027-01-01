@@ -1,0 +1,872 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+<style>
+/* ===== EDITOR DE BUILD - AION 2 BRASIL (prefixo .a2be) ===== */
+.a2be{--bg:#05070b;--pn:#0d1117;--p2:#0b1018;--line:#222b38;--txt:#e6edf3;--dim:#9aa6b2;--acc:#00f2ff;--gold:#ffc23d;--grn:#39e58c;--pur:#bd6bff;--red:#ff4d6d;
+  background:radial-gradient(ellipse at top,rgba(0,242,255,.08),transparent 55%),var(--bg);color:var(--txt);font-family:'Segoe UI',Tahoma,sans-serif;font-size:15px;line-height:1.5;border-radius:14px;padding:20px 14px 26px;box-sizing:border-box;overflow:hidden;overflow:clip;text-align:left}
+.a2be *,.a2be *::before,.a2be *::after{box-sizing:border-box}
+.a2be *::first-letter{float:none!important;font-size:inherit!important;line-height:inherit!important;margin:0!important;padding:0!important}
+.a2be h2,.a2be h3{font-family:'Rajdhani','Segoe UI',sans-serif;letter-spacing:1px;margin:0;text-transform:uppercase}
+.a2be .hero{text-align:center;margin-bottom:16px}
+.a2be .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:4px 12px;margin-bottom:10px}
+.a2be .hero h2{font-size:2.2rem;line-height:1.05;color:#fff}.a2be .hero h2 span{color:var(--acc)}
+.a2be .hero p{color:var(--dim);max-width:680px;margin:8px auto 0}
+.a2be .box{background:var(--pn);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:12px;min-width:0}
+.a2be .box h3{font-size:1.15rem;color:#fff;margin-bottom:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.a2be .box h3 small{font:400 12.5px 'Segoe UI',sans-serif;color:var(--dim);text-transform:none;letter-spacing:0}
+.a2be .cls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.a2be .cls button{font:700 14px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:9px 4px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--dim);cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a2be .cls button.on{color:#fff;border-color:var(--acc);background:rgba(0,242,255,.12)}
+.a2be .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.a2be input[type=text],.a2be textarea,.a2be select{width:100%;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:14px 'Segoe UI',sans-serif}
+.a2be textarea{min-height:84px;resize:vertical}
+.a2be .md{display:flex;gap:6px;flex-wrap:wrap}
+.a2be .md button{flex:1;min-width:0;font:700 13px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;padding:7px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--dim);cursor:pointer}
+.a2be .md button.on[data-m=pve]{color:#fff;border-color:var(--grn);background:rgba(57,229,140,.13)}
+.a2be .md button.on[data-m=pvp]{color:#fff;border-color:var(--red);background:rgba(255,77,109,.13)}
+.a2be .md button.on[data-m=hib]{color:#fff;border-color:var(--pur);background:rgba(189,107,255,.13)}
+.a2be .sks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.a2be .sk{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:11px;border:1px solid var(--line);background:var(--p2);min-width:0}
+.a2be .sk img{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--bg);flex:none}
+.a2be .sk .nm{flex:1;min-width:0}
+.a2be .sk .nm b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a2be .sk .nm small{display:flex;gap:3px;align-items:center;color:var(--dim);font-size:11.5px}
+.a2be .sk .nm i{display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid var(--gold)}
+.a2be .sk .nm i.on{background:var(--gold)}
+.a2be .st{display:flex;align-items:center;gap:2px;flex:none}
+.a2be .st button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:#fff;font:700 16px 'Segoe UI',sans-serif;cursor:pointer;line-height:1}
+.a2be .st span{min-width:30px;text-align:center;font:700 15px 'Rajdhani',sans-serif}
+.a2be .sk.zero{opacity:.55}
+.a2be .ska{border:1px solid var(--line);border-radius:11px;background:var(--p2);min-width:0}
+.a2be .ska .sk{border:0;background:transparent}
+.a2be .spb{flex:none;font:700 12px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:4px 8px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer}
+.a2be .spb.op{background:rgba(255,194,61,.14)}
+.a2be .spl{display:flex;flex-direction:column;gap:4px;padding:0 8px 8px}
+.a2be .spl[hidden]{display:none}
+.a2be .spo{display:flex;gap:8px;align-items:flex-start;text-align:left;padding:6px 8px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--txt);cursor:pointer;font:13px 'Segoe UI',sans-serif;width:100%}
+.a2be .spo .ck{flex:none;width:18px;height:18px;border-radius:5px;border:2px solid var(--dim);margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#05070b}
+.a2be .spo.on{border-color:var(--gold);background:rgba(255,194,61,.08)}
+.a2be .spo.on .ck{background:var(--gold);border-color:var(--gold)}
+.a2be .spo[disabled]{opacity:.45;cursor:not-allowed}
+.a2be .spo small{display:block;color:var(--dim);font-size:11.5px}
+.a2be .spo .rc{color:var(--grn);font-weight:700}
+.a2be .rec{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.a2be .stg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.a2be .sl{border:1px dashed var(--line);border-radius:12px;padding:8px 6px;text-align:center;background:var(--p2);min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px}
+.a2be .sl.l5{border-color:var(--pur)}
+.a2be .sl .lb{font:700 11px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
+.a2be .sl.l5 .lb{color:var(--pur)}
+.a2be .sl .pk{width:52px;height:52px;border-radius:12px;border:2px solid var(--gold);background:var(--bg) center/cover no-repeat;cursor:pointer;position:relative}
+.a2be .sl .pk.vz{border-style:dashed;border-color:var(--line)}
+.a2be .sl .pk.vz:after{content:'+';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--dim);font:700 22px 'Segoe UI',sans-serif}
+.a2be .sl .sn{font-size:11.5px;line-height:1.25;min-height:2.5em;word-break:break-word}
+.a2be .sl select{padding:4px;font-size:12px;border-radius:8px}
+.a2be .sl .st button{width:24px;height:24px;font-size:14px}
+.a2be .sl .st span{min-width:0;font-size:13.5px;white-space:nowrap;padding:0 2px}
+.a2be .btns{display:flex;flex-wrap:wrap;gap:8px}
+.a2be .bt{font:700 14px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;padding:9px 14px;border-radius:10px;border:1px solid var(--acc);background:rgba(0,242,255,.12);color:#fff;cursor:pointer}
+.a2be .bt.sec{border-color:var(--line);background:var(--p2);color:var(--dim)}
+.a2be .bt.warn{border-color:var(--red);color:var(--red)}
+.a2be .msg{font-size:13px;color:var(--grn);min-height:1.4em;margin-top:6px}
+.a2be .dim{color:var(--dim);font-size:13px}
+.a2be .res{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.a2be .res button{display:flex;align-items:center;gap:10px;text-align:left;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--txt);cursor:pointer;font:13.5px 'Segoe UI',sans-serif}
+.a2be .res button img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--bg);flex:none}
+.a2be .res button small{display:block;color:var(--dim)}
+.a2be .dv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.a2be .dv div{border:1px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--p2);font-size:13px}
+.a2be .dv b{display:block;font:700 18px 'Rajdhani',sans-serif;color:var(--acc)}
+.a2be .dvt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.a2be .dvt button{flex:1 1 auto;min-width:0;font:700 13px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--dim);cursor:pointer}
+.a2be .dvt button small{font:600 11.5px 'Segoe UI',sans-serif;text-transform:none;letter-spacing:0;margin-left:4px;color:var(--dim)}
+.a2be .dvt button.on{color:#fff;border-color:var(--acc);background:rgba(0,242,255,.12)}
+.a2be .dvw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:start}
+.a2be .dvg{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:2px;width:100%;max-width:460px;margin:0 auto;aspect-ratio:1/1}
+.a2be .dvc{border-radius:4px;min-width:0}
+.a2be button.dvc{background:#0b0f15;border:1px solid var(--line);cursor:pointer;padding:0;margin:0;font:0/0 a}
+.a2be button.dvc.g1{border-color:#4a5561}.a2be button.dvc.g2{border-color:#39e58c}.a2be button.dvc.g3{border-color:#4d9bff}.a2be button.dvc.g4{border-color:#ff9d2e}
+.a2be button.dvc.ic{background-color:#0b0f15!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;filter:grayscale(.9) brightness(.45);border-width:2px}
+.a2be button.dvc.ic.on{filter:none;box-shadow:0 0 7px rgba(255,255,255,.4)}
+.a2be .gan span img{width:18px;height:18px;border-radius:5px;vertical-align:-4px;margin-right:5px;border:1px solid var(--line)}
+.a2be button.dvc.on.g1{background:#8b949e}.a2be button.dvc.on.g2{background:#39e58c}.a2be button.dvc.on.g3{background:#4d9bff}.a2be button.dvc.on.g4{background:#ff9d2e}
+.a2be .dvc.ini{background:#fff;border-radius:50%;box-shadow:0 0 8px rgba(255,255,255,.6)}
+.a2be .dvl{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:center;font-size:12px;color:var(--dim);margin-top:6px}
+.a2be .dvl i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.a2be .dvk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.a2be .dvk div{border:1px solid var(--line);border-radius:10px;padding:6px 8px;background:var(--p2);font-size:12.5px;color:var(--dim)}
+.a2be .dvk b{display:block;font:700 18px 'Rajdhani',sans-serif;color:var(--acc)}
+.a2be .dvh{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--dim);font-weight:700;margin:8px 0 4px}
+.a2be .gan{display:flex;flex-wrap:wrap;gap:5px}
+.a2be .gan span{background:var(--p2);border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12.5px}
+.a2be .gan span b{color:var(--acc);margin-left:4px}
+.a2be .dlg{position:fixed;inset:0;z-index:99999;background:rgba(3,5,9,.8);display:flex;align-items:center;justify-content:center;padding:16px}
+.a2be .dlg[hidden]{display:none}
+.a2be .dlgc{width:min(560px,100%);max-height:min(86vh,680px);display:flex;flex-direction:column;background:var(--pn);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.a2be .dlgh{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.a2be .dlgh b{flex:1;font:700 17px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;color:#fff}
+.a2be .dlgh button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:#fff;cursor:pointer;font:700 16px 'Segoe UI',sans-serif}
+.a2be .dlgl{overflow-y:auto;padding:12px 14px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.a2be .dlgl button{display:flex;align-items:center;gap:8px;text-align:left;padding:6px 8px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--txt);cursor:pointer;font:600 13px 'Segoe UI',sans-serif;min-width:0}
+.a2be .dlgl button img{width:34px;height:34px;border-radius:8px;flex:none;object-fit:contain}
+.a2be .dlgl button[disabled]{opacity:.35;cursor:not-allowed}
+.a2be .dlgl button.vz{grid-column:1/-1;justify-content:center;color:var(--dim)}
+.a2be .pw{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(13,17,23,.96);border:1px solid var(--acc);border-radius:14px;padding:8px 12px;margin-top:12px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.a2be .pw label{display:flex;align-items:center;gap:6px;font:700 13px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
+.a2be .pw input{width:86px;padding:6px 8px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:#fff;font:700 17px 'Rajdhani',sans-serif;text-align:center}
+.a2be .pw .cp{display:flex;flex-direction:column;line-height:1.1}
+.a2be .pw .cp b{font:700 22px 'Rajdhani',sans-serif;color:var(--gold)}
+.a2be .pw .cp small{font-size:11px;color:var(--dim)}
+.a2be .pw .fx{flex-basis:100%;font-size:12px;color:var(--dim)}
+.a2be .pw .fx b{color:#fff}
+.a2be .legal{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--dim)}
+.a2be .legal p{margin:0 0 6px}.a2be .legal p:last-child{margin:0}
+.a2be a{color:var(--acc)}
+/* equipamentos */
+.a2be .eqt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.a2be .eqt .md{flex:0 1 auto}
+.a2be .eqt .md button{flex:0 0 auto;padding:6px 10px}
+.a2be .eqt .md button.on{color:#fff;border-color:var(--acc);background:rgba(0,242,255,.12)}
+.a2be .eqs{font:700 12px 'Rajdhani',sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--dim);margin:10px 0 6px}
+.a2be .eqg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.a2be .eq{display:flex;gap:7px;align-items:center;padding:6px;border-radius:11px;border:1px solid var(--line);background:var(--p2);min-width:0}
+.a2be .eq .pi{width:44px;height:44px;border-radius:10px;border:2px solid var(--gc,var(--line));background:var(--bg) center/contain no-repeat;cursor:pointer;flex:none;position:relative;padding:0}
+.a2be .eq .pi.vz{border-style:dashed}
+.a2be .eq .pi.vz:after{content:'+';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--dim);font:700 20px 'Segoe UI',sans-serif}
+.a2be .eq .ei{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.a2be .eq .ei small{font:700 10.5px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;color:var(--dim)}
+.a2be .eq .ei b{font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a2be .eq .ei .lv{font:700 12px 'Rajdhani',sans-serif;color:var(--acc)}
+.a2be .eq .ec{display:flex;gap:4px;flex-wrap:wrap}
+.a2be .eq .st button{width:22px;height:22px;font-size:13px;border-radius:7px}
+.a2be .eq .st span{min-width:24px;font-size:13px}
+.a2be .eq .st.x span{color:var(--pur)}
+.a2be .eqr{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:13px;color:var(--dim)}
+.a2be .eqr b{color:#fff;font:700 16px 'Rajdhani',sans-serif}
+.a2be .dlgs{padding:10px 14px 0}
+.a2be .dlgl button .ds{display:flex;flex-direction:column;min-width:0}
+.a2be .dlgl button .ds small{font-weight:400;color:var(--dim);font-size:11.5px}
+.a2be .dlgl button img.g{border:2px solid var(--gc,var(--line))}
+@media (max-width:1100px){.a2be .eqg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){
+  .a2be .hero h2{font-size:1.7rem}
+  .a2be .cls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .a2be .cls button{font-size:13px;padding:8px 4px}
+  .a2be .sks{grid-template-columns:minmax(0,1fr)}
+  .a2be .ska .sk{flex-wrap:wrap;row-gap:4px}
+  .a2be .ska .sk .nm{flex:1 1 calc(100% - 50px)}
+  .a2be .ska .spb{margin-left:46px}
+  .a2be .ska .st{margin-left:auto}
+  .a2be .stg{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .a2be .dlgl{grid-template-columns:minmax(0,1fr)}
+  .a2be .dv{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .a2be .dvw{grid-template-columns:1fr}
+  .a2be .eqg{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:520px){.a2be .eq{flex-wrap:wrap;padding:5px;gap:5px}.a2be .eq .pi{width:38px;height:38px}.a2be .eq .ei{flex:1 1 calc(100% - 44px)}.a2be .eq .ec{flex-basis:100%;margin-left:-43px}}
+/* arcanas */
+.a2be .arg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.a2be .arc{background:var(--p2);border:1px solid var(--line);border-left:3px solid var(--gc,var(--line));border-radius:10px;padding:8px;min-width:0}
+.a2be .arc .ah{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.a2be .arc .ah img{width:44px;height:44px;border-radius:8px;object-fit:contain;background:var(--bg);flex:0 0 44px}
+.a2be .arc .ah span{min-width:0}.a2be .arc .ah b{display:block;color:#fff;overflow-wrap:anywhere}.a2be .arc .ah small{color:var(--dim)}
+.a2be .arc .ah .ph{width:44px;height:44px;border-radius:8px;border:1px dashed var(--line);flex:0 0 44px}
+.a2be .arc select{padding:6px 8px;font-size:13px}
+.a2be .arc .as{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;margin-bottom:6px}
+.a2be .arc .dv2{color:var(--gold);font-size:13px;margin:4px 0}
+.a2be .arc .ask{display:grid;gap:4px;margin-top:4px}
+.a2be .sk .arb{font-size:11px;font-weight:700;color:var(--gold);border:1px solid rgba(255,194,61,.5);border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
+/* panteao */
+.a2be .pag{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}
+.a2be .pas{display:flex;gap:8px;align-items:center;background:var(--p2);border:1px solid var(--line);border-left:3px solid var(--gc,var(--line));border-radius:10px;padding:6px 8px;min-width:0}
+.a2be .pas img,.a2be .pas .ph{width:34px;height:34px;flex:0 0 34px;border-radius:6px;object-fit:contain;background:var(--bg)}
+.a2be .pas .ph{display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);font-size:16px}
+.a2be .pas select{padding:6px 8px;font-size:13px;min-width:0;flex:1}
+.a2be .pah{color:var(--dim);font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin:10px 0 6px}
+/* pets */
+.a2be .ptg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.a2be .ptc{background:var(--p2);border:1px solid var(--line);border-left:3px solid var(--gc);border-radius:10px;padding:8px 10px;min-width:0}
+.a2be .ptc b{color:var(--gc)}.a2be .ptc small{color:var(--dim)}
+.a2be .ptc .q3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0}
+.a2be .ptc .q3 label{display:block;font-size:11px;color:var(--dim)}
+.a2be .ptc .q3 input{width:100%;box-sizing:border-box;padding:6px 8px;font-size:14px;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px}
+.a2be .ptc .ef{font-size:12.5px;color:var(--txt)}
+/* atributos somados e minhas builds */
+.a2be .aq{margin-bottom:8px}
+.a2be .atl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.a2be .atr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;background:var(--p2);border:1px solid var(--line);border-radius:10px;padding:7px 10px;min-width:0}
+.a2be .atr .an{flex:1 1 auto;min-width:0;color:var(--txt);overflow-wrap:anywhere}
+.a2be .atr b{color:var(--acc);font-size:1.05rem}
+.a2be .atr small{flex-basis:100%;color:var(--dim);font-size:12px}
+.a2be .sets{display:grid;gap:6px;margin-top:10px}
+.a2be .setc{background:var(--p2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.a2be .setc b{color:#fff}.a2be .setc div{color:var(--dim);font-size:13px}.a2be .setc div.on{color:var(--grn)}
+.a2be .svl{display:grid;gap:6px;margin-top:10px}
+.a2be .svi{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--p2);border:1px solid var(--line);border-radius:10px;padding:7px 10px}
+.a2be .svi .nm{flex:1 1 180px;min-width:0}.a2be .svi .nm b{display:block;overflow-wrap:anywhere}.a2be .svi .nm small{color:var(--dim)}
+.a2be .svi .bt{padding:6px 10px;font-size:13px}
+.a2be .cmps{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;margin-top:6px}
+.a2be .cmpt{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:1px;margin-top:10px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13.5px}
+.a2be .cmpt>div{background:var(--p2);padding:6px 8px;min-width:0;overflow-wrap:break-word;hyphens:auto}
+.a2be .cmpt .hd{background:var(--pn);color:var(--dim);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.a2be .cmpt .sec{grid-column:1/-1;background:var(--pn);color:var(--acc);font-weight:700}
+.a2be .cmpt .up{color:var(--grn)}.a2be .cmpt .dn{color:var(--red)}
+@media (max-width:640px){.a2be .atr{padding:6px 8px;gap:4px;font-size:13.5px}.a2be .atr small{font-size:11.5px}.a2be .cmpt{font-size:12.5px}.a2be .cmpt>div{padding:5px 6px}}
+</style>
+
+<div class="a2be" id="a2be">
+  <div class="hero">
+    <div class="tag">🛠️ Aion 2 Global · Build</div>
+    <h2>Editor de <span>Build</span></h2>
+    <p>Monte a sua build: classe, nível de cada habilidade, as 6 Estigmas, os equipamentos, o Daevanion e suas anotações, e veja os atributos somados. Salve várias builds e compare duas lado a lado. Depois é só copiar o link e mandar para quem quiser. Também dá para puxar a build de um personagem pelo nome.</p>
+  </div>
+
+  <div class="pw" id="a2be-pw"><label for="a2be-gs">GS <input type="number" id="a2be-gs" min="0" max="5000" step="10" inputmode="numeric" placeholder="ex.: 2200" /></label><div class="cp"><small>CP estimado</small><b id="a2be-cp">—</b></div><div class="cp"><small id="a2be-cps">digite o GS (nível de item)</small></div><div class="fx" id="a2be-fx" hidden></div></div>
+
+  <div class="box">
+    <h3>1. Classe</h3>
+    <div class="cls" id="a2be-cls"></div>
+    <div style="margin-top:10px"><input type="text" id="a2be-tit" maxlength="60" placeholder="Nome da build (ex.: Espiritualista PvE de Fogo)" /></div>
+    <div class="md" id="a2be-md" style="margin-top:8px"><button data-m="pve">PvE</button><button data-m="pvp">PvP</button><button data-m="hib">Híbrida</button></div>
+  </div>
+
+  <div class="box">
+    <h3>Puxar de um personagem <small>busca na ficha oficial: habilidades, Estigmas equipadas e Daevanion</small></h3>
+    <div class="row"><input type="text" id="a2be-q" maxlength="20" placeholder="Nome do personagem" style="flex:1;min-width:0" /><button class="bt" id="a2be-busca" type="button">Buscar</button></div>
+    <div class="res" id="a2be-res"></div>
+  </div>
+
+  <div class="box">
+    <h3>2. Estigmas <small>4 na linha principal, a 5ª numa camada da barra e, desde 23/12, a 6ª</small></h3>
+    <div class="stg" id="a2be-stg"></div>
+  </div>
+
+  <div class="box">
+    <h3>3. Habilidades ativas <small id="a2be-ra"></small></h3>
+    <div class="rec"><button class="bt sec" id="a2be-rec" type="button">⭐ Usar as especializações recomendadas</button><span class="dim" id="a2be-recm"></span></div>
+    <div class="sks" id="a2be-at"></div>
+    <p class="dim" style="margin:8px 0 0">Bolinhas = espaços de especialização abertos (nível 8, 12 e 20). As opções 1 a 3 abrem no nível 8, a 4 no 12 e a 5 no 16. Com pontos de habilidade a skill vai até o nível 10; acima disso só com Daevanion, anel e Arcanas. Toque em "Espec." para escolher.</p>
+  </div>
+
+  <div class="box">
+    <h3>4. Habilidades passivas</h3>
+    <div class="sks" id="a2be-pa"></div>
+  </div>
+
+  <div class="box">
+    <h3>5. Equipamentos <small>toque no quadrado para escolher a peça; + e − mudam o aprimoramento e a superação (✦)</small></h3>
+    <div class="eqt"><div class="md" id="a2be-fac"><button type="button" data-ra="">Todas as facções</button><button type="button" data-ra="Elyos">Elyseano</button><button type="button" data-ra="Asmodiano">Asmodiano</button></div><button class="bt sec" id="a2be-eqz" type="button">Tirar tudo</button></div>
+    <div id="a2be-eq"><span class="dim">Carregando a lista de equipamentos...</span></div>
+    <div class="eqr" id="a2be-eqr" hidden></div>
+    <p class="dim" style="margin:8px 0 0">Cada peça soma ao GS o nível de item + o aprimoramento + a superação. Cada nível das Estigmas soma cerca de 1 de GS (medido com 386 personagens do LatAm; no jogo o CP sobe bem mais que o GS). O GS do jogo também conta o Daevanion (seção 6) e outros bônus que a ficha não separa; essa parte entra como "outros" (estimada pelos personagens do LatAm, ou exata quando você puxa um personagem).</p>
+  </div>
+
+  <div class="box">
+    <h3>6. Arcanas <small>escolha o conjunto, o grau e o aprimoramento de cada carta, e as habilidades que ela sobe</small></h3>
+    <div id="a2be-ar"><span class="dim">Carregando...</span></div>
+    <p class="dim" style="margin:8px 0 0">Cada carta vem com habilidades sorteadas da sua classe: Comum 1, Raro 2, Épico 3 e Único 4, e cada aprimoramento libera mais uma. Se a mesma habilidade sair duas vezes, ela sobe +2. A Divindade da carta é +8, +12, +16 ou +20 (conforme o grau) e +1 por aprimoramento; cada ponto de Divindade dá +0,1% nos dois atributos daquele deus (Guia de Atributos). Ao puxar um personagem, as cartas vêm da ficha, mas as habilidades sorteadas não: marque-as aqui.</p>
+  </div>
+
+  <div class="box">
+    <h3>7. Panteão <small>as 17 decorações (1 Estátua Colossal, 4 Estátuas e 12 Obras-primas) e as Divindades que elas dão</small></h3>
+    <div class="row" style="margin-bottom:8px"><div class="md" id="a2be-pfac"><button type="button" data-ra="Elyos">Elyseano</button><button type="button" data-ra="Asmodiano">Asmodiano</button></div></div>
+    <div class="row"><button class="bt sec" type="button" data-pf="all">✨ Preencher com as melhores</button><button class="bt sec" type="button" data-pf="own">✅ Só com as que eu tenho</button><button class="bt sec" type="button" data-pf="imp">📥 Trazer do Montador do Panteão</button><button class="bt sec" type="button" data-pf="clr">Limpar</button></div>
+    <div id="a2be-pan" style="margin-top:8px"></div>
+    <p class="dim" style="margin:8px 0 0">Decorações e Divindades da <a href="https://www.aion2brasil.com.br/2026/10/aion-2-guia-do-panteao-estatuas-obras.html" style="color:var(--acc)">página do Panteão</a> (dados do cliente global via MetaBot.gg). "Só com as que eu tenho" usa as decorações que você marcou lá, e "Trazer do Montador" copia a montagem que você fez lá (neste mesmo navegador).</p>
+  </div>
+
+  <div class="box">
+    <h3>8. Pets <small>efeito de posse: vale para a conta toda, mesmo sem o pet equipado</small></h3>
+    <div class="row"><button class="bt sec" type="button" data-pt="imp">📥 Trazer da página de Pets</button><button class="bt sec" type="button" data-pt="max">🏆 Coleção inteira no nível 3</button><button class="bt sec" type="button" data-pt="clr">Zerar</button></div>
+    <div id="a2be-pet" style="margin-top:8px"></div>
+    <p class="dim" style="margin:8px 0 0">Diga quantos pets você tem em cada nível, por espécie. Os efeitos por nível são os do <a href="https://www.aion2brasil.com.br/2026/05/pet-aion2.html" style="color:var(--acc)">Guia de Pets</a>; "Trazer da página de Pets" usa a coleção que você marcou lá (neste mesmo navegador). Os efeitos sorteados da Compreensão do Tipo não entram.</p>
+  </div>
+
+  <div class="box">
+    <h3>9. Daevanion <small>toque num nó fechado para abrir o caminho mais barato até ele; toque num nó aberto para fechá-lo (os que ficarem soltos fecham junto)</small></h3>
+    <div class="dvt" id="a2be-dvt"></div>
+    <div id="a2be-dvx"><span class="dim">Carregando os tabuleiros...</span></div>
+    <div class="row" style="margin-top:10px"><button class="bt sec" id="a2be-dvz1" type="button">Fechar este tabuleiro</button><button class="bt sec" id="a2be-dvz" type="button">Fechar todos</button></div>
+    <p class="dim" style="margin:8px 0 0">Nós e efeitos da ficha oficial do Global. Custo de cada nó: Comum 1, Raro 2, Épico 3 e Único 4 cristais (Nezekan, Zikel, Vaizel e Triniel usam Cristais de Daevanion; Ariel e Azphel têm cristais próprios). Cada nó aberto soma cerca de 1,7 de GS em Nezekan, Zikel, Vaizel e Triniel e cerca de 3,3 em Ariel e Azphel (medido com personagens do LatAm; aproximado). Para achar o caminho mais barato até vários objetivos, use o <a href="https://www.aion2brasil.com.br/2026/11/otimizador-de-daevanion.html">Otimizador de Daevanion</a>.</p>
+  </div>
+
+  <div class="box">
+    <h3>10. Atributos da build <small>soma dos equipamentos (com o aprimoramento) e do Daevanion</small></h3>
+    <input type="text" class="aq" id="a2be-aq" maxlength="30" placeholder="Buscar atributo (ex.: Crítico, Ataque, PV)" aria-label="Buscar atributo" />
+    <div id="a2be-atx"><span class="dim">Carregando...</span></div>
+    <p class="dim" style="margin:8px 0 0">Não entram: os atributos base do personagem, os sub-status aleatórios de cada peça, pedras mágicas, Panteão, títulos e buffs. Por isso o total do jogo é maior. Valores com ~ usam um aprimoramento intermediário: só conhecemos a peça no +0 e no máximo, então o meio é estimado.</p>
+  </div>
+
+  <div class="box">
+    <h3>11. Anotações</h3>
+    <textarea id="a2be-not" maxlength="600" placeholder="Rotação, especializações que você usa, dicas..."></textarea>
+  </div>
+
+  <div class="box">
+    <h3>12. Minhas builds <small>ficam salvas neste navegador; para levar para outro aparelho, use o link</small></h3>
+    <div class="row"><button class="bt" id="a2be-sv" type="button">💾 Salvar esta build</button></div>
+    <div class="svl" id="a2be-svl"></div>
+    <div class="dvh" style="margin-top:14px">Comparar duas builds</div>
+    <div class="cmps"><select id="a2be-ca" aria-label="Build A"></select><b class="dim">×</b><select id="a2be-cb" aria-label="Build B"></select></div>
+    <div id="a2be-cmp"></div>
+  </div>
+
+  <div class="box">
+    <div class="btns"><button class="bt" id="a2be-link" type="button">🔗 Copiar link da build</button><button class="bt sec" id="a2be-zr" type="button">Começar do zero</button></div>
+    <div class="msg" id="a2be-msg"></div>
+  </div>
+
+  <div class="dlg" id="a2be-dlg" hidden><div class="dlgc" role="dialog" aria-modal="true"><div class="dlgh"><b id="a2be-dlgt">Escolha a Estigma</b><button type="button" id="a2be-x" aria-label="Fechar">✕</button></div><div class="dlgs" id="a2be-dlgs" hidden><input type="text" id="a2be-dq" maxlength="40" placeholder="Buscar pelo nome da peça" /></div><div class="dlgl" id="a2be-dlgl"></div></div></div>
+
+  <div class="legal">
+    <p><b>Fontes:</b> nomes e ícones das habilidades e dos equipamentos da ficha oficial do AION 2 (aion2.plaync.com). A lista de equipamentos junta as peças usadas por personagens nível 45 do LatAm de cada classe e facção (robô do site); peças que ninguém usa podem não aparecer. Especializações e recomendadas: páginas de Skills e builds de cada classe, aqui do site (alguns textos ainda estão sendo conferidos com o jogo). O CP estimado é a mediana do CP dos personagens do LatAm da mesma classe com esse GS (robô do site, atualizado todo dia); o CP de verdade também depende de Daevanion, Arcanas, títulos e outros bônus. A busca de personagem usa a mesma ficha pública da <a href="https://www.aion2brasil.com.br/2026/11/busca-de-personagem.html">Busca de Personagem</a>. O nível que vem da ficha já inclui os bônus (Daevanion, anel e Arcanas). Daevanion: tabuleiros e efeitos da ficha oficial (os mesmos do Otimizador de Daevanion); o GS de cada nó é uma medida nossa, feita comparando o GS do jogo de personagens do LatAm com os nós que eles abriram.</p>
+    <p><b>Direitos autorais:</b> AION 2, seus nomes e imagens pertencem à NCSOFT Corporation. O Aion 2 Brasil é um site de fã, sem ligação oficial com a NCSOFT.</p>
+  </div>
+</div>
+
+<script>
+//<![CDATA[
+(function () {
+var D = {"2":{"nome":"Gladiador","habilidades":[{"id":11020000,"n":"Golpe Afiado","c":"a","i":"ICON_GL_SKILL_002.png","s":["+20% de PM restaurado","Absorve 1% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","-1s na recarga de \u201CAprisionamento A\u00E9reo\u201D ao acertar","Adiciona a habilidade combo \u201CReckless Strike\u201D"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":11010000,"n":"Golpe Feroz Dilacerante","c":"a","i":"ICON_GL_SKILL_001.png","s":["-20% de PM consumido","+200 de Bloqueio enquanto usa a habilidade","Pode ser usada em movimento","At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos","-1s na recarga de \u201CGolpe Feroz da Perdi\u00E7\u00E3o\u201D ao acertar"],"r":{"pve":[2,3,4],"pvp":[1,2,3],"hyb":[1,2,3]}},{"id":11190000,"n":"Salto Esmagador","c":"a","i":"ICON_GL_SKILL_019.png","s":["-20% de resist\u00EAncia ao tipo Impacto no alvo por 5s","50% de chance de ativar \u201CCorte no Tornozelo\u201D ao acertar","Zera a recarga ao derrotar um inimigo","+20% de Toler\u00E2ncia a Dano PvE e +10% PvP por 3s","Altera para habilidade em \u00E1rea (AoE) e puxa os inimigos"],"r":{"pve":[0,2,3],"pvp":[0,1,3],"hyb":[0,1,4]}},{"id":11290000,"n":"Espada do Massacre","c":"a","i":"ICON_GL_SKILL_028.png","s":["Absorve 4% do dano como PV (15% em alvos imunes a incapacita\u00E7\u00E3o)","O golpe descendente passa a causar dano em \u00E1rea","Adiciona 2 golpes extras","+1s de dura\u00E7\u00E3o da Derrubada","Ignora Bloqueio e Evas\u00E3o e acerta como Golpes M\u00FAltiplos"],"r":{"pve":[0,1,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":11170000,"n":"Esmagada Descendente","c":"a","i":"ICON_GL_SKILL_017.png","s":["Absorve 0,7% do dano como PV","Altera para habilidade em \u00E1rea (AoE)","Adiciona a habilidade combo \u201CUpward Strike\u201D","+30% de Acerto Cr\u00EDtico de Habilidade","Dano adicional com 2 ac\u00FAmulos de Furor"],"r":{"pve":[0,2,4],"pvp":[0,3,4],"hyb":[2,3,4]}},{"id":11280000,"n":"Desenfreio da Aura da Espada","c":"a","i":"ICON_TE_SKILL_034.png","s":["Absorve 5% do dano como PV","Restaura 120 de PM","Pode ser usada em movimento","Golpes M\u00FAltiplos ao acertar","-1s na recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":11200000,"n":"Corte no Tornozelo","c":"a","i":"ICON_GL_SKILL_020.png","s":["30% de chance de aplicar Derrubada por 3s ao acertar","Adiciona a habilidade combo \u201CAnkle Smash\u201D","+16m de alcance","Ignora Bloqueio e Evas\u00E3o e acerta como Golpes M\u00FAltiplos","25% de chance de zerar a recarga ao bloquear"],"r":{"pve":[1,2,3],"pvp":[0,1,4],"hyb":[0,1,4]}},{"id":11050000,"n":"Onda Esmagadora","c":"a","i":"ICON_GL_SKILL_005.png","s":["Absorve 2% do dano como PV","Restaura 50 de PM ao acertar um Acerto Cr\u00EDtico","At\u00E9 +20% de dano quando mais alvos s\u00E3o atingidos","Zera a recarga ao acertar um Acerto Cr\u00EDtico","50% de chance de puxar o alvo"],"r":{"pve":[2,3,4],"pvp":[0,1,3],"hyb":[0,2,3]}},{"id":11360000,"n":"Golpe de Investida","c":"a","i":"ICON_GL_SKILL_036.png","s":["Restaura 300 de Vigor ao acertar","+10m de alcance","Vira habilidade de carga com dano em \u00E1rea","-10s de recarga","+25% de chance de Derrubada"],"r":{"pve":[1,2,3],"pvp":[0,3,4],"hyb":[0,3,4]}},{"id":11300000,"n":"Aprisionamento A\u00E9reo","c":"a","i":"ICON_GL_SKILL_015.png","s":["Golpes M\u00FAltiplos ao acertar","+25% de chance de Conten\u00E7\u00E3o A\u00E9rea","+100% de dano contra alvos imunes a incapacita\u00E7\u00E3o","Adiciona a habilidade combo \u201CForced Fall\u201D","-50% de recarga"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":11100000,"n":"Golpe Feroz da Perdi\u00E7\u00E3o","c":"a","i":"ICON_GL_SKILL_010.png","s":["+20% de Velocidade de Habilidade","+12,5m de alcance","+1 uso seguido (recarga de 40s / 20s)","Dano extra ao acertar","Ignora Bloqueio e Evas\u00E3o e acerta como Golpes M\u00FAltiplos"],"r":{"pve":[2,3,4],"pvp":[1,2,4],"hyb":[2,3,4]}},{"id":11260000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a habilidade combo \u201CWrath Burst\u201D","Restaura 1000 de Vigor ao conjurar","Restaura 20% de PV ao conjurar","+2s de dura\u00E7\u00E3o da Perseveran\u00E7a","+50% de Toler\u00E2ncia a Dano PvE e +25% PvP durante a Perseveran\u00E7a"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":11710000,"n":"Postura de Sobreviv\u00EAncia","c":"p","i":"ICON_GL_SKILL_Passive_001.png"},{"id":11720000,"n":"Armadura da Prote\u00E7\u00E3o","c":"p","i":"ICON_GL_SKILL_Passive_002.png"},{"id":11730000,"n":"Absor\u00E7\u00E3o de Sangue","c":"p","i":"ICON_GL_SKILL_Passive_003.png"},{"id":11740000,"n":"Detec\u00E7\u00E3o de Fraqueza","c":"p","i":"ICON_GL_SKILL_Passive_004.png"},{"id":11750000,"n":"Preparar Ataque","c":"p","i":"ICON_GL_SKILL_Passive_005.png"},{"id":11760000,"n":"Acerto de Impacto","c":"p","i":"ICON_GL_SKILL_Passive_006.png"},{"id":11770000,"n":"\u00CDmpeto Destrutivo","c":"p","i":"ICON_GL_SKILL_Passive_007.png"},{"id":11780000,"n":"Contra-ataque H\u00E1bil","c":"p","i":"ICON_GL_SKILL_Passive_008.png"},{"id":11790000,"n":"Vontade de Sobreviver","c":"p","i":"ICON_GL_SKILL_Passive_009.png"},{"id":11800000,"n":"Ruptura da Inten\u00E7\u00E3o Assassina","c":"p","i":"ICON_GL_SKILL_Passive_010.png"},{"id":11240000,"n":"Onda da F\u00FAria","c":"e","i":"ICON_GL_SKILL_007.png"},{"id":11400000,"n":"Postura de Assalto","c":"e","i":"ICON_GL_SKILL_024.png"},{"id":11250000,"n":"B\u00EAn\u00E7\u00E3o de Zikel","c":"e","i":"ICON_GL_SKILL_040.png"},{"id":11110000,"n":"Bloqueio Concentrado","c":"e","i":"ICON_GL_SKILL_011.png"},{"id":11130000,"n":"Armadura do Equil\u00EDbrio","c":"e","i":"ICON_GL_SKILL_013.png"},{"id":11080000,"n":"Arremesso de L\u00E2mina","c":"e","i":"ICON_GL_SKILL_008.png"},{"id":11380000,"n":"Perseveran\u00E7a","c":"e","i":"ICON_GL_SKILL_038.png"},{"id":11340000,"n":"Espada Vamp\u00EDrica","c":"e","i":"ICON_GL_SKILL_034.png"},{"id":11390000,"n":"Explos\u00E3o de Ira","c":"e","i":"ICON_GL_SKILL_039.png"},{"id":11410000,"n":"Armadura da Onda","c":"e","i":"ICON_GL_SKILL_041.png"},{"id":11430000,"n":"Aprisionamento For\u00E7ado","c":"e","i":"ICON_GL_SKILL_043.png"},{"id":11700000,"n":"Golpe do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":11450000,"n":"Investida Fraturante","c":"e","i":"ICON_GL_SKILL_045.png"}]},"3":{"nome":"Templ\u00E1rio","habilidades":[{"id":12010000,"n":"Golpe Furioso","c":"a","i":"ICON_TE_SKILL_001.png","s":["+20% de PM restaurado","Absorve 1% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","-1s na recarga de \u201CGolpe do Amparo\u201D","Adiciona a habilidade combo \u201CThreatening Blow\u201D"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":12040000,"n":"Agress\u00E3o Cont\u00EDnua","c":"a","i":"ICON_TE_SKILL_006.png","s":["-20% de PM consumido","\u201CPunishing Strike\u201D absorve 3% do dano como PV","At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos","-1s na recarga de \u201CPuni\u00E7\u00E3o\u201D ao acertar","\u201CPunishing Strike\u201D causa dano extra ao acertar"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":12130000,"n":"Captura","c":"a","i":"ICON_TE_SKILL_013.png","s":["Puxa o alvo mesmo se ele for imune a incapacita\u00E7\u00E3o","-20% de resist\u00EAncia a efeitos de status do alvo por 5s ao acertar","Zera a recarga ao derrotar um inimigo","Ganha um Escudo Protetor de 10% do PV m\u00E1ximo","50% de chance de Atordoamento por 3s"],"r":{"pve":[0,2,3],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":12100000,"n":"Golpe Potente de Escudo","c":"a","i":"ICON_TE_SKILL_010.png","s":["+1s de dura\u00E7\u00E3o do Atordoamento","Sem custo de PM e restaura 200 de PM ao acertar","50% de chance de ativar \u201CGolpe Feroz do Enfraquecimento\u201D ao acertar","+20% de chance de Atordoamento","O Atordoamento passa a ser em \u00E1rea"],"r":{"pve":[1,2,3],"pvp":[0,2,3],"hyb":[0,3,4]}},{"id":12240000,"n":"Julgamento","c":"a","i":"ICON_TE_SKILL_004.png","s":["Absorve 1% do dano como PV","Dano extra contra alvos com status de Impacto (Atordoamento, Derrubada\u2026)","Dano adicional de 25% a 100% ao usar seguido (janela de 3s)","+30% de Acerto Cr\u00EDtico de Habilidade","+2 conjura\u00E7\u00F5es consecutivas e Autoridade do Julgamento (+20% de Ataque e +10% de dano frontal por 10s) ap\u00F3s 3 seguidas"],"r":{"pve":[0,2,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":12340000,"n":"Desenfreio do Clar\u00E3o","c":"a","i":"ICON_GL_SKILL_027.png","s":["Absorve 5% do dano como PV","Restaura 120 de PM ao acertar","Pode ser usada em movimento","Golpes M\u00FAltiplos ao acertar","-1s na recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":12270000,"n":"Golpe Feroz do Enfraquecimento","c":"a","i":"ICON_TE_SKILL_025.png","s":["30% de chance de Atordoamento por 3s","+3s de dura\u00E7\u00E3o do Debilitar","-75% de cura recebida e -37,5% de absor\u00E7\u00E3o de PV no alvo durante o Debilitar","Ignora Bloqueio e Evas\u00E3o e acerta como Golpes M\u00FAltiplos","25% de chance de zerar a recarga ao bloquear"],"r":{"pve":[1,3,4],"pvp":[0,2,3],"hyb":[0,1,4]}},{"id":12350000,"n":"Golpe do Amparo","c":"a","i":"ICON_TE_SKILL_035.png","s":["-5s de recarga","+100 de Bloqueio durante a Guarda","Cura cont\u00EDnua durante a Guarda","A Guarda fica mais forte quanto mais alvos forem atingidos","O grupo ganha +10% de Toler\u00E2ncia a Dano PvE (+5% PvP) ao usar"],"r":{"pve":[0,3,4],"pvp":[0,1,2],"hyb":[0,2,4]}},{"id":12430000,"n":"Assalto de Escudo","c":"a","i":"ICON_TE_SKILL_015.png","s":["Restaura 300 de Vigor ao acertar","+10m de alcance","Vira habilidade de carga com dano em \u00E1rea","-10s de recarga","+25% de chance de Atordoamento"],"r":{"pve":[1,2,3],"pvp":[0,3,4],"hyb":[0,3,4]}},{"id":12300000,"n":"Erradica\u00E7\u00E3o","c":"a","i":"ICON_TE_SKILL_028.png","s":["+50% de chance de Golpes M\u00FAltiplos ao acertar","+20% de chance de Derrubada","+100% de dano contra alvos imunes a incapacita\u00E7\u00E3o","-10s de recarga","Altera para habilidade em \u00E1rea (AoE)"],"r":{"pve":[0,2,3],"pvp":[0,1,3],"hyb":[0,3,4]}},{"id":12090000,"n":"Puni\u00E7\u00E3o","c":"a","i":"ICON_TE_SKILL_009.png","s":["Absorve 10% do dano como PV","Aplica dano cont\u00EDnuo ao acertar","+50% de chance de Golpes M\u00FAltiplos ao acertar","Pode ser usada em movimento","Ignora Bloqueio e Evas\u00E3o e sempre acerta como Acerto Cr\u00EDtico"],"r":{"pve":[1,2,4],"pvp":[0,3,4],"hyb":[2,3,4]}},{"id":12260000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a habilidade combo \u201CCapture\u201D","Restaura 1000 de Vigor ao conjurar","Restaura 20% de PV ao conjurar","+2s de dura\u00E7\u00E3o da Robustez","+50% de Toler\u00E2ncia a Dano PvE e +25% PvP durante a Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":12710000,"n":"Aprimoramento da Vitalidade","c":"p","i":"ICON_TE_SKILL_Passive_001.png"},{"id":12720000,"n":"Escudo do Amparo","c":"p","i":"ICON_TE_SKILL_Passive_002.png"},{"id":12730000,"n":"Bendi\u00E7\u00E3o da Condena\u00E7\u00E3o","c":"p","i":"ICON_TE_SKILL_Passive_003.png"},{"id":12740000,"n":"Defesa S\u00F3lida","c":"p","i":"ICON_TE_SKILL_Passive_004.png"},{"id":12750000,"n":"Selo da Guarda","c":"p","i":"ICON_TE_SKILL_Passive_005.png"},{"id":12760000,"n":"Acerto de Impacto","c":"p","i":"ICON_GL_SKILL_Passive_006.png"},{"id":12770000,"n":"Rugido do Insulto","c":"p","i":"ICON_TE_SKILL_Passive_007.png"},{"id":12780000,"n":"Exalta\u00E7\u00E3o","c":"p","i":"ICON_TE_SKILL_Passive_008.png"},{"id":12790000,"n":"Vontade de Sobreviver","c":"p","i":"ICON_GL_SKILL_Passive_009.png"},{"id":12800000,"n":"Bloqueio de Dor","c":"p","i":"ICON_TE_SKILL_Passive_010.png"},{"id":12310000,"n":"Puni\u00E7\u00E3o do Senhor Emp\u00EDreo","c":"e","i":"ICON_TE_SKILL_029.png"},{"id":12320000,"n":"Escudo de Nezekan","c":"e","i":"ICON_TE_SKILL_030.png"},{"id":12110000,"n":"Escudo da Prote\u00E7\u00E3o","c":"e","i":"ICON_TE_SKILL_011.png"},{"id":12120000,"n":"Provoca\u00E7\u00E3o","c":"e","i":"ICON_TE_SKILL_012.png"},{"id":12200000,"n":"Armadura do Equil\u00EDbrio","c":"e","i":"ICON_GL_SKILL_013.png"},{"id":12190000,"n":"Armadura Dupla","c":"e","i":"ICON_TE_SKILL_018.png"},{"id":12070000,"n":"Escudo da Perdi\u00E7\u00E3o","c":"e","i":"ICON_TE_SKILL_007.png"},{"id":12230000,"n":"Armadura Nobre","c":"e","i":"ICON_TE_SKILL_022.png"},{"id":12410000,"n":"Espada da Execu\u00E7\u00E3o","c":"e","i":"ICON_TE_SKILL_041.png"},{"id":12250000,"n":"Prote\u00E7\u00E3o do Aliado","c":"e","i":"ICON_TE_SKILL_024.png"},{"id":12220000,"n":"Apreens\u00E3o","c":"e","i":"ICON_TE_SKILL_021.png"},{"id":12700000,"n":"Investida Feroz do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":12450000,"n":"Bandeira do Campo de Batalha","c":"e","i":"ICON_TE_SKILL_045.png"}]},"4":{"nome":"Arqueiro","habilidades":[{"id":14020000,"n":"Tiro de Precis\u00E3o","c":"a","i":"ICON_RA_SKILL_001.png","s":["+20% de Recupera\u00E7\u00E3o de PM","Absorve 0,7% de PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","-1s do tempo de recarga de [Flecha Certeira] ao acertar","Adiciona [Flecha do Vendaval] como 2\u00AA Habilidade"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":14340000,"n":"Disparo R\u00E1pido","c":"a","i":"ICON_RA_SKILL_034.png","s":["-20% de Consumo de PM","+10% de Acerto Cr\u00EDtico de Habilidade","At\u00E9 +12% de dano quanto menos alvos forem atingidos","Tem 5% de chance de aplicar Repuls\u00E3o ao infligir Acerto Cr\u00EDtico","+20% de Velocidade de Habilidade"],"r":{"pve":[0,2,4],"pvp":[1,2,4],"hyb":[1,2,4]}},{"id":14130000,"n":"Flecha La\u00E7adora","c":"a","i":"ICON_RA_SKILL_013.png","s":["+20% de redu\u00E7\u00E3o de Velocidade de Movimento","+20% de Velocidade de Habilidade","Muda para Habilidade Dispon\u00EDvel em Movimento","Adiciona [Flecha de Grilh\u00E3o] como 2\u00AA Habilidade","+2s de dura\u00E7\u00E3o de Lentid\u00E3o e Conten\u00E7\u00E3o"],"r":{"pve":[1,2,3],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":14090000,"n":"Flecha de Marca\u00E7\u00E3o","c":"a","i":"ICON_RA_SKILL_031.png","s":["+10% de Acerto Perfeito","Tem 30% de chance de aplicar Repuls\u00E3o ao acertar","+5s de dura\u00E7\u00E3o","+1 Conjura\u00E7\u00E3o Consecutiva","Ignora Bloqueio e Evas\u00E3o e inflige Acerto Cr\u00EDtico"],"r":{"pve":[0,2,3],"pvp":[1,2,4],"hyb":[2,3,4]}},{"id":14050000,"n":"Flecha Pontiaguda","c":"a","i":"ICON_RA_SKILL_005.png","s":["Absorve 3% de PV","+2s de dura\u00E7\u00E3o de Sangramento","+20% de Velocidade de Habilidade","Acerta sempre com Golpes M\u00FAltiplos","Ativa\u00E7\u00E3o adicional de [Flecha Pontiaguda]"],"r":{"pve":[2,3,4],"pvp":[0,1,4],"hyb":[1,3,4]}},{"id":14330000,"n":"Rajada de Flechas","c":"a","i":"ICON_RA_SKILL_033.png","s":["Absorve 1,5% de PV","Recupera\u00E7\u00E3o de 120 de PM ao acertar","Muda para Habilidade Dispon\u00EDvel em Movimento","Acerta sempre com Golpes M\u00FAltiplos","-1s do tempo de recarga de todas as habilidades"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":14110000,"n":"Flecha de Vento Tempestuoso","c":"a","i":"ICON_RA_SKILL_011.png","s":["+5s de dura\u00E7\u00E3o","Tem 50% de chance de aplicar Repuls\u00E3o ao acertar","Muda para Habilidade Dispon\u00EDvel em Movimento","Quanto menos alvos forem atingidos, aumenta os efeitos de Velocidade de Combate, Amplifica\u00E7\u00E3o de Dano JvA e Amplifica\u00E7\u00E3o de Dano JvJ","-10s do tempo de recarga"],"r":{"pve":[2,3,4],"pvp":[1,2,3],"hyb":[0,2,4]}},{"id":14170000,"n":"Armadilha de Explos\u00E3o","c":"a","i":"ICON_RA_SKILL_017.png","s":["Arrasta os inimigos ao explodir","+1s de dura\u00E7\u00E3o de Atordoamento","Remove Escudos Protetivos ao acertar","+20% de chance de Atordoamento","+1 Conjura\u00E7\u00E3o Consecutiva"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[0,1,3]}},{"id":14080000,"n":"Flecha de Ruptura","c":"a","i":"ICON_RA_SKILL_008.png","s":["Absorve 10% de PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","Muda para Habilidade Dispon\u00EDvel em Movimento","Dano adicional ao acertar com [Flecha de Ruptura]","+2s de dura\u00E7\u00E3o da Resson\u00E2ncia"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[1,2,4]}},{"id":14070000,"n":"Flecha de Supress\u00E3o","c":"a","i":"ICON_RA_SKILL_007.png","s":["+50% de chance de Golpes M\u00FAltiplos ao acertar","+1s de dura\u00E7\u00E3o de Atordoamento","+20% de Velocidade de Habilidade","+20% de chance de Atordoamento","Tem 25% de chance de redefinir o tempo de recarga ao acertar"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":14010000,"n":"Flecha Certeira","c":"a","i":"ICON_RA_SKILL_002.png","s":["Remo\u00E7\u00E3o do Consumo de PM","+30% de Velocidade de Habilidade","Muda para Habilidade Dispon\u00EDvel em Movimento","Ignora Bloqueio e Evas\u00E3o, e acerta com Golpes M\u00FAltiplos","Dano adicional ao acertar [Flecha Certeira]"],"r":{"pve":[1,2,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":14260000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona [Flecha Rel\u00E2mpago] como 2\u00AA Habilidade","Recupera 1000 de Vigor ao conjurar [Remo\u00E7\u00E3o de Impacto]","Recupera 20% de PV ao conjurar [Remo\u00E7\u00E3o de Impacto]","+2s de dura\u00E7\u00E3o de Robustez","+50% de Toler\u00E2ncia a Dano em JvA e +25% de Toler\u00E2ncia a Dano em JvJ durante Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":14710000,"n":"Olho de Sentinela","c":"p","i":"ICON_RA_SKILL_Passive_004.png"},{"id":14720000,"n":"Tiro Concentrado","c":"p","i":"ICON_RA_SKILL_Passive_003.png"},{"id":14730000,"n":"Vigor do Vento","c":"p","i":"ICON_RA_SKILL_Passive_006.png"},{"id":14740000,"n":"Olho da Concentra\u00E7\u00E3o","c":"p","i":"ICON_RA_SKILL_Passive_001.png"},{"id":14750000,"n":"Determina\u00E7\u00E3o do Ca\u00E7ador","c":"p","i":"ICON_RA_SKILL_Passive_011.png"},{"id":14760000,"n":"Determina\u00E7\u00E3o de Resist\u00EAncia","c":"p","i":"ICON_RA_SKILL_Passive_012.png"},{"id":14770000,"n":"Olho da Conten\u00E7\u00E3o","c":"p","i":"ICON_RA_SKILL_Passive_008.png"},{"id":14780000,"n":"Tiro \u00E0 Queima-roupa","c":"p","i":"ICON_RA_SKILL_Passive_013.png"},{"id":14790000,"n":"Pacto de Revitaliza\u00E7\u00E3o","c":"p","i":"ICON_AS_SKILL_Passive_009.png"},{"id":14800000,"n":"Alma do Ca\u00E7ador","c":"p","i":"ICON_RA_SKILL_Passive_007.png"},{"id":14270000,"n":"Tempestade de Flechas","c":"e","i":"ICON_RA_SKILL_026.png"},{"id":14310000,"n":"Soberania de Vaizel","c":"e","i":"ICON_RA_SKILL_022.png"},{"id":14220000,"n":"Arco da B\u00EAn\u00E7\u00E3o","c":"e","i":"ICON_RA_SKILL_030.png"},{"id":14120000,"n":"Chute Surpresa","c":"e","i":"ICON_RA_SKILL_012.png"},{"id":14180000,"n":"Armadilha de Aprisionamento","c":"e","i":"ICON_RA_SKILL_018.png"},{"id":14150000,"n":"Flecha Ilus\u00F3ria","c":"e","i":"ICON_RA_SKILL_015.png"},{"id":14190000,"n":"Furtividade","c":"e","i":"ICON_RA_SKILL_019.png"},{"id":14160000,"n":"Flecha de Selagem","c":"e","i":"ICON_RA_SKILL_016.png"},{"id":14350000,"n":"Sopro da M\u00E3e Natureza","c":"e","i":"ICON_RA_SKILL_035.png"},{"id":14060000,"n":"Flecha de Grifo","c":"e","i":"ICON_RA_SKILL_006.png"},{"id":14360000,"n":"Flecha Explosiva","c":"e","i":"ICON_RA_SKILL_023.png"},{"id":14700000,"n":"Golpe Potente do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":14380000,"n":"Fogo de Supress\u00E3o","c":"e","i":"ICON_RA_SKILL_038.png"}]},"5":{"nome":"Assassino","habilidades":[{"id":13010000,"n":"Corte R\u00E1pido","c":"a","i":"ICON_AS_SKILL_001.png","s":["+20% de PM restaurado","Absorve 0,7% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","+30% de Acerto Cr\u00EDtico de Habilidade","Ignora Bloqueio e Evas\u00E3o ao acertar"],"r":{"pve":[1,2,3],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":13100000,"n":"Rugido da Besta","c":"a","i":"ICON_AS_SKILL_009.png","s":["-20% de PM consumido","+20% de Velocidade de Habilidade","+1 Ins\u00EDgnia se o alvo do \u201CCoice da Besta\u201D for um jogador","-1s na recarga de \u201CAtaque Sigiloso\u201D ao acertar","+300 de Precis\u00E3o de Habilidade e +30% de Acerto Cr\u00EDtico"],"r":{"pve":[1,3,4],"pvp":[1,2,3],"hyb":[1,2,3]}},{"id":13070000,"n":"Ataque Sigiloso","c":"a","i":"ICON_AS_SKILL_007.png","s":["+1s de dura\u00E7\u00E3o do Atordoamento","+20% de Dano Cr\u00EDtico por 10s ao acertar","50% de chance de aplicar Selo por 5s ao acertar","50% de chance de aplicar Conten\u00E7\u00E3o por 5s ao acertar","Altera para habilidade em \u00E1rea (AoE)"],"r":{"pve":[0,1,4],"pvp":[0,1,2],"hyb":[0,1,2]}},{"id":13060000,"n":"Emboscada","c":"a","i":"ICON_AS_SKILL_006.png","s":["+20% de dano adicional ao atacar pela retaguarda","Absorve 3% do dano como PV","Quebra Escudos Protetores ao acertar","50% de chance de ativar \u201CCorte do Tornado\u201D ao acertar","+2 conjura\u00E7\u00F5es consecutivas"],"r":{"pve":[0,3,4],"pvp":[0,2,3],"hyb":[0,2,4]}},{"id":13350000,"n":"Estocada no Cora\u00E7\u00E3o","c":"a","i":"ICON_AS_SKILL_035.png","s":["Absorve 0,7% do dano como PV","+30% de dano ao atacar pela retaguarda","Acerto Cr\u00EDtico garantido contra alvos com efeitos do tipo Impacto","Golpes M\u00FAltiplos ao acertar","+2 conjura\u00E7\u00F5es consecutivas"],"r":{"pve":[1,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":13340000,"n":"Desenfreio da Tempestade","c":"a","i":"ICON_AS_SKILL_034.png","s":["Absorve 5% do dano como PV","Restaura 120 PM ao acertar","Pode ser usada em movimento","Golpes M\u00FAltiplos ao acertar","-1s na recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":13210000,"n":"Corte do Tornado","c":"a","i":"ICON_AS_SKILL_019.png","s":["+50% de chance de Golpes M\u00FAltiplos ao acertar","Altera para dano em \u00E1rea (AoE)","+16m de alcance","+20% de chance de Atordoamento","25% de chance de zerar a recarga ao esquivar"],"r":{"pve":[0,1,3],"pvp":[2,3,4],"hyb":[0,3,4]}},{"id":13050000,"n":"Corte do Clar\u00E3o","c":"a","i":"ICON_AS_SKILL_005.png","s":["+2s de dura\u00E7\u00E3o da Cegueira","+6m de alcance","At\u00E9 +20% de dano quando mais alvos s\u00E3o atingidos","+1 conjura\u00E7\u00E3o consecutiva","50% de chance de girar o alvo e Atordoar por 3s ao acertar um alvo com Cegueira"],"r":{"pve":[2,3,4],"pvp":[0,1,4],"hyb":[0,3,4]}},{"id":13360000,"n":"Infiltra\u00E7\u00E3o","c":"a","i":"ICON_AS_SKILL_036.png","s":["Restaura 300 de Vigor ao acertar","+10m de alcance","Quebra Escudos Protetores ao acertar","Adiciona a habilidade combo \u201CDark Strike\u201D","+20% de chance de Cegueira"],"r":{"pve":[0,1,3],"pvp":[0,2,4],"hyb":[0,2,3]}},{"id":13220000,"n":"Queda da Sombra","c":"a","i":"ICON_AS_SKILL_020.png","s":["Absorve 10% do dano como PV","+10m de alcance","-5s de recarga","+1s de dura\u00E7\u00E3o da Derrubada","Pode ser usada em alvos com Cegueira"],"r":{"pve":[1,2,4],"pvp":[0,3,4],"hyb":[1,3,4]}},{"id":13130000,"n":"Explos\u00E3o de Ins\u00EDgnia","c":"a","i":"ICON_AS_SKILL_013.png","s":["Adiciona efeito de girar o alvo","+50% de chance de Golpes M\u00FAltiplos ao acertar","Mant\u00E9m 2 ac\u00FAmulos de Ins\u00EDgnia ap\u00F3s o uso","+1s de dura\u00E7\u00E3o do Atordoamento","-2s de recarga"],"r":{"pve":[1,2,4],"pvp":[2,3,4],"hyb":[1,2,4]}},{"id":13260000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a habilidade combo \u201CStorm Slice\u201D","Restaura 1000 de Vigor ao conjurar","Restaura 20% de PV ao conjurar","+2s de dura\u00E7\u00E3o da Robustez","+50% de Toler\u00E2ncia a Dano PvE e +25% PvP durante a Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":13710000,"n":"Sexto Sentido Agu\u00E7ado","c":"p","i":"ICON_AS_SKILL_Passive_001.png"},{"id":13720000,"n":"Explora\u00E7\u00E3o de Fraqueza","c":"p","i":"ICON_AS_SKILL_Passive_002.png"},{"id":13730000,"n":"Aplica\u00E7\u00E3o de Veneno","c":"p","i":"ICON_AS_SKILL_Passive_003.png"},{"id":13740000,"n":"Golpe Potente pela Retaguarda","c":"p","i":"ICON_AS_SKILL_Passive_004.png"},{"id":13750000,"n":"Postura de Ataque S\u00FAbito","c":"p","i":"ICON_AS_SKILL_Passive_006.png"},{"id":13760000,"n":"Acerto de Impacto","c":"p","i":"ICON_AS_SKILL_Passive_011.png"},{"id":13770000,"n":"Postura de Emboscada","c":"p","i":"ICON_AS_SKILL_Passive_007.png"},{"id":13780000,"n":"Fenda da Defesa","c":"p","i":"ICON_AS_SKILL_Passive_008.png"},{"id":13790000,"n":"Pacto de Revitaliza\u00E7\u00E3o","c":"p","i":"ICON_AS_SKILL_Passive_009.png"},{"id":13800000,"n":"Prontid\u00E3o","c":"p","i":"ICON_AS_SKILL_Passive_010.png"},{"id":13270000,"n":"Presa da Besta","c":"e","i":"ICON_AS_SKILL_025.png"},{"id":13390000,"n":"Pacto da Celeridade","c":"e","i":"ICON_AS_SKILL_037.png"},{"id":13250000,"n":"Granada de Fuma\u00E7a","c":"e","i":"ICON_AS_SKILL_023.png"},{"id":13080000,"n":"Postura de Evas\u00E3o","c":"e","i":"ICON_AS_SKILL_024.png"},{"id":13280000,"n":"Corte Espiral","c":"e","i":"ICON_AS_SKILL_022.png"},{"id":13180000,"n":"Caminhada nas Sombras","c":"e","i":"ICON_AS_SKILL_016.png"},{"id":13020000,"n":"Lan\u00E7amento de Espada Sombria","c":"e","i":"ICON_AS_SKILL_031.png"},{"id":13300000,"n":"Punhal de Triniel","c":"e","i":"ICON_AS_SKILL_028.png"},{"id":13230000,"n":"Atadura A\u00E9rea","c":"e","i":"ICON_AS_SKILL_026.png"},{"id":13310000,"n":"Clone Ilus\u00F3rio","c":"e","i":"ICON_AS_SKILL_029.png"},{"id":13370000,"n":"Pacto da Evas\u00E3o","c":"e","i":"ICON_AS_SKILL_039.png"},{"id":13700000,"n":"Investida S\u00FAbita","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":13140000,"n":"Passo Sombrio","c":"e","i":"ICON_AS_SKILL_014.png"}]},"6":{"nome":"Espiritualista","habilidades":[{"id":16010000,"n":"Impacto G\u00E9lido","c":"a","i":"ICON_EL_SKILL_001.png","s":["+20% de Recupera\u00E7\u00E3o de PM","Absorve 1% de PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","+10% de Ataque ao acertar [Tremor da Terra]","Tem 10% de chance de remover 1 Magia de Aprimoramento do alvo ao acertar [Tremor da Terra]"],"r":{"pve":[0,2,3],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":16040000,"n":"Combust\u00E3o","c":"a","i":"ICON_EL_SKILL_004.png","s":["-20% de Consumo de PM","At\u00E9 +12% de dano quanto menos alvos forem atingidos","+100 de Precis\u00E3o de Habilidade","+20% de Velocidade de Habilidade","Adiciona [Chamado das Cinzas] como 2\u00AA Habilidade em Cadeia"],"r":{"pve":[1,3,4],"pvp":[1,2,3],"hyb":[2,3,4]}},{"id":16100000,"n":"Invoca\u00E7\u00E3o: Esp\u00EDrito do Fogo","c":"a","i":"ICON_EL_SKILL_010.png","s":["-50% de Consumo de PM","+20% de Dano Cr\u00EDtico do Esp\u00EDrito do Fogo","+10% de chance de ativa\u00E7\u00E3o de habilidade do Esp\u00EDrito","Tem 5% de chance de aplicar Derrubada durante 3s","+20% de Atributos do Esp\u00EDrito do Fogo"],"r":{"pve":[1,2,4],"pvp":[2,3,4],"hyb":[1,2,4]}},{"id":16110000,"n":"Invoca\u00E7\u00E3o: Esp\u00EDrito da \u00C1gua","c":"a","i":"ICON_EL_SKILL_011.png","s":["-50% de Consumo de PM","+10% de Ataque do Esp\u00EDrito da \u00C1gua","+10% de chance de ativa\u00E7\u00E3o de habilidade do Esp\u00EDrito","Tem 5% de chance de aplicar Conten\u00E7\u00E3o durante 2s","+20% de Atributos do Esp\u00EDrito da \u00C1gua"],"r":{"pve":[1,2,4],"pvp":[2,3,4],"hyb":[1,2,4]}},{"id":16140000,"n":"Ataque Conjunto: Maldi\u00E7\u00E3o","c":"a","i":"ICON_EL_SKILL_014.png","s":["+2s de dura\u00E7\u00E3o de Maldi\u00E7\u00E3o","+50% de chance de Golpes M\u00FAltiplos ao acertar","Muda para Habilidade Dispon\u00EDvel em Movimento","-2s do tempo de recarga","[Ataque Conjunto: Maldi\u00E7\u00E3o] ignora Bloqueio e Evas\u00E3o e sempre causa Acerto Cr\u00EDtico"],"r":{"pve":[0,1,3],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":16340000,"n":"Rajada Cont\u00EDnua","c":"a","i":"ICON_EL_SKILL_034.png","s":["Absorve 5% de PV","Recupera\u00E7\u00E3o de 120 de PM","Muda para Habilidade Dispon\u00EDvel em Movimento","Acerta sempre com Golpes M\u00FAltiplos","-1s do tempo de recarga de todas as habilidades ao acertar"],"r":{"pve":[1,2,3],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":16130000,"n":"Invoca\u00E7\u00E3o: Esp\u00EDrito da Terra","c":"a","i":"ICON_EL_SKILL_013.png","s":["-50% de Consumo de PM","+20% de Toler\u00E2ncia a Dano em JvA e +10% em JvJ do Esp\u00EDrito da Terra","+10% de chance de ativa\u00E7\u00E3o de habilidade do Esp\u00EDrito","Tem 5% de chance de recuperar 5% de PV do Esp\u00EDrito ao atacar","+20% de Atributos do Esp\u00EDrito da Terra"],"r":{"pve":[0,2,4],"pvp":[1,2,4],"hyb":[1,2,4]}},{"id":16330000,"n":"Dom\u00EDnio do Espa\u00E7o","c":"a","i":"ICON_EL_SKILL_033.png","s":["+20% do efeito de Lentid\u00E3o","+2s de Velocidade de Combate do Esp\u00EDrito","+300 de Precis\u00E3o de Habilidade","Arrasta em dire\u00E7\u00E3o ao alvo","Tem 30% de chance de aplicar Selagem por 3s ao acertar"],"r":{"pve":[1,2,3],"pvp":[0,2,4],"hyb":[1,2,4]}},{"id":16120000,"n":"Invoca\u00E7\u00E3o: Esp\u00EDrito do Vento","c":"a","i":"ICON_EL_SKILL_012.png","s":["-50% de Consumo de PM","+20% de Acerto Cr\u00EDtico do Esp\u00EDrito do Vento","+10% de chance de ativa\u00E7\u00E3o de habilidade do Esp\u00EDrito","Tem 5% de chance de reduzir a Velocidade de Ataque do alvo","+20% de Atributos do Esp\u00EDrito do Vento"],"r":{"pve":[0,1,2],"pvp":[1,2,3],"hyb":[1,2,4]}},{"id":16070000,"n":"Clamor da Alma","c":"a","i":"ICON_EL_SKILL_007.png","s":["+50% de chance de Golpes M\u00FAltiplos ao acertar","Conten\u00E7\u00E3o durante 5s","Muda para Habilidade Dispon\u00EDvel em Movimento","-10s do tempo de recarga","+2s de dura\u00E7\u00E3o de Terror"],"r":{"pve":[0,2,3],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":16300000,"n":"Fus\u00E3o Elemental","c":"a","i":"ICON_EL_SKILL_030.png","s":["Altera para Habilidade em \u00C1rea","Dano adicional ap\u00F3s 3s ao acertar","+10% de Amplifica\u00E7\u00E3o de Todos os Elementos ao acertar","Altera para Habilidade de Recarga e at\u00E9 +200% de dano","Tem 25% de chance de readquirir 4 Elementos"],"r":{"pve":[1,2,4],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":16200000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona [Maldi\u00E7\u00E3o do Desespero] como a 2\u00AA Habilidade em Cadeia","Recupera 1000 de Vigor ao conjurar [Remo\u00E7\u00E3o de Impacto]","Recupera 20% de PV ao conjurar [Remo\u00E7\u00E3o de Impacto]","+2s de dura\u00E7\u00E3o de Robustez","+50% de Toler\u00E2ncia a Dano em JvA e +25% de Toler\u00E2ncia a Dano em JvJ durante Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":16710000,"n":"Golpe Espiritual","c":"p","i":"ICON_EL_SKILL_Passive_004.png"},{"id":16720000,"n":"Prote\u00E7\u00E3o do Esp\u00EDrito","c":"p","i":"ICON_EL_SKILL_Passive_002.png"},{"id":16730000,"n":"Advento do Esp\u00EDrito","c":"p","i":"ICON_EL_SKILL_Passive_003.png"},{"id":16740000,"n":"Eros\u00E3o","c":"p","i":"ICON_EL_SKILL_Passive_012.png"},{"id":16750000,"n":"Revitaliza\u00E7\u00E3o Espiritual","c":"p","i":"ICON_EL_SKILL_Passive_011.png"},{"id":16760000,"n":"Concentra\u00E7\u00E3o Mental","c":"p","i":"ICON_EL_SKILL_Passive_006.png"},{"id":16800000,"n":"Refluxo Cont\u00EDnuo","c":"p","i":"ICON_EL_SKILL_Passive_013.png"},{"id":16770000,"n":"Sinergia Espiritual","c":"p","i":"ICON_EL_SKILL_Passive_007.png"},{"id":16790000,"n":"Pacto de Revitaliza\u00E7\u00E3o","c":"p","i":"ICON_AS_SKILL_Passive_009.png"},{"id":16780000,"n":"Unifica\u00E7\u00E3o Elemental","c":"p","i":"ICON_EL_SKILL_Passive_008.png"},{"id":16240000,"n":"Ataque Conjunto: Ofensiva da Perdi\u00E7\u00E3o","c":"e","i":"ICON_EL_SKILL_024.png"},{"id":16190000,"n":"Aprimoramento: Bendi\u00E7\u00E3o do Esp\u00EDrito","c":"e","i":"ICON_EL_SKILL_019.png"},{"id":16370000,"n":"B\u00EAn\u00E7\u00E3o do Fogo Ardente","c":"e","i":"ICON_EL_SKILL_037.png"},{"id":16250000,"n":"Invoca\u00E7\u00E3o: Esp\u00EDrito Ancestral","c":"e","i":"ICON_EL_SKILL_025.png"},{"id":16150000,"n":"Ataque Conjunto: Corros\u00E3o","c":"e","i":"ICON_EL_SKILL_015.png"},{"id":16360000,"n":"Soberania de Kaisinel","c":"e","i":"ICON_EL_SKILL_036.png"},{"id":16060000,"n":"Suc\u00E7\u00E3o","c":"e","i":"ICON_EL_SKILL_006.png"},{"id":16080000,"n":"Clamor do Terror","c":"e","i":"ICON_EL_SKILL_008.png"},{"id":16220000,"n":"Nuvem da Maldi\u00E7\u00E3o","c":"e","i":"ICON_EL_SKILL_022.png"},{"id":16230000,"n":"Assalto M\u00E1gico","c":"e","i":"ICON_EL_SKILL_023.png"},{"id":16260000,"n":"Bloqueio M\u00E1gico","c":"e","i":"ICON_EL_SKILL_026.png"},{"id":16700000,"n":"Terror do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":16170000,"n":"Comando: Substituto","c":"e","i":"ICON_EL_SKILL_017.png"}]},"7":{"nome":"Mago","habilidades":[{"id":15210000,"n":"Flecha Flamejante","c":"a","i":"ICON_SO_SKILL_020.png","s":["+20% de PM restaurado","Absorve 1% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","+5% de dano de Fogo por 10s ao ativar a \u201CChama Intensa\u201D","Zera a recarga da \u201CExplos\u00E3o de Chamas\u201D ao acertar com \u201CChama Intensa\u201D"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":15090000,"n":"Corrente de Gelo","c":"a","i":"ICON_SO_SKILL_009.png","s":["-20% de custo de PM","+20% de Velocidade de Habilidade","At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos","-1s na recarga de \u201CConten\u00E7\u00E3o do Inverno\u201D ao acertar","5% de chance de Congelar por 2s ao acertar \u201CCold Wave\u201D"],"r":{"pve":[0,1,3],"pvp":[1,3,4],"hyb":[1,2,3]}},{"id":15040000,"n":"Saraivada Flamejante","c":"a","i":"ICON_SO_SKILL_004.png","s":["-50% de custo de PM","+20% de Velocidade de Habilidade","Reduz a cura recebida do alvo em 75% e a absor\u00E7\u00E3o de PV em 37,5% por 5s ao acertar","-2s na recarga de \u201CChamas Infernais\u201D por bola de fogo","+15% de dano por bola de fogo (at\u00E9 +75%)"],"r":{"pve":[1,3,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":15280000,"n":"Vento do Frio Intenso","c":"a","i":"ICON_SO_SKILL_025.png","s":["At\u00E9 +20% de dano quanto menos alvos atingidos","Pode ser usada em movimento","Efeito de Puxar","Ignora Bloqueio e Evas\u00E3o e acerta como Acerto Cr\u00EDtico","-20s na recarga do \u201CCongelamento\u201D ao usar"],"r":{"pve":[0,1,3],"pvp":[1,3,4],"hyb":[1,2,3]}},{"id":15050000,"n":"Explos\u00E3o de Chamas","c":"a","i":"ICON_SO_SKILL_005.png","s":["Absorve 3% do dano como PV","+50% de PM restaurado","Dano extra 3s ap\u00F3s acertar","Golpes M\u00FAltiplos ao acertar","-3s na recarga de \u201CS\u00FAplica de Concentra\u00E7\u00E3o\u201D ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,3,4],"hyb":[2,3,4]}},{"id":15010000,"n":"Rajada de Chamas","c":"a","i":"ICON_SO_SKILL_001.png","s":["Absorve 5% do dano como PV","Restaura 120 de PM","Pode ser usada em movimento","Golpes M\u00FAltiplos ao acertar","-1s na recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":15150000,"n":"Congelamento","c":"a","i":"ICON_SO_SKILL_015.png","s":["Restaura 200 de PM","-5s de recarga","Zera a recarga da \u201CExplos\u00E3o Congelante\u201D ao congelar","+25% de chance de Congelar","+1s de dura\u00E7\u00E3o do Congelamento"],"r":{"pve":[0,1,2],"pvp":[1,3,4],"hyb":[1,2,4]}},{"id":15110000,"n":"Conten\u00E7\u00E3o do Inverno","c":"a","i":"ICON_SO_SKILL_011.png","s":["Pode ser usada em movimento","30% de chance de Congelar por 3s ao acertar","Fragmento Invernal: +7% de dano PvE, +3,5% PvP e +7% de \u00C1gua por 5s ao acertar","Adiciona a habilidade combo \u201CIlus\u00E3o Invernal\u201D (+150% de dano em alvo congelado; recarga 45s)","-15s de recarga"],"r":{"pve":[2,3,4],"pvp":[0,1,2],"hyb":[0,2,4]}},{"id":15220000,"n":"Explos\u00E3o Congelante","c":"a","i":"ICON_SO_SKILL_022.png","s":["Absorve 7% do dano como PV","Pode ser usada em movimento","75% de chance de Repuls\u00E3o de 2m","Ignora Bloqueio e Evas\u00E3o e acerta como Acerto Cr\u00EDtico","50% de chance de zerar a recarga"],"r":{"pve":[1,3,4],"pvp":[0,2,3],"hyb":[1,3,4]}},{"id":15310000,"n":"S\u00FAplica de Concentra\u00E7\u00E3o","c":"a","i":"ICON_SO_SKILL_028.png","s":["-10% de custo de PM","+10% de Ataque adicional","+500 de PM m\u00E1ximo","+10% de Velocidade de Combate","-10s na recarga de todas as habilidades"],"r":{"pve":[1,3,4],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":15060000,"n":"Chamas Infernais","c":"a","i":"ICON_SO_SKILL_006.png","s":["+30% de Velocidade de Habilidade","Causa dano de Fogo cont\u00EDnuo por 10s ao acertar","Pode ser usada em movimento","Ignora Bloqueio e Evas\u00E3o e acerta como Golpes M\u00FAltiplos","-15s de recarga"],"r":{"pve":[0,3,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":15240000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a habilidade combo \u201CCurse: Old Tree\u201D","Restaura 1000 de Vigor ao conjurar","Restaura 20% de PV ao conjurar","+2s de dura\u00E7\u00E3o da Robustez","+50% de Toler\u00E2ncia a Dano PvE e +25% PvP durante a Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":15710000,"n":"Marca de Fogo","c":"p","i":"ICON_SO_SKILL_Passive_002.png"},{"id":15720000,"n":"Manto da Terra","c":"p","i":"ICON_SO_SKILL_Passive_006.png"},{"id":15730000,"n":"Invoca\u00E7\u00E3o G\u00E9lida","c":"p","i":"ICON_SO_SKILL_Passive_003.png"},{"id":15740000,"n":"Manto de Chamas","c":"p","i":"ICON_SO_SKILL_Passive_004.png"},{"id":15760000,"n":"Absor\u00E7\u00E3o de Ess\u00EAncia","c":"p","i":"ICON_SO_SKILL_Passive_001.png"},{"id":15770000,"n":"Gra\u00E7a da Resist\u00EAncia","c":"p","i":"ICON_SO_SKILL_038.png"},{"id":15750000,"n":"Manto G\u00E9lido","c":"p","i":"ICON_SO_SKILL_Passive_005.png"},{"id":15780000,"n":"Gra\u00E7a do Aprimoramento","c":"p","i":"ICON_SO_SKILL_Passive_007.png"},{"id":15790000,"n":"Pacto de Revitaliza\u00E7\u00E3o","c":"p","i":"ICON_AS_SKILL_Passive_009.png"},{"id":15800000,"n":"Evapora\u00E7\u00E3o da For\u00E7a Vital","c":"p","i":"ICON_SO_SKILL_Passive_008.png"},{"id":15360000,"n":"Explos\u00E3o Divina","c":"e","i":"ICON_SO_SKILL_036.png"},{"id":15160000,"n":"Escudo Protetivo de A\u00E7o","c":"e","i":"ICON_SO_SKILL_016.png"},{"id":15400000,"n":"Aprimoramento Elemental","c":"e","i":"ICON_SO_SKILL_040.png"},{"id":15140000,"n":"Maldi\u00E7\u00E3o: \u00C1rvore","c":"e","i":"ICON_SO_SKILL_014.png"},{"id":15230000,"n":"Armadura \u00C1rtica","c":"e","i":"ICON_SO_SKILL_021.png"},{"id":15130000,"n":"Glacia\u00E7\u00E3o da Alma","c":"e","i":"ICON_SO_SKILL_013.png"},{"id":15200000,"n":"Tempestade G\u00E9lida","c":"e","i":"ICON_SO_SKILL_019.png"},{"id":15390000,"n":"Barreira de Fogo","c":"e","i":"ICON_SO_SKILL_039.png"},{"id":15300000,"n":"Espa\u00E7o de Lumiel","c":"e","i":"ICON_SO_SKILL_027.png"},{"id":15320000,"n":"Explos\u00E3o Tardia","c":"e","i":"ICON_SO_SKILL_032.png"},{"id":15120000,"n":"Golpe Potente Glacial","c":"e","i":"ICON_SO_SKILL_012.png"},{"id":15700000,"n":"Bombardeio S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":15410000,"n":"Hiberna\u00E7\u00E3o","c":"e","i":"ICON_SO_SKILL_041.png"}]},"8":{"nome":"Cl\u00E9rigo","habilidades":[{"id":17010000,"n":"Retribui\u00E7\u00E3o da Terra","c":"a","i":"ICON_CL_SKILL_001.png","s":["+20% de Recupera\u00E7\u00E3o de PM","+20% de chance de ativar Habilidade em Cadeia de [Descarga]","+50% de chance de Golpes M\u00FAltiplos ao acertar","-7s do tempo de recarga de [Trov\u00E3o] ao acertar [Descarga]","Acerta ignorando Bloqueio e Evas\u00E3o"],"r":{"pve":[1,2,3],"pvp":[1,3,4],"hyb":[0,1,3]}},{"id":17040000,"n":"Rel\u00E2mpago do Julgamento","c":"a","i":"ICON_CL_SKILL_004.png","s":["-20% de Consumo de PM","At\u00E9 +12% de dano quanto menos alvos forem atingidos","-10% de Velocidade de Combate do alvo durante 5s ao acertar [Puni\u00E7\u00E3o Divina]","Tem 10% de chance de aplicar Conten\u00E7\u00E3o por 2s ao acertar [Puni\u00E7\u00E3o Divina]","Ativa\u00E7\u00E3o adicional de [Puni\u00E7\u00E3o Divina]"],"r":{"pve":[0,1,4],"pvp":[2,3,4],"hyb":[0,2,4]}},{"id":17080000,"n":"Marca da Debilita\u00E7\u00E3o","c":"a","i":"ICON_CL_SKILL_008.png","s":["Remo\u00E7\u00E3o do consumo de PM e recupera\u00E7\u00E3o de 150 de PM","-15% de Defesa do alvo durante o Dano Cont\u00EDnuo","Tem 20% de chance de aplicar Atordoamento por 3s","-10% de Amplifica\u00E7\u00E3o de Dano em JvA e -5% em JvJ no alvo","Acerta ignorando Bloqueio e Evas\u00E3o e reduz em 50% o intervalo de Dano Cont\u00EDnuo"],"r":{"pve":[0,1,3],"pvp":[1,2,3],"hyb":[0,1,3]}},{"id":17150000,"n":"Aura Divina","c":"a","i":"ICON_CL_SKILL_015.png","s":["-40% de Velocidade de Movimento durante 3s em at\u00E9 4 inimigos a at\u00E9 4m da Aura","Altera para Habilidade em \u00C1rea","+50% de Velocidade de Disparo de [Aura Divina]","+3s de dura\u00E7\u00E3o de [Aura Divina]","-10s do tempo de recarga"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[1,2,3]}},{"id":17070000,"n":"Corrente de Tormento","c":"a","i":"ICON_CL_SKILL_007.png","s":["Lentid\u00E3o no alvo durante 5s","+3s de dura\u00E7\u00E3o de Dano Cont\u00EDnuo","Tem 20% de chance de aplicar Derrubada por 3s","-10% de Toler\u00E2ncia a Dano em JvA e -5% em JvJ no alvo","Acerta ignorando Bloqueio e Evas\u00E3o e reduz em 50% o intervalo de Dano Cont\u00EDnuo"],"r":{"pve":[1,3,4],"pvp":[0,2,3],"hyb":[0,3,4]}},{"id":17370000,"n":"Rajada de Raios","c":"a","i":"ICON_CL_SKILL_037.png","s":["Absorve 5% de PV","Recupera\u00E7\u00E3o de 120 de PM","Muda para Habilidade Dispon\u00EDvel em Movimento","Acerta sempre com Golpes M\u00FAltiplos","-1s do tempo de recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":17090000,"n":"Luz da Regenera\u00E7\u00E3o","c":"a","i":"ICON_CL_SKILL_009.png","s":["+5% de Defesa durante a Recupera\u00E7\u00E3o","+20% de recupera\u00E7\u00E3o quando o PV estiver em 50% ou menos","+5% de Cura Recebida durante a Recupera\u00E7\u00E3o","+5% de Velocidade de Movimento durante a Recupera\u00E7\u00E3o","+5% de Toler\u00E2ncia a Dano em JvA e +2,5% em JvJ durante a Recupera\u00E7\u00E3o"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[0,1,4]}},{"id":17350000,"n":"Condena\u00E7\u00E3o","c":"a","i":"ICON_CL_SKILL_035.png","s":["Recupera\u00E7\u00E3o de 100 de PM ao acertar","At\u00E9 +12% de dano quanto menos alvos forem atingidos","Tem 20% de chance de aplicar Conten\u00E7\u00E3o por 3s","+300 de Acerto Cr\u00EDtico de Habilidade","Remove a recarga"],"r":{"pve":[1,3,4],"pvp":[2,3,4],"hyb":[0,3,4]}},{"id":17100000,"n":"Luz da Cura","c":"a","i":"ICON_CL_SKILL_010.png","s":["+2 usos consecutivos","+20% de recupera\u00E7\u00E3o quando o PV do alvo estiver em 50% ou menos","50% de chance de remover 1 Magia de Debilita\u00E7\u00E3o","Recupera\u00E7\u00E3o adicional de 2% de PV","-2s do tempo de recarga"],"r":{"pve":[0,2,4],"pvp":[0,1,2],"hyb":[0,1,2]}},{"id":17120000,"n":"Fulgor Restaurador","c":"a","i":"ICON_CL_SKILL_012.png","s":["Remove at\u00E9 2 Magias de Debilita\u00E7\u00E3o","+1 Conjura\u00E7\u00E3o Consecutiva","-4s do tempo de recarga","+10% de Cura Recebida durante 10s","Recupera 5% adicional de PV"],"r":{"pve":[0,1,2],"pvp":[0,1,2],"hyb":[0,2,4]}},{"id":17060000,"n":"Trov\u00E3o","c":"a","i":"ICON_CL_SKILL_006.png","s":["Tem 30% de chance de aplicar Atordoamento por 3s com carga total","+300 de Precis\u00E3o de Habilidade","+30% de Velocidade de Habilidade","At\u00E9 +20% de dano quanto menos alvos forem atingidos","Acerto Cr\u00EDtico Garantido ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,1,2],"hyb":[0,1,2]}},{"id":17240000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona [B\u00EAn\u00E7\u00E3o da Regenera\u00E7\u00E3o] como 2\u00AA Habilidade","Recupera 1000 de Vigor ao conjurar [Remo\u00E7\u00E3o de Impacto]","Recupera 10% de PV ao conjurar [Remo\u00E7\u00E3o de Impacto]","+2s de dura\u00E7\u00E3o de Robustez","+50% de Toler\u00E2ncia a Dano em JvA e +25% de Toler\u00E2ncia a Dano em JvJ durante Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":17710000,"n":"Bendi\u00E7\u00E3o C\u00E1lida","c":"p","i":"ICON_CL_SKILL_Passive_001.png"},{"id":17720000,"n":"Bendi\u00E7\u00E3o Emp\u00EDrea","c":"p","i":"ICON_CL_SKILL_Passive_002.png"},{"id":17730000,"n":"Merc\u00EA do Emp\u00EDreo","c":"p","i":"ICON_CL_SKILL_Passive_012.png"},{"id":17740000,"n":"Aprimoramento da Cura","c":"p","i":"ICON_CL_SKILL_Passive_003.png"},{"id":17750000,"n":"V\u00E9u da Imortalidade","c":"p","i":"ICON_CL_SKILL_Passive_011.png"},{"id":17760000,"n":"Bloqueio de Recupera\u00E7\u00E3o","c":"p","i":"ICON_CL_SKILL_Passive_005.png"},{"id":17770000,"n":"Ora\u00E7\u00E3o de Concentra\u00E7\u00E3o","c":"p","i":"ICON_CL_SKILL_Passive_006.png"},{"id":17780000,"n":"Merc\u00EA da Terra","c":"p","i":"ICON_CL_SKILL_Passive_008.png"},{"id":17790000,"n":"Vontade de Sobreviver","c":"p","i":"ICON_GL_SKILL_Passive_009.png"},{"id":17800000,"n":"Bendi\u00E7\u00E3o Radiante","c":"p","i":"ICON_CL_SKILL_Passive_007.png"},{"id":17280000,"n":"Explos\u00E3o da Soberania","c":"e","i":"ICON_CL_SKILL_027.png"},{"id":17290000,"n":"Absolvi\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_028.png"},{"id":17160000,"n":"Soberania da Vida","c":"e","i":"ICON_CL_SKILL_047.png"},{"id":17430000,"n":"Ora\u00E7\u00E3o da Amplifica\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_044.png"},{"id":17390000,"n":"Ressurrei\u00E7\u00E3o por Invoca\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_039.png"},{"id":17400000,"n":"Puni\u00E7\u00E3o da Terra","c":"e","i":"ICON_CL_SKILL_040.png"},{"id":17270000,"n":"Salva\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_026.png"},{"id":17190000,"n":"Conten\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_019.png"},{"id":17410000,"n":"Luz da Prote\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_041.png"},{"id":17420000,"n":"Soberania de Yustiel","c":"e","i":"ICON_CL_SKILL_042.png"},{"id":17300000,"n":"Voz da Perdi\u00E7\u00E3o","c":"e","i":"ICON_CL_SKILL_029.png"},{"id":17700000,"n":"Marca do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":17440000,"n":"Aura Nobre","c":"e","i":"ICON_CL_SKILL_046.png"}]},"9":{"nome":"Encantador","habilidades":[{"id":18010000,"n":"Golpe Estilha\u00E7ante","c":"a","i":"ICON_CH_SKILL_001.png","s":["+20% de PM restaurado","Absorve 0,7% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","-1s na recarga de \u201CGolpe Girat\u00F3rio\u201D ao acertar","Adiciona a habilidade combo \u201CEsmagamento Tempestuoso\u201D"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":18040000,"n":"Golpe Incandescente","c":"a","i":"ICON_CH_SKILL_004.png","s":["-20% de PM consumido","+200 de Precis\u00E3o enquanto usa a habilidade","At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos","-200 de Precis\u00E3o do inimigo por 3s ao acertar","Acerta com Golpes M\u00FAltiplos"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[1,3,4]}},{"id":18090000,"n":"Esmagamento de Investida","c":"a","i":"ICON_CH_SKILL_009.png","s":["-20% de resist\u00EAncia a Impacto do alvo por 5s","Vira habilidade de carga, com at\u00E9 +200% de dano","50% de chance de ativar \u201CGolpe da Onda Abrasadora\u201D ao acertar","Zera a recarga ao derrotar um inimigo","Ignora Bloqueio e Evas\u00E3o e acerta com Golpes M\u00FAltiplos"],"r":{"pve":[0,2,4],"pvp":[0,2,4],"hyb":[1,2,4]}},{"id":18060000,"n":"Golpe Destruidor","c":"a","i":"ICON_CH_SKILL_006.png","s":["Altera para dano em \u00E1rea (AoE)","+1s de dura\u00E7\u00E3o do Atordoamento","Pode ser usada em movimento","+30% de Velocidade de Habilidade","+20% de chance de Atordoamento"],"r":{"pve":[0,2,3],"pvp":[1,2,4],"hyb":[1,3,4]}},{"id":18100000,"n":"Esmagamento Sombrio","c":"a","i":"ICON_CH_SKILL_010.png","s":["Absorve 0,7% do dano como PV","Dano extra ao atacar alvos com status de Impacto","+200 de Acerto Cr\u00EDtico de Habilidade","Adiciona a habilidade combo \u201CEsmagamento Penetrante\u201D","Remove a recarga"],"r":{"pve":[2,3,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":18300000,"n":"Vendaval Desenfreado","c":"a","i":"ICON_CH_SKILL_030.png","s":["Absorve 5% do dano como PV","Restaura 120 de PM","Pode ser usada em movimento","Golpes M\u00FAltiplos ao acertar","-1s na recarga de todas as habilidades ao acertar"],"r":{"pve":[2,3,4],"pvp":[0,2,4],"hyb":[2,3,4]}},{"id":18150000,"n":"Golpe da Onda Abrasadora","c":"a","i":"ICON_CH_SKILL_015.png","s":["40% de chance de Atordoamento por 3s","+20% de chance de Selagem","At\u00E9 +20% de dano quando mais alvos s\u00E3o atingidos","Ignora Bloqueio e Evas\u00E3o e acerta com Golpes M\u00FAltiplos","25% de chance de zerar a recarga ao bloquear"],"r":{"pve":[0,2,3],"pvp":[0,1,3],"hyb":[0,3,4]}},{"id":18120000,"n":"Feiti\u00E7o da Convalescen\u00E7a","c":"a","i":"ICON_CH_SKILL_013.png","s":["+1 uso consecutivo (a cura cont\u00EDnua acumula at\u00E9 2 vezes)","Remove at\u00E9 2 efeitos negativos","+4s de dura\u00E7\u00E3o da cura","+5% de PV restaurado","-4s de recarga"],"r":{"pve":[0,1,4],"pvp":[0,1,3],"hyb":[0,1,3]}},{"id":18210000,"n":"Esmagamento Vibrante","c":"a","i":"ICON_CH_SKILL_021.png","s":["Restaura 300 de Vigor ao acertar","+10m de alcance","+50% de chance de Golpes M\u00FAltiplos ao acertar","Adiciona a habilidade combo \u201CEsmagamento Turbulento\u201D","+25% de chance de Atordoamento"],"r":{"pve":[1,2,3],"pvp":[0,1,4],"hyb":[0,3,4]}},{"id":18080000,"n":"Golpe Ondulante","c":"a","i":"ICON_CH_SKILL_008.png","s":["Golpes M\u00FAltiplos ao acertar","+6m de alcance","+1s de dura\u00E7\u00E3o da Derrubada","-15% de dano PvE e -7,5% PvP do alvo por 10s","-5s de recarga"],"r":{"pve":[0,3,4],"pvp":[1,2,3],"hyb":[2,3,4]}},{"id":18290000,"n":"Golpe Girat\u00F3rio","c":"a","i":"ICON_CH_SKILL_029.png","s":["-5s de recarga","+10% de b\u00F4nus de cura (at\u00E9 20%)","At\u00E9 +20% de dano quando menos alvos s\u00E3o atingidos","40% de chance de aplicar Selagem por 3s","Causa Acerto Cr\u00EDtico"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[0,1,4]}},{"id":18200000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a habilidade combo \u201CEsmagamento Poderoso\u201D","Restaura 1000 de Vigor ao conjurar","Restaura 10% de PV ao conjurar","+2s de dura\u00E7\u00E3o da Robustez","+50% de Toler\u00E2ncia a Dano PvE e +25% PvP durante a Robustez"],"r":{"pve":[2,3,4],"pvp":[1,3,4],"hyb":[2,3,4]}},{"id":18710000,"n":"B\u00EAn\u00E7\u00E3o da Vida","c":"p","i":"ICON_CH_SKILL_Passive_012.png"},{"id":18720000,"n":"Defesa Cruzada","c":"p","i":"ICON_CH_SKILL_Passive_002.png"},{"id":18730000,"n":"C\u00EDrculo de Prote\u00E7\u00E3o","c":"p","i":"ICON_CH_SKILL_Passive_001.png"},{"id":18740000,"n":"Feiti\u00E7o da Inspira\u00E7\u00E3o","c":"p","i":"ICON_CH_SKILL_Passive_011.png"},{"id":18750000,"n":"Preparar Ataque","c":"p","i":"ICON_GL_SKILL_Passive_005.png"},{"id":18760000,"n":"Acerto de Impacto","c":"p","i":"ICON_GL_SKILL_Passive_006.png"},{"id":18770000,"n":"Feiti\u00E7o da Ira","c":"p","i":"ICON_CH_SKILL_Passive_007.png"},{"id":18780000,"n":"Promessa da Terra","c":"p","i":"ICON_CH_SKILL_Passive_010.png"},{"id":18790000,"n":"Vontade de Sobreviver","c":"p","i":"ICON_GL_SKILL_Passive_009.png"},{"id":18800000,"n":"Promessa do Vento","c":"p","i":"ICON_CH_SKILL_Passive_008.png"},{"id":18220000,"n":"Extin\u00E7\u00E3o \u00CDgnea","c":"e","i":"ICON_CH_SKILL_022.png"},{"id":18190000,"n":"Mantra do Imbat\u00EDvel","c":"e","i":"ICON_CH_SKILL_019.png"},{"id":18140000,"n":"Defesa Concentrada","c":"e","i":"ICON_CH_SKILL_014.png"},{"id":18160000,"n":"Feiti\u00E7o da Tempestade","c":"e","i":"ICON_CH_SKILL_026.png"},{"id":18130000,"n":"Golpe Fraturante","c":"e","i":"ICON_CH_SKILL_043.png"},{"id":18330000,"n":"F\u00FAria de Marchutan","c":"e","i":"ICON_CH_SKILL_033.png"},{"id":18240000,"n":"Soberania do Bloqueio","c":"e","i":"ICON_CH_SKILL_024.png"},{"id":18230000,"n":"Marca de Aprisionamento","c":"e","i":"ICON_CH_SKILL_023.png"},{"id":18170000,"n":"Toque da Convalescen\u00E7a","c":"e","i":"ICON_CH_SKILL_017.png"},{"id":18250000,"n":"Soberania do Vendaval","c":"e","i":"ICON_CH_SKILL_025.png"},{"id":18420000,"n":"B\u00EAn\u00E7\u00E3o da Guarda","c":"e","i":"ICON_CH_SKILL_042.png"},{"id":18700000,"n":"Impacto do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":18440000,"n":"Feiti\u00E7o da Barreira","c":"e","i":"ICON_CH_SKILL_044.png"}]},"12":{"nome":"Lutador","habilidades":[{"id":19010000,"n":"Golpes Encadeados","c":"a","i":"ICON_GT_SKILL_001.png","s":["+20% de F\u00FAria restaurada","Absorve 0,7% do dano como PV","+50% de chance de Golpes M\u00FAltiplos ao acertar","+30% de Acerto Cr\u00EDtico da skill","+3% de Amplifica\u00E7\u00E3o de Dano Cr\u00EDtico por 10s ao acertar (at\u00E9 5 ac\u00FAmulos)"],"r":{"pve":[2,3,4],"pvp":[0,3,4],"hyb":[0,2,4]}},{"id":19040000,"n":"Chute A\u00E9reo","c":"a","i":"ICON_GT_SKILL_004.png","s":["+200 de Bloqueio durante o uso","At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos","+10% de Acerto Cr\u00EDtico da skill","+20% de Velocidade da Habilidade","No Descontrole: -1s na recarga do \u201CSequ\u00EAncia de Socos\u201D ao acertar"],"r":{"pve":[1,3,4],"pvp":[0,3,4],"hyb":[2,3,4]}},{"id":19130000,"n":"Descontrole","c":"a","i":"ICON_GT_SKILL_013.png","s":["+5% de dano PvE e +2,5% PvP","+20% de Resist\u00EAncia a efeitos","+5% de Golpe Potente","-50% de F\u00FAria gasta enquanto estiver incapacitado","D\u00E1 o Esp\u00EDrito Marcial por 3s ao ativar"],"r":{"pve":[0,2,4],"pvp":[1,3,4],"hyb":[0,1,4]}},{"id":19070000,"n":"Golpe Vendaval","c":"a","i":"ICON_GT_SKILL_007.png","s":["Recupera 100 de F\u00FAria ao acertar","Ao chegar: -20% de Resist\u00EAncia a efeitos do alvo por 5s","Vira alvo \u00FAnico (normal e no Descontrole), com +20% de dano por acerto (at\u00E9 +100%)","Avan\u00E7a at\u00E9 a frente do alvo","Ignora Bloqueio e Evas\u00E3o"],"r":{"pve":[2,3,4],"pvp":[0,1,4],"hyb":[1,3,4]}},{"id":19420000,"n":"Sequ\u00EAncia de Socos","c":"a","i":"ICON_GT_SKILL_042.png","s":["+1% de absor\u00E7\u00E3o de PV","Fora do Descontrole: restaura 10 de F\u00FAria ao acertar","+20% de dano ao acertar um ataque de frente","+20% de Velocidade da Habilidade","No Descontrole: sempre Acerto Cr\u00EDtico"],"r":{"pve":[2,3,4],"pvp":[0,3,4],"hyb":[2,3,4]}},{"id":19250000,"n":"Golpes Consecutivos do Tuf\u00E3o","c":"a","i":"ICON_GT_SKILL_025.png","s":["Absorve 5% do dano como PV","Restaura 16 de F\u00FAria ao acertar","Pode ser usada em movimento","Sempre acerta com Golpes M\u00FAltiplos","-0,5s na recarga das skills de Maestria ao acertar"],"r":{"pve":[1,3,4],"pvp":[0,2,4],"hyb":[1,3,4]}},{"id":19170000,"n":"Chute Girat\u00F3rio","c":"a","i":"ICON_GT_SKILL_017.png","s":["+25% de chance de Atordoamento","+50% de dano em alvos imunes a incapacita\u00E7\u00E3o","Vira skill em \u00E1rea","Sempre acerta com Golpes M\u00FAltiplos","Ao bloquear: 10% de chance de zerar a recarga (100% com o Bloqueio Concentrado)"],"r":{"pve":[1,3,4],"pvp":[0,3,4],"hyb":[1,3,4]}},{"id":19090000,"n":"Golpe Potente Terrestre","c":"a","i":"ICON_GT_SKILL_009.png","s":["At\u00E9 +20% de dano quando mais alvos s\u00E3o atingidos","+30% de Velocidade da Habilidade","Puxa os inimigos pr\u00F3ximos para o alvo","Fora do Descontrole: +25% de chance de Atordoamento","+1 uso consecutivo"],"r":{"pve":[0,1,4],"pvp":[2,3,4],"hyb":[2,3,4]}},{"id":19230000,"n":"Ombrada de Ferro","c":"a","i":"ICON_GT_SKILL_023.png","s":["Restaura 300 de Vigor ao acertar","+10m de alcance","Quebra o Escudo Protetor do alvo","-10s de recarga","+25% de chance de Atordoamento"],"r":{"pve":[0,1,3],"pvp":[1,2,4],"hyb":[1,3,4]}},{"id":19200000,"n":"Soco Explosivo","c":"a","i":"ICON_GT_SKILL_020.png","s":["+20% de F\u00FAria restaurada","+10% de dano em ataques de frente por 10s ao acertar","Absorve 3% do dano como PV","Ignora Bloqueio e Evas\u00E3o","+50% de dano em alvos imunes a incapacita\u00E7\u00E3o"],"r":{"pve":[0,2,4],"pvp":[2,3,4],"hyb":[0,3,4]}},{"id":19160000,"n":"Golpe Ascendente","c":"a","i":"ICON_GT_SKILL_016.png","s":["Vira investida, com +16m de alcance","+20% de Acerto Cr\u00EDtico da skill","+30% de Precis\u00E3o da skill","At\u00E9 +20% de dano quando menos alvos s\u00E3o atingidos","+50% de dano em alvos imunes a incapacita\u00E7\u00E3o"],"r":{"pve":[1,3,4],"pvp":[0,1,2],"hyb":[0,1,4]}},{"id":19450000,"n":"Remo\u00E7\u00E3o de Impacto","c":"a","i":"ICON_CO_SKILL_002.png","s":["Adiciona a 2\u00AA skill em cadeia \u201CSequ\u00EAncia de Chutes\u201D","Restaura 1.000 de Vigor ao usar","Restaura 20% do PV ao usar","+2s de Robustez","Durante a Robustez: +50% de Toler\u00E2ncia a dano PvE e +25% PvP"],"r":{"pve":[0,2,4],"pvp":[1,2,3],"hyb":[2,3,4]}},{"id":19730000,"n":"Convers\u00E3o Mental","c":"p","i":"ICON_GT_SKILL_Passive_003.png"},{"id":19710000,"n":"Mantendo a Linha de Combate","c":"p","i":"ICON_GT_SKILL_Passive_001.png"},{"id":19720000,"n":"Rompimento Frontal","c":"p","i":"ICON_GT_SKILL_Passive_002.png"},{"id":19740000,"n":"Impon\u00EAncia","c":"p","i":"ICON_GT_SKILL_Passive_004.png"},{"id":19750000,"n":"Amplifica\u00E7\u00E3o de Descontrole","c":"p","i":"ICON_GT_SKILL_Passive_005.png"},{"id":19760000,"n":"Acerto de Impacto","c":"p","i":"ICON_GT_SKILL_Passive_006.png"},{"id":19780000,"n":"Golpe de Impacto","c":"p","i":"ICON_GT_SKILL_Passive_008.png"},{"id":19770000,"n":"F\u00FAria Massiva","c":"p","i":"ICON_GT_SKILL_Passive_007.png"},{"id":19790000,"n":"Pacto de Revitaliza\u00E7\u00E3o","c":"p","i":"ICON_GT_SKILL_Passive_009.png"},{"id":19800000,"n":"Peso Leve","c":"p","i":"ICON_GT_SKILL_Passive_010.png"},{"id":19290000,"n":"Corte Rompe-Ar","c":"e","i":"ICON_GT_SKILL_029.png"},{"id":19350000,"n":"Bloqueio Concentrado","c":"e","i":"ICON_GT_SKILL_035.png"},{"id":19460000,"n":"Passo Veloz","c":"e","i":"ICON_GT_SKILL_046.png"},{"id":19300000,"n":"Pis\u00E3o S\u00EDsmico","c":"e","i":"ICON_GT_SKILL_030.png"},{"id":19310000,"n":"Estilha\u00E7o","c":"e","i":"ICON_GT_SKILL_031.png"},{"id":19280000,"n":"Ira","c":"e","i":"ICON_GT_SKILL_028.png"},{"id":19330000,"n":"Clone","c":"e","i":"ICON_GT_SKILL_033.png"},{"id":19370000,"n":"Poder Total","c":"e","i":"ICON_GT_SKILL_037.png"},{"id":19320000,"n":"Bloqueio de Fluxo Sangu\u00EDneo","c":"e","i":"ICON_GT_SKILL_032.png"},{"id":19360000,"n":"Implac\u00E1vel","c":"e","i":"ICON_GT_SKILL_036.png"},{"id":19390000,"n":"Libera\u00E7\u00E3o de Energia do Punho","c":"e","i":"ICON_GT_SKILL_039.png"},{"id":19380000,"n":"Acerto do Ataque S\u00FAbito","c":"e","i":"ICON_CO_SKILL_003.png"},{"id":19400000,"n":"Invoca\u00E7\u00E3o de Zona","c":"e","i":"ICON_GT_SKILL_040.png"}]}};
+var PONTE = 'https://aion2brasil-ponte.paulinhulelisf.workers.dev';
+var ICO = 'https://assets.playnccdn.com/static-aion2-gamedata/resources/';
+// Arcanas: artes do Guia de Arcanas (aion2brasil-dados), no lugar do icone oficial da ficha (igual ao Banco de Dados)
+var ARC = 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/arcanas/';
+var ARCS = { grail: ['calice', 'design-sem-nome-6', 'design-sem-nome-8'], parchment: ['manuscrito', 'design-sem-nome-10', 'design-sem-nome-9'], compass: ['bussola', 'compass-of-vigor', 'compass-of-magic'], bell: ['sino', 'design-sem-nome-14', 'design-sem-nome-13'], mirror: ['espelho', 'design-sem-nome-16', 'design-sem-nome-15'], libra: ['balanca', '', ''] };
+var ARCF = { pveset1: 'punicao', cureset1: 'protecao', pvpset1: 'indomavel' };
+function arte(i) {
+  var m = /^icon_arcana_card_([a-z]+)_u_([a-z]+\d)\.png$/i.exec(i || ''), s = m && ARCS[m[1].toLowerCase()], f = m && m[2].toLowerCase();
+  if (!s) return ICO + i;
+  if (ARCF[f]) return ARC + 't2/' + s[0] + '-' + ARCF[f] + '.webp';
+  if (f === 'pveset2' && s[1]) return ARC + s[1] + '.webp';
+  if (f === 'defenceset2' && s[2]) return ARC + s[2] + '.webp';
+  return ICO + i;
+}
+var ORD = ['2','3','4','5','6','7','8','9','12'];
+var MAXL = 40, MAXE = 20, KEY = 'a2be-v1';
+var S;
+function $(id) { return document.getElementById(id); }
+function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function cls() { return D[S.c]; }
+function list(cat) { return cls().habilidades.filter(function (h) { return h.c === cat; }); }
+function novo(c) { var o = { c: c || '6', t: '', m: 'pve', lv: {}, sp: {}, e: [-1, -1, -1, -1, -1, -1], el: [1, 1, 1, 1, 1, 1], cam: 1, n: '', dv: null, gs: 0, real: null, eq: {}, og: null, fac: '', ex: {}, dn: {}, dvv: 1, ar: {}, pa: [], pt: [] };
+  D[o.c].habilidades.forEach(function (h) { if (h.c !== 'e') o.lv[h.id] = 1; }); return o; }
+function msg(t, err) { var m = $('a2be-msg'); m.textContent = t; m.style.color = err ? 'var(--red)' : 'var(--grn)'; clearTimeout(m._t); m._t = setTimeout(function () { m.textContent = ''; }, 3500); }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+/* link: #b=v1~classe~modo~niveis(ordem da lista, base 36)~estigmas(idx.nivel)~camada~titulo~notas */
+function enc() {
+  var hs = cls().habilidades, lv = hs.filter(function (h) { return h.c !== 'e'; }).map(function (h) { return (S.lv[h.id] || 1).toString(36); }).join('.');
+  var es = S.e.map(function (x, i) { return x < 0 ? '' : x.toString(36) + '.' + S.el[i].toString(36); }).join('_');
+  var sp = list('a').map(function (h) { return ((S.sp || {})[h.id] || 0).toString(36); }).join('');
+  return 'v1~' + S.c + '~' + S.m + '~' + lv + '~' + es + '~' + S.cam + '~' + encodeURIComponent(S.t) + '~' + encodeURIComponent(S.n) + '~' + sp + '~' + (S.gs || 0).toString(36) + '~' + eqEnc() + '~' + (S.og == null ? '' : Math.max(0, S.og + 1000).toString(36)) + '~' + (S.fac === 'Elyos' ? 'E' : S.fac === 'Asmodiano' ? 'A' : '') + '~' + dvEnc() + '~' + arEnc() + '~' + paEnc() + '~' + ptEnc();
+}
+function dec(h) {
+  var p = h.split('~'); if (p[0] !== 'v1' || !D[p[1]]) return null;
+  var o = novo(p[1]); o.m = /^(pve|pvp|hib)$/.test(p[2]) ? p[2] : 'pve';
+  var hs = D[o.c].habilidades.filter(function (x) { return x.c !== 'e'; }), lv = (p[3] || '').split('.');
+  hs.forEach(function (x, i) { var v = parseInt(lv[i], 36); if (v >= 1 && v <= MAXL) o.lv[x.id] = v; });
+  var ne = D[o.c].habilidades.filter(function (x) { return x.c === 'e'; }).length;
+  (p[4] || '').split('_').forEach(function (s, i) { if (i > 5 || !s) return; var a = s.split('.'), x = parseInt(a[0], 36), v = parseInt(a[1], 36); if (x >= 0 && x < ne && o.e.indexOf(x) < 0) { o.e[i] = x; o.el[i] = v >= 1 && v <= MAXE ? v : 1; } });
+  o.cam = /^[123]$/.test(p[5]) ? +p[5] : 1;
+  try { o.t = decodeURIComponent(p[6] || '').slice(0, 60); o.n = decodeURIComponent(p[7] || '').slice(0, 600); } catch (e) {}
+  var ac = D[o.c].habilidades.filter(function (x) { return x.c === 'a'; }), ss = p[8] || '';
+  ac.forEach(function (x, i) { var v = parseInt(ss.charAt(i), 36); if (v > 0 && v < 32 && x.s) o.sp[x.id] = v; });
+  var g = parseInt(p[9] || '0', 36); if (g > 0 && g <= 5000) o.gs = g;
+  (p[10] || '').split('_').forEach(function (x) { var a = x.split('.'), sl = parseInt(a[0], 36), id = parseInt(a[1], 36); if (POS[sl] && id > 0) o.eq[sl] = [id, Math.min(20, parseInt(a[2], 36) || 0), Math.min(10, parseInt(a[3], 36) || 0)]; });
+  if (p[11]) { var og = parseInt(p[11], 36) - (p.length > 13 ? 1000 : 0); if (og >= -1000 && og <= 5000) o.og = og; }
+  o.fac = p[12] === 'E' ? 'Elyos' : p[12] === 'A' ? 'Asmodiano' : '';
+  o.dn = dvDec(p[13]);
+  o.ar = arDec(p[14], o.c);
+  o.pa = paDec(p[15]);
+  o.pt = ptDec(p[16]);
+  return o;
+}
+function slots(l) { return l >= 20 ? 3 : l >= 12 ? 2 : l >= 8 ? 1 : 0; }
+var OPEN = [8, 8, 8, 12, 16], abertos = {};
+function nbits(v) { var n = 0; for (var i = 0; i < 5; i++) if (v & (1 << i)) n++; return n; }
+function limpa(h) { var v = (S.sp[h.id] || 0), l = S.lv[h.id] || 1, out = 0, n = 0;
+  for (var i = 0; i < 5; i++) if ((v & (1 << i)) && l >= OPEN[i] && n < slots(l)) { out |= 1 << i; n++; }
+  if (out) S.sp[h.id] = out; else delete S.sp[h.id]; }
+var CPV = null;
+(function carrega() { var U = ['https://raw.githubusercontent.com/allukarte/aion2brasil-dados/main/site/cp-por-gs.json?t=' + Math.floor(Date.now() / 3600000), 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/cp-por-gs.json'];
+  function tenta(i) { if (i >= U.length) { if (S) pw(); return; } fetch(U[i]).then(function (r) { return r.json(); }).then(function (d) { if (!d || !d.curva || d.curva.length < 5) throw 0; CPV = d; if (S) pw(); }).catch(function () { tenta(i + 1); }); }
+  tenta(0); })();
+function cpEst(c, gs) { if (!CPV || !gs) return 0; var k = (CPV.classes || {})[c], v = (k && k.length >= 5) ? k : CPV.curva;
+  if (gs <= v[0][0]) return v[0][1]; if (gs >= v[v.length - 1][0]) return v[v.length - 1][1];
+  for (var i = 1; i < v.length; i++) if (gs <= v[i][0]) { var a = v[i - 1], b = v[i]; return a[1] + (b[1] - a[1]) * (gs - a[0]) / (b[0] - a[0]); } return 0; }
+function fmt(n) { return Math.round(n).toLocaleString('pt-BR'); }
+/* ===== equipamentos ===== */
+var EQ = null, EQF = false;
+var SL = [['Armas', [[1, 'Arma'], [2, 'M\u00E3o secund\u00E1ria']]], ['Armadura', [[3, 'Elmo'], [4, 'Ombros'], [5, 'Peitoral'], [6, 'Pernas'], [7, 'Luvas'], [8, 'Botas'], [19, 'Capa']]],
+  ['Acess\u00F3rios', [[10, 'Colar'], [11, 'Brinco 1'], [12, 'Brinco 2'], [13, 'Anel 1'], [14, 'Anel 2'], [15, 'Bracelete 1'], [16, 'Bracelete 2'], [17, 'Cinto'], [22, 'Amuleto'], [23, 'Runa 1'], [24, 'Runa 2']]],
+  ['Arcanas', [[41, 'Arcana 1'], [42, 'Arcana 2'], [43, 'Arcana 3'], [44, 'Arcana 4'], [45, 'Arcana 5'], [46, 'Balan\u00E7a']]]];
+var POS = { 1: 'MainHand', 2: 'SubHand', 3: 'Helmet', 4: 'Shoulder', 5: 'Torso', 6: 'Pants', 7: 'Gloves', 8: 'Boots', 19: 'Cape', 10: 'Necklace', 11: 'Earring', 12: 'Earring', 13: 'Ring', 14: 'Ring', 15: 'Bracelet', 16: 'Bracelet', 17: 'Belt', 22: 'Amulet', 23: 'Rune', 24: 'Rune', 41: 'Arcana1', 42: 'Arcana2', 43: 'Arcana3', 44: 'Arcana4', 45: 'Arcana5', 46: 'Arcana6' };
+var NSL = {}; SL.forEach(function (g) { g[1].forEach(function (x) { NSL[x[0]] = x[1]; }); });
+var GR = { Common: ['Comum', '#9aa6b2'], Rare: ['Raro', '#39e58c'], Legend: ['\u00C9pico', '#4d9bff'], Unique: ['\u00DAnico', '#ffc23d'], Special: ['Especial', '#ff8a3d'], Epic: ['\u00C9pico', '#ff4d6d'] };
+function pool(s) { return /^Arcana/.test(s) ? s : String(s).replace(/\d+$/, ''); }
+function item(id) { return (EQ && EQ.itens[id]) || null; }
+function eqEnc() { return Object.keys(S.eq || {}).map(function (k) { var e = S.eq[k]; return (+k).toString(36) + '.' + e[0].toString(36) + '.' + e[1].toString(36) + '.' + e[2].toString(36); }).join('_'); }
+function eqInfo(id) { var it = item(id); if (it) return it; var x = (S.ex || {})[id]; return { n: x ? x.n : 'Pe\u00e7a fora da lista', i: x ? x.i : '', g: x ? x.g : '', lv: 0, mE: 15, mX: 5, fora: 1 }; }
+function estS() { return S.e.reduce(function (a, x, i) { return a + (x >= 0 ? S.el[i] || 1 : 0); }, 0); }
+function pecas() { var t = 0, n = 0, f = 0; Object.keys(S.eq || {}).forEach(function (k) { var e = S.eq[k], it = item(e[0]); if (it) { t += it.lv + e[1] + e[2]; n++; } else f++; }); return { t: t, n: n, f: f }; }
+function outrosEst(c, p) {
+  var L = (EQ && EQ.gs) || [], v = [];
+  L.forEach(function (r) { if (Math.abs(r[2] - p) <= 120) v.push([r[0] === +c ? 0 : 1, r[1] - r[2] - (r[3] || 0)]); });
+  if (v.length < 5) { if (!L.length) return Math.round(p * 0.37); v = L.slice().sort(function (x, y) { return Math.abs(x[2] - p) - Math.abs(y[2] - p); }).slice(0, 15).map(function (r) { return [r[0] === +c ? 0 : 1, r[1] - r[2] - (r[3] || 0)]; }); }
+  var a = v.filter(function (x) { return x[0] === 0; }); if (a.length >= 5) v = a;
+  v = v.map(function (x) { return x[1]; }).sort(function (a, b) { return a - b; }); return v[Math.floor(v.length / 2)];
+}
+function gsSemEq(s0) { if (!gsEq() && S.gs) S.gs = Math.max(1, S.gs + extra() - s0); }
+function gsEq() { var q = pecas(); if (!q.n && !q.f) return null; var st = estS(), dv = dvGS(), o = S.og;
+  if (o == null) { var re = dv ? restoEst(S.c, q.t) : null; o = re != null ? re : Math.max(0, outrosEst(S.c, q.t) - dv); }
+  return { p: q.t, s: st, d: dv, o: o, est: S.og == null, f: q.f, t: q.t + st + dv + o }; }
+function slotCard(sl, nome) {
+  var e = (S.eq || {})[sl], it = e ? eqInfo(e[0]) : null, g = it ? (GR[it.g] || ['', '']) : null;
+  var pi = '<button type="button" class="pi' + (it ? '' : ' vz') + '" data-eq="' + sl + '" aria-label="Escolher ' + esc(nome) + '"' + (it ? ' style="background-image:url(' + esc(arte(it.i)) + ');--gc:' + g[1] + '"' : '') + '></button>';
+  if (!it) return '<div class="eq">' + pi + '<div class="ei"><small>' + esc(nome) + '</small><b class="dim">Vazio</b></div></div>';
+  var st = '<div class="ec">' + (it.mE ? stepper('q' + sl, '+' + e[1]) : '') + (it.mX ? stepper('w' + sl, '\u2726' + e[2]).replace('class="st"', 'class="st x"') : '') + '</div>';
+  return '<div class="eq">' + pi + '<div class="ei"><small>' + esc(nome) + (it.fora ? '' : ' \u00B7 <span class="lv">Nv. item ' + (it.lv + e[1] + e[2]) + '</span>') + '</small><b title="' + esc(it.n) + '">' + esc(it.n) + '</b>' + st + '</div></div>';
+}
+function renderEq() {
+  [].forEach.call(document.querySelectorAll('#a2be-fac button'), function (b) { b.classList.toggle('on', b.getAttribute('data-ra') === (S.fac || '')); });
+  if (!EQ) { $('a2be-eq').innerHTML = '<span class="dim">' + (EQF ? 'N\u00E3o consegui carregar a lista de equipamentos agora. Recarregue a p\u00E1gina em instantes.' : 'Carregando a lista de equipamentos...') + '</span>'; return; }
+  $('a2be-eq').innerHTML = SL.filter(function (g) { return g[0] !== 'Arcanas'; }).map(function (g) { return '<div class="eqs">' + g[0] + '</div><div class="eqg">' + g[1].map(function (x) { return slotCard(x[0], x[1]); }).join('') + '</div>'; }).join('');
+  var r = gsEq();
+  if (!r) { $('a2be-eqr').hidden = true; return; }
+  $('a2be-eqr').hidden = false;
+  $('a2be-eqr').innerHTML = '<span>Pe\u00E7as <b>' + fmt(r.p) + '</b></span>' + (r.s ? '<span>+ Estigmas <b>' + fmt(r.s) + '</b></span>' : '') + (r.d ? '<span>+ Daevanion ~<b>' + fmt(r.d) + '</b></span>' : '') + '<span>' + (r.o < 0 ? '\u2212 ajuste ' : '+ outros ') + (r.est ? '~' : '') + '<b>' + fmt(Math.abs(r.o)) + '</b> ' + (r.est ? '(estimado)' : '(da ficha)') + '</span><span>= GS <b>' + fmt(r.t) + '</b></span>' + (r.f ? '<span>' + r.f + ' pe\u00E7a(s) fora da lista: o n\u00EDvel delas entra em "outros"</span>' : '');
+}
+function fac(r) { return r === 'Elyseano' || r === 'Elyos' ? 'Elyos' : r === 'Asmodiano' ? 'Asmodiano' : ''; }
+function opcoes(sl) {
+  var pk = pool(POS[sl]), cn = D[S.c].nome, u = (EQ.uso || {})[S.c] || {};
+  return Object.keys(EQ.itens).filter(function (id) { var it = EQ.itens[id];
+    return pool(it.s) === pk && (!it.cls || !it.cls.length || (it.cls.indexOf(cn) >= 0 || (cn === 'Mago' && it.cls.indexOf('Mago') >= 0))) && (!S.fac || !it.raca || it.raca === 'Todos' || fac(it.raca) === S.fac); })
+    .sort(function (a, b) { return (u[b] || 0) - (u[a] || 0) || EQ.itens[b].lv - EQ.itens[a].lv; });
+}
+function listaEq(sl) {
+  var q = ($('a2be-dq').value || '').trim().toLowerCase(), L = opcoes(sl);
+  if (q) L = L.filter(function (id) { return EQ.itens[id].n.toLowerCase().indexOf(q) >= 0; });
+  $('a2be-dlgl').innerHTML = '<button type="button" class="vz" data-it="0">Deixar vazio</button>' + (L.length ? L.slice(0, 200).map(function (id) { var it = EQ.itens[id], g = GR[it.g] || [it.g, '']; var b = (it.b || []).slice(0, 2).map(function (x) { return x[0] + ' ' + x[1]; }).join(' \u00B7 ');
+    return '<button type="button" data-it="' + id + '"><img class="g" src="' + esc(arte(it.i)) + '" alt="" loading="lazy" style="--gc:' + g[1] + '" /><span class="ds"><span>' + esc(it.n) + '</span><small>Nv. item ' + it.lv + ' \u00B7 ' + g[0] + (b ? ' \u00B7 ' + esc(b) : '') + '</small></span></button>'; }).join('') : '<span class="dim" style="grid-column:1/-1">Nenhuma pe\u00E7a encontrada' + (S.fac ? ' para ' + (S.fac === 'Elyos' ? 'Elyseano' : S.fac) + ' (tente "Todas as fac\u00E7\u00F5es")' : '') + '.</span>');
+}
+function openEq(sl) {
+  if (!EQ) return;
+  $('a2be-dlgt').textContent = NSL[sl] + ' \u00B7 ' + D[S.c].nome; $('a2be-dq').value = ''; $('a2be-dlgs').hidden = false;
+  $('a2be-dlg').setAttribute('data-eq', sl); $('a2be-dlg').removeAttribute('data-s'); listaEq(sl); $('a2be-dlg').hidden = false;
+}
+(function carregaEq() { var U = ['https://raw.githubusercontent.com/allukarte/aion2brasil-dados/main/site/equipamentos.json?t=' + Math.floor(Date.now() / 3600000), 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/equipamentos.json'];
+  function tenta(i) { if (i >= U.length) { EQF = true; if (S) render(); return; } fetch(U[i]).then(function (r) { return r.json(); }).then(function (d) { if (!d || !d.itens) throw 0; EQ = d; if (S) render(); }).catch(function () { tenta(i + 1); }); }
+  tenta(0); })();
+/* ===== Daevanion ===== */
+var DV = null, DVF = false, DVN = ['Nezekan', 'Zikel', 'Vaizel', 'Triniel', 'Ariel', 'Azphel', 'Marchutan'], CUSTO = [0, 1, 2, 3, 4];
+var DGN = ['', 'Comum', 'Raro', '\u00C9pico', '\u00DAnico'];
+/* \u00EDcones oficiais dos n\u00F3s de atributo (os mesmos das p\u00E1ginas de Daevanion do site) */
+var DVI = { c: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/UT_FWindow_Daevanion_Node_Common_Sprite.webp', u: 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/UT_FWindow_Daevanion_Node_Unique_Sprite.webp' };
+function dvBs() { return DV && DV.cl[S.c] ? DV.cl[S.c].b : null; }
+function dvGB(pos) { var g = (DV && DV.gb) || [1.74, 3.26]; return pos <= 4 ? g[0] : g[1]; }
+/* n\u00F3s abertos do tabuleiro pos (\u00EDndices na lista do tabuleiro), sem o in\u00EDcio */
+function dvAb(pos) { return ((S.dn || {})[pos] || []); }
+function dvSet(pos, L) { if (!S.dn) S.dn = {}; L = L.filter(function (x, i, a) { return a.indexOf(x) === i; }).sort(function (a, b) { return a - b; }); if (L.length) S.dn[pos] = L; else delete S.dn[pos]; }
+function dvViz(nos) { var ix = {}; nos.forEach(function (n, i) { ix[n[0] + ',' + n[1]] = i; });
+  return nos.map(function (n) { var v = []; [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (o) { var j = ix[(n[0] + o[0]) + ',' + (n[1] + o[1])]; if (j !== undefined) v.push(j); }); return v; }); }
+function dvTog(pos, i) {
+  var B = dvBs(); if (!B) return; var nos = B[pos - 1][2], viz = dvViz(nos), ab = {}, L = dvAb(pos);
+  L.forEach(function (x) { ab[x] = 1; }); nos.forEach(function (n, k) { if (n[3] === 0) ab[k] = 1; });
+  if (ab[i]) { /* fecha i e o que ficar sem liga\u00E7\u00E3o com o in\u00EDcio */
+    delete ab[i]; var ok = {}, fila = []; nos.forEach(function (n, k) { if (n[3] === 0) { ok[k] = 1; fila.push(k); } });
+    while (fila.length) { var u = fila.shift(); viz[u].forEach(function (v) { if (ab[v] && !ok[v]) { ok[v] = 1; fila.push(v); } }); }
+    dvSet(pos, L.filter(function (x) { return ok[x]; })); return;
+  }
+  var n = nos.length, dist = [], prev = [], feito = [];
+  for (var k = 0; k < n; k++) { dist[k] = ab[k] ? 0 : Infinity; prev[k] = -1; }
+  for (;;) { var u2 = -1, m = Infinity; for (var j = 0; j < n; j++) if (!feito[j] && dist[j] < m) { m = dist[j]; u2 = j; } if (u2 < 0) break; feito[u2] = 1;
+    viz[u2].forEach(function (v) { if (ab[v]) return; var nd = dist[u2] + CUSTO[nos[v][2]]; if (nd < dist[v]) { dist[v] = nd; prev[v] = u2; } }); }
+  if (dist[i] === Infinity) return; var x = i, novoL = L.slice(); while (x >= 0 && !ab[x]) { novoL.push(x); x = prev[x]; } dvSet(pos, novoL);
+}
+function dvInfo() { /* GS, cristais, atributos e n\u00EDveis de habilidade de todos os tabuleiros */
+  var B = dvBs(), r = { gs: 0, n: 0, cr: { D: 0, A: 0, Z: 0, M: 0 }, at: [], sk: [], por: {} }; if (!B) return r;
+  var K = DV.cl[S.c].k, E = DV.cl[S.c].e, tot = {}, ord = [], sk = {}, sko = [];
+  B.forEach(function (b, bi) { var pos = bi + 1, q = 0; dvAb(pos).forEach(function (i) { var nd = b[2][i]; if (!nd || nd[3] === 0) return; q++; r.n++; r.gs += dvGB(pos); r.cr[pos <= 4 ? 'D' : pos === 5 ? 'A' : pos === 6 ? 'Z' : 'M'] += CUSTO[nd[2]];
+      if (nd[3] === 2) { var nk = K[nd[4]]; if (!(nk in sk)) { sk[nk] = 0; sko.push(nk); } sk[nk]++; return; }
+      E[nd[5]].split('|').forEach(function (t) { var m = t.match(/^(.*?)\s*\+([\d.]+)(%?)$/); if (!m) return; var kk = m[1] + m[3]; if (!(kk in tot)) { tot[kk] = { v: 0, p: m[3], n: m[1] }; ord.push(kk); } tot[kk].v += parseFloat(m[2]); }); });
+    r.por[pos] = q; });
+  r.gs = Math.round(r.gs);
+  r.at = ord.map(function (k) { var x = tot[k]; return [x.n, (Math.round(x.v * 10) / 10).toString().replace('.', ',') + x.p]; });
+  r.sk = sko.map(function (k) { return [k, sk[k]]; }); return r;
+}
+function dvGS() { return DV ? dvInfo().gs : 0; }
+function extra() { return estS() + dvGS(); }
+/* link: tabuleiros separados por ".", cada um em bits (6 por caractere) */
+var B64 = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_';
+function dvEnc() { var out = [], any = false; for (var pos = 1; pos <= 6; pos++) { var L = dvAb(pos), t = ''; if (L.length) { any = true; var mx = L[L.length - 1];
+    for (var k = 0; k <= mx; k += 6) { var v = 0; for (var j = 0; j < 6; j++) if (L.indexOf(k + j) >= 0) v |= 1 << j; t += B64.charAt(v); } } out.push(t); } return any ? out.join('.') : ''; }
+function dvDec(str) { var o = {}; (str || '').split('.').forEach(function (t, bi) { if (bi > 5 || !t) return; var L = [];
+    for (var k = 0; k < t.length && k < 40; k++) { var v = B64.indexOf(t.charAt(k)); if (v < 0) continue; for (var j = 0; j < 6; j++) if (v & (1 << j)) L.push(k * 6 + j); } if (L.length) o[bi + 1] = L; }); return o; }
+/* da ficha: [[linha, coluna], ...] por tabuleiro -> \u00EDndices */
+function dvDaFicha(T) { var B = dvBs(), o = {}; if (!B) return null; B.forEach(function (b, bi) { var v = T[bi + 1]; if (!v) return; var ix = {}; b[2].forEach(function (n, i) { ix[n[0] + ',' + n[1]] = i; });
+    var L = []; v.forEach(function (x) { var i = ix[x[0] + ',' + x[1]]; if (i !== undefined && b[2][i][3] !== 0) L.push(i); }); if (L.length) o[bi + 1] = L.sort(function (a, c) { return a - c; }); }); return o; }
+function restoEst(c, p) { /* resto do GS (pedras, alma etc.) sem Daevanion e sem Estigmas, pelos personagens medidos */
+  var L = (DV && DV.resto) || []; if (!L.length) return null;
+  var v = L.slice().sort(function (x, y) { return (x[0] === +c ? 0 : 60) + Math.abs(x[1] - p) - ((y[0] === +c ? 0 : 60) + Math.abs(y[1] - p)); }).slice(0, 15).map(function (r) { return r[2]; }).sort(function (a, b) { return a - b; });
+  return v[Math.floor(v.length / 2)]; }
+function renderDv() {
+  var B = dvBs();
+  if (!B) { $('a2be-dvt').innerHTML = ''; $('a2be-dvx').innerHTML = '<span class="dim">' + (DVF ? 'N\u00E3o consegui carregar os tabuleiros agora. Recarregue a p\u00E1gina em instantes.' : 'Carregando os tabuleiros...') + '</span>'; return; }
+  var pos = S.dvv || 1, r = dvInfo(), b = B[pos - 1], K = DV.cl[S.c].k, E = DV.cl[S.c].e, ab = {};
+  $('a2be-dvt').innerHTML = B.map(function (x, i) { return '<button type="button" data-dvv="' + (i + 1) + '"' + (i + 1 === pos ? ' class="on"' : '') + '>' + esc(DVN[i]) + '<small>' + (r.por[i + 1] || 0) + '</small></button>'; }).join('');
+  dvAb(pos).forEach(function (i) { ab[i] = 1; });
+  var IC = {}; D[S.c].habilidades.forEach(function (h) { IC[h.n] = h.i; });
+  var cel = {}; b[2].forEach(function (n, i) { cel[n[0] + ',' + n[1]] = i; });
+  var g = ''; for (var l = 1; l <= 15; l++) for (var c = 1; c <= 15; c++) { var i = cel[l + ',' + c];
+    if (i === undefined) { g += '<div class="dvc"></div>'; continue; } var n = b[2][i];
+    if (n[3] === 0) { g += '<div class="dvc ini" title="In\u00EDcio"></div>'; continue; }
+    var ic = n[3] === 2 ? (IC[K[n[4]]] ? ICO + IC[K[n[4]]] : '') : (n[2] === 4 ? DVI.u : DVI.c);
+    g += '<button type="button" class="dvc g' + n[2] + (n[3] === 2 ? ' sk' : '') + (ic ? ' ic' : '') + (ab[i] ? ' on' : '') + '" data-dvn="' + i + '"' + (ic ? ' style="background-image:url(' + esc(ic) + ')"' : '') + ' title="' + esc(K[n[4]] + ' \u2014 ' + E[n[5]].split('|').join(', ') + ' (' + DGN[n[2]] + ', ' + CUSTO[n[2]] + ' cristal' + (CUSTO[n[2]] > 1 ? 'is' : '') + ')' + (ab[i] ? ' \u2014 aberto' : '')) + '" aria-label="' + esc(K[n[4]]) + '"></button>'; }
+  var cr = [['D', 'Cristais de Daevanion'], ['A', 'Cristais de Ariel'], ['Z', 'Cristais de Azphel'], ['M', 'Cristais de Marchutan']];
+  var h = '<div class="dvw"><div><div class="dvg">' + g + '</div><div class="dvl"><span><i style="background:#8b949e"></i>Comum</span><span><i style="background:#39e58c"></i>Raro</span><span><i style="background:#4d9bff"></i>\u00C9pico</span><span><i style="background:#ff9d2e"></i>\u00DAnico</span><span>N\u00F3 com \u00EDcone de skill = +1 n\u00EDvel de habilidade \u00B7 aceso = aberto</span></div></div><div>';
+  h += '<div class="dvk"><div><b>' + r.n + '</b>n\u00F3s abertos</div><div><b>~' + fmt(r.gs) + '</b>GS do Daevanion</div>' + cr.map(function (x) { return '<div><b>' + fmt(r.cr[x[0]]) + '</b>' + x[1] + '</div>'; }).join('') + '</div>';
+  h += '<div class="dvh">Atributos</div><div class="gan">' + (r.at.length ? r.at.map(function (a) { return '<span>' + esc(a[0]) + '<b>+' + a[1] + '</b></span>'; }).join('') : '<span>nenhum</span>') + '</div>';
+  h += '<div class="dvh">N\u00EDveis de habilidade</div><div class="gan">' + (r.sk.length ? r.sk.map(function (a) { return '<span>' + (IC[a[0]] ? '<img src="' + ICO + esc(IC[a[0]]) + '" alt="" loading="lazy" />' : '') + esc(a[0]) + '<b>+' + a[1] + '</b></span>'; }).join('') : '<span>nenhum</span>') + '</div></div></div>';
+  $('a2be-dvx').innerHTML = h;
+}
+(function carregaDv() { var U = ['https://raw.githubusercontent.com/allukarte/aion2brasil-dados/main/site/daevanion-editor.json?t=' + Math.floor(Date.now() / 3600000), 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/daevanion-editor.json'];
+  function tenta(i) { if (i >= U.length) { DVF = true; if (S) render(); return; } fetch(U[i]).then(function (r) { return r.json(); }).then(function (d) { if (!d || !d.cl) throw 0; DV = d; if (S) { dvPend(); render(); } }).catch(function () { tenta(i + 1); }); }
+  tenta(0); })();
+/* n\u00F3s que vieram da ficha antes dos tabuleiros carregarem */
+function dvPend() { if (!S.dnf || !DV) return; var T = S.dnf, il = S.ogil; delete S.dnf; delete S.ogil; S.dn = dvDaFicha(T) || {}; if (il != null && EQ) S.og = Math.max(-1000, il - pecas().t - extra()); }
+function pw() {
+  var r = EQ ? gsEq() : null; if (r) S.gs = Math.min(5000, r.t);
+  var gs = S.gs || 0, e = cpEst(S.c, gs);
+  if (document.activeElement !== $('a2be-gs')) $('a2be-gs').value = gs || '';
+  $('a2be-cp').textContent = e ? '~' + fmt(Math.round(e / 100) * 100) : '\u2014';
+  $('a2be-cps').textContent = !gs ? 'digite o GS ou escolha os equipamentos' : !CPV ? 'carregando os dados...' : (r ? 'GS das pe\u00e7as + outros \u00b7 ' : '') + 'mediana do LatAm (' + D[S.c].nome + ')';
+  if (S.real) { $('a2be-fx').hidden = false; $('a2be-fx').innerHTML = 'Na ficha de <b>' + esc(S.real[0]) + '</b>: GS <b>' + fmt(S.real[1]) + '</b> \u00b7 CP <b>' + fmt(S.real[2]) + '</b>'; } else $('a2be-fx').hidden = true;
+}
+/* ===== Arcanas ===== */
+var ARS = [41, 42, 43, 44, 45, 46], ARG = ['Common', 'Rare', 'Legend', 'Unique'], ARN = { Common: 1, Rare: 2, Legend: 3, Unique: 4 }, ARN0 = {};
+function skAr() { return cls().habilidades.filter(function (h) { return h.c !== 'e'; }); }
+function arItem(sl, set, g) { if (!EQ) return 0; var r = 0; Object.keys(EQ.itens).forEach(function (id) { var it = EQ.itens[id]; if (it.s === POS[sl] && it.set === set && it.g === g) r = +id; }); return r; }
+function arVagas(sl) { var e = (S.eq || {})[sl], it = e ? item(e[0]) : null; return it ? (ARN[it.g] || 0) + (e[1] || 0) : 0; }
+function arLimpa() { if (!EQ) return; ARS.forEach(function (sl) { var n = arVagas(sl), L = (S.ar || {})[sl]; if (!L) return; if (!n) { delete S.ar[sl]; return; } S.ar[sl] = L.slice(0, n); }); }
+function arEnc() { return ARS.map(function (sl) { return ((S.ar || {})[sl] || []).map(function (x) { return x < 0 ? '' : x.toString(36); }).join('.'); }).join('_').replace(/_+$/, ''); }
+function arDec(t, c) { var o = {}, n = D[c].habilidades.filter(function (h) { return h.c !== 'e'; }).length;
+  (t || '').split('_').forEach(function (s2, i) { if (i > 5 || !s2) return; var L = s2.split('.').slice(0, 10).map(function (x) { var v = x === '' ? -1 : parseInt(x, 36); return v >= 0 && v < n ? v : -1; }); if (L.some(function (x) { return x >= 0; })) o[ARS[i]] = L; }); return o; }
+function arNiveis() { var hs = skAr(), r = {}; if (!EQ) return r; ARS.forEach(function (sl) { var n = arVagas(sl); ((S.ar || {})[sl] || []).slice(0, n).forEach(function (x) { if (x >= 0 && hs[x]) r[hs[x].id] = (r[hs[x].id] || 0) + 1; }); }); return r; }
+function renderAr() {
+  if (!EQ) { $('a2be-ar').innerHTML = '<span class="dim">' + (EQF ? 'N\u00E3o consegui carregar as cartas agora.' : 'Carregando...') + '</span>'; return; }
+  arLimpa(); var hs = skAr(), sets = Object.keys(EQ.conjuntos || {});
+  var h = '<div class="arg">' + ARS.map(function (sl, k) {
+    var e = (S.eq || {})[sl], it = e ? eqInfo(e[0]) : null, g = it && GR[it.g] ? GR[it.g] : ['', ''];
+    var op = '<select data-ars="' + sl + '" aria-label="Conjunto"><option value="">Vazia</option>' + sets.map(function (x) { return '<option' + (it && it.set === x ? ' selected' : '') + '>' + esc(x) + '</option>'; }).join('') + '</select>';
+    var og = '<select data-arg="' + sl + '" aria-label="Grau"' + (it && !it.fora ? '' : ' disabled') + '>' + ARG.map(function (x) { return '<option value="' + x + '"' + ((it ? it.g : 'Unique') === x ? ' selected' : '') + '>' + GR[x][0] + '</option>'; }).join('') + '</select>';
+    var top = '<div class="ah">' + (it && it.i ? '<img src="' + esc(arte(it.i)) + '" alt="" loading="lazy" />' : '<span class="ph"></span>') + '<span><b>' + (it ? esc(it.n) : (k === 5 ? 'Balan\u00E7a' : 'Carta ' + (k + 1))) + '</b><small>' + (it ? '<span style="color:' + g[1] + '">' + g[0] + '</span>' + (it.fora ? '' : ' \u00B7 Nv. item ' + (it.lv + e[1])) : 'vazia') + '</small></span></div>';
+    if (!it) return '<div class="arc">' + top + '<div class="as">' + op + og + '</div></div>';
+    var dv = (it.b || [])[0], mx = it.m && it.m[0] ? num(it.m[0][2]) : 0, dvv = dv ? num(dv[1]) + (it.mE ? mx * e[1] / it.mE : 0) : 0;
+    var n = arVagas(sl), L = (S.ar || {})[sl] || [], sk = '';
+    for (var i = 0; i < n; i++) sk += '<select data-arh="' + sl + '.' + i + '" aria-label="Habilidade ' + (i + 1) + '"><option value="-1">\u2014 habilidade ' + (i + 1) + ' \u2014</option>' + hs.map(function (x, j) { return '<option value="' + j + '"' + (L[i] === j ? ' selected' : '') + '>' + esc(x.n) + (x.c === 'p' ? ' (passiva)' : '') + '</option>'; }).join('') + '</select>';
+    return '<div class="arc" style="--gc:' + g[1] + '">' + top + '<div class="as">' + op + og + '</div>' + (it.mE ? '<div class="row">' + stepper('q' + sl, 'Aprim. +' + e[1]) + '</div>' : '') +
+      (dv ? '<div class="dv2">' + esc(dv[0]) + ' +' + fmt(dvv) + '</div>' : '') + (n ? '<div class="ask">' + sk + '</div>' : '') + '</div>';
+  }).join('') + '</div>';
+  var nv = arNiveis(), ks = Object.keys(nv);
+  if (ks.length) { var by = {}; hs.forEach(function (x) { by[x.id] = x; });
+    h += '<div class="dvh" style="margin-top:10px">N\u00EDveis de habilidade das Arcanas</div><div class="gan">' + ks.map(function (id) { var x = by[id]; return '<span><img src="' + ICO + esc(x.i) + '" alt="" loading="lazy" />' + esc(x.n) + '<b>+' + nv[id] + '</b></span>'; }).join('') + '</div>'; }
+  $('a2be-ar').innerHTML = h;
+}
+/* Divindades: cada ponto d\u00E1 +0,1% nos dois atributos do deus (Guia de Atributos, conferido no jogo com Triniel) */
+var DEUS = { Siel: ['Velocidade de Combate', 'Resist\u00EAncia a Golpe Potente'], Zikel: ['Ataque', 'Resist\u00EAncia a Acerto Perfeito'], Kaisinel: ['Redu\u00E7\u00E3o do Tempo de Recarga', 'Penetra\u00E7\u00E3o de Solidez'],
+  Lumiel: ['Redu\u00E7\u00E3o do Consumo de PM', 'Golpe Potente'], Nezekan: ['Defesa', 'Acerto Perfeito'], Vaizel: ['Precis\u00E3o', 'Evas\u00E3o'], Triniel: ['Acerto Cr\u00EDtico', 'Penetra\u00E7\u00E3o de Regenera\u00E7\u00E3o'],
+  Yustiel: ['PV', 'Regenera\u00E7\u00E3o'], Israphel: ['Velocidade de Movimento', 'Bloqueio'], Marchutan: ['PM', 'Solidez'] };
+/* ===== Pante\u00E3o (dados da p\u00E1gina do Pante\u00E3o) ===== */
+var PAN = [["C","Senhor Guardi\u00E3o Nahma",4,"A",[["Z",55],["J",55],["T",55]],"statuel_a_u_mob_abboss_01"],["C","Apari\u00E7\u00E3o de Zikel",3,"A",[["Z",45],["J",45],["T",45]],"statuel_d_u_mob_zikel_01"],["C","Pena do Amparo Encarnada",1,"E",[["J",35],["T",35]],"statuel_a_r_mob_protect_01"],["C","Carcereiro Santras",1,"S",[["J",35],["T",35]],"statuel_a_r_mob_santras_01"],["E","Bakarma Transcendido",3,"A",[["M",12],["L",12],["E",12]],"statues_a_u_mob_bakarma_02"],["E","Guardi\u00E3o da Fortaleza Notun",2,"A",[["M",10],["E",10]],"statuel_a_l_mob_nothun_01"],["E","Gerod",2,"A",[["L",10],["E",10]],"statuel_a_r_mob_gerod_01"],["E","Kibelisk",2,"E",[["L",10],["E",10]],"statues_l_c_teleportartifact_l_01"],["E","Kibelisk",2,"S",[["L",10],["E",10]],"statues_d_c_teleportartifact_d_01"],["E","Espelho de Asahr",2,"A",[["M",10],["E",10]],"statues_a_l_npc_asharmir_01"],["E","Artefato da Eternidade",2,"A",[["M",10],["L",10]],"statues_a_r_seq_portableartifact_01"],["E","Porteiro Pinopi",1,"A",[["M",8],["E",8]],"statues_a_c_mob_pinoboss_01"],["E","Feruk em Frenesi",1,"A",[["M",8],["E",8]],"statues_a_c_mob_ferk_01"],["E","Sangue Venenoso de Fafnir",1,"A",[["M",8],["L",8]],"statuss_a_r_mob_fafblood_01"],["E","Espectro Giselle",1,"A",[["L",8],["E",8]],"statues_a_c_mob_giselle_01"],["E","Espelho do Desejo",1,"A",[["L",8],["E",8]],"statues_a_r_mob_mirror_01"],["E","Asas do Selo",1,"E",[["L",8],["E",8]],"statues_l_r_winge_001"],["E","Asas da Gl\u00F3ria",1,"S",[["L",8],["E",8]],"statues_d_r_winge_001a"],["E","Fragmento do Sonho",1,"A",[["M",8],["L",8]],"statues_a_r_dreamartifact_01"],["E","Teina",1,"E",[["M",8],["E",8]],"statues_l_u_npc_teina_01"],["E","Grisilla",1,"S",[["M",8],["E",8]],"statues_d_u_npc_grisilla_01"],["E","Selvis",0,"A",[["L",6]],"statues_a_c_npc_celvice_01"],["E","Estante de Livros Proibidos Rasgados",0,"E",[["M",6]],"statues_l_c_seq_tornbook_01"],["E","Urd",0,"S",[["M",6]],"statues_a_c_npc_f_npc_urd_01"],["O","Gartua da Eternidade",4,"E",[["I",5],["V",5],["S",5],["X",5]],"pic_a_mob_gartua_01_v02"],["O","Gartua Imortal",4,"S",[["I",5],["V",5],["S",5],["X",5]],"pic_a_mob_gartua_01_v02"],["O","Senhor Guardi\u00E3o Nahma",4,"A",[["X",5],["I",5],["V",5]],"pic_a_mob_abboss_01"],["O","Ludra Abissal",4,"A",[["X",5],["I",5],["S",5]],"pic_a_u_mob_durbati_01_v01"],["O","Rei dos Esp\u00EDritos Argo",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_eleking_01_v02"],["O","Vigilante Kairah",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_beritrad_01"],["O","Executor Tamasa",3,"A",[["V",4],["X",4],["S",4]],"pic_a_mob_radvima_01_cv02"],["O","Profanador Newbold",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_altknife_06"],["O","Arconte da Alma Perdida Axios",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_dstrarchone_01"],["O","Carrasco Barthien",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_altknife_07"],["O","Arma de Guerra Drakan Guruta",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_beritrad_04_v01"],["O","Vision\u00E1rio Karuka",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_lycan_04"],["O","Vishwada da Escurid\u00E3o",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_beritrad_03_v01"],["O","Shylak Afiado",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_dracoelite_01_v01"],["O","Guerreiro da Floresta Aullamu",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_owlelite_01_v01"],["O","Lawa dos Tent\u00E1culos Negros",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_nagaelite_05"],["O","Centuri\u00E3o Demiros",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_undead_01"],["O","Ansas Divino",3,"A",[["I",4],["V",4],["S",4]],"pic_a_mob_guardit_03"],["O","K'nash, Arma de Vigil\u00E2ncia",3,"A",[["X",4],["I",4],["S",4]],"pic_a_mob_beritrad_04_v01"],["O","Pesquisador Setram",3,"A",[["X",4],["I",4],["V",4]],"pic_a_mob_beritrad_03_v01"],["O","Kasia do Sonho Ilus\u00F3rio",3,"A",[["I",4],["V",4],["S",4]],"pic_a_mob_kasia_01"],["O","Dominador das Almas Kashapa",3,"A",[["X",4],["V",4],["S",4]],"pic_a_mob_kashapa_01"],["O","Brigadeiro Lagta",3,"A",[["X",4],["V",4],["S",4]],"pic_a_mob_lagta_01"],["O","Dartan do Sil\u00EAncio",3,"A",[["X",4],["V",4],["S",4]],"pic_a_mob_beritrad_01"],["O","Krao",3,"A",[["X",4],["I",4],["S",4]],"pic_a_u_kraocave"],["O","Urugugu",3,"A",[["X",4],["V",4],["S",4]],"pic_a_u_urugugu_canyon"],["O","Draupnir",3,"A",[["I",4],["V",4],["S",4]],"pic_a_u_draupnir"],["O","Templo Divino do Fogo",3,"A",[["X",4],["V",4],["S",4]],"pic_a_u_fire_temple"],["O","Ilha A\u00E9rea de Vakron",3,"A",[["I",4],["V",4],["S",4]],"pic_a_u_bakronisland"],["O","Gruta do Chifre Feroz",3,"A",[["X",4],["I",4],["S",4]],"pic_a_u_horncave"],["O","Templo Divino de Ardus",3,"E",[["X",4],["I",4],["V",4]],"pic_l_u_ardus_shrine"],["O","Impetusium",3,"S",[["X",4],["I",4],["V",4]],"pic_d_u_impetusium"],["O","Predador Garsan",2,"A",[["I",3],["V",3]],"pic_a_mob_ursusselite_01_cv01"],["O","Trid Enganadora",2,"A",[["X",3],["S",3]],"pic_a_mob_nornirvar_02_v02"],["O","Kelpina da Onda Azul",2,"A",[["X",3],["S",3]],"pic_a_mob_waterele_04_v01"],["O","Supervisor Geral Nutah",2,"A",[["V",3],["S",3]],"pic_a_mob_skurvwar_04_v03"],["O","Assessor Resana",2,"A",[["I",3],["V",3]],"pic_a_mob_drakanelite_03_v01"],["O","Capit\u00E3o de Opera\u00E7\u00F5es Especiais Linx",2,"A",[["V",3],["S",3]],"pic_a_mob_fighterm_01_v03"],["O","Hardirun Envenenado",2,"A",[["X",3],["V",3]],"pic_a_mob_addshulack_05"],["O","Veterano Shujakan",2,"A",[["I",3],["S",3]],"pic_a_mob_lycan_05"],["O","Kusan, Combatente Insano",2,"A",[["X",3],["I",3]],"pic_a_mob_krallelite_01_v01"],["O","Sacerdote-Mor Garshim",2,"A",[["X",3],["I",3]],"pic_a_mob_krallelite_02_v01"],["O","Presa Sangrenta Pnyn",2,"A",[["X",3],["V",3]],"pic_a_mob_kalnifelite_01_v01"],["O","Saursus Furiosa",2,"A",[["X",3],["V",3]],"pic_a_mob_ursusselite_01_v01"],["O","Erudito Aulla",2,"A",[["I",3],["S",3]],"pic_a_mob_owlmagic_01_v01"],["O","Perseguidor Taulo",2,"A",[["I",3],["S",3]],"pic_a_mob_owlelite_01_cv01"],["O","Ap\u00F3stata Layla",2,"A",[["X",3],["V",3]],"pic_a_mob_surapriest_01_v04"],["O","Gestor de Colheita Moshav",2,"A",[["I",3],["S",3]],"pic_a_mob_drakanelite_03_v01"],["O","Vale do Kantas",2,"E",[["I",3],["S",3]],"pic_l_c_cantas_valley"],["O","P\u00E2ntano do Rio Ellun",2,"E",[["I",3],["V",3]],"pic_l_c_ellun_river_marsh"],["O","Ru\u00EDnas da Fortaleza de Verteron",2,"E",[["X",3],["S",3]],"pic_l_c_verteron_fortress_ruin"],["O","Floresta de Tolbas",2,"E",[["X",3],["I",3]],"pic_l_c_tolbas_forest"],["O","Curso M\u00E9dio do Rio Ellun",2,"E",[["I",3],["S",3]],"pic_l_r_buffer_ellunriver_midstream"],["O","Serra do Peregrino",2,"E",[["X",3],["I",3]],"pic_l_r_buffer_pilgrims_ridge_path"],["O","Port\u00E3o de Pedra de Zumion",2,"E",[["X",3],["V",3]],"pic_l_r_stonedoor_06"],["O","Base da Legi\u00E3o da Alvorada",2,"E",[["I",3],["V",3]],"pic_l_l_dawn_legion_base"],["O","Alquimista Shugo",2,"A",[["X",3],["I",3]],"pic_a_c_npc_shugom_02"],["O","Local da Queda de Dredgion",2,"S",[["I",3],["S",3]],"pic_d_c_dredgion_crash_site"],["O","Cemit\u00E9rio Sem Nome",2,"S",[["I",3],["V",3]],"pic_d_c_unnamed_cemetery"],["O","Posto de Vigil\u00E2ncia do Sacr\u00E1rio",2,"S",[["X",3],["S",3]],"pic_d_c_sanctum_watchpost"],["O","Floresta de Moslan",2,"S",[["X",3],["I",3]],"pic_d_c_moslan_forest"],["O","Acampamento Quai",2,"S",[["I",3],["S",3]],"pic_d_r_quairerk_camp"],["O","Desfiladeiro de Calderon",2,"S",[["X",3],["I",3]],"pic_d_r_buffer_calderon_hill"],["O","Port\u00E3o da Fortaleza Subterr\u00E2nea do Arconte",2,"S",[["X",3],["V",3]],"pic_d_r_magicdoor_01"],["O","Vila dos Foragidos",2,"S",[["I",3],["V",3]],"pic_d_l_fugitivevillage"],["O","Retrato de Teina",2,"E",[["X",3],["V",3]],"pic_l_l_teinaframe_01"],["O","Sumo Sacerdote Arconte da Destrui\u00E7\u00E3o Hystan",2,"S",[["X",3],["V",3]],"pic_d_l_npc_histan_01"],["O","Shulack",2,"A",[["X",3],["I",3]],"pic_a_r_npc_m_shulacka_03"],["O","Danar Derretido",1,"A",[["X",2],["V",2]],"pic_a_mob_dranavar_02_v01"],["O","Guerreiro Negro Aed",1,"A",[["I",2],["S",2]],"pic_a_mob_surawar_05_v02"],["O","Rajit Fiel",1,"A",[["X",2],["V",2]],"pic_a_mob_dracowar_01_v03"],["O","Berserker Vargor",1,"A",[["I",2],["S",2]],"pic_a_mob_varg_03_v01"],["O","Guerreiro Sanguin\u00E1rio Lannar",1,"A",[["I",2],["V",2]],"pic_a_mob_altknife_04_v02"],["O","Kernon do Oeste",1,"A",[["X",2],["S",2]],"pic_a_mob_keneir_01_v02"],["O","Neikel do Leste",1,"A",[["X",2],["I",2]],"pic_a_mob_keneir_01_v03"],["O","Kutar Putrefato",1,"A",[["X",2],["I",2]],"pic_a_mob_bigman_01_v03"],["O","Korin Desabrochando",1,"A",[["V",2],["S",2]],"pic_a_mob_coradon_01_v03"],["O","Soldado de Escolta Teegant",1,"A",[["V",2],["S",2]],"pic_a_mob_neuth_03"],["O","Mestre Ferreiro",1,"E",[["X",2],["I",2]],"pic_l_c_npc_f_master_01"],["O","Mestre Ferreiro",1,"S",[["X",2],["I",2]],"pic_l_c_npc_f_master_01"],["O","Mestre Artes\u00E3o",1,"E",[["X",2],["V",2]],"pic_l_c_npc_m_master_03"],["O","Mestre Artes\u00E3o",1,"S",[["X",2],["V",2]],"pic_l_c_npc_m_master_03"],["O","Mestre Alquimista",1,"E",[["I",2],["S",2]],"pic_l_c_npc_m_master_04"],["O","Mestre Alquimista",1,"S",[["I",2],["S",2]],"pic_l_c_npc_m_master_04"],["O","Mestre Cozinheiro",1,"E",[["I",2],["V",2]],"pic_l_npc_m_master_05"],["O","Mestre Cozinheiro",1,"S",[["I",2],["V",2]],"pic_l_npc_m_master_05"],["O","Mestre Armeiro",1,"E",[["X",2],["S",2]],"pic_l_npc_f_master_02"],["O","Mestre Armeiro",1,"S",[["X",2],["S",2]],"pic_l_npc_f_master_02"],["O","Mestre Extrator de Ess\u00EAncia",1,"E",[["X",2],["S",2]],"pic_l_c_npc_m_master_01"],["O","Mestre Extrator de Ess\u00EAncia",1,"S",[["X",2],["S",2]],"pic_l_c_npc_m_master_01"],["O","Comerciantes da Associa\u00E7\u00E3o Brisa",1,"E",[["I",2],["V",2]],"pic_l_r_npc_f_shugoa_01"],["O","Comerciantes Quai",1,"S",[["I",2],["V",2]],"pic_d_r_npc_m_shugob_01"]], PIMG = 'https://metabot.gg/web/aion2/items/icon_ad_', PSL = ['C', 'E', 'E', 'E', 'E', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O', 'O'];
+var PTY = { C: 'Est\u00E1tua Colossal', E: 'Est\u00E1tua', O: 'Obra-prima' }, PTE = { C: '\uD83D\uDDFF', E: '\u2B21', O: '\uD83D\uDDBC\uFE0F' }, PGR = [['Comum', '#9aa6b2'], ['Raro', '#39e58c'], ['\u00C9pico', '#4da3ff'], ['\u00DAnico', '#ffc23d'], ['Heroico', '#ff4d6d']];
+var PDE = { J: 'Justi\u00E7a [Nezekan]', T: 'Tempo [Siel]', Z: 'Destrui\u00E7\u00E3o [Zikel]', M: 'Morte [Triniel]', L: 'Liberdade [Vaizel]', E: 'Espa\u00E7o [Israphel]', I: 'Ilus\u00E3o [Kaisinel]', V: 'Vida [Yustiel]', S: 'Sabedoria [Lumiel]', X: 'Destino [Marchutan]' };
+var PAB = { J: 'Jus', T: 'Tem', Z: 'Destr', M: 'Mor', L: 'Lib', E: 'Esp', I: 'Ilu', V: 'Vid', S: 'Sab', X: 'Destn' };
+function pFac() { return S.fac === 'Elyos' ? 'E' : S.fac === 'Asmodiano' ? 'S' : 'E'; }
+function pOk(d) { return d && (d[3] === 'A' || d[3] === pFac()); }
+function pTot(d) { return d[4].reduce(function (a, x) { return a + x[1]; }, 0); }
+function paLimpa() { var u = {}; S.pa = PSL.map(function (t, i) { var v = S.pa[i]; v = v >= 0 && PAN[v] && PAN[v][0] === t && pOk(PAN[v]) && !u[v] ? v : -1; if (v >= 0) u[v] = 1; return v; }); }
+function paEnc() { var L = (S.pa || []).map(function (x) { return x >= 0 ? x.toString(36) : ''; }); while (L.length && !L[L.length - 1]) L.pop(); return L.join('.'); }
+function paDec(t) { return (t || '').split('.').slice(0, 17).map(function (x) { var v = x === '' ? -1 : parseInt(x, 36); return v >= 0 && v < PAN.length ? v : -1; }); }
+function paSoma() { var r = {}; (S.pa || []).forEach(function (v) { if (v >= 0 && PAN[v]) PAN[v][4].forEach(function (x) { r[x[0]] = (r[x[0]] || 0) + x[1]; }); }); return r; }
+function paFill(own) { var L = PAN.map(function (d, i) { return i; }).filter(function (i) { return pOk(PAN[i]) && (!own || own[i]); }), u = {};
+  S.pa = PSL.map(function (t) { var c = L.filter(function (i) { return PAN[i][0] === t && !u[i]; }).sort(function (a, b) { return pTot(PAN[b]) - pTot(PAN[a]) || PAN[b][2] - PAN[a][2]; }); if (c.length) { u[c[0]] = 1; return c[0]; } return -1; }); }
+function lsJ(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+function renderPan() {
+  [].forEach.call(document.querySelectorAll('#a2be-pfac button'), function (b) { b.classList.toggle('on', b.getAttribute('data-ra') === (S.fac || 'Elyos')); });
+  paLimpa(); var h = '', ant = '';
+  PSL.forEach(function (t, i) { var v = S.pa[i], d = v >= 0 ? PAN[v] : null, used = {};
+    S.pa.forEach(function (x, j) { if (j !== i && x >= 0) used[x] = 1; });
+    if (t !== ant) { h += (ant ? '</div>' : '') + '<div class="pah">' + ({ C: 'Est\u00E1tua Colossal', E: 'Est\u00E1tuas', O: 'Obras-primas' })[t] + '</div><div class="pag">'; ant = t; }
+    var op = '<option value="-1">\u2014 vazia \u2014</option>' + PAN.map(function (x, k) { return k; }).filter(function (k) { return PAN[k][0] === t && pOk(PAN[k]) && !used[k]; })
+      .sort(function (a, b) { return pTot(PAN[b]) - pTot(PAN[a]) || PAN[b][2] - PAN[a][2]; })
+      .map(function (k) { var x = PAN[k]; return '<option value="' + k + '"' + (k === v ? ' selected' : '') + '>' + esc(x[1]) + ' (' + x[4].map(function (y) { return PAB[y[0]] + ' ' + y[1]; }).join(', ') + ')</option>'; }).join('');
+    h += '<div class="pas" style="--gc:' + (d ? PGR[d[2]][1] : 'var(--line)') + '">' + (d ? '<img src="' + PIMG + esc(d[5]) + '.webp" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'" />' : '<span class="ph">' + PTE[t] + '</span>') + '<select data-pa="' + i + '" aria-label="' + PTY[t] + ' ' + (i + 1) + '">' + op + '</select></div>'; });
+  h += '</div>';
+  var sm = paSoma(), ks = Object.keys(PDE).filter(function (k) { return sm[k]; }), n = S.pa.filter(function (x) { return x >= 0; }).length;
+  h += '<div class="dvh" style="margin-top:10px">Divindades do Pante\u00E3o (' + n + ' de 17 espa\u00E7os)</div><div class="gan">' + (ks.length ? ks.map(function (k) { return '<span>' + esc(PDE[k]) + '<b>+' + sm[k] + '</b></span>'; }).join('') : '<span>nenhuma</span>') + '</div>';
+  $('a2be-pan').innerHTML = h;
+}
+/* ===== Pets (efeito de posse; tabela do Guia de Pets) ===== */
+/* [chave, nome, cor, total no jogo, [[atributo, [nv1, nv2, nv3], unidade, negativo]]] */
+var PES = [['cog', 'Intelectual', '#bd6bff', 41, [['PV', [10, 20, 30], ''], ['Acerto Cr\u00EDtico', [0, 1, 2], ''], ['Poder', [0, 0, 1], '']]],
+  ['fer', 'Feral', '#ff6b4d', 65, [['Vel. de Movimento da montaria', [1, 2, 3], ''], ['Precis\u00E3o Adicional', [0, 1, 2], ''], ['Agilidade', [0, 0, 1], '']]],
+  ['nat', 'Natural', '#7ee08a', 48, [['Vigor', [3, 6, 9], ''], ['Resist\u00EAncia a Acerto Cr\u00EDtico', [0, 1, 2], ''], ['Exatid\u00E3o', [0, 0, 1], '']]],
+  ['var', 'Variante', '#39e58c', 46, [['Consumo de Vigor da Disparada montada', [0.1, 0.2, 0.3], '%', 1], ['Evas\u00E3o Adicional', [0, 1, 2], ''], ['Vitalidade', [0, 0, 1], '']]],
+  ['spe', 'Especial', '#ffc23d', 17, []]];
+var PETS = {"Drag\u00E3o Negro":"spe","Trabalhador Escravo Krall":"cog","\u00C2nima da Floresta":"nat","Fu\u00E7a":"fer","Klaw":"cog","Sparkie":"fer","Kensirid":"fer","Filhote de Aranha de Od":"fer","Kernon":"fer","Briguento Manduri":"cog","Skyray":"fer","Fungie":"nat","Enxame":"var","C\u00E3o de Guarda dos Drakan":"fer","Kailin":"fer","Slink":"fer","Soldado Xam\u00E3 Krall":"cog","Berserker Varg":"cog","Aranha de Od Mutante":"fer","Crasaur":"fer","Aranha de Od Mutante Aberrante":"fer","Guerreiro Krall":"cog","Agrint Seco":"nat","Aberra\u00E7\u00E3o de Krao":"var","Batedor Klaw":"cog","Guerreiro Guardi\u00E3o Nagarante":"cog","Trabalhador Konutin":"nat","Keneire de Elite":"fer","Briguento Manduri de Elite":"cog","Sparkie Gigante":"fer","Skama":"fer","Lupyllini":"fer","Crestlich Macho":"fer","Airon":"fer","Crestlich":"fer","Xam\u00E3 Aullaeu":"cog","Morcego da Caverna":"fer","Ursus":"fer","Ursus de Elite":"fer","Clone de Aultross":"cog","Sylphen":"fer","Armadon":"fer","Armadon Mutante":"fer","Esp\u00EDrito da Floresta":"nat","Esp\u00EDrito da Floresta Aberrante":"nat","Gravi":"nat","Gravi M\u00E1gico":"nat","Gravi de Folha Grande":"nat","Kensirid Mutante":"fer","Guerreiro Mumu":"cog","Rato de T\u00FAmulo":"fer","Dispositivo Explorador dos Drakan":"var","Coradon":"fer","Murute da Fuma\u00E7a Negra":"nat","Abelha-rei":"fer","Tartarustrela":"fer","Slime":"var","Slime Contaminado":"var","Oculazen da Vigil\u00E2ncia":"var","Oculazen":"var","Birota":"cog","Papis":"fer","Escorpi\u00E3o":"fer","Cobaia de Krao":"var","Esp\u00EDrito da Pedra":"nat","Insetoide Cadav\u00E9rico":"fer","Tog":"fer","Nepenthes":"nat","Trabalhador Kuru":"cog","Pe\u00E3o Kuru":"cog","Harcon":"var","Combatente Urugugu":"cog","Esp\u00EDrito do Vento Supremo":"nat","K\u2019nash, Arma de Vigil\u00E2ncia":"cog","Dionae":"nat","Esp\u00EDrito do Fogo Supremo":"nat","Aranha":"fer","Kalgolem":"var","Fungen":"nat","Pino":"var","Trabalhador Pino":"var","Skama Mutante":"fer","Esp\u00EDrito da \u00C1gua Supremo":"nat","Ignus da Chama Vermelha":"nat","Esp\u00EDrito do Vento Inferior":"nat","Lakshmi On\u00EDrica":"cog","Esp\u00EDrito do Vento Intermedi\u00E1rio":"nat","Esp\u00EDrito do Vento Superior":"nat","Esp\u00EDrito do Fogo Superior":"nat","Karnif":"fer","Karnif Modificado":"fer","Karnif de Elite":"fer","Esp\u00EDrito da Terra Supremo":"nat","Guardi\u00E3o da Floresta":"nat","Guardi\u00E3o da Floresta Ressecada":"nat","Gestor do V\u00E9u Pretor":"cog","Fundeiro Manduri":"cog","Herbalista Birota":"cog","Tayga":"fer","Guardi\u00E3o do Selo Krao":"var","Combatente Krall Aprimorado":"cog","Sentinela Krall Aprimorado":"cog","Kalgolem Azul":"var","Lugi Ligeiro":"spe","Lugi do Comerciante Itinerante":"spe","White Dragon":"spe","Aranha Cinzenta":"fer","Supervisor Kuru":"cog","Aranha do Galho Seco":"fer","Aranha Inst\u00E1vel":"fer","Abelha Mutante":"fer","Coradon Mutante":"fer","Kailin Jovem":"fer","Slink Jovem":"fer","Tog Jovem":"fer","Ursus Jovem":"fer","Zaif":"fer","Zaif Mutante":"fer","Tog Mutante":"fer","Esp\u00EDrito da Pedra de Od":"nat","Slime de Drana":"var","Enxame de Drana":"var","Insetoide Cadav\u00E9rico Aberrante":"fer","Espora de Drana":"nat","Lupyllini Cinzento":"fer","Dionae da Floresta":"nat","Coradon da Eternidade":"fer","Dionae Cinzento":"nat","Rafl\u00E9sia":"nat","Trabalhador Mumu":"cog","Supervisor Mumu":"cog","Monstro do P\u00E2ntano":"var","Monstro da Floresta":"var","Targon do P\u00E2ntano":"var","Aberra\u00E7\u00E3o Deformada":"var","Ursus Aberrante":"fer","Guardi\u00E3o da Floresta Aberrante":"nat","Muta\u00E7\u00E3o de Valka":"fer","Porteiro Pinopi":"var","Dratona":"cog","Kalgolem de Drakana":"var","Baikron":"spe","Azure Baikron":"spe","Silver Baikron":"spe","Golden Baikron":"spe","Aberra\u00E7\u00E3o Brutamonte de Drana":"var","Aberra\u00E7\u00E3o Desbotada de Brutamonte":"var","Esp\u00EDrito da \u00C1gua Superior":"nat","Klaw de Elite":"cog","Limpador de Cad\u00E1ver":"var","Inseto Pe\u00E7onhento Sram":"fer","Enxame Parasita":"var","Criatura Contaminada de Drana":"var","Corpo Flutuante Desbotado":"var","Kerubar":"cog","Basilisco":"fer","Esp\u00EDrito da Terra Inferior":"nat","Esp\u00EDrito da Terra Intermedi\u00E1rio":"nat","Esp\u00EDrito da Terra Superior":"nat","Est\u00E1tua Guardi\u00E3 da Pedra das Chamas":"var","Esp\u00EDrito da \u00C1gua Inferior":"nat","Esp\u00EDrito da \u00C1gua Intermedi\u00E1rio":"nat","Kerubian":"cog","Kerubiel":"cog","Trabalhador Duduka":"var","Soldado Fundeiro Duduka":"var","Predador de Drana":"var","Predador Desbotado":"var","Mudthorn":"var","Esp\u00EDrito Ancestral":"nat","Guerreiro de Escolta do Rei dos Esp\u00EDritos":"nat","Aberra\u00E7\u00E3o de Drana":"var","Aberra\u00E7\u00E3o Desbotada":"var","Brax":"fer","Tipul\u00EDdeo Moribundo Desalmado de Elite":"var","Tipul\u00EDdeo Moribundo Desalmado":"var","Vigilante Drakan":"cog","Pe\u00E3o Dratona":"cog","Sangue Venenoso":"var","Esp\u00EDrito do Fogo Intermedi\u00E1rio":"nat","Vivele":"fer","Zaif Domesticado":"fer","Fungen de Esporos Venenosos de Elite":"nat","Feruk em Frenesi":"cog","Rotan da L\u00E2mina Prateada":"var","Shulack Carroceiro Envenenado":"cog","Guardite":"var","Herbalista Dracuni":"cog","Dratona de Elite":"cog","Guardite de Vigil\u00E2ncia":"var","Basilisco Cinzento":"fer","Balgest da Flama":"fer","Sacerdote de Elite Naga":"cog","Lupyllini Modificado":"cog","Lupyllini Putrefato":"cog","Karnif Domesticado":"fer","Pagati":"spe","Guardite de Elite":"var","Agrint":"nat","Agrint Cinzento":"nat","Agrint Descarnado":"nat","Agrint Folha Seca":"nat","Sky Whale":"spe","Void":"spe","Esp\u00EDrito do Fogo Inferior":"nat","Esp\u00EDrito das Trevas":"nat","Predator Saraswati":"cog","Esp\u00EDrito da Escurid\u00E3o":"var","Drana Coagulado":"var","Drana Desbotado":"var","Zelophi":"nat","Coelho Branco":"spe","Raposa de Nove Caudas da Chama Azul":"spe","Hamster Fofucho":"spe","2":"spe","Fantasminha":"spe","Carruagem de Ab\u00F3bora":"spe"};
+function ptN(i, l) { return ((S.pt || [])[i * 3 + l] | 0); }
+function ptEnc() { var L = PES.map(function (e, i) { return [0, 1, 2].map(function (l) { var v = ptN(i, l); return v ? v.toString(36) : ''; }).join('.'); }).join('_'); return L.replace(/[._]+$/, ''); }
+function ptDec(t) { var r = []; (t || '').split('_').slice(0, PES.length).forEach(function (g, i) { g.split('.').slice(0, 3).forEach(function (x, l) { var v = parseInt(x, 36); r[i * 3 + l] = v > 0 && v <= 99 ? v : 0; }); }); for (var k = 0; k < PES.length * 3; k++) r[k] = r[k] | 0; return r; }
+function ptSoma() { var r = []; PES.forEach(function (e, i) { e[4].forEach(function (x) { var v = 0; for (var l = 0; l < 3; l++) v += ptN(i, l) * x[1][l]; if (v) r.push([x[0], x[3] ? -v : v, x[2] === '%']); }); }); return r; }
+function renderPet() {
+  var ae = document.activeElement, viva = ae && /^a2be-pt\d/.test(ae.id || '') && $('a2be-pet').contains(ae);
+  var tot = 0, h = '<div class="ptg">' + PES.map(function (e, i) { var n = ptN(i, 0) + ptN(i, 1) + ptN(i, 2); tot += n;
+    var ef = e[4].map(function (x) { var v = 0; for (var l = 0; l < 3; l++) v += ptN(i, l) * x[1][l]; return v ? (x[3] ? '\u2212' : '+') + fv(v, x[2] === '%') + ' ' + esc(x[0]) : ''; }).filter(Boolean).join(' \u00B7 ');
+    return (viva ? ($('a2be-pn' + i).textContent = n, $('a2be-pef' + i).innerHTML = (e[4].length ? (ef || '<span class="dim">sem b\u00F4nus ainda</span>') : $('a2be-pef' + i).innerHTML), '') : '') + '<div class="ptc" style="--gc:' + e[2] + '"><b>' + e[1] + '</b> <small><span id="a2be-pn' + i + '">' + n + '</span> de ' + e[3] + ' pets</small><div class="q3">' + [0, 1, 2].map(function (l) { return '<div><label for="a2be-pt' + i + l + '">N\u00EDvel ' + (l + 1) + '</label><input type="number" min="0" max="' + e[3] + '" inputmode="numeric" id="a2be-pt' + i + l + '" data-pt="' + (i * 3 + l) + '" value="' + ptN(i, l) + '" /></div>'; }).join('') + '</div>' +
+      '<div class="ef" id="a2be-pef' + i + '">' + (e[4].length ? (ef || '<span class="dim">sem b\u00F4nus ainda</span>') : '<span class="dim">sem efeito de esp\u00E9cie; o poder deles vem da Compreens\u00E3o do Tipo</span>') + '</div></div>'; }).join('') + '</div>';
+  h += '<p class="dim" style="margin:8px 0 0"><span id="a2be-ptot">' + tot + '</span> pets na cole\u00E7\u00E3o.</p>';
+  if (viva) { $('a2be-ptot').textContent = tot; return; }
+  $('a2be-pet').innerHTML = h;
+}
+/* ===== atributos somados ===== */
+var ATO = ['Ataque', 'Defesa', 'PV', 'PM', 'Precis\u00E3o', 'Acerto Cr\u00EDtico', 'Bloqueio', 'Penetra\u00E7\u00E3o', 'Evas\u00E3o', 'Resist\u00EAncia a Acerto Cr\u00EDtico'];
+function num(v) { var m = String(v).replace(',', '.').match(/-?[\d.]+/); return m ? parseFloat(m[0]) : 0; }
+function fv(x, p) { return p ? (Math.round(x * 10) / 10).toString().replace('.', ',') + '%' : fmt(x); }
+function somaAtr() {
+  var T = {}, ord = [], est = false, fora = 0, sets = {};
+  function add(n, v, p, src) { var k = n + (p ? '%' : ''); if (!T[k]) { T[k] = { n: n, p: p, t: 0, e: 0, d: 0, v: 0, pn: 0, pt: 0, est: false }; ord.push(k); } T[k].t += v; T[k][src] += v; return T[k]; }
+  Object.keys(S.eq || {}).forEach(function (sl) { var e = S.eq[sl], it = item(e[0]); if (!it) { fora++; return; }
+    var mx = {}; (it.m || []).forEach(function (x) { mx[x[0]] = num(x[2]); });
+    (it.b || []).forEach(function (x) { var a = mx[x[0]] || 0, f = it.mE ? Math.min(1, e[1] / it.mE) : 0, o = add(x[0], num(x[1]) + a * f, /%/.test(x[1]), 'e');
+      if (a && e[1] && e[1] < it.mE && !/^Arcana/.test(it.s)) { o.est = true; est = true; } });
+    if (it.set) sets[it.set] = (sets[it.set] || 0) + 1; });
+  if (DV) dvInfo().at.forEach(function (a) { add(a[0], num(a[1]), /%/.test(a[1]), 'd'); });
+  ptSoma().forEach(function (x) { add(x[0], x[1], x[2], 'pt'); });
+  var ps0 = paSoma(); Object.keys(ps0).forEach(function (k) { add(PDE[k], ps0[k], false, 'pn'); });
+  ord.slice().forEach(function (k) { var x = T[k], m = x.n.match(/\[(\w+)\]$/), dd = m && DEUS[m[1]]; if (!dd || x.p) return; x.deus = dd;
+    dd.forEach(function (n) { var o = add(n, x.t * 0.1, true, 'v'); if (x.est) o.est = true; }); });
+  ord.sort(function (a, b) { var x = ATO.indexOf(T[a].n), y = ATO.indexOf(T[b].n); x = x < 0 ? 99 : x; y = y < 0 ? 99 : y; return x - y || T[a].n.localeCompare(T[b].n); });
+  return { L: ord.map(function (k) { return T[k]; }), est: est, fora: fora, sets: sets };
+}
+function renderAtr() {
+  if (!EQ && !DV) { $('a2be-atx').innerHTML = '<span class="dim">Carregando...</span>'; return; }
+  var r = somaAtr(), q = ($('a2be-aq').value || '').trim().toLowerCase();
+  var L = r.L.filter(function (x) { return !q || x.n.toLowerCase().indexOf(q) >= 0; });
+  var h = L.length ? '<div class="atl">' + L.map(function (x) {
+    var ps = []; if (x.e) ps.push(((x.deus ? 'Arcanas ' : 'equipamentos ') + (x.e !== x.t ? (x.est ? '~' : '') + fv(x.e, x.p) : '')).trim()); if (x.d) ps.push('Daevanion' + (x.d !== x.t ? ' ' + fv(x.d, x.p) : '')); if (x.pn) ps.push('Pante\u00E3o' + (x.pn !== x.t ? ' ' + fv(x.pn, x.p) : '')); if (x.pt) ps.push('Pets' + (x.pt !== x.t ? ' ' + fv(x.pt, x.p) : '')); if (x.v) ps.push('Divindades' + (x.v !== x.t ? ' ' + (x.est ? '~' : '') + fv(x.v, x.p) : ''));
+    if (x.deus) ps.push('= +' + (x.est ? '~' : '') + fv(x.t * 0.1, true) + ' em ' + x.deus.join(' e '));
+    var pt = '<small>' + esc(ps.join(' \u00B7 ')) + '</small>';
+    return '<div class="atr"><span class="an">' + esc(x.n) + '</span><b>' + (x.t < 0 ? '\u2212' : '+') + (x.est ? '~' : '') + fv(Math.abs(x.t), x.p) + '</b>' + pt + '</div>'; }).join('') + '</div>'
+    : '<span class="dim">' + (r.L.length ? 'Nenhum atributo com esse nome.' : 'Escolha equipamentos ou abra n\u00F3s do Daevanion para ver os atributos aqui.') + '</span>';
+  if (r.fora) h += '<p class="dim" style="margin:8px 0 0">' + r.fora + (r.fora === 1 ? ' pe\u00E7a est\u00E1' : ' pe\u00E7as est\u00E3o') + ' fora da nossa lista e n\u00E3o entra' + (r.fora === 1 ? '' : 'm') + ' na soma.</p>';
+  var CJ = (EQ && EQ.conjuntos) || {}, ks = Object.keys(r.sets).filter(function (k) { return CJ[k]; });
+  if (ks.length && !q) h += '<div class="sets">' + ks.map(function (k) { var c = r.sets[k];
+    return '<div class="setc"><b>Conjunto ' + esc(k) + '</b> <span class="dim">(' + c + ' pe\u00E7as)</span>' + (CJ[k].bonuses || []).map(function (bn) { return '<div' + (c >= bn.degree ? ' class="on"' : '') + '>' + (c >= bn.degree ? '\u2713 ' : '') + bn.degree + ' pe\u00E7as: ' + esc((bn.descriptions || []).join('; ')) + '</div>'; }).join('') + '</div>'; }).join('') + '</div>';
+  $('a2be-atx').innerHTML = h;
+}
+/* ===== minhas builds e comparar ===== */
+var KS = 'a2be-salvas';
+function salvas() { try { var v = JSON.parse(localStorage.getItem(KS) || '[]'); return Array.isArray(v) ? v.filter(function (x) { return x && x.h; }) : []; } catch (e) { return []; } }
+function grava(L) { try { localStorage.setItem(KS, JSON.stringify(L)); return true; } catch (e) { return false; } }
+function comS(o, f) { var s0 = S; S = o; try { return f(); } finally { S = s0; } }
+function nomeB(o) { return o.t || (D[o.c].nome + ' ' + (o.m === 'pvp' ? 'PvP' : o.m === 'hib' ? 'H\u00EDbrida' : 'PvE')); }
+function gsDe(o) { return comS(o, function () { var r = EQ ? gsEq() : null; return r ? r.t : (o.gs || 0); }); }
+function dataBR(t) { var d = new Date(t); return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2); }
+var SDA = -1;
+function renderSv() {
+  var L = salvas();
+  $('a2be-svl').innerHTML = L.length ? L.map(function (x, i) { var o = dec(x.h);
+    return '<div class="svi"><div class="nm"><b>' + esc(x.t) + '</b><small>' + (o ? esc(D[o.c].nome) + ' \u00B7 ' : '') + 'salva em ' + dataBR(x.d) + '</small></div><button type="button" class="bt sec" data-sa="' + i + '">Abrir</button><button type="button" class="bt sec' + (SDA === i ? ' warn' : '') + '" data-sd="' + i + '">' + (SDA === i ? 'Confirmar' : 'Apagar') + '</button></div>'; }).join('')
+    : '<span class="dim">Nenhuma build salva ainda.</span>';
+  ['a2be-ca', 'a2be-cb'].forEach(function (id, k) { var el = $(id), v = el.value;
+    el.innerHTML = '<option value="a">Build atual (na tela)</option>' + L.map(function (x, i) { return '<option value="' + i + '">' + esc(x.t) + '</option>'; }).join('');
+    el.value = v && (v === 'a' || +v < L.length) ? v : (k === 0 ? 'a' : (L.length ? '0' : 'a')); });
+  renderCmp();
+}
+function renderCmp() {
+  var L = salvas(), va = $('a2be-ca').value, vb = $('a2be-cb').value;
+  if (!L.length) { $('a2be-cmp').innerHTML = '<p class="dim" style="margin:8px 0 0">Salve pelo menos uma build para comparar com a que est\u00E1 na tela.</p>'; return; }
+  if (va === vb) { $('a2be-cmp').innerHTML = '<p class="dim" style="margin:8px 0 0">Escolha duas builds diferentes.</p>'; return; }
+  function pega(v) { return v === 'a' ? S : dec(L[+v].h); }
+  var A = pega(va), B = pega(vb); if (!A || !B) { $('a2be-cmp').innerHTML = '<p class="dim">N\u00E3o consegui abrir uma das builds.</p>'; return; }
+  function est(o) { var es = D[o.c].habilidades.filter(function (h) { return h.c === 'e'; }); return o.e.filter(function (x) { return x >= 0; }).map(function (x) { return es[x].n + ' ' + o.el[o.e.indexOf(x)]; }); }
+  var ga = gsDe(A), gb = gsDe(B), ra = comS(A, somaAtr), rb = comS(B, somaAtr), na = comS(A, function () { return DV ? dvInfo().n : 0; }), nb = comS(B, function () { return DV ? dvInfo().n : 0; });
+  function dif(a, b, p) { var d = b - a; if (Math.abs(d) < 0.05) return '<div class="dim">=</div>'; return '<div class="' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '\u2212') + fv(Math.abs(d), p) + '</div>'; }
+  function lin(n, a, b, d) { return '<div>' + n + '</div><div>' + a + '</div><div>' + b + '</div>' + (d || '<div></div>'); }
+  var h = '<div class="cmpt"><div class="hd"></div><div class="hd">A</div><div class="hd">B</div><div class="hd">B \u2212 A</div>';
+  h += lin('Build', esc(nomeB(A)), esc(nomeB(B))) + lin('Classe', esc(D[A.c].nome), esc(D[B.c].nome)) + lin('Modo', A.m.toUpperCase().replace('HIB', 'H\u00EDbrida').replace('PVE', 'PvE').replace('PVP', 'PvP'), B.m.toUpperCase().replace('HIB', 'H\u00EDbrida').replace('PVE', 'PvE').replace('PVP', 'PvP'));
+  h += lin('GS', ga ? fmt(ga) : '\u2014', gb ? fmt(gb) : '\u2014', ga && gb ? dif(ga, gb) : '');
+  var ca = cpEst(A.c, ga), cb = cpEst(B.c, gb); h += lin('CP estimado', ca ? '~' + fmt(Math.round(ca / 100) * 100) : '\u2014', cb ? '~' + fmt(Math.round(cb / 100) * 100) : '\u2014', ca && cb ? dif(Math.round(ca / 100) * 100, Math.round(cb / 100) * 100) : '');
+  h += lin('N\u00F3s de Daevanion', fmt(na), fmt(nb), dif(na, nb)) + lin('Estigmas', esc(est(A).join(', ') || '\u2014'), esc(est(B).join(', ') || '\u2014'));
+  var M = {}, ord = []; [ra, rb].forEach(function (r, k) { r.L.forEach(function (x) { var kk = x.n + (x.p ? '%' : ''); if (!M[kk]) { M[kk] = { n: x.n, p: x.p, v: [0, 0], e: false }; ord.push(kk); } M[kk].v[k] = x.t; if (x.est) M[kk].e = true; }); });
+  ord.sort(function (a, b) { var x = ATO.indexOf(M[a].n), y = ATO.indexOf(M[b].n); x = x < 0 ? 99 : x; y = y < 0 ? 99 : y; return x - y || M[a].n.localeCompare(M[b].n); });
+  h += '<div class="sec">Atributos (equipamentos + Daevanion)</div>';
+  h += ord.length ? ord.map(function (k) { var x = M[k], t = x.e ? '~' : ''; return lin(esc(x.n), t + fv(x.v[0], x.p), t + fv(x.v[1], x.p), dif(x.v[0], x.v[1], x.p)); }).join('') : '<div class="sec dim" style="color:var(--dim);font-weight:400">Nenhuma das duas tem equipamentos ou Daevanion.</div>';
+  $('a2be-cmp').innerHTML = h + '</div>';
+}
+function modoRec() { return S.m === 'hib' ? 'hyb' : S.m; }
+function nomeModo() { return S.m === 'pvp' ? 'PvP' : S.m === 'hib' ? 'H\u00edbrida' : 'PvE'; }
+function stepper(id, v, max) { return '<div class="st"><button type="button" data-d="-1" data-id="' + id + '" aria-label="Diminuir">\u2212</button><span>' + v + '</span><button type="button" data-d="1" data-id="' + id + '" aria-label="Aumentar">+</button></div>'; }
+function skillRow(h) {
+  var v = S.lv[h.id] || 1, sp = '', an = ARN0[h.id], ab = an ? '<span class="arb" title="N\u00EDveis vindos das Arcanas">+' + an + ' Arcanas</span>' : '';
+  if (h.c !== 'a') return '<div class="sk"><img src="' + ICO + h.i + '" alt="" loading="lazy" /><div class="nm"><b title="' + esc(h.n) + '">' + esc(h.n) + '</b><small>Passiva' + ab + '</small></div>' + stepper(h.id, 'Nv ' + v) + '</div>';
+  limpa(h);
+  var n = slots(v), ch = S.sp[h.id] || 0, k = nbits(ch), rc = h.r ? (h.r[modoRec()] || []) : [];
+  sp = '<small>' + [0, 1, 2].map(function (i) { return '<i' + (i < k ? ' class="on"' : '') + '></i>'; }).join('') + ' ' + k + ' de ' + n + ' espec.</small>';
+  var lista = h.s ? '<div class="spl"' + (abertos[h.id] ? '' : ' hidden') + '>' + h.s.map(function (t, i) {
+    var on = !!(ch & (1 << i)), ok = v >= OPEN[i] && (on || k < n);
+    return '<button type="button" class="spo' + (on ? ' on' : '') + '" data-sp="' + h.id + '.' + i + '"' + (ok ? '' : ' disabled') + '><span class="ck">' + (on ? '\u2713' : '') + '</span><span>' + esc(t) + '<small>Abre no n\u00edvel ' + OPEN[i] + (rc.indexOf(i) >= 0 ? ' \u00b7 <span class="rc">recomendada ' + nomeModo() + '</span>' : '') + '</small></span></button>';
+  }).join('') + '</div>' : '';
+  return '<div class="ska"><div class="sk"><img src="' + ICO + h.i + '" alt="" loading="lazy" /><div class="nm"><b title="' + esc(h.n) + '">' + esc(h.n) + '</b>' + sp.replace('</small>', ab + '</small>') + '</div>' + (h.s ? '<button type="button" class="spb' + (abertos[h.id] ? ' op' : '') + '" data-ab="' + h.id + '">Espec.</button>' : '') + stepper(h.id, 'Nv ' + v) + '</div>' + lista + '</div>';
+}
+function render() {
+  $('a2be-cls').innerHTML = ORD.map(function (c) { return '<button type="button" data-c="' + c + '"' + (c === S.c ? ' class="on"' : '') + '>' + esc(D[c].nome) + '</button>'; }).join('');
+  [].forEach.call(document.querySelectorAll('#a2be-md button'), function (b) { b.classList.toggle('on', b.getAttribute('data-m') === S.m); });
+  $('a2be-tit').value = S.t; $('a2be-not').value = S.n;
+  ARN0 = arNiveis();
+  $('a2be-at').innerHTML = list('a').map(skillRow).join('');
+  $('a2be-pa').innerHTML = list('p').map(skillRow).join('');
+  var es = list('e'), lab = ['Espa\u00E7o 1', 'Espa\u00E7o 2', 'Espa\u00E7o 3', 'Espa\u00E7o 4', 'Espa\u00E7o 5', 'Espa\u00E7o 6'];
+  while (S.e.length < 6) { S.e.push(-1); S.el.push(1); } /* builds salvas antes de 23/12 tinham 5 */
+  $('a2be-stg').innerHTML = S.e.map(function (x, i) {
+    var h = x >= 0 ? es[x] : null;
+    return '<div class="sl' + (i === 4 ? ' l5' : '') + '"><span class="lb">' + lab[i] + '</span><div class="pk' + (h ? '' : ' vz') + '" data-s="' + i + '" role="button" tabindex="0" aria-label="Escolher Estigma"' + (h ? ' style="background-image:url(' + ICO + h.i + ')"' : '') + '></div><span class="sn">' + (h ? esc(h.n) : 'Vazio') + '</span>' +
+      (h ? stepper('e' + i, 'Nv ' + S.el[i]) : '') + (i === 4 ? '<select id="a2be-cam" aria-label="Camada da 5\u00AA Estigma"><option value="1">Camada 1</option><option value="2">Camada 2</option><option value="3">Camada 3</option></select>' : '') + '</div>';
+  }).join('');
+  $('a2be-cam').value = String(S.cam);
+  var ta = list('a').reduce(function (a, h) { return a + slots(S.lv[h.id] || 1); }, 0), tu = list('a').reduce(function (a, h) { return a + nbits(S.sp[h.id] || 0); }, 0);
+  $('a2be-ra').textContent = tu + ' de ' + ta + ' espa\u00e7os de especializa\u00e7\u00e3o usados';
+  $('a2be-recm').textContent = 'modo ' + nomeModo() + ' (troque o modo l\u00e1 em cima)';
+  renderDv(); renderEq(); renderAr(); renderPan(); renderPet(); renderAtr(); pw(); renderSv();
+  save();
+}
+function setHash() { var h = '#b=' + enc(); try { history.replaceState(null, '', h); } catch (e) {} return location.href.split('#')[0] + h; }
+function openE(i) {
+  var es = list('e');
+  $('a2be-dlgt').textContent = 'Espa\u00E7o ' + (i + 1) + (i === 4 ? ' (camada)' : '');
+  $('a2be-dlgl').innerHTML = '<button type="button" class="vz" data-x="-1">Deixar vazio</button>' + es.map(function (h, x) { var used = S.e.indexOf(x) >= 0 && S.e[i] !== x; return '<button type="button" data-x="' + x + '"' + (used ? ' disabled title="J\u00E1 est\u00E1 em outro espa\u00E7o"' : '') + '><img src="' + ICO + h.i + '" alt="" loading="lazy" /><span>' + esc(h.n) + '</span></button>'; }).join('');
+  $('a2be-dlgs').hidden = true; $('a2be-dlg').removeAttribute('data-eq');
+  $('a2be-dlg').hidden = false; $('a2be-dlg').setAttribute('data-s', i);
+}
+function closeE() { $('a2be-dlg').hidden = true; }
+function busca() {
+  var q = $('a2be-q').value.trim(); if (q.length < 2) { msg('Digite pelo menos 2 letras.', 1); return; }
+  $('a2be-res').innerHTML = '<span class="dim">Buscando...</span>';
+  fetch(PONTE + '/busca?nome=' + encodeURIComponent(q)).then(function (r) { return r.json(); }).then(function (d) {
+    var L = (d.lista || []).filter(function (x) { return x.nivel >= 1; });
+    if (!L.length) { $('a2be-res').innerHTML = '<span class="dim">Nenhum personagem com esse nome.</span>'; return; }
+    $('a2be-res').innerHTML = L.slice(0, 12).map(function (x) { return '<button type="button" data-sv="' + x.servidor + '" data-id="' + esc(x.id) + '" data-cl="' + esc(x.classe) + '">' + (x.foto ? '<img src="' + esc(x.foto) + '" alt="" loading="lazy" />' : '') + '<span><b>' + esc(x.nome) + '</b><small>' + esc(x.classe) + ' \u00B7 Nv ' + x.nivel + ' \u00B7 ' + esc(x.nomeServidor) + '</small></span></button>'; }).join('');
+  }).catch(function () { $('a2be-res').innerHTML = '<span class="dim">N\u00E3o consegui buscar agora. Tente de novo em instantes.</span>'; });
+}
+function importa(sv, id, cl) {
+  var c = null; ORD.forEach(function (k) { if (D[k].nome === cl) c = k; });
+  if (!c) { msg('Classe ainda n\u00E3o suportada.', 1); return; }
+  $('a2be-res').innerHTML = '<span class="dim">Lendo a ficha...</span>';
+  fetch(PONTE + '/daevanion?servidor=' + sv + '&id=' + encodeURIComponent(id) + '&classe=' + c).then(function (r) { return r.json(); }).then(function (d) {
+    var o = novo(c), by = {}; D[c].habilidades.forEach(function (h) { by[h.n] = h; });
+    var es = D[c].habilidades.filter(function (h) { return h.c === 'e'; }), eq = [];
+    (d.skills || []).forEach(function (k) { var h = by[k[0]]; if (!h) return;
+      if (h.c === 'e') { if (k[3] && k[2] > 0) eq.push([es.indexOf(h), Math.min(MAXE, k[2])]); }
+      else o.lv[h.id] = Math.max(1, Math.min(MAXL, k[2] || 1)); });
+    eq.slice(0, 6).forEach(function (e, i) { o.e[i] = e[0]; o.el[i] = e[1]; });
+    var t = d.tabuleiros || {};
+    var quem = $('a2be-res').getAttribute('data-nome') || 'personagem';
+    o.t = cl + ' de ' + quem; o.m = S.m;
+    S = o; if (DV) S.dn = dvDaFicha(t) || {}; else S.dnf = t; render(); $('a2be-res').innerHTML = ''; msg('Build puxada da ficha oficial.');
+    fetch(PONTE + '/ficha?servidor=' + sv + '&id=' + encodeURIComponent(id)).then(function (r) { return r.json(); }).then(function (f) {
+      var pr = (f.info || {}).profile || {}, il = 0; (((f.info || {}).stat || {}).statList || []).forEach(function (x) { if (x.type === 'ItemLevel') il = x.value; });
+      var L = (((f.equip || {}).equipment || {}).equipmentList) || [];
+      L.forEach(function (e) { if (!NSL[e.slotPos]) return; S.eq[e.slotPos] = [e.id, e.enchantLevel || 0, e.exceedLevel || 0];
+        if (!item(e.id)) S.ex[e.id] = { n: e.name, i: String(e.icon || '').split('/').pop(), g: e.grade }; });
+      if (fac(pr.raceName)) S.fac = fac(pr.raceName);
+      if (il) { S.real = [pr.characterName || quem, il, pr.combatPower || 0]; S.og = null; if (L.length && EQ) { if (S.dnf) S.ogil = il; else S.og = Math.max(-1000, il - pecas().t - extra()); } S.gs = il; render(); }
+    }).catch(function () {});
+  }).catch(function () { $('a2be-res').innerHTML = '<span class="dim">N\u00E3o consegui ler a ficha agora. Tente de novo em instantes.</span>'; });
+}
+function init() {
+  var h = (location.hash || '').replace(/^#b=/, ''), o = h && location.hash.indexOf('#b=') === 0 ? dec(h) : null;
+  if (!o) { try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && D[s.c]) o = s; } catch (e) {} }
+  S = o || novo('6'); if (!S.sp) S.sp = {}; if (!S.eq) S.eq = {}; if (!S.ex) S.ex = {}; if (S.og === undefined) S.og = null; if (!S.fac) S.fac = ''; if (!S.dn) S.dn = {}; if (!S.dvv) S.dvv = 1; if (!S.ar) S.ar = {}; if (!S.pa) S.pa = []; if (!S.pt) S.pt = []; delete S.dv; render();
+  var root = $('a2be'), zArm = false;
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('button,[data-s]') : null; if (!b) return;
+    if (b.hasAttribute('data-c')) { var c = b.getAttribute('data-c'); if (c === S.c) return; var t = S.t, n = S.n, m = S.m, g = S.gs, fa = S.fac; S = novo(c); S.t = t; S.n = n; S.m = m; S.gs = g; S.fac = fa; render(); }
+    else if (b.parentNode && b.parentNode.id === 'a2be-md') { S.m = b.getAttribute('data-m'); render(); }
+    else if (b.hasAttribute('data-ab')) { var ka = b.getAttribute('data-ab'); abertos[ka] = !abertos[ka]; render(); }
+    else if (b.hasAttribute('data-sp')) { var q = b.getAttribute('data-sp').split('.'), bit = 1 << +q[1]; S.sp[q[0]] = (S.sp[q[0]] || 0) ^ bit; render(); }
+    else if (b.id === 'a2be-rec') { var mr = modoRec(), sub = 0;
+      list('a').forEach(function (h) { if (!h.r || !h.r[mr]) return; var v = 0, need = 1;
+        h.r[mr].forEach(function (i) { v |= 1 << i; need = Math.max(need, OPEN[i]); });
+        var cnt = h.r[mr].length, nl = Math.max(need, cnt >= 3 ? 20 : cnt === 2 ? 12 : 8);
+        if ((S.lv[h.id] || 1) < nl) { S.lv[h.id] = nl; sub++; }
+        S.sp[h.id] = v; });
+      render(); msg('Especializa\u00e7\u00f5es recomendadas (' + nomeModo() + ') aplicadas' + (sub ? '; ' + sub + ' skills subiram de n\u00edvel para abrir os espa\u00e7os.' : '.')); }
+    else if (b.hasAttribute('data-eq')) openEq(+b.getAttribute('data-eq'));
+    else if (b.hasAttribute('data-it')) { var se = +$('a2be-dlg').getAttribute('data-eq'), ii = +b.getAttribute('data-it');
+      if (ii) { var ant = S.eq[se], ni = item(ii); S.eq[se] = [ii, ant ? Math.min(ant[1], ni.mE || 0) : 0, ant ? Math.min(ant[2], ni.mX || 0) : 0]; } else delete S.eq[se];
+      closeE(); render(); }
+    else if (b.hasAttribute('data-dvv')) { S.dvv = +b.getAttribute('data-dvv'); renderDv(); save(); }
+    else if (b.hasAttribute('data-dvn')) { var s1 = extra(); dvTog(S.dvv || 1, +b.getAttribute('data-dvn')); gsSemEq(s1); render(); }
+    else if (b.id === 'a2be-dvz1' || b.id === 'a2be-dvz') { var s2 = extra(); if (b.id === 'a2be-dvz') S.dn = {}; else dvSet(S.dvv || 1, []); gsSemEq(s2); render(); }
+    else if (b.hasAttribute('data-ra')) { S.fac = b.getAttribute('data-ra'); render(); }
+    else if (b.hasAttribute('data-pt') && b.tagName === 'BUTTON') { var pq = b.getAttribute('data-pt');
+      if (pq === 'max') { S.pt = []; PES.forEach(function (e, i) { S.pt[i * 3] = 0; S.pt[i * 3 + 1] = 0; S.pt[i * 3 + 2] = e[3]; }); msg('Cole\u00E7\u00E3o inteira no n\u00EDvel 3.'); }
+      else if (pq === 'clr') { S.pt = []; msg('Pets zerados.'); }
+      else { var pk = lsJ('a2k-pets-v1'), c = {}; PES.forEach(function (e) { c[e[0]] = [0, 0, 0]; });
+        if (pk && pk.man) PES.forEach(function (e) { c[e[0]] = (pk.man[e[0]] || [0, 0, 0]).slice(0, 3).map(function (v) { return Math.max(0, +v || 0); }); });
+        else if (pk && pk.own) Object.keys(pk.own).forEach(function (nm) { var l = pk.own[nm] | 0, g = PETS[nm]; if (l >= 1 && l <= 3 && c[g]) c[g][l - 1]++; });
+        var nn = 0; S.pt = []; PES.forEach(function (e, i) { for (var l = 0; l < 3; l++) { S.pt[i * 3 + l] = Math.min(99, c[e[0]][l]); nn += c[e[0]][l]; } });
+        if (!nn) { msg('N\u00E3o achei pets marcados na p\u00E1gina de Pets neste navegador.', 1); return; } msg(nn + ' pets trazidos da p\u00E1gina de Pets.'); }
+      render(); }
+    else if (b.hasAttribute('data-pf')) { var pf = b.getAttribute('data-pf');
+      if (pf === 'all') { paFill(null); msg('Pante\u00E3o preenchido com as decora\u00E7\u00F5es de maior soma.'); }
+      else if (pf === 'own') { var ow = lsJ('a2p-own'); if (!ow || !Object.keys(ow).length) { msg('Marque primeiro as suas decora\u00E7\u00F5es na p\u00E1gina do Pante\u00E3o.', 1); return; } paFill(ow); msg('Pante\u00E3o preenchido s\u00F3 com as que voc\u00EA tem.'); }
+      else if (pf === 'imp') { var bl = lsJ('a2p-b-' + pFac()); if (!bl || !bl.some(function (x) { return x >= 0; })) { msg('N\u00E3o achei uma montagem na p\u00E1gina do Pante\u00E3o (' + (pFac() === 'E' ? 'Elyos' : 'Asmodianos') + ') neste navegador.', 1); return; } S.pa = paDec(bl.map(function (x) { return x >= 0 ? (+x).toString(36) : ''; }).join('.')); msg('Montagem trazida da p\u00E1gina do Pante\u00E3o.'); }
+      else { S.pa = []; msg('Pante\u00E3o limpo.'); }
+      render(); }
+    else if (b.id === 'a2be-eqz') { S.eq = {}; S.og = null; S.real = null; render(); msg('Equipamentos tirados.'); }
+    else if (b.hasAttribute('data-d')) { var id = b.getAttribute('data-id'), d = +b.getAttribute('data-d');
+      if (id.charAt(0) === 'q' || id.charAt(0) === 'w') { var k = +id.slice(1), ee = S.eq[k], it2 = eqInfo(ee[0]), j = id.charAt(0) === 'q' ? 1 : 2; ee[j] = Math.max(0, Math.min(j === 1 ? it2.mE : it2.mX, ee[j] + d)); render(); return; }
+      if (id.charAt(0) === 'e') { var i = +id.slice(1), s0 = extra(); S.el[i] = Math.max(1, Math.min(MAXE, S.el[i] + d)); gsSemEq(s0); }
+      else S.lv[id] = Math.max(1, Math.min(MAXL, (S.lv[id] || 1) + d)); render(); }
+    else if (b.hasAttribute('data-s') && b.classList.contains('pk')) openE(+b.getAttribute('data-s'));
+    else if (b.hasAttribute('data-x')) { var s = +$('a2be-dlg').getAttribute('data-s'), x = +b.getAttribute('data-x'), s0 = extra(); S.e[s] = x; if (x < 0) S.el[s] = 1; gsSemEq(s0); closeE(); render(); }
+    else if (b.id === 'a2be-x') closeE();
+    else if (b.id === 'a2be-sv') { var L = salvas(), nm = nomeB(S), j = -1; L.forEach(function (x, i) { if (x.t === nm) j = i; });
+      var en = { t: nm, h: enc(), d: Date.now() }; if (j >= 0) L[j] = en; else L.unshift(en); if (L.length > 40) L.length = 40;
+      if (grava(L)) { SDA = -1; renderSv(); msg(j >= 0 ? 'Build atualizada em Minhas builds.' : 'Build salva em Minhas builds.'); } else msg('N\u00E3o consegui salvar neste navegador. Use o link da build.', 1); }
+    else if (b.hasAttribute('data-sa')) { var L2 = salvas(), x2 = L2[+b.getAttribute('data-sa')], o2 = x2 ? dec(x2.h) : null; if (!o2) { msg('N\u00E3o consegui abrir essa build.', 1); return; }
+      S = o2; SDA = -1; $('a2be-ca').value = 'a'; render(); setHash(); msg('Build \u201C' + x2.t + '\u201D aberta.'); try { $('a2be').scrollIntoView({ behavior: 'smooth' }); } catch (e3) {} }
+    else if (b.hasAttribute('data-sd')) { var i3 = +b.getAttribute('data-sd'); if (SDA !== i3) { SDA = i3; renderSv(); return; }
+      var L3 = salvas(); L3.splice(i3, 1); grava(L3); SDA = -1; $('a2be-cb').value = ''; renderSv(); msg('Build apagada.'); }
+    else if (b.id === 'a2be-busca') { $('a2be-res').setAttribute('data-nome', $('a2be-q').value.trim()); busca(); }
+    else if (b.hasAttribute('data-sv')) { $('a2be-res').setAttribute('data-nome', b.querySelector('b').textContent); importa(b.getAttribute('data-sv'), b.getAttribute('data-id'), b.getAttribute('data-cl')); }
+    else if (b.id === 'a2be-link') { var url = setHash();
+      var ok = function () { msg('Link copiado! \u00C9 s\u00F3 colar para mandar a build.'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(ok, function () { prompt('Copie o link:', url); });
+      else prompt('Copie o link:', url); }
+    else if (b.id === 'a2be-zr') { if (!zArm) { zArm = true; b.classList.add('warn'); b.textContent = 'Toque de novo para apagar tudo'; setTimeout(function () { zArm = false; b.classList.remove('warn'); b.textContent = 'Come\u00E7ar do zero'; }, 4000); return; }
+      zArm = false; S = novo(S.c); try { history.replaceState(null, '', location.href.split('#')[0]); } catch (e) {} render(); msg('Build zerada.'); }
+  });
+  root.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('pk')) { e.preventDefault(); openE(+e.target.getAttribute('data-s')); } if (e.key === 'Enter' && e.target.id === 'a2be-q') { $('a2be-res').setAttribute('data-nome', e.target.value.trim()); busca(); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeE(); });
+  $('a2be-dlg').addEventListener('click', function (e) { if (e.target === $('a2be-dlg')) closeE(); });
+  root.addEventListener('change', function (e) { if (e.target.id === 'a2be-cam') { S.cam = +e.target.value; save(); } });
+  $('a2be-tit').addEventListener('input', function () { S.t = this.value; save(); });
+  $('a2be-gs').addEventListener('input', function () { var v = parseInt(this.value, 10); v = v > 0 && v <= 5000 ? v : 0; var q = EQ ? pecas() : null; if (q && (q.n || q.f)) { if (v >= q.t + extra() - 1000) { S.og = v - q.t - extra(); renderEq(); } } else S.gs = v; pw(); save(); });
+  $('a2be-dq').addEventListener('input', function () { var se = $('a2be-dlg').getAttribute('data-eq'); if (se) listaEq(+se); });
+  $('a2be-not').addEventListener('input', function () { S.n = this.value; save(); });
+  $('a2be-aq').addEventListener('input', renderAtr);
+  $('a2be-pet').addEventListener('input', function (e) { var t = e.target; if (!t.hasAttribute('data-pt')) return; var k = +t.getAttribute('data-pt'); while (S.pt.length <= k) S.pt.push(0); S.pt[k] = Math.max(0, Math.min(99, parseInt(t.value, 10) || 0)); render(); });
+  $('a2be-pet').addEventListener('focusin', function (e) { if (e.target.hasAttribute('data-pt')) try { e.target.select(); } catch (e2) {} });
+  $('a2be-pet').addEventListener('change', function () { setTimeout(renderPet, 0); });
+  $('a2be-pan').addEventListener('change', function (e) { var t = e.target; if (!t.hasAttribute('data-pa')) return; while (S.pa.length < 17) S.pa.push(-1); S.pa[+t.getAttribute('data-pa')] = +t.value; render(); });
+  $('a2be-ar').addEventListener('change', function (e) { var t = e.target, sl;
+    if (t.hasAttribute('data-ars')) { sl = +t.getAttribute('data-ars'); var cur = S.eq[sl], g = cur && item(cur[0]) ? item(cur[0]).g : (t.parentNode.querySelector('[data-arg]').value || 'Unique');
+      if (!t.value) { delete S.eq[sl]; delete S.ar[sl]; } else { var id = arItem(sl, t.value, g); if (id) S.eq[sl] = [id, cur ? Math.min(cur[1], item(id).mE || 0) : 0, 0]; } render(); }
+    else if (t.hasAttribute('data-arg')) { sl = +t.getAttribute('data-arg'); var c2 = S.eq[sl], it = c2 ? item(c2[0]) : null; if (!it) return; var id2 = arItem(sl, it.set, t.value); if (id2) S.eq[sl] = [id2, Math.min(c2[1], item(id2).mE || 0), 0]; render(); }
+    else if (t.hasAttribute('data-arh')) { var q = t.getAttribute('data-arh').split('.'); sl = +q[0]; if (!S.ar[sl]) S.ar[sl] = []; while (S.ar[sl].length <= +q[1]) S.ar[sl].push(-1); S.ar[sl][+q[1]] = +t.value; render(); } });
+  $('a2be-ca').addEventListener('change', renderCmp); $('a2be-cb').addEventListener('change', renderCmp);
+}
+init();
+})();
+//]]>
+</script>

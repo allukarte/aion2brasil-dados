@@ -1,0 +1,866 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&display=swap');
+
+  /* ============================================================= */
+  /* GUIA DE BUILD — BRAWLER (prévia, 12/12/2026)                    */
+  /* Todos os dados (skills, dicas, recomendações) ficam no         */
+  /* <script> no final, dentro de ACTIVE, PASSIVE e STIGMA.         */
+  /* ============================================================= */
+
+  #asgApp {
+    --pve: #4ade80; --pvp: #f87171; --hyb: #c084fc;
+    --mode: var(--pve);
+    --acc: #3b82f6;
+    width: 95%; max-width: 1200px; margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, sans-serif; color: #e2e8f0;
+    background: #030508; padding: 30px; border-radius: 14px;
+    border: 1px solid rgba(46,56,71,0.5); box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    box-sizing: border-box; position: relative;
+  }
+  #asgApp *, #asgApp *::before, #asgApp *::after { box-sizing: border-box; }
+  #asgApp[data-mode="pvp"] { --mode: var(--pvp); }
+  #asgApp[data-mode="hyb"] { --mode: var(--hyb); }
+
+  .asg-h { font-family: 'Rajdhani', sans-serif; text-transform: uppercase; letter-spacing: 1px; margin: 0; }
+
+  /* ---------- TOPO ---------- */
+  .asg-top { text-align: center; margin-bottom: 22px; }
+  .asg-top .asg-title { font-size: 30px; color: #fff; text-shadow: 0 0 14px rgba(59,130,246,0.5); }
+  .asg-top .asg-title { font-weight: 700; display: block; line-height: 1.2; }
+  /* Impede a "letra capitular" (primeira letra gigante) que o tema do site aplica */
+  #asgApp *::first-letter, #asgApp::first-letter {
+    float: none !important; font-size: inherit !important; line-height: inherit !important;
+    margin: 0 !important; padding: 0 !important; color: inherit !important;
+    font-family: inherit !important; font-weight: inherit !important;
+    background: none !important; border: 0 !important; text-shadow: inherit !important;
+  }
+  .asg-top p { color: #94a3b8; font-size: 13.5px; margin: 6px 0 0; }
+
+  /* ---------- SELETOR DE MODO ---------- */
+  .asg-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 14px; }
+  .asg-mode-btn {
+    cursor: pointer; border-radius: 12px; padding: 14px 10px;
+    background: #0d1117; border: 2px solid #21262d; color: #94a3b8;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 1px;
+    text-transform: uppercase; transition: all .25s ease; display: flex; flex-direction: column; align-items: center; gap: 2px;
+  }
+  .asg-mode-btn small { font-family: 'Segoe UI', sans-serif; font-size: 11px; font-weight: 600; text-transform: none; letter-spacing: 0; opacity: .8; }
+  .asg-mode-btn:hover { transform: translateY(-2px); color: #e2e8f0; }
+  .asg-mode-btn[data-mode="pve"].on { border-color: var(--pve); color: var(--pve); background: rgba(74,222,128,0.08); box-shadow: 0 0 18px rgba(74,222,128,0.25); }
+  .asg-mode-btn[data-mode="pvp"].on { border-color: var(--pvp); color: var(--pvp); background: rgba(248,113,113,0.08); box-shadow: 0 0 18px rgba(248,113,113,0.25); }
+  .asg-mode-btn[data-mode="hyb"].on { border-color: var(--hyb); color: var(--hyb); background: rgba(192,132,252,0.08); box-shadow: 0 0 18px rgba(192,132,252,0.25); }
+
+  .asg-mode-info {
+    border-left: 4px solid var(--mode); background: rgba(255,255,255,0.03);
+    padding: 12px 16px; border-radius: 8px; font-size: 13.5px; line-height: 1.55; color: #cbd5e1; margin-bottom: 14px;
+  }
+  .asg-card.stig:hover .asg-ico, .asg-card.stig:focus-visible .asg-ico { border-color: #bd00ff; box-shadow: 0 0 20px rgba(189,0,255,0.4), inset 0 0 15px rgba(189,0,255,0.2); }
+  .asg-modal.k-stigma .m-name { color: #d8b4fe; text-shadow: 0 0 8px rgba(189,0,255,0.45); }
+  .asg-modal.k-stigma .m-desc b { color: #d8b4fe; }
+  .asg-mode-info b { color: var(--mode); }
+
+  .asg-howto { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 8px; }
+  .asg-step { background: #0d1117; border: 1px solid #21262d; border-radius: 10px; padding: 10px 12px; font-size: 12.5px; color: #94a3b8; line-height: 1.45; }
+  .asg-step span { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: var(--acc); color: #fff; font-weight: 700; font-size: 12px; align-items: center; justify-content: center; margin-right: 6px; }
+
+  /* ---------- BANNERS ---------- */
+  .section-banner-img { width: 100%; height: auto; display: block; border-radius: 8px; margin: 36px 0 14px; box-shadow: 0 6px 15px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.05); }
+
+  /* Ícone provisório (quando o link da imagem está vazio) */
+  .asg-noimg {
+    display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700; color: var(--acc); letter-spacing: 1px;
+    background: repeating-linear-gradient(45deg, #0d1117, #0d1117 6px, #121821 6px, #121821 12px);
+    border: 2px dashed #30363d; border-radius: 8px;
+  }
+  .asg-ico.asg-noimg { display: flex; font-size: 22px; }
+  .r-ico.asg-noimg { width: 40px; height: 40px; font-size: 14px; border-radius: 6px; flex-shrink: 0; }
+  .p-ico.asg-noimg { width: 50px; height: 50px; font-size: 16px; border-radius: 7px; }
+  .h-ico.asg-noimg { width: 60px; height: 60px; font-size: 20px; flex-shrink: 0; }
+  .asg-sec-title {
+    margin: 36px 0 14px; padding: 18px 20px; border-radius: 8px; text-align: center;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 3px; text-transform: uppercase;
+    color: #fff; background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--acc) 25%, transparent), transparent), #0d1117;
+    border: 1px solid color-mix(in srgb, var(--acc) 40%, transparent); text-shadow: 0 0 12px color-mix(in srgb, var(--acc) 60%, transparent);
+  }
+  .asg-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; font-size: 12.5px; color: #94a3b8; }
+  .asg-legend { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .asg-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
+  .asg-toggle input { accent-color: var(--acc); }
+
+  /* ---------- GRADE ---------- */
+  .asg-grid {
+    display: flex; flex-wrap: wrap; gap: 16px; padding: 22px; justify-content: center;
+    background: rgba(13,17,23,0.4); border: 1px solid rgba(46,56,71,0.4); border-radius: 10px;
+  }
+  .asg-card {
+    width: 96px; display: flex; flex-direction: column; align-items: center; gap: 6px;
+    cursor: pointer; background: none; border: 0; padding: 0; color: inherit; font: inherit;
+  }
+  .asg-card:focus-visible { outline: 2px solid var(--mode); outline-offset: 4px; border-radius: 8px; }
+  .asg-ico-wrap { position: relative; }
+  .asg-ico {
+    width: 68px; height: 68px; display: block; object-fit: cover; border-radius: 8px;
+    background: #0d1117; border: 2px solid #21262d;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5), inset 0 0 10px rgba(0,0,0,0.8);
+    transition: all .3s cubic-bezier(0.175,0.885,0.32,1.275);
+  }
+  .asg-card:hover .asg-ico, .asg-card:focus-visible .asg-ico {
+    border-color: var(--acc); transform: scale(1.08) translateY(-3px);
+    box-shadow: 0 0 20px rgba(59,130,246,0.4), inset 0 0 15px rgba(59,130,246,0.2);
+  }
+  .asg-card.top .asg-ico { border-color: var(--mode); box-shadow: 0 0 14px color-mix(in srgb, var(--mode) 45%, transparent); }
+  .asg-cname { font-size: 11px; line-height: 1.25; text-align: center; color: #cbd5e1; font-weight: 600; min-height: 28px; }
+  .asg-dots { display: flex; gap: 4px; height: 8px; }
+  .asg-dot { width: 8px; height: 8px; border-radius: 50%; background: #21262d; border: 1px solid #30363d; }
+  .asg-dot.on { border: 0; }
+
+  /* TIER */
+  .asg-tier {
+    position: absolute; top: -7px; right: -7px; min-width: 22px; height: 22px; padding: 0 5px;
+    border-radius: 6px; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 14px;
+    display: flex; align-items: center; justify-content: center; color: #000; box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  }
+  .t-S { background: #facc15; } .t-A { background: #4ade80; } .t-B { background: #38bdf8; } .t-C { background: #94a3b8; }
+
+  /* ---------- STIGMA: SLIDER DE NÍVEL ---------- */
+  .asg-lvbox { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: #0d1117; border: 1px solid #21262d; border-radius: 10px; padding: 10px 14px; margin-bottom: 12px; font-size: 12.5px; color: #94a3b8; }
+  .asg-lvbox input[type=range] { flex: 1; min-width: 160px; accent-color: var(--acc); }
+  .asg-lvnum { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 22px; color: #fff; min-width: 34px; text-align: center; }
+
+  /* ---------- RESUMO / MINHA BUILD ---------- */
+  .asg-summary { margin-top: 40px; border: 1px solid rgba(46,56,71,0.6); border-top: 4px solid var(--mode); border-radius: 12px; padding: 20px; background: linear-gradient(180deg, rgba(16,20,28,0.9), rgba(8,10,15,0.9)); }
+  .asg-summary .asg-sumtitle { font-weight: 700; font-size: 22px; color: var(--mode); }
+  .asg-sum-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  .asg-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .asg-btn {
+    cursor: pointer; border-radius: 8px; padding: 8px 12px; font-size: 12.5px; font-weight: 700;
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: #e2e8f0; transition: all .2s;
+  }
+  .asg-btn:hover { border-color: var(--mode); color: var(--mode); }
+  .asg-btn.primary { background: var(--mode); color: #0b0f14; border-color: var(--mode); }
+  .asg-btn.primary:hover { filter: brightness(1.1); color: #0b0f14; }
+
+  .asg-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .asg-row { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 8px; cursor: pointer; transition: border-color .2s; text-align: left; color: inherit; font: inherit; width: 100%; }
+  .asg-row:hover { border-color: rgba(59,130,246,0.5); }
+  .asg-row img.r-ico { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; border: 1px solid #21262d; flex-shrink: 0; }
+  .asg-row .r-main { flex: 1; min-width: 0; }
+  .asg-row .r-name { font-size: 12.5px; font-weight: 700; color: #e2e8f0; display: flex; align-items: center; gap: 6px; }
+  .asg-row .r-specs { display: flex; gap: 5px; margin-top: 4px; flex-wrap: wrap; }
+  .asg-row .r-empty { font-size: 11.5px; color: #64748b; font-style: italic; }
+  .asg-mini { width: 24px; height: 24px; border-radius: 5px; border: 2px solid; object-fit: cover; }
+  .asg-tag-tier { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 12px; color: #000; padding: 0 5px; border-radius: 4px; }
+  .asg-warn { font-size: 11px; color: #facc15; }
+
+  .asg-sub { font-weight: 700; margin: 22px 0 10px; font-size: 16px; color: #e2e8f0; }
+  .asg-prio { display: flex; flex-wrap: wrap; gap: 10px; }
+  .asg-prio-item { position: relative; cursor: pointer; background: none; border: 0; padding: 0; }
+  .asg-prio-item img { width: 50px; height: 50px; border-radius: 7px; border: 2px solid #21262d; object-fit: cover; display: block; transition: transform .2s; }
+  .asg-prio-item:hover img { transform: translateY(-2px); border-color: var(--acc); }
+  .asg-prio-item .asg-tier { width: 20px; min-width: 20px; height: 20px; font-size: 12px; }
+  .asg-prio-item .rank { position: absolute; bottom: -6px; left: -6px; background: rgba(0,0,0,0.85); color: #fff; font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.15); }
+
+  .asg-note { font-size: 11.5px; color: #64748b; margin-top: 18px; line-height: 1.5; }
+
+  /* ---------- MODAL ---------- */
+  .asg-overlay {
+    position: fixed; inset: 0; z-index: 10000; background: rgba(2,4,8,0.78);
+    backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+    display: flex; align-items: center; justify-content: center; padding: 20px;
+    opacity: 0; visibility: hidden; transition: opacity .25s ease;
+  }
+  .asg-overlay.active { opacity: 1; visibility: visible; }
+  .asg-modal {
+    width: 480px; max-width: 100%; max-height: 88vh; overflow-y: auto; position: relative;
+    background: linear-gradient(180deg, rgba(16,20,28,0.98), rgba(8,10,15,0.98));
+    border: 1px solid rgba(46,56,71,0.9); border-left: 4px solid var(--mode); border-radius: 12px; padding: 22px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.7); transform: translateY(20px) scale(0.98);
+    transition: transform .25s cubic-bezier(0.175,0.885,0.32,1.275);
+    font-family: 'Segoe UI', Tahoma, sans-serif; color: #e2e8f0;
+  }
+  .asg-overlay.active .asg-modal { transform: none; }
+  .asg-close {
+    position: absolute; top: 12px; right: 12px; width: 30px; height: 30px; border-radius: 6px;
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: #94a3b8; font-size: 18px; cursor: pointer;
+  }
+  .asg-close:hover { background: rgba(255,62,62,0.15); color: #ff3e3e; border-color: rgba(255,62,62,0.4); }
+
+  .m-head { display: flex; gap: 14px; align-items: center; padding-bottom: 14px; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-right: 30px; }
+  .m-head img { width: 60px; height: 60px; border-radius: 8px; object-fit: cover; border: 2px solid rgba(255,255,255,0.1); flex-shrink: 0; }
+  .m-rarity { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #64748b; font-weight: 700; }
+  .m-name { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 19px; text-transform: uppercase; color: #60a5fa; text-shadow: 0 0 8px rgba(59,130,246,0.45); line-height: 1.2; }
+
+  .m-info { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .m-info span { font-size: 11px; color: #cbd5e1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); padding: 2px 7px; border-radius: 20px; }
+  .m-info span b { color: #94a3b8; font-weight: 600; margin-right: 3px; }
+  .m-tiers { display: flex; gap: 6px; margin-bottom: 12px; }
+  .m-tier { flex: 1; text-align: center; padding: 6px 4px; border-radius: 8px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); font-size: 11px; color: #94a3b8; cursor: pointer; transition: all .2s; }
+  .m-tier b { display: block; font-family: 'Rajdhani', sans-serif; font-size: 18px; }
+  .m-tier.cur { border-color: var(--mode); color: #e2e8f0; background: color-mix(in srgb, var(--mode) 10%, transparent); }
+
+  .m-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .b-tag { font-size: 10px; padding: 3px 8px; border-radius: 4px; font-weight: 700; text-transform: uppercase; color: #fff; background: #334155; letter-spacing: .5px; }
+  .m-desc { font-size: 13px; color: #cbd5e1; line-height: 1.6; margin-bottom: 12px; }
+  .m-desc b { color: #93c5fd; font-weight: 600; }
+
+  .m-tip { border-radius: 8px; padding: 10px 12px; font-size: 12.8px; line-height: 1.5; background: color-mix(in srgb, var(--mode) 9%, transparent); border: 1px solid color-mix(in srgb, var(--mode) 35%, transparent); margin-bottom: 14px; }
+  .m-tip b { color: var(--mode); }
+
+  .m-sec { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #e2e8f0; margin: 4px 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .m-count { font-family: 'Segoe UI', sans-serif; font-size: 12px; letter-spacing: 0; text-transform: none; padding: 2px 8px; border-radius: 20px; background: rgba(255,255,255,0.06); color: #cbd5e1; }
+  .m-count.full { background: var(--mode); color: #0b0f14; }
+
+  .m-lv { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 11.5px; color: #94a3b8; margin-bottom: 10px; }
+  .m-lv button { cursor: pointer; border-radius: 6px; padding: 4px 10px; font-size: 12px; font-weight: 700; background: #0d1117; border: 1px solid #30363d; color: #94a3b8; }
+  .m-lv button.on { border-color: var(--acc); color: #fff; background: rgba(59,130,246,0.2); }
+
+  .m-specs { display: flex; flex-direction: column; gap: 7px; }
+  .m-spec {
+    display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; cursor: pointer;
+    background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 8px 10px;
+    color: inherit; font: inherit; transition: all .18s;
+  }
+  .m-spec:hover:not(:disabled) { border-color: rgba(59,130,246,0.5); background: rgba(59,130,246,0.06); }
+  .m-spec.sel { border-color: var(--mode); background: color-mix(in srgb, var(--mode) 10%, transparent); }
+  .m-spec.rec:not(.sel) { border-style: dashed; border-color: color-mix(in srgb, var(--mode) 55%, transparent); }
+  .m-spec:disabled { cursor: not-allowed; opacity: .4; }
+  .m-spec.dim { opacity: .55; }
+
+  .spec-icon-slot { position: relative; width: 34px; height: 34px; flex-shrink: 0; border-radius: 6px; background: #0d1117; border: 1px solid #21262d; }
+  .spec-icon-slot img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+  .spec-level-badge { position: absolute; bottom: -6px; left: -6px; min-width: 16px; text-align: center; background: rgba(0,0,0,0.85); color: #fff; font-size: 10px; font-weight: 700; padding: 1px 4px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.15); }
+  .spec-pos-1 { border-color: #4ade80; box-shadow: 0 0 6px rgba(74,222,128,0.45); }
+  .spec-pos-2 { border-color: #38bdf8; box-shadow: 0 0 6px rgba(56,189,248,0.45); }
+  .spec-pos-3 { border-color: #facc15; box-shadow: 0 0 6px rgba(250,204,21,0.45); }
+  .spec-pos-4 { border-color: #fb923c; box-shadow: 0 0 6px rgba(251,146,60,0.45); }
+  .spec-pos-5 { border-color: #f87171; box-shadow: 0 0 6px rgba(248,113,113,0.45); }
+
+  .m-spec .s-txt { flex: 1; font-size: 12.8px; color: #cbd5e1; line-height: 1.4; }
+  .m-spec .s-modes { display: flex; gap: 3px; margin-top: 4px; }
+  .s-pill { font-size: 9.5px; font-weight: 700; padding: 1px 5px; border-radius: 3px; background: rgba(255,255,255,0.06); color: #64748b; }
+  .s-pill.pve.on { background: rgba(74,222,128,0.18); color: var(--pve); }
+  .s-pill.pvp.on { background: rgba(248,113,113,0.18); color: var(--pvp); }
+  .s-pill.hyb.on { background: rgba(192,132,252,0.18); color: var(--hyb); }
+  .s-check { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #30363d; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #0b0f14; }
+  .m-spec.sel .s-check { background: var(--mode); border-color: var(--mode); }
+  .s-lock { font-size: 11px; color: #64748b; }
+
+  .m-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+
+  /* Stigma: trilha de níveis */
+  .m-track { display: flex; flex-direction: column; gap: 7px; }
+  .m-node { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); font-size: 12.8px; line-height: 1.4; color: #cbd5e1; transition: all .2s; }
+  .m-node .lvl { min-width: 54px; text-align: center; font-family: monospace; font-size: 11px; padding: 3px 4px; border-radius: 4px; background: rgba(0,0,0,0.35); color: #94a3b8; flex-shrink: 0; }
+  .m-node.on { border-color: rgba(74,222,128,0.4); }
+  .m-node.on .lvl { background: rgba(74,222,128,0.18); color: #4ade80; }
+  .m-node.off { opacity: .45; }
+  .m-node.key { border-color: var(--mode); background: color-mix(in srgb, var(--mode) 9%, transparent); }
+  .m-node .key-badge { display: inline-block; margin-top: 4px; font-size: 10px; font-weight: 700; color: var(--mode); }
+
+  .asg-toast {
+    position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(20px); z-index: 10001;
+    background: #111827; border: 1px solid var(--mode); color: #e2e8f0; padding: 10px 16px; border-radius: 10px;
+    font-size: 13px; opacity: 0; pointer-events: none; transition: all .25s; box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  .asg-toast.show { opacity: 1; transform: translateX(-50%); }
+
+  @media (max-width: 768px) {
+    #asgApp { padding: 15px; }
+    .asg-top .asg-title { font-size: 22px; }
+    .asg-mode-btn { font-size: 16px; padding: 10px 4px; }
+    .asg-mode-btn small { display: none; }
+    .asg-howto { grid-template-columns: 1fr 1fr; }
+    .asg-rows { grid-template-columns: 1fr; }
+    .asg-grid { padding: 14px; gap: 10px; }
+    .asg-card { width: 78px; }
+    .asg-ico { width: 56px; height: 56px; }
+    .asg-modal { padding: 16px; }
+  }
+  .asg-preview { border-left: 3px solid #ffc23d; background: rgba(255,194,61,.08); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 0 0 18px; font-size: 14px; line-height: 1.5; }
+  .asg-preview b { color: #fff; }
+  .asg-nova { display: inline-block; font-size: 10px; font-weight: 700; color: #04140b; background: #39e58c; border-radius: 999px; padding: 1px 7px; vertical-align: middle; }
+</style>
+
+<div id="asgApp" data-mode="pve">
+
+  <div class="asg-top">
+    <div class="asg-h asg-title" role="heading" aria-level="2">Guia de Build — Lutador</div>
+    <p>Escolha seu estilo de jogo e monte sua build. As recomendações mudam conforme o modo.</p>
+  </div>
+
+  <!-- p2312:ini --><div style="margin:14px auto;max-width:1000px;border-left:4px solid #3fa9ff;background:rgba(63,169,255,.08);border-radius:0 12px 12px 0;padding:12px 16px;color:#e6edf3;font-family:'Segoe UI',Tahoma,sans-serif;font-size:15px;line-height:1.5;box-sizing:border-box"><b style="color:#3fa9ff">🆕 Atualização de 23/12.</b> O que mudou para esta classe nas notas oficiais:<ul style="margin:6px 0 0;padding-left:20px"><li style="margin:4px 0">No JvE: <b>Poder Total</b> −15%; <b>Golpe Potente Terrestre</b> +20% (subiu de A para <b>S</b> no PvE); <b>Chute Aéreo</b>, <b>Punho Ascendente</b> e <b>Punho de Impacto</b> +10%. No estado <b>Espírito Marcial</b>, o dano adicional do <b>Soco Explosivo</b> e do <b>Golpe Ascendente</b> passa a ser 120%.</li><li style="margin:4px 0">Corrigido: algumas skills seguidas de outra às vezes não acertavam. Nomes conferidos nas notas oficiais em português.</li><li style="margin:4px 0">Cabem <b>6 Estigmas</b> (era 5). Ainda não temos a contagem dos melhores Lutadores (o robô passa a achá-los nos próximos dias); use as Estigmas de letra S e A abaixo.</li><li style="margin:4px 0">O <b>dano em JvJ caiu cerca de 50%</b> para todas as classes. As letras de PvP não mudaram por isso, porque o corte vale igual para todas as skills.</li></ul><div style="font-size:12.5px;color:#9aa6b2;margin-top:6px">Fonte: <a href="https://aion2.plaync.com/en-us/board/update/view?articleId=6b2b7f80792f576aeb6565a1" target="_blank" rel="noopener" style="color:#3fa9ff">notas oficiais de 23/12/2026</a>.</div></div><!-- p2312:fim --><!-- marcial2912:ini --><div style="margin:14px auto;max-width:1000px;border-left:4px solid #ff7a3c;background:rgba(255,122,60,.08);border-radius:0 12px 12px 0;padding:12px 16px;color:#e6edf3;font-family:'Segoe UI',Tahoma,sans-serif;font-size:15px;line-height:1.5;box-sizing:border-box"><b style="color:#ff9d2e">⚡ Espírito Marcial: o estado que faz o dano do Lutador.</b><ul style="margin:6px 0 0;padding-left:20px"><li style="margin:4px 0"><b>O que é (notas oficiais de 23/12):</b> por <b>3 segundos</b>, o <b>Soco Explosivo</b> e o <b>Golpe Ascendente</b> ganham <b>120% de dano adicional</b> (era 150% antes de 23/12). Só conta o golpe que acerta dentro da janela.</li><li style="margin:4px 0"><b>O que abre a janela:</b><ul style="margin:4px 0 0;padding-left:18px"><li>o <b>Golpe Potente Terrestre</b> ao acertar (recarga de 15 s; a especialização 5 dá 2 usos seguidos);</li><li>o <b>Descontrole</b> ao ativar, com a <b>especialização 5</b> (nível 16);</li><li>o <b>Chute Giratório</b>, que só sai depois de você <b>bloquear</b> um golpe.</li></ul></li><li style="margin:4px 0"><b>Para soltar mais vezes dentro da janela:</b> o <b>Poder Total</b> (precisa da Fúria cheia) devolve o Soco Explosivo e o Golpe Ascendente na hora, e com o <b>Bloqueio Concentrado</b> no nível 15 cada golpe bloqueado também deixa os dois prontos.</li><li style="margin:4px 0"><b>Atenção:</b> usar duas aberturas juntas não soma: a janela abre uma vez só. Espalhe as aberturas para ter mais janelas. Dá para pôr a barra do Espírito Marcial no <b>Rastreador de combate</b> (botão abaixo da barra de habilidades, desde 23/12) e ver quanto falta.</li><li style="margin:4px 0"><b>Na prática:</b> abra a janela pouco antes do Soco Explosivo e do Golpe Ascendente voltarem da recarga e solte os dois dentro dos 3 segundos. A ordem completa está na <a href="https://www.aion2brasil.com.br/2026/10/rotacao-todas-as-classes.html#lutador" style="color:#00f2ff;font-weight:600;text-decoration:none">Rotação do Lutador</a>.</li><li style="margin:4px 0;color:#9aa6b2;font-size:13.5px">As especializações recomendadas para PvE foram revistas em 31/12 com o que os melhores Lutadores usam na Temporada 2. Os textos das especializações foram conferidos em 01/01/2027 com os textos do jogo em português (via Questlog): a <b>5 do Descontrole</b> dá o Espírito Marcial ao ativar, a <b>5 do Soco Explosivo</b> dá +50% em chefes imunes a incapacitação e a <b>3 do Bloqueio Concentrado</b> zera o Soco Explosivo e o Golpe Ascendente ao bloquear.</li></ul></div><!-- marcial2912:fim -->
+  <div class="asg-preview">
+    <b>O Lutador (Brawler) chegou em 16/12/2026.</b> As skills, especialidades e números vêm dos arquivos do jogo do Global (versão de 11/11/2026) e podem ter mudado no patch. Os nomes das skills são os <b>oficiais em português</b>, da ficha do jogo (17/12/2026). Os tiers são <b>sugestão nossa</b>, feita a partir das descrições. As especialidades recomendadas de PvE foram revistas em 31/12 com o que os melhores Lutadores usam. Estigmas com a marca <span class="asg-nova">NOVA</span> não existem na versão coreana.
+  </div>
+
+  <div class="asg-modes" role="tablist">
+    <button class="asg-mode-btn on" data-mode="pve" role="tab">⚔️ PvE<small>Dungeons, chefes e farm</small></button>
+    <button class="asg-mode-btn" data-mode="pvp" role="tab">🗡️ PvP<small>Duelos, abismo e arenas</small></button>
+    <button class="asg-mode-btn" data-mode="hyb" role="tab">🔮 Híbrido<small>Um pouco de tudo</small></button>
+  </div>
+
+  <div class="asg-mode-info" id="asgModeInfo"></div>
+
+  <div class="asg-howto">
+    <div class="asg-step"><span>1</span>Escolha o modo: PvE, PvP ou Híbrido.</div>
+    <div class="asg-step"><span>2</span>Clique em uma habilidade ativa para ver os detalhes.</div>
+    <div class="asg-step"><span>3</span>Marque até <b>3 especialidades</b>. O 3º espaço só abre com a skill no <b>nível 20</b>.</div>
+    <div class="asg-step"><span>4</span>Confira o resumo da sua build no final e copie.</div>
+  </div>
+
+  <!-- ===================== ATIVAS ===================== -->
+  <div class="asg-banner" data-banner="ativas" data-label="Habilidades Ativas"></div>
+  <div class="asg-bar">
+    <div class="asg-legend">
+      Tier: <span class="asg-tag-tier t-S">S</span> essencial
+      <span class="asg-tag-tier t-A">A</span> muito boa
+      <span class="asg-tag-tier t-B">B</span> situacional
+      <span class="asg-tag-tier t-C">C</span> opcional
+      &nbsp;•&nbsp; bolinhas = especialidades escolhidas
+    </div>
+    <label class="asg-toggle"><input type="checkbox" id="asgSort"> Ordenar por tier</label>
+  </div>
+  <div class="asg-grid" id="asgActive"></div>
+
+  <!-- ===================== PASSIVAS ===================== -->
+  <div class="asg-banner" data-banner="passivas" data-label="Habilidades Passivas"></div>
+  <div class="asg-bar"><div>Passivas não têm especialidades. O tier mostra a prioridade de evolução no modo escolhido.</div></div>
+  <div class="asg-grid" id="asgPassive"></div>
+
+  <!-- ===================== STIGMA ===================== -->
+  <div class="asg-banner" data-banner="stigma" data-label="Habilidades Stigma"></div>
+  <div class="asg-lvbox">
+    <span>Nível da Stigma:</span>
+    <input type="range" min="1" max="20" value="20" id="asgStigLv">
+    <span class="asg-lvnum" id="asgStigLvNum">20</span>
+    <span>As especialidades das Stigmas são liberadas automaticamente nos níveis <span id="asgStigLvList">5, 10, 15 e 20</span> — não é preciso escolher.</span>
+  </div>
+  <div class="asg-grid" id="asgStigma"></div>
+
+
+  <!-- ===================== RESUMO ===================== -->
+  <div class="asg-summary" id="asgSummary"></div>
+
+  <!-- ===================== MODAL ===================== -->
+  <div class="asg-overlay" id="asgOverlay">
+    <div class="asg-modal" id="asgModal" role="dialog" aria-modal="true">
+      <button class="asg-close" type="button" aria-label="Fechar" data-act="close">&times;</button>
+      <div id="asgModalBody"></div>
+    </div>
+  </div>
+  <div class="asg-toast" id="asgToast"></div>
+</div>
+
+<script>
+(function () {
+  /* ============================================================
+     \u00CDCONES DAS ESPECIALIDADES (por posi\u00E7\u00E3o) \u2014 mesmos links do original
+     ============================================================ */
+  var SPEC_ICONS = [
+    "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Icon-Item-Usable-Stigma-EL-A-c-002-1.webp",
+    "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Icon-Item-Usable-Stigma-EL-A-c-003.webp",
+    "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Icon-Item-Usable-Stigma-EL-A-c-004-2.webp",
+    "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Icon-Item-Usable-Stigma-EL-A-c-005-1.webp",
+    "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/site/Icon-Item-Usable-Stigma-EL-A-c-001.webp"
+  ];
+  var SPEC_LV = [8, 8, 8, 12, 16];
+  var POS_COLORS = ["#4ade80", "#38bdf8", "#facc15", "#fb923c", "#f87171"];
+  var MAX_PICKS = 3;
+
+  var MODES = {
+    pve: { label: "PvE", info: "<b>PvE:</b> foco em dano no chefe: encher a F\u00FAria r\u00E1pido, ficar de frente (as passivas d\u00E3o mais dano assim), aproveitar o Desequil\u00EDbrio com o Golpes Consecutivos do Tuf\u00E3o e concentrar tudo na janela do Descontrole com o Poder Total." },
+    pvp: { label: "PvP", info: "<b>PvP:</b> foco em chegar no alvo (avan\u00E7os de at\u00E9 20m), prender com Atordoamento, Lan\u00E7ar ao ar e pux\u00F5es, cortar a cura do inimigo e sair de controles com a Remo\u00E7\u00E3o de Impacto." },
+    hyb: { label: "H\u00EDbrido", info: "<b>H\u00EDbrido:</b> escolhas que funcionam bem tanto em dungeon quanto em PvP, sem precisar trocar a build. Bom para quem joga de tudo um pouco." }
+  };
+
+  /* ==================================================================
+     COMO COLOCAR AS IMAGENS
+     - \u00CDcones: em cada skill abaixo, cole o link entre as aspas de  icon: ""
+         exemplo:  icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/flurry.webp",
+     - Banners das se\u00E7\u00F5es: preencha BANNERS logo abaixo.
+     Enquanto um link estiver vazio, aparece um \u00EDcone provis\u00F3rio com as
+     iniciais da skill \u2014 a p\u00E1gina funciona normalmente.
+     ================================================================== */
+  var BANNERS = {
+    ativas:   "",   /* \u2190 link do banner "Habilidades Ativas"   */
+    passivas: "",   /* \u2190 link do banner "Habilidades Passivas" */
+    stigma:   ""    /* \u2190 link do banner "Habilidades Stigma"   */
+  };
+
+  /* Tags: [texto, cor de fundo, cor do texto (opcional)] */
+  var GROGGY = ["Desequil\u00EDbrio", "#d29922", "#000"], MOVE = ["M\u00F3vel", "#238636"], STUN = ["Atordoamento", "#d29922", "#000"],
+      RUSH = ["Avan\u00E7o", "#ff3e3e"], RAGE = ["F\u00FAria", "#ff7a3c", "#000"], RAMP = ["Muda no Descontrole", "#b45309"], CHARGE = ["Carga", "#1f6feb"];
+  /* info = [tipo de dano, PM, alcance, recarga] \u2014 "" quando n\u00E3o informado */
+
+  /* ============================================================
+     HABILIDADES ATIVAS (dano no n\u00EDvel 10 da skill)
+     rec = \u00EDndices (0 a 4) das especialidades recomendadas por modo
+     ============================================================ */
+  var ACTIVE = [
+    { id: "flurry", name: "Golpes Encadeados", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/flurry.webp",
+      info: ["F\u00EDsico", "", "4m", ""], tags: [RAGE],
+      desc: "Ataque b\u00E1sico: 3 golpes de 340 (+45,6% do Ataque) em at\u00E9 4 inimigos a at\u00E9 4m e <b>restaura 10 de F\u00FAria</b>. No Descontrole n\u00E3o restaura F\u00FAria.",
+      specs: ["+20% de F\u00FAria restaurada", "Absorve 0,7% do dano como PV", "+50% de chance de Golpes M\u00FAltiplos ao acertar", "+30% de Acerto Cr\u00EDtico da skill", "+3% de Amplifica\u00E7\u00E3o de Dano Cr\u00EDtico por 10s ao acertar (at\u00E9 5 ac\u00FAmulos)"],
+      tier: { pve: "S", pvp: "A", hyb: "S" }, rec: { pve: [2, 3, 4], pvp: [0, 3, 4], hyb: [0, 2, 4] },
+      tip: { pve: "\u00C9 o que voc\u00EA mais aperta: F\u00FAria extra, Golpes M\u00FAltiplos e o ac\u00FAmulo de Dano Cr\u00EDtico rendem a luta inteira.",
+        pvp: "F\u00FAria extra para entrar mais cedo no Descontrole, mais cr\u00EDtico e o ac\u00FAmulo de Dano Cr\u00EDtico.",
+        hyb: "F\u00FAria, Golpes M\u00FAltiplos e Dano Cr\u00EDtico servem em qualquer conte\u00FAdo." } },
+    { id: "roundhouse", name: "Chute A\u00E9reo", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/roundhouse.webp",
+      info: ["F\u00EDsico", "", "4m", ""], tags: [GROGGY, MOVE, RAMP],
+      desc: "Combo de 3 golpes de 543 (+75% do Ataque) em at\u00E9 4 inimigos a at\u00E9 4m. Pode ser usado andando. <b>Causa 2 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["+200 de Bloqueio durante o uso", "At\u00E9 +12% de dano quando menos alvos s\u00E3o atingidos", "+10% de Acerto Cr\u00EDtico da skill", "+20% de Velocidade da Habilidade", "No Descontrole: -1s na recarga do \u201CSequ\u00EAncia de Socos\u201D ao acertar"],
+      tier: { pve: "A", pvp: "A", hyb: "A" }, rec: { pve: [1, 3, 4], pvp: [0, 3, 4], hyb: [2, 3, 4] },
+      tip: { pve: "B\u00F4nus em alvo \u00FAnico para chefe, mais velocidade e Sequ\u00EAncia de Socos mais vezes no Descontrole.",
+        pvp: "Bloqueio enquanto bate e Sequ\u00EAncia de Socos girando no Descontrole.",
+        hyb: "Cr\u00EDtico, velocidade e Sequ\u00EAncia de Socos funcionam em tudo." } },
+    { id: "rampage", name: "Descontrole", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/rampage.webp",
+      info: ["F\u00EDsico", "", "Si mesmo", "10s"], tags: [RAGE, ["Buff", "#8a2be2"]],
+      desc: "Entra no <b>Descontrole</b>: gasta F\u00FAria a cada segundo e acaba quando ela zera. Durante o efeito: <b>+16,8% de Velocidade de Combate</b>, <b>+16,8% de dano em ataques de frente</b>, +10% de dano PvE e +5% PvP, e v\u00E1rias skills mudam de forma.",
+      specs: ["+5% de dano PvE e +2,5% PvP", "+20% de Resist\u00EAncia a efeitos", "+5% de Golpe Potente", "-50% de F\u00FAria gasta enquanto estiver incapacitado", "D\u00E1 o Esp\u00EDrito Marcial por 3s ao ativar"],
+      tier: { pve: "S", pvp: "S", hyb: "S" }, rec: { pve: [0, 2, 4], pvp: [1, 3, 4], hyb: [0, 1, 4] },
+      tip: { pve: "O cora\u00E7\u00E3o da classe. Dano PvE, Golpe Potente e o Esp\u00EDrito Marcial j\u00E1 ao ativar deixam a janela do Descontrole mais forte.",
+        pvp: "Resist\u00EAncia a efeitos e menos F\u00FAria perdida quando te prendem: o Descontrole n\u00E3o some no meio do combo.",
+        hyb: "Dano, resist\u00EAncia e o Esp\u00EDrito Marcial ao ativar servem nos dois modos." } },
+    { id: "whirlwind", name: "Golpe Vendaval", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/whirlwind.webp",
+      info: ["F\u00EDsico", "", "20m", "20s"], tags: [RUSH, RAMP],
+      desc: "Avan\u00E7a at\u00E9 um alvo a at\u00E9 20m e causa 774 (+100% do Ataque) de dano. <b>No Descontrole:</b> passa por at\u00E9 4 inimigos e libera o <b>Clone Kick</b> por 5s, que causa 1.083 (+140% do Ataque) e <b>puxa o alvo</b> (10 de dano na Barra de Desequil\u00EDbrio).",
+      specs: ["Recupera 100 de F\u00FAria ao acertar", "Ao chegar: -20% de Resist\u00EAncia a efeitos do alvo por 5s", "Vira alvo \u00FAnico (normal e no Descontrole), com +20% de dano por acerto (at\u00E9 +100%)", "Avan\u00E7a at\u00E9 a frente do alvo", "Ignora Bloqueio e Evas\u00E3o"],
+      tier: { pve: "A", pvp: "S", hyb: "A" }, rec: { pve: [2, 3, 4], pvp: [0, 1, 4], hyb: [1, 3, 4] },
+      tip: { pve: "Alvo \u00FAnico com at\u00E9 +100% de dano e chegando de frente (onde suas passivas d\u00E3o mais dano).",
+        pvp: "Chega no alvo, recupera 100 de F\u00FAria e baixa a resist\u00EAncia dele: abre o combo de controle.",
+        hyb: "Resist\u00EAncia reduzida, chegar de frente e ignorar Bloqueio funcionam em tudo." } },
+    { id: "chainfist", name: "Sequ\u00EAncia de Socos", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/chainfist.webp",
+      info: ["F\u00EDsico", "", "4m", "10s"], tags: [GROGGY, MOVE, RAMP],
+      desc: "Depois de um <b>Acerto Cr\u00EDtico</b>, causa 1.277 (+165% do Ataque) de dano em at\u00E9 4 inimigos a at\u00E9 4m. <b>No Descontrole:</b> funciona mesmo sem cr\u00EDtico e causa 5 de dano na Barra de Desequil\u00EDbrio.",
+      specs: ["+1% de absor\u00E7\u00E3o de PV", "Fora do Descontrole: restaura 10 de F\u00FAria ao acertar", "+20% de dano ao acertar um ataque de frente", "+20% de Velocidade da Habilidade", "No Descontrole: sempre Acerto Cr\u00EDtico"],
+      tier: { pve: "S", pvp: "A", hyb: "S" }, rec: { pve: [2, 3, 4], pvp: [0, 3, 4], hyb: [2, 3, 4] },
+      tip: { pve: "F\u00FAria fora do Descontrole, b\u00F4nus de frente e cr\u00EDtico garantido no Descontrole.",
+        pvp: "Roubo de vida e velocidade para n\u00E3o perder a janela.",
+        hyb: "Dano de frente, velocidade e cr\u00EDtico garantido servem nos dois modos." } },
+    { id: "typhoon", name: "Golpes Consecutivos do Tuf\u00E3o", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/typhoon.webp",
+      info: ["F\u00EDsico", "", "4m", ""], tags: [GROGGY],
+      desc: "4 golpes de 718 (+82,5% do Ataque) num alvo <b>em Desequil\u00EDbrio</b> a at\u00E9 4m.",
+      specs: ["Absorve 5% do dano como PV", "Restaura 16 de F\u00FAria ao acertar", "Pode ser usada em movimento", "Sempre acerta com Golpes M\u00FAltiplos", "-0,5s na recarga das skills de Maestria ao acertar"],
+      tier: { pve: "S", pvp: "B", hyb: "A" }, rec: { pve: [1, 3, 4], pvp: [0, 2, 4], hyb: [1, 3, 4] },
+      tip: { pve: "A hora do Desequil\u00EDbrio do chefe \u00E9 dela: F\u00FAria, Golpes M\u00FAltiplos e recarga menor nas skills de Maestria.",
+        pvp: "S\u00F3 funciona em quem est\u00E1 em Desequil\u00EDbrio: aparece pouco no PvP.",
+        hyb: "F\u00FAria, Golpes M\u00FAltiplos e recarga menor nas skills de Maestria." } },
+    { id: "sweeping", name: "Chute Girat\u00F3rio", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/sweeping.webp",
+      info: ["F\u00EDsico", "", "4m", "10s"], tags: [GROGGY, STUN],
+      desc: "2 golpes de 2.862 (+300% do Ataque) num alvo a at\u00E9 4m, com 50% de chance de <b>Atordoamento por 2s</b> em quem estiver bloqueando (100% em NPCs). <b>Causa 7 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["+25% de chance de Atordoamento", "+50% de dano em alvos imunes a incapacita\u00E7\u00E3o", "Vira skill em \u00E1rea", "Sempre acerta com Golpes M\u00FAltiplos", "Ao bloquear: 10% de chance de zerar a recarga (100% com o Bloqueio Concentrado)"],
+      tier: { pve: "A", pvp: "A", hyb: "A" }, rec: { pve: [1, 3, 4], pvp: [0, 3, 4], hyb: [1, 3, 4] },
+      tip: { pve: "Chefes costumam ser imunes a incapacita\u00E7\u00E3o: o +50% de dano vale muito.",
+        pvp: "Atordoamento quase garantido em quem tenta se defender bloqueando.",
+        hyb: "Dano em chefe, Golpes M\u00FAltiplos e chance de zerar a recarga." } },
+    { id: "groundsmash", name: "Golpe Potente Terrestre", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/groundsmash.webp",
+      info: ["F\u00EDsico", "", "4m (20m no Descontrole)", "15s"], tags: [STUN, GROGGY, RAMP],
+      desc: "Escolhe um alvo a at\u00E9 4m e causa 1.431 (+150% do Ataque) de dano em at\u00E9 4 inimigos, com 50% de chance de <b>Atordoamento por 2s</b> (100% em NPCs). <b>No Descontrole:</b> alcance de 20m e 10 de dano na Barra de Desequil\u00EDbrio. Pelos v\u00EDdeos de rota\u00E7\u00E3o, <b>d\u00E1 o Esp\u00EDrito Marcial por 3s</b>.",
+      specs: ["At\u00E9 +20% de dano quando mais alvos s\u00E3o atingidos", "+30% de Velocidade da Habilidade", "Puxa os inimigos pr\u00F3ximos para o alvo", "Fora do Descontrole: +25% de chance de Atordoamento", "+1 uso consecutivo"],
+      tier: { pve: "S", pvp: "S", hyb: "A" }, rec: { pve: [0, 1, 4], pvp: [2, 3, 4], hyb: [2, 3, 4] },
+      tip: { pve: "Mais dano em grupo, mais r\u00E1pido e dois usos seguidos: dois Esp\u00EDritos Marciais por recarga.",
+        pvp: "Puxa e atordoa v\u00E1rios de uma vez: \u00E9 o seu controle em grupo.",
+        hyb: "Puxar e usar duas vezes rende em qualquer lugar." } },
+    { id: "tackle", name: "Ombrada de Ferro", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/tackle.webp",
+      info: ["F\u00EDsico", "", "10m", "20s"], tags: [RUSH, STUN, RAGE],
+      desc: "Avan\u00E7a at\u00E9 um alvo a at\u00E9 10m, causa 1.064 (+105% do Ataque) de dano e <b>restaura 50 de F\u00FAria</b>. Tem 30% de chance de <b>Atordoamento por 3s</b> depois de uma Esquiva ou em voo (100% em NPCs). <b>Causa 10 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["Restaura 300 de Vigor ao acertar", "+10m de alcance", "Quebra o Escudo Protetor do alvo", "-10s de recarga", "+25% de chance de Atordoamento"],
+      tier: { pve: "A", pvp: "A", hyb: "A" }, rec: { pve: [0, 1, 3], pvp: [1, 2, 4], hyb: [1, 3, 4] },
+      tip: { pve: "Com -10s de recarga, vira F\u00FAria a cada 10s.",
+        pvp: "20m de avan\u00E7o, quebra escudo e atordoamento: pega quem tenta fugir.",
+        hyb: "Alcance e recarga menor servem nos dois modos." } },
+    { id: "exploding", name: "Soco Explosivo", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/exploding.webp",
+      info: ["F\u00EDsico", "", "4m", "10s"], tags: [CHARGE, RAGE, RAMP],
+      desc: "Carga de at\u00E9 3 n\u00EDveis: causa de 1.368 a 4.106 (+135% do Ataque) de dano em at\u00E9 4 inimigos a at\u00E9 4m e <b>restaura de 100 a 300 de F\u00FAria</b>. <b>No Descontrole:</b> 2 golpes de 4.106 (+405% do Ataque) e restaura 300 de F\u00FAria. Pode ser usado andando. <b>No Esp\u00EDrito Marcial:</b> 120% de dano adicional (notas de 23/12).",
+      specs: ["+20% de F\u00FAria restaurada", "+10% de dano em ataques de frente por 10s ao acertar", "Absorve 3% do dano como PV", "Ignora Bloqueio e Evas\u00E3o", "+50% de dano em alvos imunes a incapacita\u00E7\u00E3o"],
+      tier: { pve: "S", pvp: "A", hyb: "S" }, rec: { pve: [0, 2, 4], pvp: [2, 3, 4], hyb: [0, 3, 4] },
+      tip: { pve: "Sua maior fonte de F\u00FAria: mais F\u00FAria, b\u00F4nus de frente e +50% em chefes imunes a incapacita\u00E7\u00E3o.",
+        pvp: "Ignorar Bloqueio e Evas\u00E3o garante a F\u00FAria e o dano.",
+        hyb: "F\u00FAria extra e ignorar Bloqueio servem em tudo." } },
+    { id: "ascending", name: "Golpe Ascendente", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/ascending.webp",
+      info: ["F\u00EDsico", "", "10m", "30s"], tags: [CHARGE, RUSH, ["Lan\u00E7ar ao ar", "#f0883e"]],
+      desc: "Carga de at\u00E9 3 n\u00EDveis: avan\u00E7a at\u00E9 um alvo a at\u00E9 10m e causa de 1.906 a 5.718 (+180% a +540% do Ataque) de dano em at\u00E9 4 inimigos. Com a carga completa, 50% de chance de <b>lan\u00E7ar ao ar por 3s</b> (100% em NPCs). <b>No Descontrole:</b> sempre o dano m\u00E1ximo. <b>Causa 15 de dano na Barra de Desequil\u00EDbrio.</b> <b>No Esp\u00EDrito Marcial:</b> 120% de dano adicional (notas de 23/12).",
+      specs: ["Vira investida, com +16m de alcance", "+20% de Acerto Cr\u00EDtico da skill", "+30% de Precis\u00E3o da skill", "At\u00E9 +20% de dano quando menos alvos s\u00E3o atingidos", "+50% de dano em alvos imunes a incapacita\u00E7\u00E3o"],
+      tier: { pve: "A", pvp: "S", hyb: "A" }, rec: { pve: [1, 3, 4], pvp: [0, 1, 2], hyb: [0, 1, 4] },
+      tip: { pve: "+20% de cr\u00EDtico, b\u00F4nus em alvo \u00FAnico e +50% em chefes imunes a controle.",
+        pvp: "Vira investida com +16m de alcance, mais cr\u00EDtico e Precis\u00E3o: lan\u00E7a o alvo ao ar de longe e sem errar.",
+        hyb: "Alcance, cr\u00EDtico e dano em chefe." } },
+    { id: "defiance", name: "Remo\u00E7\u00E3o de Impacto", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/defiance.webp",
+      info: ["", "", "Si mesmo", "51s"], tags: [MOVE, ["Defensiva", "#238636"]],
+      desc: "Remove <b>Atordoamento, Derrubada, Lan\u00E7ar ao ar, Agarr\u00E3o, Congelamento e Medo</b> e d\u00E1 <b>Robustez por 5s</b> (imunidade a efeitos). Pode ser usada andando.",
+      specs: ["Adiciona a 2\u00AA skill em cadeia \u201CSequ\u00EAncia de Chutes\u201D", "Restaura 1.000 de Vigor ao usar", "Restaura 20% do PV ao usar", "+2s de Robustez", "Durante a Robustez: +50% de Toler\u00E2ncia a dano PvE e +25% PvP"],
+      tier: { pve: "B", pvp: "S", hyb: "A" }, rec: { pve: [0, 2, 4], pvp: [1, 2, 3], hyb: [2, 3, 4] },
+      tip: { pve: "Salva voc\u00EA de mec\u00E2nicas de controle e d\u00E1 um golpe extra (Sequ\u00EAncia de Chutes).",
+        pvp: "Sai do controle, recupera PV e Vigor e fica 7s imune: indispens\u00E1vel.",
+        hyb: "Cura, Robustez maior e menos dano recebido." } }
+  ];
+
+  /* ============================================================
+     PASSIVAS
+     ============================================================ */
+  var PASSIVE = [
+    { id: "massive", name: "F\u00FAria Massiva", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/massive.webp", info: ["", "", "", ""], tags: [RAGE],
+      desc: "<b>+250 de F\u00FAria m\u00E1xima</b>. O Descontrole gasta 91 de F\u00FAria por segundo e cada abate devolve 50 de F\u00FAria.",
+      tier: { pve: "S", pvp: "S", hyb: "S" },
+      tip: { pve: "F\u00FAria m\u00E1xima maior = Descontrole mais longo e Poder Total mais forte.", pvp: "Descontrole mais longo na hora da luta.", hyb: "Prioridade m\u00E1xima em qualquer modo." } },
+    { id: "rboost", name: "Amplifica\u00E7\u00E3o de Descontrole", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/rboost.webp", info: ["", "", "", ""], tags: [["Ataque", "#1f6feb"], ["Defesa", "#238636"]],
+      desc: "Fora do Descontrole: <b>+4,2% de Ataque</b> e +7% de Defesa. No Descontrole: <b>+7% de Ataque</b> e +4,2% de Defesa.",
+      tier: { pve: "S", pvp: "S", hyb: "S" },
+      tip: { pve: "Ataque o tempo todo, e mais ainda no Descontrole. Fica x1,5 com a Ira (Lv 15).", pvp: "Ataque e Defesa nos dois estados.", hyb: "Serve em tudo." } },
+    { id: "dominance", name: "Impon\u00EAncia", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/dominance.webp", info: ["", "", "", ""], tags: [["Ataque de frente", "#1f6feb"]],
+      desc: "<b>+7,5% de dano em ataques de frente</b>, +7,5% de dano PvE e +3,75% PvP.",
+      tier: { pve: "S", pvp: "A", hyb: "S" },
+      tip: { pve: "Bata no chefe de frente. Fica x1,5 com o Clone (Lv 15).", pvp: "Dano extra quando o alvo est\u00E1 de frente.", hyb: "Dano PvE e de frente." } },
+    { id: "shatter", name: "Rompimento Frontal", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/shatter.webp", info: ["", "", "", ""], tags: [["Cr\u00EDtico", "#1f6feb"]],
+      desc: "+100 de Precis\u00E3o e <b>+190 de Acerto Cr\u00EDtico</b>. Ataques de frente t\u00EAm 25% de chance de causar dano extra.",
+      tier: { pve: "S", pvp: "A", hyb: "A" },
+      tip: { pve: "Cr\u00EDtico alimenta a Sequ\u00EAncia de Socos. Fica x1,5 com o Estilha\u00E7o (Lv 15).", pvp: "Precis\u00E3o e cr\u00EDtico contra quem defende.", hyb: "Cr\u00EDtico serve em tudo." } },
+    { id: "impacthit", name: "Acerto de Impacto", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/impacthit.webp", info: ["", "", "", ""], tags: [["Golpe Potente", "#1f6feb"]],
+      desc: "Mais chance de golpe de impacto e +3% de Golpe Potente.",
+      tier: { pve: "A", pvp: "A", hyb: "A" },
+      tip: { pve: "Mais golpes de impacto ativam o Golpe de Impacto.", pvp: "Golpe Potente extra no combo.", hyb: "Dano constante." } },
+    { id: "impactblow", name: "Golpe de Impacto", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/impactblow.webp", info: ["", "", "", ""], tags: [GROGGY],
+      desc: "Dano extra em alvos <b>em Desequil\u00EDbrio</b> ou atingidos por golpe de impacto.",
+      tier: { pve: "A", pvp: "B", hyb: "A" },
+      tip: { pve: "Rende muito na janela de Desequil\u00EDbrio do chefe.", pvp: "Depende de golpe de impacto.", hyb: "Bom com o Acerto de Impacto." } },
+    { id: "lightweight", name: "Peso Leve", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/lightweight.webp", info: ["", "", "", ""], tags: [["Dano", "#1f6feb"]],
+      desc: "Dano extra em alvos com <b>50% de PV ou mais</b>.",
+      tier: { pve: "B", pvp: "A", hyb: "B" },
+      tip: { pve: "S\u00F3 vale na primeira metade da luta.", pvp: "Bom para abrir o combate com um golpe forte.", hyb: "Situacional." } },
+    { id: "holdline", name: "Mantendo a Linha de Combate", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/holdline.webp", info: ["", "", "", ""], tags: [["Bloqueio", "#238636"]],
+      desc: "<b>+200 de Bloqueio</b> e 50% de chance de curar 15% do dano recebido.",
+      tier: { pve: "B", pvp: "A", hyb: "A" },
+      tip: { pve: "Ajuda a ficar colado no chefe.", pvp: "Bloqueio e cura na linha de frente.", hyb: "Sobreviv\u00EAncia em tudo." } },
+    { id: "mental", name: "Convers\u00E3o Mental", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/mental.webp", info: ["", "", "", ""], tags: [["PV", "#238636"]],
+      desc: "Transforma <b>95% do PM m\u00E1ximo em PV m\u00E1ximo</b> (e parte da regenera\u00E7\u00E3o de PM em regenera\u00E7\u00E3o de PV).",
+      tier: { pve: "B", pvp: "A", hyb: "B" },
+      tip: { pve: "Mais PV para aguentar.", pvp: "Mais PV contra o foco inimigo.", hyb: "PV extra." } },
+    { id: "revital", name: "Pacto de Revitaliza\u00E7\u00E3o", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/revital.webp", info: ["", "", "", ""], tags: [["Defensiva", "#238636"]],
+      desc: "+35% de Resist\u00EAncia a efeitos e, com o PV em 10% ou menos, <b>cura 44% do PV m\u00E1ximo</b>.",
+      tier: { pve: "C", pvp: "A", hyb: "B" },
+      tip: { pve: "Seguro contra morte, pouco usado em PvE.", pvp: "Resist\u00EAncia a efeitos e uma cura grande na hora certa.", hyb: "Seguran\u00E7a extra." } }
+  ];
+
+  /* ============================================================
+     STIGMAS (dano no n\u00EDvel 20)
+     key = especialidade mais importante em cada modo (\u00EDndice 0 a 3)
+     ============================================================ */
+  var STIG_LV = [5, 10, 15, 20];
+  var STIGMA = [
+    { id: "fullforce", name: "Poder Total", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/fullforce.webp",
+      info: ["F\u00EDsico", "", "4m", "90s"], tags: [RAGE, GROGGY],
+      desc: "<b>Gasta toda a F\u00FAria</b> num golpe de 6.390 a 35.145 (+375% a +2.062,5% do Ataque) em at\u00E9 4 inimigos a at\u00E9 4m: quanto mais F\u00FAria gasta, mais dano. <b>Causa 20 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["Pode ser usada em movimento", "No Descontrole: sempre Acerto Cr\u00EDtico", "-30s de recarga", "Zera a recarga ao derrotar um inimigo com ela"],
+      tier: { pve: "S", pvp: "S", hyb: "S" }, key: { pve: 1, pvp: 1, hyb: 1 },
+      tip: { pve: "Seu golpe mais forte: use com a F\u00FAria cheia, no Descontrole (cr\u00EDtico garantido no Lv 10).", pvp: "Finalizador com cr\u00EDtico garantido.", hyb: "Indispens\u00E1vel em qualquer modo." } },
+    { id: "ferocity", name: "Ira", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/ferocity.webp",
+      info: ["F\u00EDsico", "", "Si mesmo", "90s"], tags: [RAGE, ["Buff", "#8a2be2"]],
+      desc: "<b>Restaura 90% da F\u00FAria</b> e d\u00E1 +20% de dano PvE e +10% PvP por 15s.",
+      specs: ["+10% de velocidade de movimento", "+100 de Acerto Cr\u00EDtico", "Efeito do \u201CAmplifica\u00E7\u00E3o de Descontrole\u201D x1,5 durante o efeito", "-30s de recarga"],
+      tier: { pve: "S", pvp: "A", hyb: "S" }, key: { pve: 2, pvp: 3, hyb: 2 },
+      tip: { pve: "F\u00FAria cheia na hora e +20% de dano: entra no Descontrole de novo e solta o Poder Total.", pvp: "Descontrole extra para a luta.", hyb: "F\u00FAria e dano em qualquer lugar." } },
+    { id: "pulverize", name: "Estilha\u00E7o", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/pulverize.webp",
+      info: ["F\u00EDsico", "", "Si mesmo (4m)", "60s"], tags: [["Buff", "#8a2be2"]],
+      desc: "Por 20s, a cada 8 golpes, causa 2 golpes de 1.533 (+90% do Ataque) em at\u00E9 4 inimigos a at\u00E9 4m.",
+      specs: ["+5s de dura\u00E7\u00E3o", "Ativa a cada 5 golpes", "Efeito do \u201CRompimento Frontal\u201D x1,5 durante o efeito", "+20% de dano do Estilha\u00E7o"],
+      tier: { pve: "S", pvp: "B", hyb: "A" }, key: { pve: 1, pvp: 1, hyb: 1 },
+      tip: { pve: "Dano constante em quem bate r\u00E1pido; a cada 5 golpes no Lv 10.", pvp: "Dano extra, mas depende de muitos golpes.", hyb: "Bom com Descontrole ativo." } },
+    { id: "phantom", name: "Clone", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/phantom.webp",
+      info: ["F\u00EDsico", "", "4m", "90s"], tags: [["Buff", "#8a2be2"]],
+      desc: "Por 15s, cada golpe tem 15% de chance de invocar clones (at\u00E9 5) que causam 1.278 (+75% do Ataque) de dano.",
+      specs: ["+10% de chance de invocar clones", "+7% de Golpe Potente", "Efeito do \u201CImpon\u00EAncia\u201D x1,5 durante o efeito", "-30s de recarga"],
+      tier: { pve: "A", pvp: "B", hyb: "A" }, key: { pve: 3, pvp: 3, hyb: 3 },
+      tip: { pve: "Junte com o Descontrole e a Ira para uma janela de dano grande.", pvp: "Dano extra, sem controle.", hyb: "Recarga de 60s no Lv 20." } },
+    { id: "surging", name: "Corte Rompe-Ar", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/surging.webp", nova: 1,
+      info: ["F\u00EDsico", "", "20m", "60s"], tags: [RUSH, STUN, GROGGY],
+      desc: "Avan\u00E7a at\u00E9 um alvo a at\u00E9 20m e causa 3.067 (+180% do Ataque) de dano, com 50% de chance de <b>Atordoamento por 2s</b> (100% em NPCs). <b>Causa 50 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["+100 de Precis\u00E3o por 10s ao usar", "+50 de dano na Barra de Desequil\u00EDbrio", "+10% de dano PvE e +5% PvP", "Acerto Cr\u00EDtico ao acertar"],
+      tier: { pve: "S", pvp: "A", hyb: "A" }, key: { pve: 1, pvp: 3, hyb: 3 },
+      tip: { pve: "100 de Desequil\u00EDbrio num golpe (Lv 10): deixa o chefe em Desequil\u00EDbrio para o Golpes Consecutivos do Tuf\u00E3o.", pvp: "Avan\u00E7o de 20m com atordoamento e cr\u00EDtico garantido.", hyb: "Avan\u00E7o, controle e cr\u00EDtico." } },
+    { id: "quake", name: "Pis\u00E3o S\u00EDsmico", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/quake.webp", nova: 1,
+      info: ["F\u00EDsico", "", "10m", "30s"], tags: [RUSH, GROGGY, ["Lentid\u00E3o", "#f0883e"]],
+      desc: "Vai at\u00E9 um alvo a at\u00E9 10m e causa 3.237 (+190% do Ataque) de dano em at\u00E9 4 inimigos, com 50% de chance de <b>-30% de velocidade de movimento e de combate por 3s</b>. <b>Causa 20 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["+10m de alcance", "+2s de Lentid\u00E3o e Exaust\u00E3o", "30% de chance de Derrubada por 2s", "+1 uso consecutivo"],
+      tier: { pve: "B", pvp: "A", hyb: "A" }, key: { pve: 3, pvp: 2, hyb: 3 },
+      tip: { pve: "Dano em \u00E1rea com recarga curta; usa duas vezes no Lv 20.", pvp: "Lentid\u00E3o em \u00E1rea e chance de Derrubada.", hyb: "Dano em \u00E1rea e controle." } },
+    { id: "sever", name: "Bloqueio de Fluxo Sangu\u00EDneo", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/sever.webp",
+      info: ["F\u00EDsico", "", "4m", "30s"], tags: [["Anticura", "#8957e5"]],
+      desc: "2 golpes de 2.896 (+170% do Ataque) em at\u00E9 4 inimigos a at\u00E9 4m, <b>-65% de cura recebida por 10s</b> e absorve 30% do dano como PV. <b>Causa 20 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["Remove 2 buffs", "Quebra Escudos Protetores", "+20% de dano em alvos com 40% de PV ou menos", "Contra jogadores: dano de 10% do PV m\u00E1ximo"],
+      tier: { pve: "B", pvp: "S", hyb: "A" }, key: { pve: 2, pvp: 0, hyb: 1 },
+      tip: { pve: "Dano e roubo de vida, mas a anticura pesa pouco em PvE.", pvp: "Corta a cura e tira buffs: essencial contra grupos com curandeiro.", hyb: "\u00DAtil em tudo." } },
+    { id: "flash", name: "Passo Veloz", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/flash.webp",
+      info: ["F\u00EDsico", "", "20m", "30s"], tags: [RUSH, GROGGY],
+      desc: "Vai para o lado oposto de um alvo a at\u00E9 20m e causa 3.067 (+180% do Ataque) de dano. <b>Causa 15 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["Vira skill em \u00E1rea", "\u201CChute Ciclone\u201D causa Conten\u00E7\u00E3o por 3s", "Acerto Cr\u00EDtico ao acertar", "\u201CChute Ciclone\u201D empurra o alvo +10m ao acertar"],
+      tier: { pve: "C", pvp: "A", hyb: "B" }, key: { pve: 2, pvp: 1, hyb: 1 },
+      tip: { pve: "Mobilidade; o dano extra \u00E9 pequeno.", pvp: "Chega nas costas e imobiliza (Lv 10).", hyb: "Mobilidade e controle." } },
+    { id: "focused", name: "Bloqueio Concentrado", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/focused.webp",
+      info: ["", "", "Si mesmo", "20s"], tags: [RAGE, ["Defensiva", "#238636"]],
+      desc: "+100% de redu\u00E7\u00E3o de dano do Bloqueio e <b>Aparar garantido</b>. Ao bloquear, <b>restaura 205 de F\u00FAria</b> e 300 de Vigor uma vez.",
+      specs: ["+1 uso consecutivo", "Pode ser usada em movimento", "Ao bloquear: zera a recarga do Soco Explosivo e do Golpe Ascendente", "+1 conjura\u00E7\u00E3o consecutiva"],
+      tier: { pve: "B", pvp: "A", hyb: "A" }, key: { pve: 0, pvp: 1, hyb: 1 },
+      tip: { pve: "Bloqueia o golpe forte do chefe e ainda ganha F\u00FAria.", pvp: "Anula o burst inimigo e devolve F\u00FAria.", hyb: "Defesa e F\u00FAria juntas." } },
+    { id: "unstoppable", name: "Implac\u00E1vel", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/unstoppable.webp",
+      info: ["", "", "Si mesmo", "142s"], tags: [MOVE, ["Defensiva", "#238636"]],
+      desc: "Por 4s, o <b>PV n\u00E3o cai abaixo de 10%</b>. N\u00E3o segura alguns ataques muito fortes.",
+      specs: ["+20% de Resist\u00EAncia a efeitos", "Restaura 10% do PV quando o efeito acaba sozinho", "+10% no limite de PV", "Imunidade a efeitos"],
+      tier: { pve: "C", pvp: "A", hyb: "B" }, key: { pve: 3, pvp: 3, hyb: 3 },
+      tip: { pve: "Seguro contra morte.", pvp: "4s sem morrer e imune a controles (Lv 20).", hyb: "Seguran\u00E7a." } },
+    { id: "discharge", name: "Libera\u00E7\u00E3o de Energia do Punho", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/discharge.webp",
+      info: ["F\u00EDsico", "", "20m", "45s"], tags: [GROGGY],
+      desc: "Ataque \u00E0 dist\u00E2ncia: 3.919 (+230% do Ataque) de dano num alvo a at\u00E9 20m. <b>Causa 15 de dano na Barra de Desequil\u00EDbrio.</b>",
+      specs: ["Adiciona a skill em cadeia \u201CPunho da Sombra Cortante\u201D", "Zera a recarga ao derrotar um inimigo", "Acerto Cr\u00EDtico ao acertar", "Vira dano em \u00E1rea"],
+      tier: { pve: "B", pvp: "A", hyb: "B" }, key: { pve: 3, pvp: 0, hyb: 0 },
+      tip: { pve: "Dano quando o chefe se afasta.", pvp: "Alcance de 20m para pegar quem foge.", hyb: "Alcance." } },
+    { id: "timebomb", name: "Invoca\u00E7\u00E3o de Zona", icon: "https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/brawler/timebomb.webp", nova: 1,
+      info: ["F\u00EDsico", "", "Si mesmo (4m)", "45s"], tags: [STUN],
+      desc: "Cria uma zona de tempo onde voc\u00EA est\u00E1. Ao usar o <b>Rewind</b> em at\u00E9 20s (ou quando o tempo acaba), voc\u00EA volta para ela e causa 3.919 (+230% do Ataque) de dano em at\u00E9 4 inimigos a at\u00E9 4m, com 50% de chance de <b>Atordoamento por 3s</b> (100% em NPCs).",
+      specs: ["+1s de Atordoamento ao acertar", "+10s de dura\u00E7\u00E3o", "Explode tamb\u00E9m onde voc\u00EA est\u00E1 (voc\u00EA s\u00F3 volta se usar o Rewind)", "Remove incapacita\u00E7\u00E3o ao usar o Rewind"],
+      tier: { pve: "C", pvp: "A", hyb: "B" }, key: { pve: 2, pvp: 3, hyb: 3 },
+      tip: { pve: "Pouco dano para a recarga.", pvp: "Volta para tr\u00E1s e sai do controle (Lv 20).", hyb: "Fuga e controle." } },
+    { id: "assault", name: "Acerto do Ataque S\u00FAbito", icon: "https://cdn-hosted.gaming.tools/aion2/images/ui/resource/texture/skill/icon_co_skill_003.webp",
+      info: ["F\u00EDsico", "", "20m", "120s"], tags: [STUN, ["Defesa", "#333"]],
+      desc: "A Estigma \u201Cdo Ataque S\u00FAbito\u201D do Lutador. Escolhe um alvo a at\u00E9 20m e causa 2.982 (+175% do Ataque) de dano em at\u00E9 4 inimigos a at\u00E9 4m dele, com 30% de chance de <b>Atordoamento por 3s</b> (100% em NPCs). Aumenta a Defesa em at\u00E9 20% conforme o n\u00FAmero de alvos atingidos.",
+      specs: ["+20% de Ataque por 5s ao acertar", "Causa 500 de dano de PM ao acertar", "+10m de alcance", "+20% de chance de Atordoamento"],
+      tier: { pve: "A", pvp: "A", hyb: "A" }, key: { pve: 0, pvp: 3, hyb: 0 },
+      tip: { pve: "Atordoamento garantido em grupo de monstros e +20% de Ataque (Lv 5).", pvp: "Atordoamento em \u00E1rea \u00E0 dist\u00E2ncia.", hyb: "Controle e Ataque." } }
+  ];
+
+  /* ============================================================
+     ESTADO + SALVAMENTO
+     ============================================================ */
+  var KEY = "asg-brawler-build-v1";
+  var state = { mode: "pve", sort: false, stigLv: 0, lv: {}, builds: { pve: {}, pvp: {}, hyb: {} } };
+  try { var saved = JSON.parse(localStorage.getItem(KEY) || "null"); if (saved && saved.builds) state = Object.assign(state, saved); } catch (e) {}
+  var STIG_MAX = STIG_LV[STIG_LV.length - 1];
+  if (!state.stigLv || state.stigLv > STIG_MAX) state.stigLv = STIG_MAX;
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+  var app = document.getElementById("asgApp");
+  var $ = function (s) { return app.querySelector(s); };
+  var TORD = { S: 0, A: 1, B: 2, C: 3 };
+  var openRef = null;
+
+  function picks(id) { return state.builds[state.mode][id] || []; }
+  function skLv(id) { return state.lv[id] || 16; }
+  function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; }
+  function tagsHTML(tags) { return tags.map(function (t) { return '<span class="b-tag" style="background:' + t[1] + (t[2] ? ';color:' + t[2] : '') + '">' + t[0] + '</span>'; }).join(""); }
+  /* \u00CDcone da skill \u2014 se o link estiver vazio, mostra um \u00EDcone provis\u00F3rio com as iniciais */
+  function ico(s, cls) {
+    if (s.icon) return '<img loading=lazy class="' + cls + '" src="' + s.icon + '" alt="' + s.name.replace(/"/g, "") + '">';
+    var ini = shortName(s.name).split(/\s+/).filter(function (w) { return w.length > 2; }).slice(0, 2).map(function (w) { return w[0]; }).join("").toUpperCase();
+    return '<div class="' + cls + ' asg-noimg" title="Imagem pendente">' + (ini || "?") + '</div>';
+  }
+  function renderBanners() {
+    app.querySelectorAll("[data-banner]").forEach(function (el) {
+      var url = (typeof BANNERS !== "undefined" && BANNERS[el.getAttribute("data-banner")]) || "";
+      el.innerHTML = url ? '<img loading=lazy src="' + url + '" class="section-banner-img" alt="' + el.getAttribute("data-label") + ' Lutador">'
+        : '<div class="asg-sec-title">' + el.getAttribute("data-label") + '</div>';
+    });
+  }
+  function tierBadge(t) { return '<span class="asg-tier t-' + t + '">' + t + '</span>'; }
+  function shortName(n) { return n.replace(/\s*\(.*\)/, ""); }
+  function sorted(list) { if (!state.sort) return list; return list.slice().sort(function (a, b) { return TORD[a.tier[state.mode]] - TORD[b.tier[state.mode]]; }); }
+
+  /* ---------- GRADES ---------- */
+  function renderGrids() {
+    $("#asgActive").innerHTML = sorted(ACTIVE).map(function (s) {
+      var p = picks(s.id), t = s.tier[state.mode], dots = "";
+      for (var i = 0; i < MAX_PICKS; i++) dots += p[i] != null ? '<span class="asg-dot on" style="background:' + POS_COLORS[p[i]] + '"></span>' : '<span class="asg-dot"></span>';
+      return '<button class="asg-card' + (t === "S" ? " top" : "") + '" data-open="active:' + s.id + '" title="' + s.name + '">' +
+        '<div class="asg-ico-wrap">' + ico(s, 'asg-ico') + '' + tierBadge(t) + '</div>' +
+        '<div class="asg-dots">' + dots + '</div><div class="asg-cname">' + shortName(s.name) + '</div></button>';
+    }).join("");
+    ["passive", "stigma"].forEach(function (kind) {
+      var list = kind === "passive" ? PASSIVE : STIGMA;
+      $(kind === "passive" ? "#asgPassive" : "#asgStigma").innerHTML = sorted(list).map(function (s) {
+        var t = s.tier[state.mode];
+        return '<button class="asg-card' + (kind === "stigma" ? " stig" : "") + (t === "S" ? " top" : "") + '" data-open="' + kind + ':' + s.id + '" title="' + s.name + '">' +
+          '<div class="asg-ico-wrap">' + ico(s, 'asg-ico') + '' + tierBadge(t) + '</div>' +
+          '<div class="asg-cname">' + shortName(s.name) + (s.nova ? ' <span class="asg-nova">NOVA</span>' : '') + '</div></button>';
+      }).join("");
+    });
+  }
+
+  /* ---------- RESUMO ---------- */
+  function renderSummary() {
+    var m = state.mode, total = 0;
+    var rows = ACTIVE.map(function (s) {
+      var p = picks(s.id); total += p.length;
+      var specs = p.length ? p.map(function (i) { return '<img loading=lazy class="asg-mini" style="border-color:' + POS_COLORS[i] + '" src="' + SPEC_ICONS[i] + '" title="Lv ' + SPEC_LV[i] + ': ' + s.specs[i] + '" alt="">'; }).join("") +
+        (p.length < MAX_PICKS ? '<span class="asg-warn">' + (MAX_PICKS - p.length) + ' livre(s)</span>' : "")
+        : '<span class="r-empty">Nenhuma especialidade escolhida</span>';
+      return '<button class="asg-row" data-open="active:' + s.id + '">' + ico(s, 'r-ico') + '' +
+        '<div class="r-main"><div class="r-name">' + shortName(s.name) + ' <span class="asg-tag-tier t-' + s.tier[m] + '">' + s.tier[m] + '</span></div>' +
+        '<div class="r-specs">' + specs + '</div></div></button>';
+    }).join("");
+    function prio(list, kind) {
+      return list.slice().sort(function (a, b) { return TORD[a.tier[m]] - TORD[b.tier[m]]; }).map(function (s, i) {
+        return '<button class="asg-prio-item" data-open="' + kind + ':' + s.id + '" title="' + s.name + '">' + ico(s, 'p-ico') + '' + tierBadge(s.tier[m]) + '<span class="rank">#' + (i + 1) + '</span></button>';
+      }).join("");
+    }
+    $("#asgSummary").innerHTML =
+      '<div class="asg-sum-head"><div class="asg-h asg-sumtitle" role="heading" aria-level="3">Minha Build ' + MODES[m].label + ' <span style="font-size:14px;color:#94a3b8">(' + total + ' especialidades)</span></div>' +
+      '<div class="asg-btns"><button class="asg-btn primary" data-act="recAll">\u2605 Aplicar recomendadas em todas</button>' +
+      '<button class="asg-btn" data-act="copy">\uD83D\uDCCB Copiar build</button><button class="asg-btn" data-act="clearAll">Limpar ' + MODES[m].label + '</button></div></div>' +
+      '<div class="asg-rows">' + rows + '</div>' +
+      '<div class="asg-h asg-sub" role="heading" aria-level="4">Prioridade de Passivas (' + MODES[m].label + ')</div><div class="asg-prio">' + prio(PASSIVE, "passive") + '</div>' +
+      '<div class="asg-h asg-sub" role="heading" aria-level="4">Stigmas por prioridade (' + MODES[m].label + ')</div><div class="asg-prio">' + prio(STIGMA, "stigma") + '</div>' +
+      '<p class="asg-note">Cada modo (PvE, PvP, H\u00EDbrido) guarda sua pr\u00F3pria build \u2014 troque de aba sem perder nada. As escolhas ficam salvas neste navegador. Pr\u00E9via: textos e n\u00FAmeros dos arquivos do cliente Global (vers\u00E3o de 11/11/2026), dano no n\u00EDvel 10 das ativas e 20 das Estigmas. Nomes oficiais em portugu\u00EAs (ficha do jogo, 17/12/2026). Recomenda\u00E7\u00F5es nossas, baseadas nas descri\u00E7\u00F5es das habilidades; ajuste conforme o patch e o seu estilo.</p>';
+  }
+
+  /* ---------- MODAL ---------- */
+  function tiersRow(s) {
+    return '<div class="m-tiers">' + ["pve", "pvp", "hyb"].map(function (k) {
+      return '<div class="m-tier' + (k === state.mode ? " cur" : "") + '" data-mode="' + k + '">' + MODES[k].label + '<b class="t-txt" style="color:' + ({ S: "#facc15", A: "#4ade80", B: "#38bdf8", C: "#94a3b8" })[s.tier[k]] + '">' + s.tier[k] + '</b></div>';
+    }).join("") + '</div>';
+  }
+  function head(s, rarity) {
+    var lab = ["Tipo", "PM", "Alcance", "Recarga"], info = "";
+    (s.info || []).forEach(function (v, i) { if (v) info += '<span><b>' + lab[i] + '</b>' + v + '</span>'; });
+    return '<div class="m-head">' + ico(s, 'h-ico') + '<div><div class="m-rarity">' + rarity + '</div><div class="m-name">' + s.name + '</div>' +
+      (info ? '<div class="m-info">' + info + '</div>' : '') + '</div></div>';
+  }
+  function tipBox(s) { return '<div class="m-tip">\uD83D\uDCA1 <b>Dica ' + MODES[state.mode].label + ':</b> ' + s.tip[state.mode] + '</div>'; }
+
+  function renderModal() {
+    if (!openRef) return;
+    var kind = openRef[0], id = openRef[1], html = "";
+    if (kind === "active") {
+      var s = byId(ACTIVE, id), p = picks(id), lv = skLv(id), rec = s.rec[state.mode];
+      html = head(s, "Ativa") + tiersRow(s) + '<div class="m-tags">' + tagsHTML(s.tags) + '</div><div class="m-desc">' + s.desc + '</div>' + tipBox(s) +
+        '<div class="m-sec">Especialidades <span class="m-count' + (p.length >= MAX_PICKS ? " full" : "") + '">Escolhidas: ' + p.length + '/' + MAX_PICKS + '</span></div>' +
+        '<div class="m-lv">N\u00EDvel da skill: ' + [8, 12, 16].map(function (l) { return '<button data-lv="' + l + '" class="' + (lv === l ? "on" : "") + '">Lv ' + l + (l === 16 ? "+" : "") + '</button>'; }).join("") + '</div>' +
+        '<div class="m-specs">' + s.specs.map(function (txt, i) {
+          var sel = p.indexOf(i) > -1, locked = SPEC_LV[i] > lv, full = !sel && p.length >= MAX_PICKS, isRec = rec.indexOf(i) > -1;
+          var pills = ["pve", "pvp", "hyb"].map(function (k) { return '<span class="s-pill ' + k + (s.rec[k].indexOf(i) > -1 ? " on" : "") + '">' + MODES[k].label + '</span>'; }).join("");
+          return '<button class="m-spec' + (sel ? " sel" : "") + (isRec ? " rec" : "") + (full ? " dim" : "") + '" data-spec="' + i + '"' + (locked ? " disabled" : "") + '>' +
+            '<div class="spec-icon-slot spec-pos-' + (i + 1) + '"><img loading=lazy src="' + SPEC_ICONS[i] + '" alt="n\u00EDvel ' + SPEC_LV[i] + '"><span class="spec-level-badge">' + SPEC_LV[i] + '</span></div>' +
+            '<div class="s-txt">' + txt + '<div class="s-modes">' + pills + '</div></div>' +
+            (locked ? '<span class="s-lock">\uD83D\uDD12 Lv ' + SPEC_LV[i] + '</span>' : '<span class="s-check">' + (sel ? "\u2713" : "") + '</span>') + '</button>';
+        }).join("") + '</div>' +
+        '<div class="m-actions"><button class="asg-btn primary" data-act="rec">\u2605 Usar recomendadas ' + MODES[state.mode].label + '</button><button class="asg-btn" data-act="clear">Limpar</button></div>';
+    } else if (kind === "passive") {
+      var ps = byId(PASSIVE, id);
+      html = head(ps, "Passiva") + tiersRow(ps) + '<div class="m-tags">' + tagsHTML(ps.tags) + '</div><div class="m-desc">' + ps.desc + '</div>' + tipBox(ps) +
+        '<div class="m-sec">Especialidades</div><div class="r-empty" style="font-size:12px;color:#64748b;font-style:italic">Esta habilidade n\u00E3o possui especialidades.</div>';
+    } else {
+      var st = byId(STIGMA, id), key = st.key[state.mode];
+      html = head(st, st.nova ? 'Stigma <span class="asg-nova">NOVA</span>' : "Stigma") + tiersRow(st) + '<div class="m-tags">' + tagsHTML(st.tags) + '</div><div class="m-desc">' + st.desc + '</div>' + tipBox(st) +
+        '<div class="m-sec">Especialidades (autom\u00E1ticas) <span class="m-count">N\u00EDvel ' + state.stigLv + '</span></div>' +
+        '<div class="asg-lvbox" style="margin-bottom:10px"><span>N\u00EDvel:</span><input type="range" min="1" max="' + STIG_MAX + '" value="' + state.stigLv + '" data-stiglv><span class="asg-lvnum">' + state.stigLv + '</span></div>' +
+        '<div class="m-track">' + st.specs.map(function (txt, i) {
+          var on = state.stigLv >= STIG_LV[i];
+          return '<div class="m-node ' + (on ? "on" : "off") + (i === key ? " key" : "") + '"><span class="lvl">' + (on ? "\u2713 " : "\uD83D\uDD12 ") + 'Lv ' + STIG_LV[i] + '</span><div>' + txt +
+            (i === key ? '<div class="key-badge">\u2B50 Mais importante no ' + MODES[state.mode].label + '</div>' : "") + '</div></div>';
+        }).join("") + '</div>';
+    }
+    $("#asgModalBody").innerHTML = html;
+  }
+
+  function openModal(ref) {
+    openRef = ref.split(":");
+    $("#asgModal").className = "asg-modal k-" + openRef[0];
+    renderModal();
+    $("#asgOverlay").classList.add("active");
+    document.body.style.overflow = "hidden";
+  }
+  function closeModal() {
+    openRef = null;
+    $("#asgOverlay").classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  var toastT;
+  function toast(msg) {
+    var t = $("#asgToast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+
+  function applyRec(s) {
+    var lv = skLv(s.id);
+    state.builds[state.mode][s.id] = s.rec[state.mode].filter(function (i) { return SPEC_LV[i] <= lv; });
+  }
+
+  function renderAll() {
+    app.setAttribute("data-mode", state.mode);
+    app.querySelectorAll(".asg-mode-btn").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-mode") === state.mode); });
+    $("#asgModeInfo").innerHTML = MODES[state.mode].info;
+    $("#asgSort").checked = state.sort;
+    $("#asgStigLv").max = STIG_MAX; $("#asgStigLv").value = state.stigLv;
+    $("#asgStigLvList").textContent = STIG_LV.slice(0, -1).join(", ") + " e " + STIG_MAX; $("#asgStigLvNum").textContent = state.stigLv;
+    renderBanners(); renderGrids(); renderSummary(); renderModal();
+  }
+
+  function copyBuild() {
+    var m = state.mode, lines = ["BUILD BRAWLER \u2014 " + MODES[m].label, ""];
+    ACTIVE.forEach(function (s) {
+      var p = picks(s.id);
+      lines.push("\u2022 " + s.name + (p.length ? "" : ": (nenhuma)"));
+      p.forEach(function (i) { lines.push("   - [Lv " + SPEC_LV[i] + "] " + s.specs[i]); });
+    });
+    lines.push("", "Passivas (prioridade): " + PASSIVE.slice().sort(function (a, b) { return TORD[a.tier[m]] - TORD[b.tier[m]]; }).map(function (s) { return shortName(s.name) + " (" + s.tier[m] + ")"; }).join(", "));
+    lines.push("Stigmas (prioridade): " + STIGMA.slice().sort(function (a, b) { return TORD[a.tier[m]] - TORD[b.tier[m]]; }).map(function (s) { return s.name + " (" + s.tier[m] + ")"; }).join(", "));
+    var text = lines.join("\n");
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("Build copiada!"); } catch (e) { toast("N\u00E3o foi poss\u00EDvel copiar."); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { toast("Build copiada!"); }, fallback);
+    else fallback();
+  }
+
+  /* ---------- EVENTOS ---------- */
+  app.addEventListener("click", function (e) {
+    var el;
+    if ((el = e.target.closest(".asg-mode-btn, .m-tier"))) { state.mode = el.getAttribute("data-mode"); save(); renderAll(); return; }
+    if ((el = e.target.closest("[data-open]"))) { openModal(el.getAttribute("data-open")); return; }
+    if ((el = e.target.closest("[data-spec]"))) {
+      var id = openRef[1], i = +el.getAttribute("data-spec"), p = picks(id).slice(), at = p.indexOf(i);
+      if (at > -1) p.splice(at, 1);
+      else if (p.length >= MAX_PICKS) { toast("M\u00E1ximo de 3 especialidades. Desmarque uma para trocar."); return; }
+      else p.push(i);
+      p.sort(); state.builds[state.mode][id] = p; save(); renderAll(); return;
+    }
+    if ((el = e.target.closest("[data-lv]"))) {
+      var sid = openRef[1], l = +el.getAttribute("data-lv");
+      state.lv[sid] = l;
+      ["pve", "pvp", "hyb"].forEach(function (k) {
+        var arr = state.builds[k][sid]; if (arr) state.builds[k][sid] = arr.filter(function (x) { return SPEC_LV[x] <= l; });
+      });
+      save(); renderAll(); return;
+    }
+    if ((el = e.target.closest("[data-act]"))) {
+      var act = el.getAttribute("data-act");
+      if (act === "close") closeModal();
+      else if (act === "rec") { applyRec(byId(ACTIVE, openRef[1])); save(); renderAll(); toast("Recomenda\u00E7\u00E3o " + MODES[state.mode].label + " aplicada!"); }
+      else if (act === "clear") { state.builds[state.mode][openRef[1]] = []; save(); renderAll(); }
+      else if (act === "recAll") { ACTIVE.forEach(applyRec); save(); renderAll(); toast("Build " + MODES[state.mode].label + " recomendada aplicada em todas as skills!"); }
+      else if (act === "clearAll") { state.builds[state.mode] = {}; save(); renderAll(); }
+      else if (act === "copy") copyBuild();
+      return;
+    }
+    if (e.target === $("#asgOverlay")) closeModal();
+  });
+
+  app.addEventListener("input", function (e) {
+    if (e.target.id === "asgStigLv" || e.target.hasAttribute("data-stiglv")) {
+      state.stigLv = +e.target.value; save();
+      $("#asgStigLvNum").textContent = state.stigLv; $("#asgStigLv").max = STIG_MAX; $("#asgStigLv").value = state.stigLv;
+    $("#asgStigLvList").textContent = STIG_LV.slice(0, -1).join(", ") + " e " + STIG_MAX;
+      renderModal();
+      var r = app.querySelector("[data-stiglv]"); if (r) r.focus();
+    }
+  });
+  app.addEventListener("change", function (e) {
+    if (e.target.id === "asgSort") { state.sort = e.target.checked; save(); renderGrids(); }
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && openRef) closeModal(); });
+
+  renderAll();
+})();
+</script>
