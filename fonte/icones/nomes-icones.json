@@ -1,0 +1,32 @@
+{
+ "sobre": "Nome oficial (pt-BR) -> ícone guardado neste repositório. Nomes de ícone lidos no Questlog, imagens baixadas do gaming.tools (02/01/2027). Vale para a versão (Vinculado) também.",
+ "icones": {
+  "Elixir de Vida Superior": "site/img/itens/icon_item_usable_potion_hp_instant_a_002.webp",
+  "Cristal de Vida": "site/img/itens/icon_item_usable_potion_hp_once_03_001.webp",
+  "Pergaminho de Disparada Superior": "site/img/itens/icon_item_usable_scroll_movespeed_a_002.webp",
+  "Pergaminho de Disparada": "site/img/itens/icon_item_usable_scroll_movespeed_a_001.webp",
+  "Pergaminho de Coragem Superior": "site/img/itens/icon_item_usable_scroll_attackspeed_a_002.webp",
+  "Pergaminho de Coragem": "site/img/itens/icon_item_usable_scroll_attackspeed_a_001.webp",
+  "Pergaminho de Bendição Superior": "site/img/itens/icon_item_usable_scroll_maxhpmpratio_a_002.webp",
+  "Pergaminho de Bendição": "site/img/itens/icon_item_usable_scroll_maxhpmpratio_a_001.webp",
+  "Fragmento de Poder Superior": "site/img/itens/icon_seal_stone_normal_lv4_01.webp",
+  "Fragmento de Poder": "site/img/itens/icon_seal_stone_normal_lv1_01.webp",
+  "Fragmento de Poder Abissal": "site/img/itens/icon_seal_stone_normal_lv5_01.webp",
+  "Baú de Mascote de Desenvolvimento": "site/img/itens/icon_item_box_bm_vehicle_001.webp",
+  "Baú de Visual (10x)": "site/img/itens/icon_item_skin_package_all_a_001.webp",
+  "Pedra de Aprimoramento": "site/img/itens/icon_enchant_bless_stone_003.webp",
+  "Códice da Alma: Redefinição": "site/img/itens/icon_item_currency_soulbind_retry_a_002.webp",
+  "Pedra da Fenda do Piso Intermediário do Abismo": "site/img/itens/icon_item_currency_abyssticket_a_c_004.webp",
+  "Pedra da Fenda do Piso Inferior do Abismo": "site/img/itens/icon_item_currency_abyssticket_a_c_002.webp",
+  "Pedra da Fenda do Piso Exterior do Abismo": "site/img/itens/icon_item_currency_abyssticket_a_c_003.webp",
+  "Baú de Seleção de Bilhete de Recarga de Uso de Conteúdo": "site/img/itens/icon_currency_box_normal_legend_01.webp",
+  "Baú de Seleção de Bilhete de Recarga de Expedição e Transcendência": "site/img/itens/icon_currency_box_normal_rare_01.webp",
+  "Energia de Od": "site/img/itens/icon_item_odenergy_a_001.webp",
+  "Energia de Od Pequeno": "site/img/itens/icon_item_odenergy_a_002.webp",
+  "Cristal Misterioso": "site/img/itens/icon_item_arcana_creatematerial_a_s_01.webp",
+  "Pogus Grelhado do Perito": "site/img/itens/icon_item_usable_food_craft_a_c_001.webp",
+  "Od Radiante": "site/img/itens/icon_item_gather_od_a_u_001.webp",
+  "Pedra de Mana Intermediária": "site/img/itens/icon_item_usable_enchant_magicstone_a_c_002.webp",
+  "Pedra Vital Intermediária": "site/img/itens/icon_item_usable_enchant_soulstone_a_c_002.webp"
+ }
+}
