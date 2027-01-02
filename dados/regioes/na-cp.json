@@ -49,6 +49,16 @@
    "personagens_45": 23307,
    "com_cp": 20494,
    "fila_restante": 2806
+  },
+  {
+   "data": "2027-01-02",
+   "novos": 4596,
+   "cp_lidos": 5456,
+   "pedidos": 5528,
+   "minutos": 160.0,
+   "personagens_45": 27903,
+   "com_cp": 25944,
+   "fila_restante": 1953
   }
  ]
 }
