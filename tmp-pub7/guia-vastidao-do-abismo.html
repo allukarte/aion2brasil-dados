@@ -1,0 +1,329 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+
+<style>
+/* ===== GUIA DA VASTIDAO DO ABISMO - AION 2 BRASIL (30/12/2026) ===== */
+.a2va {
+  --bg: #05070b; --panel: #0d1117; --line: #222b38;
+  --cyan: #00f2ff; --blue: #4d9bff; --purple: #b46cff; --gold: #ffc23d; --red: #ff4d6d; --green: #39e58c; --orange: #ff9d2e;
+  --txt: #e6edf3; --dim: #9aa6b2;
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at top, rgba(77,155,255,.16), transparent 50%), radial-gradient(ellipse at bottom, rgba(57,229,140,.08), transparent 55%), linear-gradient(rgba(77,155,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(77,155,255,.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  color: var(--txt); font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 15px; line-height: 1.55;
+  border-radius: 14px; padding: 26px 16px 34px; box-sizing: border-box; overflow: hidden;
+}
+.a2va *, .a2va *::before, .a2va *::after { box-sizing: border-box; }
+.a2va .wrap { max-width: 1060px; margin: 0 auto; }
+.a2va h2, .a2va h3, .a2va .tt { font-family: 'Rajdhani', 'Segoe UI', sans-serif; letter-spacing: 1px; margin: 0; }
+.a2va p { margin: 0 0 10px; }
+.a2va a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+.a2va b { color: #fff; }
+.a2va .muted { color: var(--dim); font-size: 13px; }
+.a2va ul, .a2va ol { margin: 6px 0 0; padding-left: 20px; }
+.a2va li { margin: 4px 0; }
+.a2va *::first-letter { float: none !important; font-size: inherit !important; line-height: inherit !important; margin: 0 !important; padding: 0 !important; color: inherit !important; font-family: inherit !important; font-weight: inherit !important; background: none !important; }
+
+.a2va .hero { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(57,229,140,.45); min-height: 260px; display: flex; align-items: flex-end; background: #0b1018 center/cover no-repeat; }
+.a2va .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.15) 0%, rgba(5,7,11,.55) 45%, rgba(5,7,11,.95) 100%); }
+.a2va .hero .in { position: relative; padding: 18px 18px 16px; width: 100%; }
+.a2va .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--green); border: 1px solid rgba(57,229,140,.6); background: rgba(5,7,11,.6); border-radius: 999px; padding: 4px 12px; margin-bottom: 10px; }
+.a2va .hero h2 { font-size: 2.6rem; line-height: 1.02; text-transform: uppercase; color: #fff; text-shadow: 0 0 26px rgba(57,229,140,.5); letter-spacing: 3px; }
+.a2va .hero h2 span { color: var(--green); }
+.a2va .hero p { color: #c9d3dd; max-width: 720px; margin: 8px 0 0; }
+
+.a2va .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+.a2va .kv div { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
+.a2va .kv span { display: block; font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: 1px; }
+.a2va .kv b { font: 700 1.15rem 'Rajdhani', sans-serif; color: var(--gold); }
+
+.a2va .nav { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; margin: 16px -4px 0; padding: 8px 4px; background: rgba(5,7,11,.92); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.a2va .nav::-webkit-scrollbar { display: none; }
+.a2va .nav a { flex: 0 0 auto; font: 700 13px 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2va .nav a:hover { border-color: var(--green); color: var(--green); }
+
+.a2va .sec { margin-top: 26px; scroll-margin-top: 56px; }
+.a2va .sec > h3 { font-size: 1.6rem; text-transform: uppercase; color: #fff; margin-bottom: 4px; display: flex; align-items: center; gap: 10px; }
+.a2va .sec > h3::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(57,229,140,.6), transparent); }
+.a2va .sec > .muted { margin-bottom: 12px; }
+.a2va .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.a2va .card { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; min-width: 0; }
+.a2va .card .tt { font-size: 1.2rem; color: #fff; margin-bottom: 6px; }
+
+.a2va .boss { background: rgba(13,17,23,.94); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--blue)); border-radius: 14px; padding: 16px; }
+.a2va .boss .hd { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.a2va .boss .num { font: 700 1.9rem 'Rajdhani', sans-serif; color: var(--c, var(--blue)); line-height: 1; }
+.a2va .boss .nm { font: 700 1.45rem 'Rajdhani', sans-serif; text-transform: uppercase; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.a2va .boss .nm small { display: block; font: 600 12px 'Segoe UI', sans-serif; color: var(--dim); text-transform: none; letter-spacing: 0; }
+.a2va .lvl { margin-left: auto; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 3px 10px; color: var(--c, var(--blue)); border: 1px solid var(--c, var(--blue)); }
+
+.a2va .mec { display: grid; gap: 8px; }
+.a2va .m { display: grid; grid-template-columns: 34px 1fr; gap: 10px; background: #0b1018; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.a2va .m .ic { font-size: 22px; line-height: 1.2; text-align: center; }
+.a2va .m .t { font-weight: 700; color: #fff; }
+.a2va .m .d { font-size: 14px; color: #cfd8e1; margin-top: 2px; }
+.a2va .m.kill { border-color: rgba(255,77,109,.55); background: linear-gradient(90deg, rgba(255,77,109,.10), #0b1018 60%); }
+.a2va .m.kill .t { color: var(--red); }
+.a2va .m .who { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
+.a2va .w-tk { color: #04140b; background: var(--gold); }
+.a2va .w-all { color: #04140b; background: var(--cyan); }
+.a2va .w-rg { color: #04140b; background: var(--purple); }
+.a2va .w-kill { color: #fff; background: var(--red); }
+
+.a2va .ph { margin: 14px 0 8px; font: 700 1.05rem 'Rajdhani', sans-serif; text-transform: uppercase; letter-spacing: 1px; color: var(--c, var(--blue)); }
+.a2va .note { margin-top: 10px; font-size: 14px; background: rgba(77,155,255,.08); border-left: 3px solid var(--blue); border-radius: 0 10px 10px 0; padding: 9px 12px; }
+.a2va .note.warn { background: rgba(255,157,46,.09); border-left-color: var(--orange); }
+.a2va .note.ok { background: rgba(57,229,140,.08); border-left-color: var(--green); }
+
+.a2va .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; counter-reset: f; }
+.a2va .flow div { position: relative; background: #0b1018; border: 1px solid rgba(57,229,140,.4); border-radius: 12px; padding: 26px 10px 10px; font-size: 13.5px; text-align: center; }
+.a2va .flow div::before { counter-increment: f; content: counter(f); position: absolute; top: 6px; left: 50%; transform: translateX(-50%); font: 700 13px 'Rajdhani', sans-serif; color: #04140b; background: var(--green); border-radius: 999px; width: 20px; height: 20px; line-height: 20px; }
+.a2va .flow b { display: block; color: var(--green); font-size: 14px; }
+
+.a2va .ck { display: grid; gap: 6px; }
+.a2va .ck label { display: flex; gap: 10px; align-items: flex-start; background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: 14px; }
+.a2va .ck input { margin-top: 4px; accent-color: #39e58c; flex: 0 0 auto; }
+.a2va .ck label.on { border-color: rgba(57,229,140,.5); color: var(--dim); }
+.a2va .ckb { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+.a2va .ckb button { font: 600 12px 'Segoe UI', sans-serif; color: var(--dim); background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+
+.a2va .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.a2va .links a { font-size: 13px; background: #0b1018; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.a2va .foot { margin-top: 26px; font-size: 12.5px; color: var(--dim); border-top: 1px solid var(--line); padding-top: 12px; }
+
+.a2va .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
+.a2va .fig { margin: 10px 0 4px; background: #0b1018; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.a2va .figs .fig { margin: 0; }
+.a2va .fig img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+.a2va .fig figcaption { font-size: 12.5px; color: var(--dim); padding: 7px 10px; line-height: 1.4; }
+.a2va .fig figcaption b { color: var(--gold); }
+
+.a2va .tbl { overflow-x: auto; margin-top: 4px; }
+.a2va table { width: 100%; border-collapse: collapse; font-size: 14px; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.a2va th, .a2va td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--txt); }
+.a2va th { font: 700 13px 'Rajdhani', sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--dim); }
+.a2va td:first-child { color: var(--dim); font-size: 13px; }
+.a2va td b { color: var(--gold); }
+.a2va tr:last-child td { border-bottom: 0; }
+
+.a2va .calc { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }
+.a2va .calc label { display: block; font-size: 13px; color: var(--dim); margin-bottom: 6px; }
+.a2va .calc select { width: 100%; font: 600 15px 'Segoe UI', sans-serif; color: var(--txt); background: #0b1018; border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
+.a2va .res { background: #0b1018; border: 1px solid rgba(57,229,140,.45); border-radius: 12px; padding: 12px 14px; }
+.a2va .res b.big { display: block; font: 700 1.7rem 'Rajdhani', sans-serif; color: var(--gold); line-height: 1.1; }
+.a2va .bar { height: 10px; border-radius: 999px; background: #1a2230; overflow: hidden; margin-top: 8px; }
+.a2va .bar i { display: block; height: 100%; background: linear-gradient(90deg, #39e58c, #ffc23d); width: 0; transition: width .3s; }
+.a2va .tbl2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.a2va .shop td:last-child, .a2va .shop th:last-child { text-align: right; white-space: nowrap; }
+.a2va .tag2 { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-radius: 999px; padding: 1px 8px; margin-left: 4px; color: #04140b; background: var(--green); vertical-align: middle; }
+@media (max-width: 760px) { .a2va .calc { grid-template-columns: 1fr; } }
+
+.a2va .coin { width: 18px; height: 18px; vertical-align: -4px; margin-right: 3px; }
+.a2va .shopg { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.a2va .it { position: relative; background: #0b1018; border: 1px solid var(--line); border-radius: 14px; padding: 10px; text-align: center; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.a2va .it img.ic { width: 88px; height: 88px; border-radius: 12px; margin: 0 auto; display: block; object-fit: cover; box-shadow: 0 4px 14px rgba(0,0,0,.45); }
+.a2va .it img.ic.tr { object-fit: contain; padding: 10px; background: radial-gradient(circle at 50% 40%, rgba(77,155,255,.28), rgba(13,17,23,.95) 70%), #101722; border: 1px solid #2a3546; }
+.a2va .it .nm { font: 700 14px 'Segoe UI', sans-serif; color: #fff; line-height: 1.25; }
+.a2va .it .lm { font-size: 12px; color: var(--dim); }
+.a2va .it .pr { font: 700 1.15rem 'Rajdhani', sans-serif; color: var(--gold); }
+.a2va .it .tot { font-size: 12px; color: var(--dim); border-top: 1px solid var(--line); padding-top: 6px; margin-top: auto; }
+.a2va .it .tot b { color: var(--green); }
+.a2va .it.top { border-color: rgba(57,229,140,.6); box-shadow: 0 0 0 1px rgba(57,229,140,.25) inset; }
+.a2va .it.top::before { content: "Prioridade"; position: absolute; top: 8px; left: 8px; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #04140b; background: var(--green); border-radius: 999px; padding: 1px 7px; }
+.a2va .totbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; background: rgba(57,229,140,.08); border: 1px solid rgba(57,229,140,.4); border-radius: 12px; padding: 10px 14px; }
+.a2va .totbar b { font: 700 1.3rem 'Rajdhani', sans-serif; color: var(--gold); }
+.a2va .sets { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.a2va .set { background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.a2va .set .tt { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.a2va .set .tt small { font: 700 1.05rem 'Rajdhani', sans-serif; color: var(--gold); }
+.a2va .pcs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+.a2va .pc { text-align: center; font-size: 12px; color: var(--dim); }
+.a2va .pc img.pi { width: 100%; max-width: 92px; aspect-ratio: 1; border-radius: 10px; display: block; margin: 0 auto 4px; object-fit: cover; }
+.a2va .pc b { display: block; color: #fff; font-size: 12.5px; }
+.a2va .orbe { display: flex; gap: 14px; align-items: center; margin-top: 12px; background: rgba(13,17,23,.92); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.a2va .orbe img.oi { width: 84px; height: 84px; border-radius: 12px; flex: 0 0 auto; }
+@media (max-width: 760px) { .a2va .sets { grid-template-columns: 1fr; } .a2va .shopg { grid-template-columns: repeat(2, 1fr); } .a2va .it img.ic { width: 72px; height: 72px; } }
+
+@media (max-width: 760px) {
+  .a2va { padding: 18px 10px 28px; }
+  .a2va .hero { min-height: 220px; }
+  .a2va .hero h2 { font-size: 1.9rem; letter-spacing: 2px; }
+  .a2va .flow { grid-template-columns: 1fr 1fr; }
+  .a2va .boss { padding: 14px 12px; }
+  .a2va .m { grid-template-columns: 26px 1fr; gap: 8px; padding: 9px 10px; }
+  .a2va .m .ic { font-size: 18px; }
+  .a2va .lvl { margin-left: 0; }
+  .a2va .figs { grid-template-columns: 1fr; }
+  .a2va th, .a2va td { padding: 7px 7px; font-size: 12.5px; }
+}
+</style>
+
+<div class="a2va" id="a2va">
+<div class="wrap">
+
+  <div class="hero" style="background-image:url('https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-arte.webp');background-position:center 70%">
+    <div class="in">
+      <div class="tag">Abismo · JvJ solo · desde 30/12</div>
+      <h2>Vastidão <span>do Abismo</span></h2>
+      <p>O battle royale do Aion 2: cerca de 100 jogadores, cada um por si, e vence quem sobrevive mais. Aqui você encontra o passo a passo da partida, os horários, quanto cada colocação paga, o limite da semana e o que vale comprar na loja.</p>
+    </div>
+  </div>
+
+  <div class="kv">
+    <div><span>Entrada</span><b>Nível 45</b> <small class="muted">e item 1.000</small></div>
+    <div><span>Jogadores</span><b>~100</b> <small class="muted">solo</small></div>
+    <div><span>Partidas (Brasília)</span><b>11h10–13h40</b> <small class="muted">e 20h10–23h40</small></div>
+    <div><span>Intervalo</span><b>30 min</b></div>
+    <div><span>Limite semanal</span><b>15.000</b> <small class="muted">moedas, reinicia na quarta</small></div>
+  </div>
+
+  <nav class="nav" aria-label="Partes do guia">
+    <a href="#a2va-como">Como funciona</a>
+    <a href="#a2va-partida">Passo a passo</a>
+    <a href="#a2va-premios">Prêmios</a>
+    <a href="#a2va-semana">Sua semana</a>
+    <a href="#a2va-loja">Loja</a>
+    <a href="#a2va-visuais">Visuais</a>
+  </nav>
+
+  <div class="sec" id="a2va-como">
+    <h3>🌌 Como funciona</h3>
+    <div class="muted">Pelas notas oficiais de 30/12 e pela tela do jogo.</div>
+    <div class="grid">
+      <div class="card"><div class="tt">🚪 Entrar</div>
+        <ul><li>Abra o <b>Abismo</b> e escolha <b>Vastidão do Abismo</b>, abaixo dos três pisos de Reshanta.</li><li>Precisa de <b>nível 45</b> e <b>nível de item 1.000</b>.</li><li>A tela mostra quanto falta para o próximo evento. As partidas começam a cada 30 minutos, das <b>11h10 às 13h40</b> e das <b>20h10 às 23h40</b>, no horário de Brasília (conferido pela contagem do jogo em 30/12).</li></ul></div>
+      <div class="card"><div class="tt">⚔️ A partida</div>
+        <ul><li>Cerca de <b>100 jogadores</b>, todos contra todos, sem grupo.</li><li>A colocação é pelo <b>tempo que você sobrevive</b>: quem cai por último vence.</li><li>Pela descrição do jogo, ali <b>não dá para voar</b> e o poder que você acumulou <b>fica para trás</b>: a luta é com armas e relíquias antigas achadas nas ilhas flutuantes.</li></ul></div>
+      <div class="card"><div class="tt">🧭 Dentro da partida</div>
+        <p class="muted" style="margin-bottom:6px">Pela prévia oficial da Temporada 2 (11/12).</p>
+        <ul><li>Todo mundo começa no <b>nível 1</b> com os <b>mesmos atributos</b>: equipamento e Poder de Combate não contam.</li><li>Escolha as <b>skills e as Estigmas antes de entrar</b>.</li><li><b>Abra baús e derrote inimigos</b> para subir de nível; a cada nível você escolhe um <b>bônus</b>.</li><li>Use as <b>correntes de vento</b> para se mover e <b>fuja da zona de veneno</b>, que vai fechando.</li><li>O <b>chefe de elite da ilha central</b> dá equipamento que só vale lá dentro.</li></ul>
+        <div class="note warn">Se você já jogou, conta nos comentários o que funcionou: vamos completar com dicas de quem está jogando.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2va-partida">
+    <h3>🎮 Passo a passo da partida</h3>
+    <div class="muted">Pelas telas do jogo (servidor LatAm, 31/12) e por guias da versão coreana. O que veio só dos guias está marcado; pode ser diferente aqui.</div>
+
+    <div class="flow">
+      <div><b>Espera</b>Arena com contagem. Dá para testar as skills nos espantalhos.</div>
+      <div><b>Efeito especial</b>Antes de cair, aperte <b style="display:inline;color:#fff">G</b> e escolha 1 de 3 bônus.</div>
+      <div><b>Queda</b>Você desce do alto e plana até uma das ilhas.</div>
+      <div><b>Fases</b>Equipe-se, suba de nível e fuja do veneno até o fim.</div>
+    </div>
+
+    <div class="figs">
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-espera.webp" alt="Arena de espera da Vastidão do Abismo cheia de jogadores" loading="lazy" /><figcaption><b>Espera:</b> a arena do começo, com a contagem "Preparando" no canto. Quando zera, o jogo redistribui os participantes.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-efeito.webp" alt="Janela Selecionar Efeito com três opções de bônus" loading="lazy" /><figcaption><b>Selecionar Efeito:</b> Ctrl+1, Ctrl+2 ou Ctrl+3 escolhem; Ctrl+R sorteia as três de novo. A escolha vale na hora, sem confirmação.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-queda.webp" alt="Vista de cima das ilhas flutuantes durante a queda" loading="lazy" /><figcaption><b>Queda:</b> a barra em arco mostra a altura. A energia de voo é curta: mire numa ilha logo abaixo ou pouco à frente.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-mapa.webp" alt="Mapa da Vastidão do Abismo com as ilhas" loading="lazy" /><figcaption><b>Mapa:</b> as ilhas ligadas por pontes. Abra antes da queda para escolher onde pousar.</figcaption></figure>
+    </div>
+
+    <div class="ph" style="--c:var(--cyan)">🧭 As 3 fases</div>
+    <div class="muted">Textos do painel e do chat do jogo, numa partida do Myrae no servidor LatAm (01/01/2027).</div>
+    <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-fases.webp" alt="Painel da Vastidão do Abismo nas Fases 1, 2 e 3" loading="lazy" style="aspect-ratio:auto;object-fit:contain" /><figcaption><b>Painel da fase:</b> embaixo do mapa ficam a fase, o tempo que falta (em vermelho), quantos jogadores ainda estão vivos e quantos você derrotou. Nesta partida foram 96 no começo; o Myrae chegou à Fase 3 entre os 6 últimos, com 4 abates.</figcaption></figure>
+    <div class="tbl"><table>
+      <tr><th style="white-space:nowrap;width:1%">Fase</th><th>O que o jogo diz</th><th>O que fazer</th></tr>
+      <tr><td><b>1</b></td><td>"Aproxime-se do equipamento e pressione 'F' para equipá-lo. Evolua abrindo baús, coletando orbes e derrotando inimigos."</td><td>Pegue equipamento e suba de nível no piso inferior, onde todo mundo pousa.</td></tr>
+      <tr><td><b>2</b></td><td>"Use o Vento Ascendente para ir ao piso intermediário. Logo a toxina vai tomar o piso inferior."</td><td>O chat avisa antes: "O terreno do piso intermediário será criado em breve. Prepare-se para subir!". Procure o redemoinho no mapa (o Vento Ascendente) e suba.</td></tr>
+      <tr><td><b>3</b></td><td>"O piso inferior é perigoso. Sobreviva circulando entre as ilhas do piso intermediário."</td><td>O chat avisa: "Em breve, a toxina se espalhará pelo piso inferior. Saia dessa área!". Na toxina a tela fica vermelha e a vida cai rápido: não volte para baixo.</td></tr>
+    </table></div>
+    <div class="figs" style="margin-top:12px">
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-comparar.webp" alt="Comparação do Peitoral Sólido no chão com o equipado" loading="lazy" /><figcaption><b>Comparar:</b> passe perto de um item no chão e o jogo mostra ele ao lado do que você está usando. <b style="display:inline;color:#fff">F</b> pega.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-saque.webp" alt="Itens espalhados no chão depois de derrotar outro jogador" loading="lazy" /><figcaption><b>Saque:</b> quem é derrotado deixa tudo no chão: equipamento, poções e itens especiais. Vale correr para pegar antes dos outros.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-subida.webp" alt="Subindo para o piso intermediário na Fase 2" loading="lazy" /><figcaption><b>Subida:</b> na Fase 2 o piso intermediário aparece e o chat avisa que a toxina vem. Aqui também caiu a Bomba de Transformação em Cogumelo.</figcaption></figure>
+      <figure class="fig"><img src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/vastidao-toxina.webp" alt="Tela vermelha da toxina na Fase 3" loading="lazy" /><figcaption><b>Toxina:</b> na Fase 3 o piso inferior fica tóxico. A tela fica vermelha e a vida cai rápido.</figcaption></figure>
+    </div>
+
+    <div class="grid" style="margin-top:12px">
+      <div class="card"><div class="tt">📈 Subir de nível</div>
+        <ul><li>A tela da Fase 1 diz: <b>evolua abrindo baús, coletando orbes e derrotando inimigos</b>.</li><li>As skills sobem junto com o seu nível. Enquanto você cai ou plana, a barra fica apagada: é normal.</li><li>A cada nível, um novo <b>efeito especial</b> (1 de 3). No começo vale pegar os de experiência, como o <b>Erudito</b> (+50% de EXP); depois, defesa, recarga ou dano.</li><li><span class="muted">Guias:</span> o nível da partida vai até <b>15</b> e zera na próxima.</li></ul></div>
+      <div class="card"><div class="tt">🎒 Equipamento e itens</div>
+        <ul><li>Chegue perto do equipamento e aperte <b>F</b> para equipar. Nada sai da partida com você.</li><li><b>Orbes</b> flutuantes dão um item e um pouco de EXP. <b>Caixas</b> demoram mais para abrir, mas dão itens melhores.</li><li>Tem poções e itens <b>Especiais</b>, como a Bomba de Transformação em Cogumelo (vista na partida do Myrae). <span class="muted">Guias:</span> você carrega um de cada tipo de consumível: cura, bombas, poção de invisibilidade, de invencibilidade e outras.</li></ul></div>
+      <div class="card"><div class="tt">🗺️ Andares e veneno</div>
+        <ul><li>Não dá para voar, só planar.</li><li>Na partida: começa no <b>piso inferior</b>; na Fase 2 aparece o <b>piso intermediário</b>, e você sobe pelo <b>Vento Ascendente</b>; na Fase 3 a <b>toxina</b> toma o piso inferior.</li><li><span class="muted">Guias:</span> em cima ainda há uma arena pequena para a luta final.</li><li>Os <b>monstros de elite</b> aparecem depois de um tempo e dão equipamento melhor, mas atraem outros jogadores.</li></ul></div>
+      <div class="card"><div class="tt">☠️ Se você morrer</div>
+        <ul><li>Não tem como voltar: a partida acaba para você e o que você carregava cai no chão.</li><li>As moedas saem mesmo assim, pela sua colocação (tabela abaixo).</li><li>Dá para entrar de novo na próxima partida, 30 minutos depois.</li></ul></div>
+    </div>
+
+    <div class="ph" style="--c:var(--green)">💡 Dicas para durar mais</div>
+    <div class="mec">
+      <div class="m"><div class="ic">🪂</div><div><div class="t">Pouse perto e longe da multidão</div><div class="d">Se a energia de voo acabar no ar, você cai e morre. Escolha uma ilha logo abaixo da rota e evite a que todo mundo está mirando.</div></div></div>
+      <div class="m"><div class="ic">📦</div><div><div class="t">Primeiro os baús, depois a briga</div><div class="d">No nível 1 todo mundo é fraco. Suba na montaria assim que pousar, abra baús e pegue orbes; lute só com alguns níveis e equipamento.</div></div></div>
+      <div class="m"><div class="ic">⌨️</div><div><div class="t">Configure as teclas antes</div><div class="d">Os três efeitos e o sorteio têm atalhos. Ajuste antes da primeira partida para não perder tempo na escolha.</div></div></div>
+      <div class="m"><div class="ic">🌪️</div><div><div class="t">Fique perto da subida</div><div class="d">Evite bordas estreitas quando o veneno vier: de lá não dá para subir. Espere perto da parte alta da ilha para pegar a corrente de vento.</div></div></div>
+      <div class="m"><div class="ic">🗺️</div><div><div class="t">As primeiras partidas são para aprender</div><div class="d">Use 2 ou 3 partidas para conhecer o mapa e onde ficam as colunas de vento. Até o último lugar paga 1.000 moedas.</div></div></div>
+    </div>
+    <div class="note warn">Os guias usados aqui descrevem a versão coreana e a de Taiwan, que já tiveram ajustes (veneno e baús). Se você notou algo diferente no nosso servidor, conta nos comentários que a gente corrige.</div>
+  </div>
+
+  <div class="sec" id="a2va-premios">
+    <h3>🏆 Prêmios por colocação</h3>
+    <div class="muted">As moedas são entregues no fim da partida, conforme a colocação. Valores da tela "Recompensas por Posição".</div>
+    <div class="tbl2"><div class="tbl"><table><tr><th>Colocação</th><th><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">Moedas do Andarilho</th></tr><tr><td>1º lugar</td><td><b>10.000</b></td></tr><tr><td>2º lugar</td><td><b>9.000</b></td></tr><tr><td>3º lugar</td><td><b>8.500</b></td></tr><tr><td>4º lugar</td><td><b>8.000</b></td></tr><tr><td>5º lugar</td><td><b>7.500</b></td></tr><tr><td>6º lugar</td><td><b>7.000</b></td></tr><tr><td>7º a 8º</td><td><b>6.500</b></td></tr><tr><td>9º a 10º</td><td><b>6.000</b></td></tr><tr><td>11º a 15º</td><td><b>5.500</b></td></tr></table></div><div class="tbl"><table><tr><th>Colocação</th><th><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">Moedas do Andarilho</th></tr><tr><td>16º a 20º</td><td><b>5.000</b></td></tr><tr><td>21º a 30º</td><td><b>4.500</b></td></tr><tr><td>31º a 40º</td><td><b>4.000</b></td></tr><tr><td>41º a 50º</td><td><b>3.500</b></td></tr><tr><td>51º a 60º</td><td><b>3.000</b></td></tr><tr><td>61º a 70º</td><td><b>2.500</b></td></tr><tr><td>71º a 80º</td><td><b>2.000</b></td></tr><tr><td>81º a 90º</td><td><b>1.500</b></td></tr><tr><td>91º a 100º</td><td><b>1.000</b></td></tr></table></div></div>
+    <div class="note">Mesmo o <b>último lugar paga 1.000 moedas</b>. Ficar entre os 30 primeiros já dá 4.500 ou mais.</div>
+  </div>
+
+  <div class="sec" id="a2va-semana">
+    <h3>🧮 Quantas partidas por semana</h3>
+    <div class="muted">O limite é de <b>15.000 Moedas do Andarilho por semana</b> (reinicia toda quarta). Escolha onde você costuma terminar.</div>
+    <div class="card">
+      <div class="calc">
+        <div><label for="a2va-pos">Sua colocação média</label><select id="a2va-pos"><option value="10000">1º lugar: 10.000 moedas</option><option value="9000">2º lugar: 9.000 moedas</option><option value="8500">3º lugar: 8.500 moedas</option><option value="8000">4º lugar: 8.000 moedas</option><option value="7500">5º lugar: 7.500 moedas</option><option value="7000">6º lugar: 7.000 moedas</option><option value="6500">7º a 8º: 6.500 moedas</option><option value="6000">9º a 10º: 6.000 moedas</option><option value="5500">11º a 15º: 5.500 moedas</option><option value="5000">16º a 20º: 5.000 moedas</option><option value="4500" selected>21º a 30º: 4.500 moedas</option><option value="4000">31º a 40º: 4.000 moedas</option><option value="3500">41º a 50º: 3.500 moedas</option><option value="3000">51º a 60º: 3.000 moedas</option><option value="2500">61º a 70º: 2.500 moedas</option><option value="2000">71º a 80º: 2.000 moedas</option><option value="1500">81º a 90º: 1.500 moedas</option><option value="1000">91º a 100º: 1.000 moedas</option></select>
+          <p class="muted" style="margin-top:8px">A conta só usa os números da tela do jogo: 15.000 dividido pelo prêmio da colocação.</p></div>
+        <div class="res"><span class="muted">Para chegar ao limite da semana</span><b class="big" id="a2va-n">4 partidas</b><span id="a2va-txt" class="muted"></span><div class="bar"><i id="a2va-bar"></i></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="a2va-loja">
+    <h3>🛒 Loja de Troca: aba Vastidão</h3>
+    <div class="muted">Abismo › Loja de Troca › Vastidão. Tudo vinculado. "Tudo" é o custo para comprar o limite inteiro do item; as marcadas como prioridade são a nossa sugestão.</div>
+    <div class="shopg"><div class="it top"><img class="ic" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/estilhaco-estigma.webp" alt="Estilhaço de Estigma" loading="lazy" width="88" height="88"><div class="nm">Estilhaço de Estigma</div><div class="lm">20 por personagem</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">350</div><div class="tot">Tudo: <b>7.000</b></div></div><div class="it top"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cristal-da-alma-of.webp" alt="Cristal da Alma" loading="lazy" width="88" height="88"><div class="nm">Cristal da Alma</div><div class="lm">1 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">1.000</div><div class="tot">Tudo: <b>1.000</b></div></div><div class="it top"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_gather_od_a_u_001.webp" alt="Od Radiante" loading="lazy" width="88" height="88"><div class="nm">Od Radiante</div><div class="lm">1 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">1.000</div><div class="tot">Tudo: <b>1.000</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/pontos-do-abismo-of.webp" alt="Pontos do Abismo" loading="lazy" width="88" height="88"><div class="nm">Pontos do Abismo</div><div class="lm">1 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">1.400</div><div class="tot">Tudo: <b>1.400</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_gather_od_l_lv2_02a.webp" alt="Od" loading="lazy" width="88" height="88"><div class="nm">Od</div><div class="lm">125 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">10</div><div class="tot">Tudo: <b>1.250</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_gather_od_l_lv4_02a.webp" alt="Od Fino" loading="lazy" width="88" height="88"><div class="nm">Od Fino</div><div class="lm">25 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">30</div><div class="tot">Tudo: <b>750</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_gather_od_l_lv4_04a.webp" alt="Od Puro" loading="lazy" width="88" height="88"><div class="nm">Od Puro</div><div class="lm">5 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">90</div><div class="tot">Tudo: <b>450</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_usable_enchant_magicstone_a_c_002.webp" alt="Pedra de Mana Intermediária" loading="lazy" width="88" height="88"><div class="nm">Pedra de Mana Intermediária</div><div class="lm">20 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">50</div><div class="tot">Tudo: <b>1.000</b></div></div><div class="it"><img class="ic tr" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/itens/icon_item_usable_enchant_soulstone_a_c_002.webp" alt="Pedra Vital Intermediária" loading="lazy" width="88" height="88"><div class="nm">Pedra Vital Intermediária</div><div class="lm">20 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">50</div><div class="tot">Tudo: <b>1.000</b></div></div><div class="it"><img class="ic" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/bilhete-conclusao.webp" alt="Bilhete de Conclusão Imediata: Rito de Ascensão" loading="lazy" width="88" height="88"><div class="nm">Bilhete de Conclusão Imediata: Rito de Ascensão</div><div class="lm">3 por semana</div><div class="pr"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">50</div><div class="tot">Tudo: <b>150</b></div></div></div><div class="totbar"><span>Comprar tudo até o limite</span><b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">15.000</b></div>
+    <div class="note ok"><b>Repare:</b> comprar todos os itens úteis até o limite custa <b>exatamente 15.000 moedas</b>, o mesmo valor do limite da semana. Quem bate o limite toda semana leva tudo.</div>
+    <div class="note"><b>Se não der para pegar tudo</b> (sugestão nossa): comece pelos <b>20 Estilhaços de Estigma</b> (7.000 moedas). Pelas notas, o limite deles sobe 20 por semana até 60, a partir de 13/01, e eles são a forma mais direta de evoluir as Estigmas. Depois, Od Radiante e Cristal da Alma (1.000 cada) e os Pontos do Abismo (1.400).</div>
+    <div class="note warn">O Estilhaço de Estigma conta <b>por personagem</b>; os outros itens contam <b>por servidor</b>, por semana.</div>
+  </div>
+
+  <div class="sec" id="a2va-visuais">
+    <h3>👗 Visuais</h3>
+    <div class="muted">Também na aba Vastidão, um de cada por servidor. Dois conjuntos de 7 peças com os mesmos preços: <b>Chamas Carmesim Imortais</b> (vermelho) e <b>Canção do Céu</b> (branco).</div>
+    <div class="sets"><div class="set"><div class="tt"><span class="tt" style="font-size:1.15rem;color:#fff">Chamas Carmesim Imortais</span><small><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">99.300</small></div><div class="muted">Vermelho e dourado, 7 peças</div><div class="pcs"><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-peito.webp" alt="Chamas Carmesim Imortais: Peitoral" loading="lazy" width="92" height="92"><b>Peitoral</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">21.600</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-grevas.webp" alt="Chamas Carmesim Imortais: Grevas" loading="lazy" width="92" height="92"><b>Grevas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">16.000</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-elmo.webp" alt="Chamas Carmesim Imortais: Elmo" loading="lazy" width="92" height="92"><b>Elmo</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-espaldar.webp" alt="Chamas Carmesim Imortais: Espaldar" loading="lazy" width="92" height="92"><b>Espaldar</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-botas.webp" alt="Chamas Carmesim Imortais: Botas" loading="lazy" width="92" height="92"><b>Botas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-luvas.webp" alt="Chamas Carmesim Imortais: Luvas" loading="lazy" width="92" height="92"><b>Luvas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">10.600</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/chamas-capa.webp" alt="Chamas Carmesim Imortais: Capa" loading="lazy" width="92" height="92"><b>Capa</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">10.600</div></div></div><div class="set"><div class="tt"><span class="tt" style="font-size:1.15rem;color:#fff">Canção do Céu</span><small><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">99.300</small></div><div class="muted">Branco e prata, 7 peças</div><div class="pcs"><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-peito.webp" alt="Canção do Céu: Peitoral" loading="lazy" width="92" height="92"><b>Peitoral</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">21.600</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-grevas.webp" alt="Canção do Céu: Grevas" loading="lazy" width="92" height="92"><b>Grevas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">16.000</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-elmo.webp" alt="Canção do Céu: Elmo" loading="lazy" width="92" height="92"><b>Elmo</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-espaldar.webp" alt="Canção do Céu: Espaldar" loading="lazy" width="92" height="92"><b>Espaldar</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-botas.webp" alt="Canção do Céu: Botas" loading="lazy" width="92" height="92"><b>Botas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">13.500</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-luvas.webp" alt="Canção do Céu: Luvas" loading="lazy" width="92" height="92"><b>Luvas</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">10.600</div><div class="pc"><img class="pi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/cancao-capa.webp" alt="Canção do Céu: Capa" loading="lazy" width="92" height="92"><b>Capa</b><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">10.600</div></div></div></div><div class="orbe"><img class="oi" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/eco-primordial.webp" alt="Eco Primordial" loading="lazy" width="84" height="84"><div><div class="tt" style="font-size:1.15rem;color:#fff">Eco Primordial <span class="muted" style="font-size:13px">(Visual: Orbe)</span></div><div class="pr" style="font:700 1.15rem Rajdhani,sans-serif;color:#ffc23d"><img loading="lazy" class="coin" src="https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/img/abismo/loja/moeda-andarilho-of.webp" alt="" width="18" height="18">25.000</div><div class="muted">Com o limite de 15.000 por semana, um conjunto completo leva cerca de 7 semanas de limite cheio, e só se você não comprar mais nada na loja.</div></div></div>
+  </div>
+
+  <div class="sec">
+    <h3>🎖️ Conquistas e título</h3>
+    <p>As notas trazem conquistas novas da Vastidão, e uma delas dá um <b>título exclusivo</b>. Quando aparecerem no jogo, entram no <a href="https://www.aion2brasil.com.br/2026/10/titulos.html">Guia de Títulos</a>.</p>
+    <div class="links">
+      <a href="https://www.aion2brasil.com.br/2026/10/noticias-e-mais.html">Notas de 30/12 na Central de Notícias</a>
+      <a href="https://www.aion2brasil.com.br/2026/10/skills-e-stigma.html">Skills e Estigmas</a>
+      <a href="https://www.aion2brasil.com.br/2026/12/aion-2-temporada-2-guia-completo-de.html">Tudo da Temporada 2</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    Fontes: notas oficiais da NC de 30/12/2026, prévia oficial da Temporada 2 (11/12/2026) e telas do jogo (servidor LatAm) em 30 e 31/12. Passo a passo: também os guias da comunidade Metaroad, U4N e EndgameTools (versões da Coreia e de Taiwan). Arte do topo, telas da partida e ícones dos itens: telas do jogo capturadas por Myrae (Paulo), Aion 2 Brasil. Os valores podem mudar nas próximas atualizações: o jogo é sempre a referência.<br>
+    Aion 2 Brasil · <a href="https://www.aion2brasil.com.br/">aion2brasil.com.br</a>
+  </div>
+
+</div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('a2va'); if (!root) return;
+  var KEY = 'a2va-pos', sel = document.getElementById('a2va-pos'), LIM = 15000;
+  try { var v = localStorage.getItem(KEY); if (v) sel.value = v; } catch (e) {}
+  function fmt(x) { return String(x).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function calc() {
+    var p = +sel.value || 1000, n = Math.ceil(LIM / p);
+    document.getElementById('a2va-n').textContent = n + (n === 1 ? ' partida' : ' partidas');
+    document.getElementById('a2va-txt').textContent = fmt(p) + ' por partida \u00D7 ' + n + ' = ' + fmt(Math.min(p * n, LIM)) + ' (o que passar de 15.000 n\u00E3o conta)';
+    document.getElementById('a2va-bar').style.width = Math.min(100, p / LIM * 100) + '%';
+    try { localStorage.setItem(KEY, sel.value); } catch (e) {}
+  }
+  sel.addEventListener('change', calc); calc();
+  Array.prototype.forEach.call(root.querySelectorAll('.nav a'), function (a) {
+    a.addEventListener('click', function (e) { var t = root.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  });
+})();
+</script>
