@@ -1,0 +1,426 @@
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&amp;display=swap" rel="stylesheet" />
+<style>
+/* ===== BANCO DE DADOS - AION 2 BRASIL (prefixo .a2bi) ===== */
+.a2bi{--bg:#05070b;--pn:#0d1117;--p2:#0b1018;--line:#222b38;--txt:#e6edf3;--dim:#9aa6b2;--acc:#00f2ff;--gold:#ffc23d;--grn:#39e58c;--red:#ff4d6d;
+  background:radial-gradient(ellipse at top,rgba(0,242,255,.08),transparent 55%),var(--bg);color:var(--txt);font-family:'Segoe UI',Tahoma,sans-serif;font-size:15px;line-height:1.5;border-radius:14px;padding:16px;max-width:1100px;margin:0 auto;overflow:hidden}
+.a2bi *,.a2bi *::before,.a2bi *::after{box-sizing:border-box}
+.a2bi *::first-letter{float:none!important;font-size:inherit!important;line-height:inherit!important;margin:0!important;padding:0!important}
+.a2bi h2,.a2bi h3{font-family:'Rajdhani','Segoe UI',sans-serif;letter-spacing:1px;margin:0;text-transform:uppercase}
+.a2bi .hero{text-align:center;margin-bottom:14px}
+.a2bi .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.a2bi .hero h2{font-size:2.2rem;line-height:1.05;color:#fff}.a2bi .hero h2 span{color:var(--acc)}
+.a2bi .hero p{color:var(--dim);max-width:700px;margin:8px auto 0}
+.a2bi .box{background:var(--pn);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:12px;min-width:0}
+.a2bi .box h3{font-size:1.15rem;color:#fff;margin-bottom:8px}
+.a2bi .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.a2bi .tabs button,.a2bi .bt{font:700 14px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--dim);cursor:pointer}
+.a2bi .tabs button.on{color:#fff;border-color:var(--acc);background:rgba(0,242,255,.12)}
+.a2bi .bt:hover{color:#fff;border-color:var(--acc)}
+.a2bi .flt{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:8px}
+.a2bi .flt.f2{grid-template-columns:2fr minmax(0,1fr)}.a2bi .flt.f3{grid-template-columns:2fr minmax(0,1fr) minmax(0,1fr)}
+.a2bi input[type=text],.a2bi select{width:100%;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font:14px 'Segoe UI',sans-serif}
+.a2bi .cnt{color:var(--dim);font-size:13px;margin:10px 2px 6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.a2bi .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.a2bi .it{display:flex;gap:10px;align-items:center;background:var(--p2);border:1px solid var(--line);border-left:3px solid var(--g,#9aa6b2);border-radius:12px;padding:8px;cursor:pointer;text-align:left;color:var(--txt);font:inherit;min-width:0;width:100%}
+.a2bi .it:hover{border-color:var(--g)}
+.a2bi .ic{width:48px;height:48px;flex:0 0 48px;border-radius:9px;background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--g) 35%,#111),#0b0f16 75%);border:1px solid var(--g);display:block}
+.a2bi .it b{display:block;font-size:13.5px;line-height:1.25;color:var(--g);overflow-wrap:anywhere}
+.a2bi .it small{display:block;font-size:12px;color:var(--dim);line-height:1.3}
+.a2bi .desc{font-size:14px;line-height:1.55}.a2bi .desc b{color:#fff}
+.a2bi .more{display:block;margin:12px auto 0}
+.a2bi .muted{color:var(--dim);font-size:13px}
+.a2bi .foot{color:var(--dim);font-size:12px;text-align:center;margin-top:16px;line-height:1.5}
+.a2bi .dlg{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:9999;display:flex;align-items:center;justify-content:center;padding:12px}
+.a2bi .dlg[hidden]{display:none}
+.a2bi .dc{background:var(--pn);border:1px solid var(--g,var(--line));border-radius:16px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:14px;position:relative}
+.a2bi .x{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--p2);color:#fff;font-size:18px;cursor:pointer}
+.a2bi .dh{display:flex;gap:12px;align-items:center;padding-right:36px}
+.a2bi .dh .ic{width:72px;height:72px;flex-basis:72px}
+.a2bi .dh h3{font-size:1.3rem;color:var(--g);text-transform:none;letter-spacing:.3px}
+.a2bi .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.a2bi .chip{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--dim)}
+.a2bi .sec{font:700 13px 'Rajdhani',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--acc);margin:14px 0 6px}
+.a2bi table{width:100%;border-collapse:collapse;font-size:13.5px}
+.a2bi td,.a2bi th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;color:var(--txt);background:transparent}
+.a2bi th{color:var(--dim);font-weight:600;font-size:12px}
+.a2bi td.n{text-align:right;white-space:nowrap}.a2bi th.n{text-align:right}
+.a2bi .up{color:var(--grn)}.a2bi .dn{color:var(--red)}
+.a2bi .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.a2bi .cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a2bi .slot{min-height:64px;border:1px dashed var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--dim);font-size:13px;padding:6px;text-align:center}
+.a2bi .set{background:var(--p2);border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:8px}
+.a2bi .set>b{color:var(--gold);font-family:'Rajdhani',sans-serif;font-size:1.2rem;letter-spacing:1px;text-transform:uppercase}
+.a2bi .cartas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}
+.a2bi .carta{display:flex;flex-direction:column;align-items:center;gap:5px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 4px;color:var(--txt);font:inherit;cursor:pointer;min-width:0}
+.a2bi .carta:hover{border-color:var(--gold)}
+.a2bi .carta img{width:100%;max-width:120px;aspect-ratio:1/1;object-fit:contain;border-radius:8px}
+.a2bi .carta span{font-size:12.5px;text-align:center;line-height:1.2;overflow-wrap:anywhere}
+.a2bi .graus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.a2bi .gc{display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--bg);border:2px solid var(--g);border-radius:12px;padding:6px 3px;color:var(--txt);font:inherit;cursor:pointer;min-width:0;box-shadow:0 0 12px color-mix(in srgb,var(--g) 35%,transparent)}
+.a2bi .gc img{width:100%;max-width:90px;aspect-ratio:1/1;object-fit:contain}
+.a2bi .gc b{font-size:12.5px;color:var(--g)}.a2bi .gc small{font-size:11px;color:var(--dim);text-align:center}
+.a2bi .carta small{display:flex;gap:3px}.a2bi .carta small i{width:8px;height:8px;border-radius:50%;display:block}
+.a2bi .ok{color:var(--grn);font-size:13px}
+.a2bi .cls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.a2bi .cls button{font:700 13px 'Rajdhani',sans-serif;letter-spacing:.5px;text-transform:uppercase;padding:8px 4px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--dim);cursor:pointer}
+.a2bi .cls button.on{color:#fff;border-color:var(--acc);background:rgba(0,242,255,.12)}
+.a2bi .mat{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.a2bi .mat img{width:34px;height:34px;border-radius:7px;background:#0b0f16;border:1px solid var(--line)}
+@media (max-width:700px){.a2bi .cartas{grid-template-columns:repeat(3,minmax(0,1fr))}.a2bi .flt.f2,.a2bi .flt.f3{grid-template-columns:1fr 1fr}.a2bi .cls{grid-template-columns:repeat(2,minmax(0,1fr))}.a2bi{padding:12px}.a2bi .hero h2{font-size:1.7rem}.a2bi .flt{grid-template-columns:1fr 1fr}.a2bi .flt .q{grid-column:1/-1}.a2bi .grid{grid-template-columns:1fr}}
+</style>
+<div class="a2bi" id="a2bi">
+  <div class="hero">
+    <div class="tag">Banco de dados</div>
+    <h2>Banco de dados do <span>Aion 2</span></h2>
+    <p>Equipamentos, Arcanas, habilidades, pets, criação e consumíveis num lugar só. Só dados do Global.</p>
+    <p id="a2bi-sub" class="muted">Carregando as peças…</p>
+  </div>
+  <div class="tabs" role="tablist">
+    <button type="button" class="on" data-t="lista">🛡️ Equipamentos</button>
+    <button type="button" data-t="cmp">⚖️ Comparar</button>
+    <button type="button" data-t="arc">🃏 Arcanas</button>
+    <button type="button" data-t="hab">✨ Habilidades</button>
+    <button type="button" data-t="pet">🐾 Pets</button>
+    <button type="button" data-t="cri">🔨 Criação</button>
+    <button type="button" data-t="con">🧪 Consumíveis</button>
+  </div>
+  <div id="a2bi-lista" class="box">
+    <div class="flt">
+      <input type="text" class="q" id="a2bi-q" placeholder="Nome da peça (ex.: Ludra, Lorde Dragão)" aria-label="Buscar pelo nome" />
+      <select id="a2bi-pos" aria-label="Posição"></select>
+      <select id="a2bi-gr" aria-label="Grau"></select>
+      <select id="a2bi-cl" aria-label="Classe"></select>
+      <select id="a2bi-or" aria-label="Ordenar"></select>
+    </div>
+    <div class="cnt"><span id="a2bi-n"></span><span id="a2bi-o2"></span></div>
+    <div class="grid" id="a2bi-g"></div>
+    <button type="button" class="bt more" id="a2bi-more" hidden>Mostrar mais</button>
+  </div>
+  <div id="a2bi-cmp" class="box" hidden>
+    <h3>Comparar 2 peças</h3>
+    <p class="muted">Escolha duas peças. A diferença compara os atributos de cada uma, sem aprimoramento e no aprimoramento máximo.</p>
+    <div class="cmp"><div class="slot" id="a2bi-ca">Peça A: abra uma peça na busca e toque em “Comparar”</div><div class="slot" id="a2bi-cb">Peça B</div></div>
+    <div id="a2bi-cr"></div>
+  </div>
+  <div id="a2bi-arc" class="box" hidden>
+    <h3>Conjuntos das Arcanas</h3>
+    <p class="muted">No Aion 2, só as Arcanas têm bônus de conjunto: armas, armaduras e acessórios não têm. Aqui estão os conjuntos vistos nos personagens.</p>
+    <div id="a2bi-sets"></div>
+  </div>
+  <div id="a2bi-hab" class="box" hidden>
+    <div class="cls" id="a2bi-hc"></div>
+    <div class="flt f2" style="margin-top:8px"><input type="text" class="q" id="a2bi-hq" placeholder="Nome da habilidade" aria-label="Buscar habilidade" /><select id="a2bi-ht" aria-label="Tipo"><option value="">Todos os tipos</option><option value="a">Ativas</option><option value="p">Passivas</option><option value="e">Estigmas</option></select></div>
+    <div class="cnt"><span id="a2bi-hn">Carregando…</span><a href="https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html" style="color:var(--acc)">Montar build com estas habilidades ›</a></div>
+    <div class="grid" id="a2bi-hg"></div>
+  </div>
+  <div id="a2bi-pet" class="box" hidden>
+    <div class="flt f3"><input type="text" class="q" id="a2bi-pq" placeholder="Nome do pet ou do monstro" aria-label="Buscar pet" /><select id="a2bi-pt" aria-label="Tipo"></select><select id="a2bi-pf" aria-label="Onde"><option value="">Todos os lugares</option><option>Elyos</option><option>Asmodianos</option><option>Abismo Inferior</option></select></div>
+    <div class="cnt"><span id="a2bi-pn">Carregando…</span><a href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas.html" style="color:var(--acc)">Ver as rotas no Mapa ›</a></div>
+    <div class="grid" id="a2bi-pg"></div>
+  </div>
+  <div id="a2bi-cri" class="box" hidden>
+    <div class="flt f3"><input type="text" class="q" id="a2bi-cq" placeholder="Item ou material (ex.: Lorde Dragão, Mente da Fúria)" aria-label="Buscar receita" /><select id="a2bi-cc" aria-label="Profissão"></select><select id="a2bi-cf" aria-label="Facção"><option value="">As duas facções</option><option value="1">Elyos</option><option value="2">Asmodianos</option></select></div>
+    <div class="cnt"><span id="a2bi-cn">Carregando…</span><a href="https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html" style="color:var(--acc)">Calcular o custo na Calculadora ›</a></div>
+    <div class="grid" id="a2bi-cg"></div>
+    <button type="button" class="bt more" id="a2bi-cmore" hidden>Mostrar mais</button>
+  </div>
+  <div id="a2bi-con" class="box" hidden>
+    <div class="flt f2"><input type="text" class="q" id="a2bi-kq" placeholder="Comida, poção ou pergaminho" aria-label="Buscar consumível" /><select id="a2bi-kc" aria-label="Tipo"><option value="">Todos</option><option>Culinária</option><option>Alquimia</option><option>Loja de Artigos</option><option>Coleta</option><option>Baús e eventos</option></select></div>
+    <div class="cnt"><span id="a2bi-kn">Carregando…</span><a href="https://www.aion2brasil.com.br/2026/10/profissoes.html" style="color:var(--acc)">Guia de Profissões ›</a></div>
+    <div class="grid" id="a2bi-kg"></div>
+    <p class="muted" id="a2bi-kx" style="margin-top:10px"></p>
+  </div>
+  <div class="foot" id="a2bi-foot">Equipamentos e Arcanas: vistos nas fichas oficiais de personagens dos servidores da América Latina do Global (aion2.plaync.com); uma peça que ninguém está usando ainda pode faltar. Habilidades: ficha oficial de cada classe, com descrições e especializações das páginas de Skills do Aion 2 Brasil. Pets: Guia de Pets e Mapa de Rotas do Aion 2 Brasil, este feito com dados do MetaRoad.gg. Criação: receitas do Global (MetaBot.gg). Consumíveis: Guia de Profissões, com valores conferidos no jogo. O jogo é sempre a referência.<br>Agradecimento ao <b>MetaRoad.gg</b>, que autorizou o uso dos seus dados e inspira parte deste trabalho.<br>Aion 2 Brasil · aion2brasil.com.br</div>
+  <div class="dlg" id="a2bi-dlg" hidden><div class="dc" id="a2bi-dc" role="dialog" aria-modal="true"></div></div>
+</div>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  var GR = { Common: ['Comum', '#9aa6b2', 1], Rare: ['Raro', '#39e58c', 2], Legend: ['\u00C9pico', '#4d9bff', 3], Unique: ['\u00DAnico', '#ffc23d', 4], Special: ['Especial', '#ff8a3d', 5], Epic: ['\u00C9pico', '#ff4d6d', 5] };
+  var POS = [['Armas', [['MainHand', 'Arma'], ['SubHand', 'M\u00E3o secund\u00E1ria']]], ['Armadura', [['Helmet', 'Elmo'], ['Shoulder', 'Ombros'], ['Torso', 'Peitoral'], ['Pants', 'Pernas'], ['Gloves', 'Luvas'], ['Boots', 'Botas'], ['Cape', 'Capa']]],
+    ['Acess\u00F3rios', [['Necklace', 'Colar'], ['Earring', 'Brinco'], ['Ring', 'Anel'], ['Bracelet', 'Bracelete'], ['Belt', 'Cinto'], ['Amulet', 'Amuleto'], ['Rune', 'Runa']]], ['Arcanas', [['Arcana', 'Arcana']]]];
+  var NP = {}; POS.forEach(function (g) { g[1].forEach(function (p) { NP[p[0]] = p[1]; }); });
+  var CL = ['Gladiador', 'Templ\u00E1rio', 'Assassino', 'Arqueiro', 'Mago', 'Espiritualista', 'Cl\u00E9rigo', 'Encantador'];
+  var CLN = { Mago: 'Feiticeiro' };
+  var D = null, L = [], VIS = 40, CA = null, CB = null;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function sem(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036F]/g, '').toLowerCase(); }
+  function pos(s) { return String(s || '').replace(/\d+$/, ''); }
+  function gr(g) { return GR[g] || [g || '', '#9aa6b2', 0]; }
+  function num(v) { var n = parseFloat(String(v).replace(',', '.')); return isNaN(n) ? 0 : n; }
+  function fmt(n) { return (Math.round(n * 10) / 10).toLocaleString('pt-BR'); }
+  function img(it, cls) { return '<img class="' + (cls || 'ic') + '" src="' + esc(D.icone + it.i) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'; }
+  function cls(it) { return it.cls && it.cls.length ? it.cls.map(function (c) { return CLN[c] || c; }).join(', ') : 'Todas as classes'; }
+  function opt(sel, arr) { $(sel).innerHTML = arr.map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join(''); }
+  function montaFiltros() {
+    $('a2bi-pos').innerHTML = '<option value="">Todas as posi\u00E7\u00F5es</option>' + POS.map(function (g) { return '<optgroup label="' + g[0] + '">' + g[1].map(function (p) { return '<option value="' + p[0] + '">' + p[1] + '</option>'; }).join('') + '</optgroup>'; }).join('');
+    opt('a2bi-gr', [['', 'Todos os graus']].concat(['Unique', 'Legend', 'Rare', 'Common', 'Special'].map(function (g) { return [g, gr(g)[0]]; })));
+    opt('a2bi-cl', [['', 'Todas as classes']].concat(CL.map(function (c) { return [c, CLN[c] || c]; })));
+    opt('a2bi-or', [['uso', 'Mais usadas'], ['lv', 'Maior n\u00EDvel de item'], ['nome', 'Nome (A a Z)']]);
+  }
+  function filtra() {
+    var q = sem($('a2bi-q').value.trim()), p = $('a2bi-pos').value, g = $('a2bi-gr').value, c = $('a2bi-cl').value, o = $('a2bi-or').value;
+    var r = L.filter(function (it) {
+      if (q && sem(it.n).indexOf(q) < 0) return false;
+      if (p && pos(it.s) !== p) return false;
+      if (g && it.g !== g) return false;
+      if (c && it.cls.length && it.cls.indexOf(c) < 0) return false;
+      return true;
+    });
+    r.sort(o === 'nome' ? function (a, b) { return a.n.localeCompare(b.n, 'pt'); } : o === 'lv' ? function (a, b) { return b.lv - a.lv || b.u - a.u; } : function (a, b) { return b.u - a.u || b.lv - a.lv; });
+    return r;
+  }
+  function lista() {
+    var r = filtra();
+    $('a2bi-n').textContent = r.length + (r.length === 1 ? ' pe\u00E7a' : ' pe\u00E7as');
+    $('a2bi-g').innerHTML = r.slice(0, VIS).map(function (it) {
+      var G = gr(it.g);
+      return '<button type="button" class="it" data-id="' + it.id + '" style="--g:' + G[1] + '">' + img(it) + '<span style="min-width:0"><b>' + esc(it.n) + '</b><small>' + esc(NP[pos(it.s)] || it.cat) + ' \u00B7 N\u00EDvel de item ' + it.lv + '</small><small>' + esc(cls(it)) + '</small></span></button>';
+    }).join('') || '<p class="muted">Nenhuma pe\u00E7a com esses filtros.</p>';
+    $('a2bi-more').hidden = r.length <= VIS;
+  }
+  function linhas(it) {
+    var m = {};
+    (it.b || []).forEach(function (s) { m[s[0]] = [num(s[1]), num(s[1])]; });
+    (it.m || []).forEach(function (s) { if (!m[s[0]]) m[s[0]] = [num(s[1]), 0]; m[s[0]][1] = num(s[1]) + num(s[2]); });
+    return m;
+  }
+  function detalhe(id) {
+    var it = D.itens[id]; if (!it) return;
+    var G = gr(it.g), m = linhas(it), set = it.set && D.conjuntos && D.conjuntos[it.set];
+    var h = '<button type="button" class="x" data-fecha aria-label="Fechar">\u00D7</button><div class="dh">' + img(it) + '<div style="min-width:0"><h3>' + esc(it.n) + '</h3><div class="chips"><span class="chip" style="color:' + G[1] + ';border-color:' + G[1] + '">' + G[0] + '</span><span class="chip">' + esc(it.cat) + '</span><span class="chip">N\u00EDvel de item ' + it.lv + '</span></div></div></div>';
+    h += '<div class="sec">Quem usa</div><div>' + esc(cls(it)) + ' \u00B7 ' + esc(it.raca === 'Todos' ? 'as duas fac\u00E7\u00F5es' : it.raca) + ' \u00B7 n\u00EDvel ' + it.nv + '+</div>';
+    if (it.u) h += '<div class="muted">Aparece ' + it.u.toLocaleString('pt-BR') + (it.u === 1 ? ' vez' : ' vezes') + ' nos equipamentos dos ' + D.personagens.toLocaleString('pt-BR') + ' personagens analisados.</div>';
+    var ks = Object.keys(m);
+    if (ks.length) {
+      h += '<div class="sec">Atributos</div><table><tr><th>Atributo</th><th class="n">+0</th>' + (it.mE ? '<th class="n">+' + it.mE + '</th>' : '') + '</tr>' + ks.map(function (k) { return '<tr><td>' + esc(k) + '</td><td class="n">' + fmt(m[k][0]) + '</td>' + (it.mE ? '<td class="n">' + fmt(m[k][1] || m[k][0]) + '</td>' : '') + '</tr>'; }).join('') + '</table>';
+    }
+    h += '<div class="chips" style="margin-top:8px">' + (it.mE ? '<span class="chip">Aprimoramento at\u00E9 +' + it.mE + '</span>' : '<span class="chip">N\u00E3o aprimora</span>') + (it.mX ? '<span class="chip">Supera\u00E7\u00E3o at\u00E9 \u2726' + it.mX + '</span>' : '') + '</div>';
+    var xs = it.x && it.x.subStats;
+    if (xs && xs.length) h += '<div class="sec">Atributos extras</div><div class="muted" style="margin-bottom:4px">Como apareceram numa pe\u00E7a vista. Podem variar de uma pe\u00E7a para outra.</div><table>' + xs.map(function (s) { return '<tr><td>' + esc(s.name) + '</td><td class="n">' + esc(s.value) + '</td></tr>'; }).join('') + '</table>';
+    if (set) h += '<div class="sec">Conjunto: ' + esc(set.name) + '</div>' + bonus(set);
+    if (it.o && it.o.length) h += '<div class="sec">Onde conseguir</div><div class="chips">' + it.o.map(function (o) { return '<span class="chip">' + esc(o) + '</span>'; }).join('') + '</div>';
+    h += '<div class="acts"><button type="button" class="bt" data-cmp="' + id + '">\u2696\uFE0F Comparar</button><button type="button" class="bt" data-link="' + id + '">\uD83D\uDD17 Copiar link</button><a class="bt" style="text-decoration:none" href="https://www.aion2brasil.com.br/2026/11/editor-de-build-aion-2-brasil.html">\uD83D\uDEE0\uFE0F Montar build</a></div><div class="ok" id="a2bi-msg"></div>';
+    $('a2bi-dc').style.setProperty('--g', G[1]); $('a2bi-dc').innerHTML = h; $('a2bi-dlg').hidden = false;
+    try { history.replaceState(null, '', '#i=' + id); } catch (e) {}
+  }
+  function bonus(set) { return (set.bonuses || []).map(function (b) { return '<div><b>' + b.degree + ' pe\u00E7as:</b> ' + b.descriptions.map(esc).join(' \u00B7 ') + '</div>'; }).join(''); }
+  function fecha() { $('a2bi-dlg').hidden = true; try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+  function card(id) { var it = D.itens[id], G = gr(it.g); return '<div class="it" style="--g:' + G[1] + ';cursor:default">' + img(it) + '<span style="min-width:0"><b>' + esc(it.n) + '</b><small>' + esc(NP[pos(it.s)] || it.cat) + ' \u00B7 N\u00EDvel de item ' + it.lv + '</small></span></div>'; }
+  function compara() {
+    $('a2bi-ca').innerHTML = CA ? card(CA) : 'Pe\u00E7a A: abra uma pe\u00E7a na busca e toque em \u201CComparar\u201D';
+    $('a2bi-cb').innerHTML = CB ? card(CB) : 'Pe\u00E7a B: abra outra pe\u00E7a e toque em \u201CComparar\u201D';
+    if (!CA || !CB) { $('a2bi-cr').innerHTML = ''; return; }
+    var a = linhas(D.itens[CA]), b = linhas(D.itens[CB]), ks = Object.keys(a); Object.keys(b).forEach(function (k) { if (ks.indexOf(k) < 0) ks.push(k); });
+    function df(x, y) { var d = y - x; return d ? '<span class="' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '') + fmt(d) + '</span>' : '='; }
+    var h = '<div class="sec">Diferen\u00E7a (B \u2212 A)</div><table><tr><th>Atributo</th><th class="n">A +0</th><th class="n">B +0</th><th class="n">B \u2212 A</th><th class="n">A m\u00E1x.</th><th class="n">B m\u00E1x.</th><th class="n">B \u2212 A</th></tr>';
+    ks.forEach(function (k) { var x = a[k] || [0, 0], y = b[k] || [0, 0], xm = x[1] || x[0], ym = y[1] || y[0]; h += '<tr><td>' + esc(k) + '</td><td class="n">' + fmt(x[0]) + '</td><td class="n">' + fmt(y[0]) + '</td><td class="n">' + df(x[0], y[0]) + '</td><td class="n">' + fmt(xm) + '</td><td class="n">' + fmt(ym) + '</td><td class="n">' + df(xm, ym) + '</td></tr>'; });
+    h += '</table><div class="acts"><button type="button" class="bt" data-troca>\u21C4 Trocar A e B</button><button type="button" class="bt" data-limpa>Limpar</button></div>';
+    $('a2bi-cr').innerHTML = '<div style="overflow-x:auto">' + h.replace('</table><div class="acts">', '</table></div><div class="acts">');
+  }
+  function aba(t) {
+    Array.prototype.forEach.call(document.querySelectorAll('#a2bi .tabs button'), function (b) { b.classList.toggle('on', b.getAttribute('data-t') === t); });
+    ['lista', 'cmp', 'arc', 'hab', 'pet', 'cri', 'con'].forEach(function (x) { $('a2bi-' + x).hidden = x !== t; });
+    if (t === 'cmp') compara();
+    if (t === 'hab') carrega('hab'); if (t === 'pet') carrega('pet'); if (t === 'cri') carrega('cri'); if (t === 'con') carrega('con');
+  }
+  function sets() {
+    var S = D.conjuntos || {}, ks = Object.keys(S), ORD = ['Unique', 'Legend', 'Rare', 'Common'];
+    $('a2bi-sets').innerHTML = ks.length ? ks.map(function (k) {
+      var s = S[k];
+      var cartas = (s.items || []).map(function (p) {
+        var vs = [p].concat(p.children || []).filter(function (v) { return D.itens[v.id]; }).sort(function (a, b) { return ORD.indexOf(a.grade) - ORD.indexOf(b.grade); });
+        if (!vs.length) return '<div class="carta"><div class="ci"></div><span>' + esc(p.name) + '</span></div>';
+        var it = D.itens[vs[0].id];
+        return '<button type="button" class="carta" data-carta="' + vs.map(function (v) { return v.id; }).join(',') + '" title="' + esc(p.name) + '">' + '<img src="' + esc(D.icone + it.i) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span>' + esc(p.name) + '</span><small>' + vs.map(function (v) { var G = gr(v.grade); return '<i style="background:' + G[1] + '" title="' + G[0] + '"></i>'; }).join('') + '</small></button>';
+      }).join('');
+      return '<div class="set"><b>' + esc(s.name) + '</b><div class="cartas">' + cartas + '</div><div class="sec" style="margin-top:10px">B\u00F4nus do conjunto</div>' + bonus(s) + '</div>';
+    }).join('') + '<p class="muted" style="margin-top:10px">Toque numa carta para ver os 4 graus lado a lado. Os graus t\u00EAm a mesma imagem: o que muda \u00E9 o n\u00EDvel de item e o atributo. Como conseguir, extrair e sintetizar: <a href="https://www.aion2brasil.com.br/2026/10/arcanas-guia-completo.html" style="color:var(--acc)">Guia de Arcanas</a>.</p>' : '<p class="muted">Nenhum conjunto encontrado ainda.</p>';
+  }
+  function abreCarta(ids) {
+    var vs = ids.split(',').map(function (i) { return [i, D.itens[i]]; }).filter(function (v) { return v[1]; }), it = vs[0][1], set = it.set && D.conjuntos[it.set];
+    var at = []; vs.forEach(function (v) { (v[1].b || []).forEach(function (b) { if (at.indexOf(b[0]) < 0) at.push(b[0]); }); });
+    var graus = '<div class="graus">' + vs.map(function (v) { var G = gr(v[1].g); return '<button type="button" class="gc" data-id="' + v[0] + '" style="--g:' + G[1] + '"><img src="' + esc(D.icone + v[1].i) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><b>' + G[0] + '</b><small>N\u00EDvel de item ' + v[1].lv + '</small></button>'; }).join('') + '</div>';
+    var tb = '<div style="overflow-x:auto"><table><tr><th>Grau</th><th class="n">N\u00EDvel de item</th>' + at.map(function (a) { return '<th class="n">' + esc(a) + '</th>'; }).join('') + '<th class="n">Aprimora at\u00E9</th></tr>' + vs.map(function (v) {
+      var x = v[1], G = gr(x.g), m = linhas(x);
+      return '<tr><td style="color:' + G[1] + ';font-weight:700">' + G[0] + '</td><td class="n">' + x.lv + '</td>' + at.map(function (a) { var y = m[a]; return '<td class="n">' + (y ? fmt(y[0]) + (x.mE && y[1] && y[1] !== y[0] ? ' <span class="muted">\u2192 ' + fmt(y[1]) + '</span>' : '') : '\u2014') + '</td>'; }).join('') + '<td class="n">' + (x.mE ? '+' + x.mE : '\u2014') + '</td></tr>';
+    }).join('') + '</table></div><div class="muted" style="margin-top:4px">O n\u00FAmero depois da seta \u00E9 o valor no aprimoramento m\u00E1ximo.</div>';
+    balao('#ffc23d', '<img class="ic" src="' + esc(D.icone + it.i) + '" alt="" onerror="this.style.visibility=\'hidden\'">', esc(it.n), '<div class="chips"><span class="chip">' + esc(it.cat) + '</span>' + (set ? '<span class="chip">Conjunto ' + esc(set.name) + '</span>' : '') + '</div>',
+      '<div class="sec">Os 4 graus</div>' + graus + tb + (set ? '<div class="sec">B\u00F4nus do conjunto</div>' + bonus(set) : '') + '<div class="muted" style="margin-top:8px">Toque num grau para ver a carta completa.</div>');
+  }
+  /* ===== abas extras: habilidades, pets, cria\u00E7\u00E3o (carregam s\u00F3 quando abertas) ===== */
+  var LH = [], LP = [], LC = [];
+  function botao(attr, i, cor, ic, tit, sub) { return '<button type="button" class="it" ' + attr + '="' + i + '" style="--g:' + cor + '">' + ic + '<span style="min-width:0"><b>' + tit + '</b>' + sub + '</span></button>'; }
+  function balao(cor, ic, tit, sub, corpo) {
+    $('a2bi-dc').style.setProperty('--g', cor);
+    $('a2bi-dc').innerHTML = '<button type="button" class="x" data-fecha aria-label="Fechar">\u00D7</button><div class="dh">' + ic + '<div style="min-width:0"><h3>' + tit + '</h3>' + sub + '</div></div>' + corpo;
+    $('a2bi-dlg').hidden = false;
+  }
+  function lk(h) { return '<button type="button" class="bt" data-lk="' + h + '">\uD83D\uDD17 Copiar link</button>'; }
+  var PEND = null;  // link aberto (#h=, #p=, #r=) esperando os dados da aba
+  function hashAba() { var m = location.hash.match(/^#([hprk])=(.+)$/); if (!m) return; PEND = [m[1], decodeURIComponent(m[2])]; aba({ h: 'hab', p: 'pet', r: 'cri', k: 'con' }[m[1]]); }
+  function vaiPend(k) {
+    if (!PEND || PEND[0] !== k) return; var v = PEND[1], i = -1; PEND = null;
+    if (k === 'h') { var a = v.split('-'); if (!X.hab.classes[a[0]]) return; HC = a[0]; $('a2bi-hq').value = ''; $('a2bi-ht').value = ''; listaHab(); LH.forEach(function (h, j) { if (String(h.id) === a[1]) i = j; }); if (i >= 0) abreHab(i); }
+    if (k === 'p') { $('a2bi-pq').value = ''; $('a2bi-pt').value = ''; $('a2bi-pf').value = ''; listaPet(); LP.forEach(function (p, j) { if (p.k === v) i = j; }); if (i >= 0) abrePet(i); }
+    if (k === 'k') { $('a2bi-kq').value = ''; $('a2bi-kc').value = ''; listaCon(); LK.forEach(function (x, j) { if (x.n === v) i = j; }); if (i >= 0) abreCon(i); }
+    if (k === 'r') { var b = v.split('-'); $('a2bi-cq').value = ''; $('a2bi-cc').value = ''; $('a2bi-cf').value = ''; listaCri(); LC.forEach(function (x, j) { if (String(x[0]) === b[0] && String(x[1]) === b[1]) i = j; }); if (i >= 0) { CVIS = Math.max(CVIS, i + 1); abreCri(i); } }
+  }
+  function icn(src) { return '<img class="ic" src="' + esc(src) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">'; }
+  var BASE = ['https://raw.githubusercontent.com/allukarte/aion2brasil-dados/main/site/', 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/'];
+  var ARQ = { hab: 'habilidades.json', pet: 'banco/pets.json', cri: 'banco/criacao.json', con: 'banco/consumiveis.json' }, X = {}, PED = {};
+  var ICO = 'https://assets.playnccdn.com/static-aion2-gamedata/resources/';
+  function carrega(k) {
+    if (X[k] || PED[k]) return; PED[k] = 1;
+    (function tenta(i) {
+      if (i >= BASE.length) { $('a2bi-' + (k === 'con' ? 'k' : k.charAt(0)) + 'n').textContent = 'N\u00E3o foi poss\u00EDvel carregar agora. Tente de novo em alguns minutos.'; PED[k] = 0; return; }
+      fetch(BASE[i] + ARQ[k] + (i ? '' : '?t=' + Math.floor(Date.now() / 3600000))).then(function (r) { return r.json(); }).then(function (d) { X[k] = d; ({ hab: iniHab, pet: iniPet, cri: iniCri, con: iniCon })[k](); }).catch(function () { tenta(i + 1); });
+    })(0);
+  }
+  var HC = null, HI = {}, TIPO = { a: 'Ativa', p: 'Passiva', e: 'Estigma' };
+  function iniHab() {
+    (function ti(i) { if (i >= BASE.length) return; fetch(BASE[i] + 'banco/habilidades-info.json').then(function (r) { return r.json(); }).then(function (d) { HI = d || {}; listaHab(); }).catch(function () { ti(i + 1); }); })(0);
+    var cs = X.hab.classes, ks = Object.keys(cs); HC = ks[0];
+    $('a2bi-hc').innerHTML = ks.map(function (k) { return '<button type="button" data-hc="' + k + '">' + esc(cs[k].nome) + '</button>'; }).join('');
+    ['a2bi-hq', 'a2bi-ht'].forEach(function (i) { $(i).addEventListener(i === 'a2bi-hq' ? 'input' : 'change', listaHab); });
+    listaHab(); vaiPend('h');
+  }
+  function listaHab() {
+    if (!X.hab) return;
+    Array.prototype.forEach.call(document.querySelectorAll('#a2bi-hc button'), function (b) { b.classList.toggle('on', b.getAttribute('data-hc') === HC); });
+    var q = sem($('a2bi-hq').value.trim()), t = $('a2bi-ht').value, c = X.hab.classes[HC];
+    var r = c.habilidades.filter(function (h) { return (!t || h.c === t) && (!q || sem(h.n).indexOf(q) >= 0 || sem(h.en).indexOf(q) >= 0); });
+    var cor = { a: '#00f2ff', p: '#39e58c', e: '#bd6bff' };
+    $('a2bi-hn').textContent = r.length + (r.length === 1 ? ' habilidade de ' : ' habilidades de ') + c.nome;
+    LH = r;
+    $('a2bi-hg').innerHTML = r.map(function (h, i) { return botao('data-hb', i, cor[h.c] || '#9aa6b2', icn(ICO + h.i), esc(h.n), '<small>' + (TIPO[h.c] || '') + ' \u00B7 a partir do n\u00EDvel ' + h.nv + '</small><small>' + esc(h.en) + '</small>'); }).join('') || '<p class="muted">Nenhuma habilidade com esses filtros.</p>';
+  }
+  function abreHab(i) {
+    var h = LH[i], cor = { a: '#00f2ff', p: '#39e58c', e: '#bd6bff' }, x = (HI[HC] || {})[String(h.id)] || {}, ROT = ['Tipo', 'MP', 'Alcance', 'Recarga'];
+    var f = (x.f || []).map(function (v, k) { return v ? ROT[k] + ': ' + esc(v) : ''; }).filter(Boolean).join(' \u00B7 ');
+    var corpo = (f ? '<div class="muted" style="margin-top:10px">' + f + '</div>' : '') + (x.d ? '<div class="sec">Descri\u00E7\u00E3o</div><div class="desc">' + x.d + '</div>' : '<div class="muted" style="margin-top:10px">Sem descri\u00E7\u00E3o ainda.</div>') +
+      (x.s && x.s.length ? '<div class="sec">Especializa\u00E7\u00F5es</div>' + x.s.map(function (v, k) { return '<div class="mat" style="display:block">' + (k + 1) + '. ' + esc(v) + '</div>'; }).join('') : '');
+    balao(cor[h.c] || '#9aa6b2', icn(ICO + h.i), esc(h.n), '<div class="chips"><span class="chip">' + (TIPO[h.c] || '') + '</span><span class="chip">' + esc(X.hab.classes[HC].nome) + '</span><span class="chip">a partir do n\u00EDvel ' + h.nv + '</span></div><div class="muted">' + esc(h.en) + '</div>', corpo + '<div class="acts">' + lk('h=' + HC + '-' + h.id) + '</div><div class="ok" id="a2bi-msg"></div>');
+  }
+  function iniPet() {
+    $('a2bi-pt').innerHTML = '<option value="">Todos os tipos</option>' + X.pet.tipos.map(function (t) { return '<option value="' + esc(t.k) + '">' + esc(t.n) + '</option>'; }).join('');
+    ['a2bi-pq', 'a2bi-pt', 'a2bi-pf'].forEach(function (i) { $(i).addEventListener(i === 'a2bi-pq' ? 'input' : 'change', listaPet); });
+    listaPet(); vaiPend('p');
+  }
+  function listaPet() {
+    var q = sem($('a2bi-pq').value.trim()), t = $('a2bi-pt').value, f = $('a2bi-pf').value, P = X.pet.pets, TP = {};
+    X.pet.tipos.forEach(function (x) { TP[x.k] = x; });
+    var r = Object.keys(P).map(function (k) { P[k].k = k; return P[k]; }).filter(function (p) {
+      if (t && p.t !== t) return false;
+      if (f && !p.l.some(function (l) { return l[0] === f; })) return false;
+      return !q || sem(p.n).indexOf(q) >= 0 || p.l.some(function (l) { return sem(l[2]).indexOf(q) >= 0; });
+    }).sort(function (a, b) { return a.n.localeCompare(b.n, 'pt'); });
+    $('a2bi-pn').textContent = r.length + (r.length === 1 ? ' pet' : ' pets');
+    LP = r;
+    $('a2bi-pg').innerHTML = r.map(function (p, i) {
+      var tp = TP[p.t] || { n: p.t, c: '#9aa6b2' }, n = p.l.filter(function (l) { return !f || l[0] === f; }).length;
+      return botao('data-pt', i, tp.c, icn(p.i), esc(p.n), '<small>' + esc(tp.n) + ' \u00B7 ' + (n ? n + (n === 1 ? ' lugar no mapa' : ' lugares no mapa') : esc(p.o || '')) + '</small>');
+    }).join('') || '<p class="muted">Nenhum pet com esses filtros.</p>';
+  }
+  function abrePet(i) {
+    var p = LP[i], f = $('a2bi-pf').value, tp = X.pet.tipos.filter(function (t) { return t.k === p.t; })[0] || { n: p.t, c: '#9aa6b2' };
+    var ls = p.l.filter(function (l) { return !f || l[0] === f; });
+    var ef = (X.pet.efeitos || {})[p.t], efh = ef ? '<div class="sec">Efeito de posse</div><div class="muted" style="margin-bottom:4px">Vale para a conta toda, mesmo sem o pet equipado. \u00C9 igual para todos os pets ' + esc(tp.n.toLowerCase().replace(/l$/, 'is').replace(/e$/, 'es')) + '.</div><table><tr><th>Atributo</th><th class="n">Nv. 1</th><th class="n">Nv. 2</th><th class="n">Nv. 3</th></tr>' + ef.map(function (e) { return '<tr><td>' + esc(e[0]) + '</td>' + e[1].map(function (v) { return '<td class="n">' + (v ? '+' + fmt(v) + esc(e[2]) : '\u2014') + '</td>'; }).join('') + '</tr>'; }).join('') + '</table><div class="muted" style="margin-top:4px">N\u00EDvel 1: 5 almas \u00B7 n\u00EDvel 2: +25 \u00B7 n\u00EDvel 3: +75.</div>' : '';
+    var orig = (p.o ? '<div class="sec">Como conseguir</div><div>' + esc(p.o) + (p.nota ? '<div class="muted" style="margin-top:3px">' + esc(p.nota) + '</div>' : '') + '</div>' : '');
+    balao(tp.c, icn(p.i), esc(p.n), '<div class="chips"><span class="chip" style="color:' + tp.c + ';border-color:' + tp.c + '">' + esc(tp.n) + '</span></div>',
+      efh + orig + (ls.length ? '<div class="sec">Onde encontrar no mapa</div>' : '') + ls.map(function (l) { return '<div class="mat" style="display:block"><b style="color:var(--txt);font-size:13.5px">' + esc(l[1]) + '</b> <span class="muted">\u00B7 ' + esc(l[0]) + '</span><br><span class="muted">' + esc(l[2]) + (l[3] ? ' (n\u00EDvel ' + l[3] + ')' : '') + '</span></div>'; }).join('') +
+      '<div class="acts">' + (ls.length ? '<a class="bt" style="text-decoration:none" href="https://www.aion2brasil.com.br/2026/11/mapa-de-rotas.html">\uD83D\uDDFA\uFE0F Ver a rota no Mapa</a>' : '<a class="bt" style="text-decoration:none" href="https://www.aion2brasil.com.br/2026/05/pet-aion2.html">\uD83D\uDC3E Guia de Pets</a>') + lk('p=' + encodeURIComponent(p.k)) + '</div><div class="ok" id="a2bi-msg"></div>');
+  }
+  var CVIS = 40, GC = ['Common', 'Rare', 'Legend', 'Unique'];
+  function iniCri() {
+    $('a2bi-cc').innerHTML = '<option value="">Todas as profiss\u00F5es</option>' + X.cri.C.map(function (c, i) { return '<option value="' + i + '">' + esc(c) + '</option>'; }).join('');
+    ['a2bi-cq', 'a2bi-cc', 'a2bi-cf'].forEach(function (i) { $(i).addEventListener(i === 'a2bi-cq' ? 'input' : 'change', function () { CVIS = 40; listaCri(); }); });
+    $('a2bi-cmore').addEventListener('click', function () { CVIS += 40; listaCri(); });
+    listaCri(); vaiPend('r');
+  }
+  function ci(id) { var x = X.cri.I[String(id)]; return x || ['?', 0, '']; }
+  function listaCri() {
+    var q = sem($('a2bi-cq').value.trim()), c = $('a2bi-cc').value, f = $('a2bi-cf').value;
+    var r = X.cri.R.filter(function (x) {
+      if (c !== '' && x[4] !== +c) return false;
+      if (f && x[1] !== +f) return false;
+      return !q || sem(ci(x[0])[0]).indexOf(q) >= 0 || x[6].some(function (m) { return sem(ci(m[0])[0]).indexOf(q) >= 0; });
+    });
+    $('a2bi-cn').textContent = r.length + (r.length === 1 ? ' receita' : ' receitas');
+    LC = r;
+    $('a2bi-cg').innerHTML = r.slice(0, CVIS).map(function (x, i) {
+      var p = ci(x[0]), G = gr(GC[p[1]]);
+      return botao('data-cr', i, G[1], icn(X.cri.icone + p[2]), esc(p[0]) + (x[2] > 1 ? ' \u00D7' + x[2] : ''), '<small>' + esc(X.cri.C[x[4]]) + ' \u00B7 profici\u00EAncia ' + x[3] + '</small><small>' + (x[1] === 1 ? 'Elyos' : 'Asmodianos') + '</small>');
+    }).join('') || '<p class="muted">Nenhuma receita com esses filtros.</p>';
+    $('a2bi-cmore').hidden = r.length <= CVIS;
+  }
+  function origem(it) {
+    var o = it[3] || [];
+    if (o[0] === 'L') return '\uD83D\uDED2 Loja ' + esc(o[1]) + ' \u00B7 ' + Number(o[2]).toLocaleString('pt-BR') + ' de Kinah';
+    if (o[0] === 'C') return '\uD83C\uDF3F Coleta';
+    if (o[0] === 'D') return '\u2694\uFE0F Drop: ' + esc(o[1]) + (o[2] ? ' (melhor chance ' + esc(o[2]) + ')' : '');
+    if (o[0] === 'B') return '\uD83C\uDF81 Ba\u00FAs';
+    if (o[0] === 'X') return '\uD83D\uDD28 Cria\u00E7\u00E3o (vers\u00E3o comum do item)';
+    return '';
+  }
+  function abreCri(i) {
+    var x = LC[i], p = ci(x[0]), G = gr(GC[p[1]]);
+    balao(G[1], icn(X.cri.icone + p[2]), esc(p[0]) + (x[2] > 1 ? ' \u00D7' + x[2] : ''), '<div class="chips"><span class="chip" style="color:' + G[1] + ';border-color:' + G[1] + '">' + G[0] + '</span><span class="chip">' + esc(X.cri.C[x[4]]) + '</span><span class="chip">profici\u00EAncia ' + x[3] + '</span><span class="chip">' + (x[1] === 1 ? 'Elyos' : 'Asmodianos') + '</span></div>',
+      '<div class="sec">Materiais</div>' + x[6].map(function (m) { var it = ci(m[0]), o = origem(it); return '<div class="mat"><img src="' + esc(X.cri.icone + it[2]) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span style="flex:1;min-width:0">' + esc(it[0]) + (o ? '<small class="muted" style="display:block;font-size:12px">' + o + '</small>' : '') + '</span><b>\u00D7' + m[1] + '</b></div>'; }).join('') +
+      '<div class="acts"><a class="bt" style="text-decoration:none" href="https://www.aion2brasil.com.br/2026/11/calculadora-de-criacao.html">\uD83E\uDDEE Calcular o custo</a>' + lk('r=' + x[0] + '-' + x[1]) + '</div><div class="ok" id="a2bi-msg"></div>');
+  }
+  var LK = [], GCON = { 'Comum': 'Common', 'Raro': 'Rare', '\u00C9pico': 'Legend', '\u00DAnico': 'Unique' };
+  function iniCon() {
+    ['a2bi-kq', 'a2bi-kc'].forEach(function (i) { $(i).addEventListener(i === 'a2bi-kq' ? 'input' : 'change', listaCon); });
+    $('a2bi-kx').textContent = X.con.comida || ''; listaCon(); vaiPend('k');
+  }
+  function listaCon() {
+    var q = sem($('a2bi-kq').value.trim()), c = $('a2bi-kc').value;
+    LK = X.con.itens.filter(function (x) { return (!c || x.cat === c) && (!q || sem(x.n + ' ' + x.ef).indexOf(q) >= 0); });
+    $('a2bi-kn').textContent = LK.length + (LK.length === 1 ? ' consum\u00EDvel' : ' consum\u00EDveis');
+    $('a2bi-kg').innerHTML = LK.map(function (x, i) { var G = gr(GCON[x.g] || 'Common'); return botao('data-kc', i, G[1], icn(x.ic ? (x.ic.indexOf('http') === 0 ? x.ic : X.con.icone + x.ic) : ''), esc(x.n), '<small>' + esc(x.cat) + (x.g ? ' \u00B7 ' + esc(x.g) : '') + '</small><small>' + esc(x.ef) + '</small>'); }).join('') || '<p class="muted">Nada com esses filtros.</p>';
+  }
+  function abreCon(i) {
+    var x = LK[i], G = gr(GCON[x.g] || 'Common');
+    balao(G[1], icn(x.ic ? (x.ic.indexOf('http') === 0 ? x.ic : X.con.icone + x.ic) : ''), esc(x.n), '<div class="chips">' + (x.g ? '<span class="chip" style="color:' + G[1] + ';border-color:' + G[1] + '">' + esc(x.g) + '</span>' : '') + '<span class="chip">' + esc(x.cat) + '</span>' + (x.m ? '<span class="chip">maestria ' + esc(x.m) + '</span>' : '') + (x.p ? '<span class="chip">' + Number(x.p).toLocaleString('pt-BR') + ' de Kinah</span>' : '') + '</div>',
+      '<div class="sec">Efeito</div><div class="desc">' + esc(x.ef) + '</div>' + (x.cat === 'Culin\u00E1ria' ? '<div class="muted" style="margin-top:8px">' + esc(X.con.comida || '') + '</div>' : '') + (x.n.indexOf(' / ') > 0 && x.cat === 'Culin\u00E1ria' ? '<div class="muted" style="margin-top:4px">O primeiro nome \u00E9 o prato dos Elyos; o segundo, o dos Asmodianos. O efeito \u00E9 o mesmo.</div>' : '') +
+      '<div class="acts"><a class="bt" style="text-decoration:none" href="https://www.aion2brasil.com.br/2026/10/profissoes.html">\uD83D\uDCD8 Guia de Profiss\u00F5es</a>' + lk('k=' + encodeURIComponent(x.n)) + '</div><div class="ok" id="a2bi-msg"></div>');
+  }
+  function liga() {
+    ['a2bi-q', 'a2bi-pos', 'a2bi-gr', 'a2bi-cl', 'a2bi-or'].forEach(function (i) { $(i).addEventListener(i === 'a2bi-q' ? 'input' : 'change', function () { VIS = 40; lista(); }); });
+    $('a2bi-more').addEventListener('click', function () { VIS += 40; lista(); });
+    $('a2bi').addEventListener('click', function (e) {
+      var b = e.target.closest('button,[data-fecha]'); if (!b && e.target.id === 'a2bi-dlg') { fecha(); return; } if (!b) return;
+      if (b.hasAttribute('data-t')) aba(b.getAttribute('data-t'));
+      else if (b.hasAttribute('data-hc')) { HC = b.getAttribute('data-hc'); listaHab(); }
+      else if (b.hasAttribute('data-carta')) abreCarta(b.getAttribute('data-carta'));
+      else if (b.hasAttribute('data-hb')) abreHab(+b.getAttribute('data-hb'));
+      else if (b.hasAttribute('data-pt')) abrePet(+b.getAttribute('data-pt'));
+      else if (b.hasAttribute('data-cr')) abreCri(+b.getAttribute('data-cr'));
+      else if (b.hasAttribute('data-kc')) abreCon(+b.getAttribute('data-kc'));
+      else if (b.hasAttribute('data-id')) detalhe(b.getAttribute('data-id'));
+      else if (b.hasAttribute('data-fecha')) fecha();
+      else if (b.hasAttribute('data-cmp')) { var id = b.getAttribute('data-cmp'); if (!CA || (CA && CB)) { CA = id; CB = null; } else if (id !== CA) CB = id; fecha(); aba(CB ? 'cmp' : 'lista'); if (!CB) { $('a2bi-o2').textContent = 'Pe\u00E7a A escolhida. Agora abra outra pe\u00E7a e toque em \u201CComparar\u201D.'; } else $('a2bi-o2').textContent = ''; }
+      else if (b.hasAttribute('data-link')) { var u = location.href.split('#')[0] + '#i=' + b.getAttribute('data-link'); try { navigator.clipboard.writeText(u).then(function () { $('a2bi-msg').textContent = 'Link copiado!'; }); } catch (er) { $('a2bi-msg').textContent = u; } }
+      else if (b.hasAttribute('data-lk')) { var u2 = location.href.split('#')[0] + '#' + b.getAttribute('data-lk'); try { navigator.clipboard.writeText(u2).then(function () { $('a2bi-msg').textContent = 'Link copiado!'; }, function () { $('a2bi-msg').textContent = u2; }); } catch (er) { $('a2bi-msg').textContent = u2; } }
+      else if (b.hasAttribute('data-troca')) { var t = CA; CA = CB; CB = t; compara(); }
+      else if (b.hasAttribute('data-limpa')) { CA = CB = null; compara(); }
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('a2bi-dlg').hidden) fecha(); });
+  }
+  function pronto(d) {
+    D = d; var U = {};
+    Object.keys(d.uso || {}).forEach(function (c) { var u = d.uso[c]; Object.keys(u).forEach(function (i) { U[i] = (U[i] || 0) + u[i]; }); });
+    L = Object.keys(d.itens).map(function (id) { var it = d.itens[id]; it.id = id; it.u = U[id] || 0; it.cls = it.cls || []; return it; });
+    var dt = String(d.atualizado || '').split('-').reverse().join('/');
+    $('a2bi-sub').textContent = 'Equipamentos: ' + L.length + ' pe\u00E7as vistas em ' + Number(d.personagens || 0).toLocaleString('pt-BR') + ' personagens do Global, com atributos, aprimoramento e onde conseguir. Atualizado em ' + dt + '.';
+    montaFiltros(); liga(); lista(); sets();
+    var h = (location.hash.match(/^#i=(\d+)/) || [])[1]; if (h && d.itens[h]) detalhe(h); else hashAba();
+  }
+  var URLS = ['https://raw.githubusercontent.com/allukarte/aion2brasil-dados/main/site/equipamentos.json?t=' + Math.floor(Date.now() / 3600000), 'https://cdn.jsdelivr.net/gh/allukarte/aion2brasil-dados@main/site/equipamentos.json'];
+  (function tenta(i) {
+    if (i >= URLS.length) { $('a2bi-sub').textContent = 'N\u00E3o foi poss\u00EDvel carregar as pe\u00E7as agora. Tente de novo em alguns minutos.'; return; }
+    fetch(URLS[i]).then(function (r) { return r.json(); }).then(function (d) { if (!d || !d.itens) throw 0; pronto(d); }).catch(function () { tenta(i + 1); });
+  })(0);
+})();
+</script>
